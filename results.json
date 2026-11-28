@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-11-28T20:00:34Z",
+ "generated_at": "2026-11-28T20:50:44Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 98.65,
+  "equity": 98.63,
   "cash": 62.65,
-  "perf_pct": -0.0135,
-  "bench_pct": -0.1641,
-  "drawdown": 0.0158,
+  "perf_pct": -0.0137,
+  "bench_pct": -0.1645,
+  "drawdown": 0.016,
   "halted": false,
   "trade_count": 8
  },
@@ -22,8 +22,8 @@
   },
   {
    "symbol": "SOL/USDT",
-   "value": 17.47,
-   "pnl_pct": -0.0206,
+   "value": 17.44,
+   "pnl_pct": -0.0221,
    "entry_price": 71.7759,
    "stop": 68.4179
   }
@@ -31,7 +31,7 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 59338.49,
+   "price": 59305.85,
    "trend": "neutre",
    "score": -0.058,
    "news_score": -0.5,
@@ -46,7 +46,7 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1646.98,
+   "price": 1645.39,
    "trend": "neutre",
    "score": 0.02,
    "news_score": 0.25,
@@ -59,7 +59,7 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 70.58,
+   "price": 70.47,
    "trend": "neutre",
    "score": 0.093,
    "news_score": 0.0,
@@ -76,9 +76,9 @@
    "symbol": "NVDA",
    "price": 149.35000610351562,
    "trend": "baissière",
-   "score": -0.348,
-   "news_score": 0.25,
-   "news_conf": 0.36,
+   "score": -0.332,
+   "news_score": 0.5,
+   "news_conf": 0.24,
    "tech_score": -0.883,
    "in_position": false,
    "patterns": [
@@ -182,11 +182,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1795096243,
-   99.77,
-   86.46
-  ],
   [
    1795104030,
    99.76,
@@ -631,13 +626,18 @@
    1795896030,
    98.65,
    83.59
+  ],
+  [
+   1795899039,
+   98.63,
+   83.55
   ]
  ],
  "last_directive": {
   "regime": "neutral",
   "assets_annotated": 0,
-  "text": "3 sources : Yahoo Finance, CNBC, Cointelegraph. Week-end, marchés US fermés ; titres du jour surtout éditoriaux (rebond IA, retour de J. Huang chez Nvidia), rien de concret ni convergent pour risk_off. — Au 28/11 : titres Yahoo Finance dominés par l'effet du retour de Jensen Huang chez Nvidia et le ",
-  "received_at": "2026-11-28T13:50:43Z"
+  "text": "3 sources : Yahoo Finance, CNBC, CoinDesk. Samedi soir, marchés US fermés ; titres surtout éditoriaux (retour de J. Huang chez Nvidia, tensions IA, pétrole/Iran), rien de concret ni convergent pour risk_off. — Au 28/11 (samedi) : titres Yahoo Finance dominés par le retour de Jensen Huang chez Nvidia",
+  "received_at": "2026-11-28T20:50:39Z"
  },
  "indicators": {
   "fear_greed": {
@@ -680,7 +680,7 @@
  "costs": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 98.6538463506343,
+  "equity": 98.6266251702398,
   "profiles": {
    "crypto": "Kraken, ordres au marché",
    "stock": "Alpaca, actions et ETF américains"
@@ -688,12 +688,12 @@
   "fees": 0.22122307125308882,
   "slippage": 0.07531673782181007,
   "fees_pct_capital": 0.0022122307125308884,
-  "gross_pl": -1.0496138402908046,
-  "before_fees": -1.1249305781126147,
-  "net_pl": -1.3461536493657036,
+  "gross_pl": -1.076835020685296,
+  "before_fees": -1.152151758507106,
+  "net_pl": -1.3733748297601949,
   "tax_rate": 0.314,
   "tax_est": 0.0,
-  "net_after_tax": -1.3461536493657036,
+  "net_after_tax": -1.3733748297601949,
   "trade_count": 8,
   "platforms": {
    "crypto": [
@@ -702,7 +702,7 @@
      "label": "Kraken, ordres au marché",
      "note": "0,40 % taker sous 50 000 $/mois ; accessible depuis la France (agrément irlandais, passeport UE)",
      "fees": 0.22122307125308882,
-     "net": -1.3461536493657036,
+     "net": -1.3733748297601949,
      "active": true
     },
     {
@@ -710,7 +710,7 @@
      "label": "Kraken, ordres à cours limité",
      "note": "0,25 % maker, mais un ordre limite peut ne pas être exécuté",
      "fees": 0.1382644195331805,
-     "net": -1.2631949976457952,
+     "net": -1.2904161780402865,
      "active": false
     },
     {
@@ -718,7 +718,7 @@
      "label": "Coinbase Advanced",
      "note": "0,50 % taker au palier de base",
      "fees": 0.276528839066361,
-     "net": -1.4014594171789756,
+     "net": -1.4286805975734669,
      "active": false
     },
     {
@@ -726,7 +726,7 @@
      "label": "Binance",
      "note": "0,10 % : mais n'accepte plus de nouveaux clients en France d'après plusieurs sources",
      "fees": 0.055305767813272205,
-     "net": -1.1802363459258869,
+     "net": -1.2074575263203782,
      "active": false
     },
     {
@@ -734,7 +734,7 @@
      "label": "eToro, crypto réelle",
      "note": "1 % par position, soit 2 % l'aller-retour, spread en plus",
      "fees": 0.553057678132722,
-     "net": -1.6779882562453365,
+     "net": -1.7052094366398278,
      "active": false
     }
    ],
@@ -744,7 +744,7 @@
      "label": "Alpaca, actions et ETF américains",
      "note": "0 commission ; compte à déclarer (3916-bis), pas de marge",
      "fees": 0.0,
-     "net": -1.3461536493657036,
+     "net": -1.3733748297601949,
      "active": true
     },
     {
@@ -752,7 +752,7 @@
      "label": "Interactive Brokers, tarif fixe",
      "note": "0,005 $/action, minimum 1 $, plafonné à 1 % du montant",
      "fees": 0.9534623248773252,
-     "net": -2.2996159742430287,
+     "net": -2.32683715463752,
      "active": false
     },
     {
@@ -760,7 +760,7 @@
      "label": "eToro, actions réelles",
      "note": "1 $ (parfois 2 $) par ordre, achat et vente",
      "fees": 5.0,
-     "net": -6.346153649365704,
+     "net": -6.373374829760195,
      "active": false
     }
    ]
@@ -771,6 +771,12 @@
   }
  },
  "headlines": [
+  {
+   "published": "2026-11-28T19:34:43Z",
+   "source": "Yahoo Finance",
+   "title": "Jensen Huang Won Over His Wife of 41 Years When He Was Only 17 With 'Do You Want to See My Homework?' and a CEO Promise",
+   "link": "https://finance.yahoo.com/technology/articles/jensen-huang-won-over-wife-193443716.html?.tsrc=rss"
+  },
   {
    "published": "2026-11-28T19:06:11Z",
    "source": "CoinDesk",
@@ -902,12 +908,6 @@
    "source": "Yahoo Finance",
    "title": "Nasdaq 100 Shakeup Coming: Anthropic, GM In; CoreWeave Out. What About Strategy?",
    "link": "https://finance.yahoo.com/m/43ef927e-4aea-3539-8018-bdf5c43fc34a/nasdaq-100-shakeup-coming%3A.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-28T16:21:02Z",
-   "source": "Yahoo Finance",
-   "title": "Fantastic News for SpaceX Stock Investors!",
-   "link": "https://www.fool.com/investing/2026/11/28/fantastic-news-for-spacex-stock-investors/?.tsrc=rss"
   },
   {
    "published": "2026-11-28T16:01:54Z",
