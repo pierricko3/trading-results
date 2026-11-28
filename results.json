@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-11-28T13:50:50Z",
+ "generated_at": "2026-11-28T16:00:35Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 98.55,
+  "equity": 98.68,
   "cash": 62.65,
-  "perf_pct": -0.0145,
-  "bench_pct": -0.1662,
-  "drawdown": 0.0168,
+  "perf_pct": -0.0132,
+  "bench_pct": -0.1632,
+  "drawdown": 0.0155,
   "halted": false,
   "trade_count": 8
  },
@@ -22,8 +22,8 @@
   },
   {
    "symbol": "SOL/USDT",
-   "value": 17.37,
-   "pnl_pct": -0.0261,
+   "value": 17.5,
+   "pnl_pct": -0.0189,
    "entry_price": 71.7759,
    "stop": 68.4179
   }
@@ -31,12 +31,12 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 59012.81,
-   "trend": "baissière",
-   "score": -0.212,
+   "price": 59492.15,
+   "trend": "neutre",
+   "score": -0.008,
    "news_score": -0.25,
    "news_conf": 0.12,
-   "tech_score": -0.435,
+   "tech_score": 0.019,
    "in_position": false,
    "patterns": [
     "Doji (indécision)",
@@ -46,40 +46,39 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1637.41,
+   "price": 1650.83,
    "trend": "baissière",
-   "score": -0.102,
+   "score": -0.123,
    "news_score": 0.5,
    "news_conf": 0.24,
-   "tech_score": -0.374,
+   "tech_score": -0.421,
    "in_position": false,
    "patterns": [
-    "Doji (indécision)",
     "Marteau (rebond possible)"
    ]
   },
   {
    "symbol": "SOL/USDT",
-   "price": 70.18,
-   "trend": "haussière",
-   "score": 0.178,
+   "price": 70.7,
+   "trend": "neutre",
+   "score": 0.102,
    "news_score": 0.0,
    "news_conf": 0.0,
-   "tech_score": 0.395,
+   "tech_score": 0.227,
    "in_position": true,
    "patterns": [
     "Doji (indécision)",
-    "Doji (indécision)",
-    "Avalement baissier"
+    "Avalement baissier",
+    "Marteau (rebond possible)"
    ]
   },
   {
    "symbol": "NVDA",
    "price": 149.35000610351562,
    "trend": "baissière",
-   "score": -0.348,
-   "news_score": 0.25,
-   "news_conf": 0.36,
+   "score": -0.398,
+   "news_score": 0.0,
+   "news_conf": 0.0,
    "tech_score": -0.883,
    "in_position": false,
    "patterns": [
@@ -183,11 +182,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1795075230,
-   99.77,
-   86.38
-  ],
   [
    1795089630,
    99.77,
@@ -632,6 +626,11 @@
    1795873843,
    98.55,
    83.38
+  ],
+  [
+   1795881630,
+   98.68,
+   83.68
   ]
  ],
  "last_directive": {
@@ -649,10 +648,10 @@
  },
  "indicator_stress": "",
  "directive_track_record": {
-  "n": 65,
-  "pending": 1,
-  "hit_rate": 0.47692307692307695,
-  "mean_signed": 0.005737372810124524,
+  "n": 66,
+  "pending": 0,
+  "hit_rate": 0.4696969696969697,
+  "mean_signed": 0.005147202145491695,
   "enough": true,
   "min_sample": 20,
   "by_symbol": {
@@ -665,8 +664,8 @@
     "hit_rate": 0.25
    },
    "BTC/USDT": {
-    "n": 21,
-    "hit_rate": 0.6190476190476191
+    "n": 22,
+    "hit_rate": 0.5909090909090909
    },
    "NVDA": {
     "n": 27,
@@ -681,7 +680,7 @@
  "costs": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 98.55486024010881,
+  "equity": 98.68354218379196,
   "profiles": {
    "crypto": "Kraken, ordres au marché",
    "stock": "Alpaca, actions et ETF américains"
@@ -689,12 +688,12 @@
   "fees": 0.22122307125308882,
   "slippage": 0.07531673782181007,
   "fees_pct_capital": 0.0022122307125308884,
-  "gross_pl": -1.148599950816292,
-  "before_fees": -1.223916688638102,
-  "net_pl": -1.445139759891191,
+  "gross_pl": -1.0199180071331442,
+  "before_fees": -1.0952347449549542,
+  "net_pl": -1.3164578162080431,
   "tax_rate": 0.314,
   "tax_est": 0.0,
-  "net_after_tax": -1.445139759891191,
+  "net_after_tax": -1.3164578162080431,
   "trade_count": 8,
   "platforms": {
    "crypto": [
@@ -703,7 +702,7 @@
      "label": "Kraken, ordres au marché",
      "note": "0,40 % taker sous 50 000 $/mois ; accessible depuis la France (agrément irlandais, passeport UE)",
      "fees": 0.22122307125308882,
-     "net": -1.445139759891191,
+     "net": -1.3164578162080431,
      "active": true
     },
     {
@@ -711,7 +710,7 @@
      "label": "Kraken, ordres à cours limité",
      "note": "0,25 % maker, mais un ordre limite peut ne pas être exécuté",
      "fees": 0.1382644195331805,
-     "net": -1.3621811081712827,
+     "net": -1.2334991644881348,
      "active": false
     },
     {
@@ -719,7 +718,7 @@
      "label": "Coinbase Advanced",
      "note": "0,50 % taker au palier de base",
      "fees": 0.276528839066361,
-     "net": -1.500445527704463,
+     "net": -1.3717635840213152,
      "active": false
     },
     {
@@ -727,7 +726,7 @@
      "label": "Binance",
      "note": "0,10 % : mais n'accepte plus de nouveaux clients en France d'après plusieurs sources",
      "fees": 0.055305767813272205,
-     "net": -1.2792224564513743,
+     "net": -1.1505405127682264,
      "active": false
     },
     {
@@ -735,7 +734,7 @@
      "label": "eToro, crypto réelle",
      "note": "1 % par position, soit 2 % l'aller-retour, spread en plus",
      "fees": 0.553057678132722,
-     "net": -1.776974366770824,
+     "net": -1.648292423087676,
      "active": false
     }
    ],
@@ -745,7 +744,7 @@
      "label": "Alpaca, actions et ETF américains",
      "note": "0 commission ; compte à déclarer (3916-bis), pas de marge",
      "fees": 0.0,
-     "net": -1.445139759891191,
+     "net": -1.3164578162080431,
      "active": true
     },
     {
@@ -753,7 +752,7 @@
      "label": "Interactive Brokers, tarif fixe",
      "note": "0,005 $/action, minimum 1 $, plafonné à 1 % du montant",
      "fees": 0.9534623248773252,
-     "net": -2.398602084768516,
+     "net": -2.269920141085368,
      "active": false
     },
     {
@@ -761,7 +760,7 @@
      "label": "eToro, actions réelles",
      "note": "1 $ (parfois 2 $) par ordre, achat et vente",
      "fees": 5.0,
-     "net": -6.445139759891191,
+     "net": -6.316457816208043,
      "active": false
     }
    ]
@@ -773,16 +772,160 @@
  },
  "headlines": [
   {
-   "published": "2026-11-28T13:34:02Z",
+   "published": "2026-11-28T15:55:02Z",
    "source": "Yahoo Finance",
-   "title": "VGT vs. QQQ: Which Tech ETF Is the Better Buy for 2027?",
-   "link": "https://www.fool.com/investing/2026/11/28/vgt-vs-qqq-which-tech-etf-is-the-better-buy-for-2027/?.tsrc=rss"
+   "title": "The Big Long? Michael Burry Closes Nasdaq-100 Short, Says His Portfolio Is Now Almost Entirely Long",
+   "link": "https://247wallst.com/investing/2026/11/28/the-big-long-michael-burry-closes-nasdaq-100-short-says-his-portfolio-is-now-almost-entirely-long/?.tsrc=rss"
   },
   {
-   "published": "2026-11-28T13:28:02Z",
+   "published": "2026-11-28T15:35:01Z",
    "source": "Yahoo Finance",
-   "title": "Textron Unloads a Barely Profitable Industrial Business",
-   "link": "https://www.fool.com/investing/2026/11/28/textron-unloads-a-barely-profitable-industrial-business/?.tsrc=rss"
+   "title": "History Says the Smartest Investing Move Is Also the Easiest. Here's Why.",
+   "link": "https://www.fool.com/investing/2026/11/28/history-says-the-smartest-investing-move-is-also-the-easiest-heres-why/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-28T15:29:02Z",
+   "source": "Yahoo Finance",
+   "title": "Carnival's Comeback From Pandemic Debt Is Nearly Complete",
+   "link": "https://www.fool.com/investing/2026/11/28/carnival-comeback-from-pandemic-debt-is-nearly-complete/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-28T15:20:02Z",
+   "source": "Yahoo Finance",
+   "title": "This Dividend King Has Raised Its Payout 54 Straight Years. It's My Top Pick for December.",
+   "link": "https://www.fool.com/investing/2026/11/28/this-dividend-king-has-raised-its-payout-54-straight-years-its-my-top-pick-for-december/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-28T15:20:02Z",
+   "source": "Yahoo Finance",
+   "title": "Is Microsoft Office's Moat In Trouble?",
+   "link": "https://www.fool.com/investing/2026/11/28/is-microsoft-office-s-moat-in-trouble/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-28T15:09:01Z",
+   "source": "Yahoo Finance",
+   "title": "Ice Cube Is Taking the BIG3 Public — and He Wants You to Own a Piece",
+   "link": "https://www.fool.com/investing/2026/11/28/ice-cube-is-taking-the-big3-public-and-he-wants-you-to-own-a-piece/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-28T15:02:00Z",
+   "source": "Yahoo Finance",
+   "title": "The Tech Market Correction Is Over, According to Morgan Stanley. Here Are 2 Crypto Stocks to Watch in 2027.",
+   "link": "https://www.fool.com/investing/2026/11/28/the-tech-market-correction-is-over-according-to-mo/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-28T14:57:02Z",
+   "source": "Yahoo Finance",
+   "title": "The 3 Best Quantum Computing Stocks to Buy in the Tech Sell-Off",
+   "link": "https://www.fool.com/investing/2026/11/28/the-3-best-quantum-computing-stocks-to-buy-in-the-tech-sell-off/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-28T14:44:02Z",
+   "source": "Yahoo Finance",
+   "title": "Prediction: Palantir and Nvidia Will Be Worth This Much by Year-end 2027 (Hint: Only 1 Is a Buy)",
+   "link": "https://www.fool.com/investing/2026/11/28/prediction-palantir-and-nvidia-will-be-worth-this-much-by-year-end-2027-hint-only-1-is-a-buy/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-28T14:34:57Z",
+   "source": "CNBC",
+   "title": "He fought the Education Department — and won back his student loan forgiveness credit. What other borrowers can learn",
+   "link": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html"
+  },
+  {
+   "published": "2026-11-28T14:34:51Z",
+   "source": "CNBC",
+   "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+   "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html"
+  },
+  {
+   "published": "2026-11-28T14:34:48Z",
+   "source": "Yahoo Finance",
+   "title": "Intel Is Up 56% in a Year but 59% Off Its June High: Sell, or Load Up?",
+   "link": "https://www.tikr.com/blog/intel-is-up-56-in-a-year-but-59-off-its-june-high-sell-or-load-up?ref=yahoofinance&tlnk=yf-261128-x974344g&.tsrc=rss"
+  },
+  {
+   "published": "2026-11-28T14:32:00Z",
+   "source": "Yahoo Finance",
+   "title": "Dell Stock Shrugged Off the Nvidia Shipment Pause Reports and Jumped 6.7%",
+   "link": "https://247wallst.com/investing/2026/11/28/dell-stock-shrugged-off-the-nvidia-shipment-pause-reports-and-jumped-6-7/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-28T14:30:45Z",
+   "source": "Yahoo Finance",
+   "title": "Satya Nadella: “If Amazon Doesn’t, Shop Will.” Shopify Just Gained 15% in a Week. Time to Buy?",
+   "link": "https://www.tikr.com/blog/satya-nadella-if-amazon-doesnt-shop-will-shopify-just-gained-15-in-a-week-time-to-buy?ref=yahoofinance&tlnk=yf-261128-hfv5ff2x&.tsrc=rss"
+  },
+  {
+   "published": "2026-11-28T14:27:23Z",
+   "source": "Yahoo Finance",
+   "title": "Donald Trump urges Nvidia to rehire former CEO Jensen Huang",
+   "link": "https://www.euronews.com/2026/11/23/donald-trump-urges-nvidia-to-rehire-former-ceo-jensen-huang?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-28T14:26:02Z",
+   "source": "Yahoo Finance",
+   "title": "We May Be Witnessing Wall Street's 2 Biggest Bubbles Bursting Simultaneously",
+   "link": "https://www.fool.com/investing/2026/11/28/we-may-be-witnessing-wall-street-2-biggest-bubbles-bursting-simultaneously/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-28T14:20:02Z",
+   "source": "Yahoo Finance",
+   "title": "A New Catalyst for Coinbase?",
+   "link": "https://www.fool.com/investing/2026/11/28/a-new-catalyst-for-coinbase/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-28T14:13:00Z",
+   "source": "Yahoo Finance",
+   "title": "Dow Jones Futures: What To Do After Big Market Move; Nvidia's Jensen Huang Heads To Capitol Hill",
+   "link": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures%3A-what-to-do.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-28T14:05:02Z",
+   "source": "Yahoo Finance",
+   "title": "What Is a Business Development Company? Ares Capital, the Largest Publicly Traded One, Yields About 10%.",
+   "link": "https://www.fool.com/investing/2026/11/28/what-is-a-business-development-company-ares-capital-the-largest-publicly-traded-one-yields-about-10/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-28T14:01:02Z",
+   "source": "Decrypt",
+   "title": "Russia Is Turning Pigeons Into Cyborg Drones—and You Can Now Hire Them",
+   "link": "https://decrypt.co/384126/russia-pigeons-icyborg-drones-you-can-now-hire-them"
+  },
+  {
+   "published": "2026-11-28T14:00:01Z",
+   "source": "CNBC",
+   "title": "AI data center boom strains construction labor across the U.S.",
+   "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html"
+  },
+  {
+   "published": "2026-11-28T14:00:00Z",
+   "source": "CoinDesk",
+   "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+   "link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it"
+  },
+  {
+   "published": "2026-11-28T13:55:00Z",
+   "source": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-11-28T13:50:02Z",
+   "source": "Yahoo Finance",
+   "title": "Got $1,400? This 17%-Yielding Dividend Stock Could Pay for Your Netflix Subscription.",
+   "link": "https://www.fool.com/investing/2026/11/28/got-usd1-400-this-17-yielding-dividend-stock-could-pay-for-your-netflix-subscription/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-28T13:46:46Z",
+   "source": "CNBC",
+   "title": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
+   "link": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html"
+  },
+  {
+   "published": "2026-11-28T13:42:01Z",
+   "source": "Yahoo Finance",
+   "title": "Meet the Consumer Stock That Turned $10,000 Into $20,600 in 2026. Here's Why I'd Still Buy It.",
+   "link": "https://www.fool.com/investing/2026/11/28/meet-the-consumer-stock-that-turned-usd10-000-into-usd20-600-in-2026-here-s-why-i-d-still-buy-it/?.tsrc=rss"
   },
   {
    "published": "2026-11-28T13:28:00Z",
@@ -791,40 +934,10 @@
    "link": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "published": "2026-11-28T13:25:02Z",
-   "source": "Yahoo Finance",
-   "title": "Could $5,000 in NuScale Power Stock Set You Up for Life? (Hint: Yes, But There's a Catch)",
-   "link": "https://www.fool.com/investing/2026/11/28/could-usd5-000-in-nuscale-power-stock-set-you-up-for-life-hint-yes-but-there-s-a-catch/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-28T13:10:48Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia Stock Rally Puts AI Semiconductor Shares Back On Retail Investor Watchlists",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-rally-puts-ai-131048143.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-28T13:10:02Z",
-   "source": "Yahoo Finance",
-   "title": "The Smartest Way to Turn $5,000 Into Growing Dividend Income in 2027",
-   "link": "https://www.fool.com/investing/2026/11/28/the-smartest-way-to-turn-5000-into-growing-dividend-income-in-2027/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-28T13:02:31Z",
-   "source": "Yahoo Finance",
-   "title": "Dow Jones Futures: Tesla Leads 7 Buys After Bullish Market Move; Nvidia's Jensen Huang On Capitol Hill",
-   "link": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures%3A-tesla.html?.tsrc=rss"
-  },
-  {
    "published": "2026-11-28T13:02:18Z",
    "source": "CoinDesk",
    "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
    "link": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value"
-  },
-  {
-   "published": "2026-11-28T13:01:02Z",
-   "source": "Yahoo Finance",
-   "title": "If You'd Invested $10,000 in Walmart Stock 20 Years Ago, Here's How Much You'd Have Today",
-   "link": "https://www.fool.com/investing/2026/11/28/if-youd-invested-10000-in-walmart-stock-20-years-ago-heres-how-much-you-d-have-today/?.tsrc=rss"
   },
   {
    "published": "2026-11-28T13:00:43Z",
@@ -837,120 +950,6 @@
    "source": "CNBC",
    "title": "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
    "link": "https://www.cnbc.com/make-it/2026/11/28/wearable-health-trackers-doctors.html"
-  },
-  {
-   "published": "2026-11-28T12:57:41Z",
-   "source": "Yahoo Finance",
-   "title": "OpenAI Countersues Apple, Accusing It of “Coercing and Threatening” Suppliers",
-   "link": "https://247wallst.com/investing/2026/11/28/openai-countersues-apple-accusing-it-of-coercing-and-threatening-suppliers/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-28T12:55:02Z",
-   "source": "Yahoo Finance",
-   "title": "3 Tech Stocks to Buy and Hold for 10 Years",
-   "link": "https://www.fool.com/investing/2026/11/28/3-tech-stocks-to-buy-and-hold-for-10-years/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-28T12:50:20Z",
-   "source": "Yahoo Finance",
-   "title": "“Demand Is Higher Than Supply”: AMD Just Dropped 24% in a Month. Is It Time to Sell, or Load Up?",
-   "link": "https://www.tikr.com/blog/demand-is-higher-than-supply-amd-just-dropped-24-in-a-month-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261128-wg7m2ww6&.tsrc=rss"
-  },
-  {
-   "published": "2026-11-28T12:50:17Z",
-   "source": "Yahoo Finance",
-   "title": "AMD Is Still Up 98% in a Year. Erste Group Says That’s Enough",
-   "link": "https://www.tikr.com/blog/amd-is-still-up-98-in-a-year-erste-group-says-thats-enough?ref=yahoofinance&tlnk=yf-261128-4vhgppmx&.tsrc=rss"
-  },
-  {
-   "published": "2026-11-28T12:38:39Z",
-   "source": "Yahoo Finance",
-   "title": "One Day Left: The S&P 500 Needs a Huge Monday to Avoid Its Worst November Since 2008",
-   "link": "https://247wallst.com/investing/2026/11/28/one-day-left-the-sp-500-needs-a-huge-monday-to-avoid-its-worst-november-since-2008/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-28T12:31:00Z",
-   "source": "Yahoo Finance",
-   "title": "Beyond the Market Volatility: Why Longbridge Group CEO and Co-Founder Nowa Zhu Believes the Next Wave of AI Demand Is So Difficult to Predict",
-   "link": "https://finance.yahoo.com/technology/ai/articles/beyond-market-volatility-why-longbridge-123100111.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-28T12:25:02Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia Faces Yet Another Risk. Here's What It Means for Investors.",
-   "link": "https://www.fool.com/investing/2026/11/28/nvidia-faces-yet-another-risk-here-s-what-it-means-for-investors/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-28T12:18:37Z",
-   "source": "Yahoo Finance",
-   "title": "Apple’s COO Has Now Filed to Sell $39 Million of Stock in 3 Days",
-   "link": "https://247wallst.com/investing/2026/11/28/apples-coo-has-now-filed-to-sell-39-million-of-stock-in-3-days/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-28T12:10:02Z",
-   "source": "Yahoo Finance",
-   "title": "Oklo vs. NuScale Power: Which Nuclear Stock Will Rise 100% First?",
-   "link": "https://www.fool.com/investing/2026/11/28/oklo-vs-nuscale-power-which-nuclear-stock-will-rise-100-first/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-28T12:05:24Z",
-   "source": "Yahoo Finance",
-   "title": "Stocks are chasing a rare buy signal as markets brace for a potential Fed hike: Chart of the Day",
-   "link": "https://finance.yahoo.com/markets/article/stocks-are-chasing-a-rare-buy-signal-as-markets-brace-for-a-potential-fed-hike-chart-of-the-day-120524657.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-28T12:05:02Z",
-   "source": "Yahoo Finance",
-   "title": "I Looked at Tilray, Canopy Growth, and Green Thumb. Here's the Only One I'd Buy",
-   "link": "https://www.fool.com/investing/2026/11/28/i-looked-at-tilray-canopy-growth-and-green-thumb-heres-the-only-one-id-buy/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-28T11:46:08Z",
-   "source": "Yahoo Finance",
-   "title": "Dan Ives Calls Nvidia’s China and Asia Exposure a “Containable 15% to 20%” of Revenue. Huang Faces Congress Next Week",
-   "link": "https://www.tikr.com/blog/dan-ives-calls-nvidias-china-and-asia-exposure-a-containable-15-to-20-of-revenue-huang-faces-congress-next-week?ref=yahoofinance&tlnk=yf-261128-43p6xw35&.tsrc=rss"
-  },
-  {
-   "published": "2026-11-28T11:43:02Z",
-   "source": "Yahoo Finance",
-   "title": "History Says What Tesla Stock Does After Its Annual Meeting. This Year's Is Dec. 3.",
-   "link": "https://www.fool.com/investing/2026/11/28/history-says-what-tesla-stock-does-after-its-annual-meeting-this-year-s-is-dec-3/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-28T11:33:00Z",
-   "source": "Yahoo Finance",
-   "title": "Here's What $1,000 Invested in Anthropic Could Be Worth by 2030",
-   "link": "https://www.fool.com/investing/2026/11/28/heres-what-1000-invested-in-anthropic-could-be-wor/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-28T11:32:02Z",
-   "source": "Yahoo Finance",
-   "title": "The Stock Market Just Dropped Into a Correction. History Is Crystal Clear About What Happens Next.",
-   "link": "https://www.fool.com/investing/2026/11/28/stock-market-correction-history-what-happens-next/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-28T11:30:00Z",
-   "source": "Yahoo Finance",
-   "title": "Jensen Huang Returns To Nvidia, Musk Says 'The Mistake Has Been Corrected,' And Trump Weighs In: Mag 7 Voices This Week",
-   "link": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-returns-to-nvidia-musk-says-the-mistake-has-been-corrected-and-trump-weighs-in-mag-7-voices-this-week/cNRRyycR9nP?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-28T10:31:00Z",
-   "source": "Cointelegraph",
-   "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
-   "link": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-11-28T09:32:51Z",
-   "source": "CoinDesk",
-   "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
-   "link": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50"
-  },
-  {
-   "published": "2026-11-28T07:43:00Z",
-   "source": "Cointelegraph",
-   "title": "Binance plans Asia hub in Bhutan, receives preliminary approval",
-   "link": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   }
  ]
 }
