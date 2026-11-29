@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T04:00:35Z",
+ "generated_at": "2026-11-29T05:50:48Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 98.51,
   "cash": 79.98,
   "perf_pct": -0.0149,
-  "bench_pct": -0.165,
+  "bench_pct": -0.163,
   "drawdown": 0.0172,
   "halted": false,
   "trade_count": 9
@@ -24,11 +24,11 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 59276.69,
+   "price": 59532.0,
    "trend": "neutre",
-   "score": -0.155,
-   "news_score": -0.75,
-   "news_conf": 0.36,
+   "score": -0.073,
+   "news_score": -0.5,
+   "news_conf": 0.24,
    "tech_score": -0.015,
    "in_position": false,
    "patterns": [
@@ -38,7 +38,7 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1642.72,
+   "price": 1651.2,
    "trend": "baissière",
    "score": -0.258,
    "news_score": -0.25,
@@ -51,7 +51,7 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 70.32,
+   "price": 70.8,
    "trend": "neutre",
    "score": -0.016,
    "news_score": -0.25,
@@ -67,9 +67,9 @@
    "symbol": "NVDA",
    "price": 149.35000610351562,
    "trend": "baissière",
-   "score": -0.398,
-   "news_score": 0.0,
-   "news_conf": 0.24,
+   "score": -0.414,
+   "news_score": -0.25,
+   "news_conf": 0.12,
    "tech_score": -0.883,
    "in_position": false,
    "patterns": [
@@ -80,8 +80,8 @@
    "symbol": "AAPL",
    "price": 357.989990234375,
    "trend": "haussière",
-   "score": 0.146,
-   "news_score": -0.2,
+   "score": 0.278,
+   "news_score": 0.2,
    "news_conf": 0.6,
    "tech_score": 0.471,
    "in_position": true,
@@ -181,11 +181,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1795123850,
-   99.75,
-   84.17
-  ],
   [
    1795132830,
    99.75,
@@ -630,13 +625,18 @@
    1795924830,
    98.51,
    83.5
+  ],
+  [
+   1795931443,
+   98.51,
+   83.7
   ]
  ],
  "last_directive": {
   "regime": "neutral",
   "assets_annotated": 0,
-  "text": "3 sources : Yahoo Finance, CNBC, CoinDesk. Samedi soir, marchés US fermés ; titres surtout éditoriaux (retour de J. Huang chez Nvidia, tensions IA, pétrole/Iran), rien de concret ni convergent pour risk_off. — Au 28/11 (samedi) : titres Yahoo Finance dominés par le retour de Jensen Huang chez Nvidia",
-  "received_at": "2026-11-28T20:50:39Z"
+  "text": "3 sources : Yahoo Finance, CNBC, CoinDesk. Dimanche matin, marchés US fermés ; titres surtout éditoriaux (Nvidia, S&P 500 sur plus bas depuis 2022 selon Yahoo, Iran/pétrole), rien de convergent pour risk_off. — Au 29/11 (dimanche) : titres Yahoo Finance sur Nvidia (pire mois depuis avril 2022, retou",
+  "received_at": "2026-11-29T05:50:43Z"
  },
  "indicators": {
   "fear_greed": {
@@ -771,6 +771,24 @@
  },
  "headlines": [
   {
+   "published": "2026-11-29T05:15:12Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia’s Turbulent Week Exposes Bigger Risks For Markets, El-Erian Warns — ‘Incredible Volatility’",
+   "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-turbulent-week-exposes-bigger-risks-el-erian-warns/cNRPD2XR9nX?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T04:43:01Z",
+   "source": "Yahoo Finance",
+   "title": "Warren Buffett Said \"Mr. Market Is There to Serve You, Not to Guide You.\" It's the Best Rule I Know for a Stock Market Correction.",
+   "link": "https://www.fool.com/investing/2026/11/28/warren-buffett-said-mr-market-is-there-to-serve-you-not-to-guide-you-it-s-the-best-rule-i-know-for-a-stock-market-correction/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T04:23:00Z",
+   "source": "Yahoo Finance",
+   "title": "Apple Just Closed at a Record High. The 700 Shares a 66-Year-Old Bought 10 Years Ago Are Now Worth $1 Million and Pay Him $252 a Month. Selling It All at Once Would Cost $183,000 in Federal Tax",
+   "link": "https://247wallst.com/investing/2026/11/28/apple-just-closed-at-a-record-high-the-700-shares-a-66-year-old-bought-10-years-ago-are-now-worth-1-million-and-pay-him-252-a-month-selling-it-all-at-once-would-cost-183000-in-federal-tax/?.tsrc=rss"
+  },
+  {
    "published": "2026-11-29T03:27:02Z",
    "source": "Yahoo Finance",
    "title": "4 Dividend Stocks to Buy After Their 2026 Raises, Including 1 That Yields Nearly 17%",
@@ -879,18 +897,6 @@
    "link": "https://www.thestreet.com/investing/nvidias-950-billion-comeback-hides-a-2028-retirement-test?.tsrc=rss"
   },
   {
-   "published": "2026-11-28T18:31:02Z",
-   "source": "Yahoo Finance",
-   "title": "Jensen Huang's Return as CEO Doesn't Fix All of Nvidia's Problems, but It Gives It a Fighting Chance",
-   "link": "https://www.fool.com/investing/2026/11/28/jensen-huang-s-return-as-ceo-doesn-t-fix-all-of-nvidia-s-problems-but-it-gives-it-a-fighting-chance/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-28T18:20:02Z",
-   "source": "Yahoo Finance",
-   "title": "Disney’s Beat Expectations, Home Depot's New CEO, and the Defense Company Behind the Grounding",
-   "link": "https://www.fool.com/investing/2026/11/28/disney-s-beat-expectations-home-depot-s-new-ceo-and-the-defense-company-behind-the-grounding/?.tsrc=rss"
-  },
-  {
    "published": "2026-11-28T18:01:02Z",
    "source": "Decrypt",
    "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
@@ -943,12 +949,6 @@
    "source": "Decrypt",
    "title": "Russia Is Turning Pigeons Into Cyborg Drones—and You Can Now Hire Them",
    "link": "https://decrypt.co/384126/russia-pigeons-icyborg-drones-you-can-now-hire-them"
-  },
-  {
-   "published": "2026-11-28T14:00:01Z",
-   "source": "CNBC",
-   "title": "AI data center boom strains construction labor across the U.S.",
-   "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html"
   }
  ]
 }
