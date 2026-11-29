@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T20:00:35Z",
+ "generated_at": "2026-11-29T20:50:44Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 98.51,
   "cash": 79.98,
   "perf_pct": -0.0149,
-  "bench_pct": -0.1569,
+  "bench_pct": -0.1584,
   "drawdown": 0.0172,
   "halted": false,
   "trade_count": 9
@@ -24,7 +24,7 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 60490.6,
+   "price": 60247.98,
    "trend": "neutre",
    "score": 0.141,
    "news_score": 0.25,
@@ -39,7 +39,7 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1669.24,
+   "price": 1664.64,
    "trend": "baissière",
    "score": -0.126,
    "news_score": 0.25,
@@ -54,7 +54,7 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 72.27,
+   "price": 71.93,
    "trend": "haussière",
    "score": 0.286,
    "news_score": 0.25,
@@ -184,11 +184,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1795182643,
-   99.75,
-   84.07
-  ],
   [
    1795190430,
    99.68,
@@ -633,13 +628,18 @@
    1795982430,
    98.51,
    84.31
+  ],
+  [
+   1795985439,
+   98.51,
+   84.16
   ]
  ],
  "last_directive": {
   "regime": "neutral",
   "assets_annotated": 0,
-  "text": "Dimanche, marchés US fermés. Titres datés (Yahoo Finance, CNBC, Cointelegraph) surtout éditoriaux, aucun fait de marché convergent pour risk_off ou risk_on. — Au 29/11 (dimanche) : titres Yahoo Finance sur Nvidia (CUDA, restrictions export de puces, prédictions pour le 1er déc.) et inquiétudes de co",
-  "received_at": "2026-11-29T13:50:43Z"
+  "text": "Dimanche soir, marchés US fermés. Aucune source datée de moins de 36 h et fiable ; résultats du bot inaccessibles. Pas de base pour risk_on ou risk_off. — Au 29/11 (dimanche soir) : recherches sans article daté et vérifiable de moins de 36 h (résultats surtout anciens ou sans date). Aucune annotatio",
+  "received_at": "2026-11-29T20:50:39Z"
  },
  "indicators": {
   "fear_greed": {
@@ -774,16 +774,58 @@
  },
  "headlines": [
   {
+   "published": "2026-11-29T20:39:02Z",
+   "source": "Yahoo Finance",
+   "title": "Sandisk Just Did Its 8-for-1 Stock Split. Now Is the Time to Buy.",
+   "link": "https://www.fool.com/investing/2026/11/29/sandisk-just-did-its-8-for-1-stock-split-now-is-the-time-to-buy/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T20:31:01Z",
+   "source": "Yahoo Finance",
+   "title": "EchoStar's Return on Capital Looks Incredible. Look Closer.",
+   "link": "https://www.fool.com/investing/2026/11/29/echostar-s-return-on-capital-looks-incredible-look-closer/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T20:28:16Z",
+   "source": "Yahoo Finance",
+   "title": "Dow Jones Futures: Does Market Rally Have Legs? Nvidia CEO Jensen Huang Heads To Congress.",
+   "link": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures%3A-does.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T20:25:02Z",
+   "source": "Yahoo Finance",
+   "title": "What Jensen Huang's Return Means for Nvidia Investors",
+   "link": "https://www.fool.com/investing/2026/11/29/what-jensen-huang-s-return-means-for-nvidia-investors/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T20:10:34Z",
+   "source": "CNBC",
+   "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+   "link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
+  },
+  {
+   "published": "2026-11-29T20:05:52Z",
+   "source": "CNBC",
+   "title": "Polls close in Spain’s election that could pull Madrid closer to Trump’s Washington",
+   "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
+  },
+  {
+   "published": "2026-11-29T20:03:02Z",
+   "source": "Yahoo Finance",
+   "title": "Meet the Dividend Stock That Warren Buffett Backed for Decades. Here's Why Greg Abel Is Still Holding.",
+   "link": "https://www.fool.com/investing/2026/11/29/meet-the-dividend-stock-that-warren-buffett-backed-for-decades-heres-why-greg-abel-is-still-holding/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T19:55:37Z",
+   "source": "CNBC",
+   "title": "'Hunger Games' feasts at lackluster Thanksgiving box office",
+   "link": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html"
+  },
+  {
    "published": "2026-11-29T19:43:02Z",
    "source": "Yahoo Finance",
    "title": "Here's Where Most of Disney's 2026 Profit Growth Came From (Supporting a 33% Dividend Increase This Year)",
    "link": "https://www.fool.com/investing/2026/11/29/heres-where-most-of-disneys-2026-profit-growth-came-from-supporting-a-33-dividend-increase-this-year/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T19:40:49Z",
-   "source": "Yahoo Finance",
-   "title": "Dow Jones Futures: Does Market Rally Have Legs? Nvidia CEO Jensen Huang Heads To Congress.",
-   "link": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures%3A-does.html?.tsrc=rss"
   },
   {
    "published": "2026-11-29T19:35:02Z",
@@ -816,6 +858,18 @@
    "link": "https://www.thestreet.com/retail/apple-microsoft-and-google-share-their-best-cyber-monday-deals?.tsrc=rss"
   },
   {
+   "published": "2026-11-29T19:15:00Z",
+   "source": "Yahoo Finance",
+   "title": "Tesla’s Annual Meeting Is This Week. What Investors Should Know.",
+   "link": "https://finance.yahoo.com/m/f0793fab-875a-3e00-adbf-a45dca936278/tesla%E2%80%99s-annual-meeting-is.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T19:00:00Z",
+   "source": "Yahoo Finance",
+   "title": "Jobs Report, Huang’s Testimony, Salesforce Earnings, and More to Watch This Week",
+   "link": "https://finance.yahoo.com/m/49cdfa98-ff1c-364c-a9c2-839dbb49c988/jobs-report%2C-huang%E2%80%99s.html?.tsrc=rss"
+  },
+  {
    "published": "2026-11-29T18:57:01Z",
    "source": "Yahoo Finance",
    "title": "Micron and SK Hynix Post the Same 80% Margins. Why Is One So Much Cheaper?",
@@ -826,12 +880,6 @@
    "source": "Yahoo Finance",
    "title": "Five Concerns That Have SpaceX Stock Stuck. (And Their Answers.)",
    "link": "https://finance.yahoo.com/m/454c5eec-c6a2-3e12-9071-5dc72f467a49/five-concerns-that-have.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T18:46:46Z",
-   "source": "CNBC",
-   "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-   "link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
   },
   {
    "published": "2026-11-29T18:35:02Z",
@@ -888,46 +936,10 @@
    "link": "https://www.cnbc.com/make-it/2026/11/29/relationship-apology-mistakes.html"
   },
   {
-   "published": "2026-11-29T17:50:48Z",
-   "source": "Yahoo Finance",
-   "title": "Big Short’s Steve Eisman Slams CoreWeave: “I Would Not Trust One Word This Management Says”",
-   "link": "https://www.tikr.com/blog/big-shorts-steve-eisman-slams-coreweave-i-would-not-trust-one-word-this-management-says?ref=yahoofinance&tlnk=yf-261129-3j2q42w5&.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T17:50:31Z",
-   "source": "Yahoo Finance",
-   "title": "Broadcom Is the Real Winner as TPUs Beat Nvidia on Performance per Dollar",
-   "link": "https://www.tikr.com/blog/broadcom-is-the-real-winner-as-tpus-beat-nvidia-on-performance-per-dollar?ref=yahoofinance&tlnk=yf-261129-97r82662&.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T17:47:02Z",
-   "source": "Yahoo Finance",
-   "title": "Market Sell-Off: 3 Bargain Stocks I'd Buy Before 2027",
-   "link": "https://www.fool.com/investing/2026/11/29/market-sell-off-3-bargain-stocks-id-buy-before-2027/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T17:35:02Z",
-   "source": "Yahoo Finance",
-   "title": "If the S&P 500 Sinks by 20%, I'm Not Selling Anything. Here's Why.",
-   "link": "https://www.fool.com/investing/2026/11/29/if-the-sp-500-sinks-by-20-im-not-selling-anything-heres-why/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T17:22:02Z",
-   "source": "Yahoo Finance",
-   "title": "A Once-in-a-Generation Opportunity: Here's Why I'm Buying Nvidia Stock Now",
-   "link": "https://www.fool.com/investing/2026/11/29/a-once-in-a-generation-opportunity-here-s-why-i-m-buying-nvidia-stock-now/?.tsrc=rss"
-  },
-  {
    "published": "2026-11-29T17:17:40Z",
    "source": "Yahoo Finance",
    "title": "Jordi Visser Expects a “V Bottom” for Stocks, Not a Long Slump",
    "link": "https://247wallst.com/investing/2026/11/29/jordi-visser-expects-a-v-bottom-for-stocks-not-a-long-slump/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T17:14:02Z",
-   "source": "Yahoo Finance",
-   "title": "2 Stocks to Buy if a Market Crash Is Coming and Hold for 10 Years",
-   "link": "https://www.fool.com/investing/2026/11/29/2-stocks-to-buy-if-a-market-crash-is-coming-and-hold-for-10-years/?.tsrc=rss"
   },
   {
    "published": "2026-11-29T17:05:36Z",
@@ -940,18 +952,6 @@
    "source": "Decrypt",
    "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
    "link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion"
-  },
-  {
-   "published": "2026-11-29T16:37:51Z",
-   "source": "Yahoo Finance",
-   "title": "What Is Billionaire Richard Chilton Buying? His 5 Biggest Stock Holdings",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/billionaire-richard-chilton-buying-5-163926089.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T16:01:02Z",
-   "source": "Decrypt",
-   "title": "What Is Qwen? A Guide to Alibaba’s AI Model Family",
-   "link": "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family"
   }
  ]
 }
