@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T13:50:48Z",
+ "generated_at": "2026-11-29T16:00:35Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 98.51,
   "cash": 79.98,
   "perf_pct": -0.0149,
-  "bench_pct": -0.162,
+  "bench_pct": -0.1589,
   "drawdown": 0.0172,
   "halted": false,
   "trade_count": 9
@@ -24,12 +24,12 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 59499.91,
+   "price": 59998.88,
    "trend": "baissière",
-   "score": -0.155,
+   "score": -0.09,
    "news_score": -0.25,
    "news_conf": 0.12,
-   "tech_score": -0.308,
+   "tech_score": -0.163,
    "in_position": false,
    "patterns": [
     "Marteau (rebond possible)",
@@ -39,12 +39,12 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1650.31,
+   "price": 1660.43,
    "trend": "baissière",
-   "score": -0.091,
+   "score": -0.079,
    "news_score": 0.0,
    "news_conf": 0.0,
-   "tech_score": -0.203,
+   "tech_score": -0.176,
    "in_position": false,
    "patterns": [
     "Doji (indécision)",
@@ -54,25 +54,26 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 71.4,
-   "trend": "neutre",
-   "score": -0.11,
+   "price": 72.1,
+   "trend": "haussière",
+   "score": 0.279,
    "news_score": 0.0,
    "news_conf": 0.0,
-   "tech_score": -0.245,
+   "tech_score": 0.62,
    "in_position": false,
    "patterns": [
     "Doji (indécision)",
-    "Pendu (retournement possible)"
+    "Pendu (retournement possible)",
+    "Avalement haussier"
    ]
   },
   {
    "symbol": "NVDA",
    "price": 149.35000610351562,
    "trend": "baissière",
-   "score": -0.381,
-   "news_score": 0.25,
-   "news_conf": 0.12,
+   "score": -0.447,
+   "news_score": -0.25,
+   "news_conf": 0.36,
    "tech_score": -0.883,
    "in_position": false,
    "patterns": [
@@ -184,11 +185,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1795161630,
-   99.75,
-   84.32
-  ],
   [
    1795176030,
    99.75,
@@ -633,6 +629,11 @@
    1795960243,
    98.51,
    83.8
+  ],
+  [
+   1795968030,
+   98.51,
+   84.11
   ]
  ],
  "last_directive": {
@@ -774,34 +775,136 @@
  },
  "headlines": [
   {
-   "published": "2026-11-29T13:36:33Z",
+   "published": "2026-11-29T15:50:02Z",
+   "source": "Yahoo Finance",
+   "title": "Meet the 2 Consumer Stocks I'd Keep Buying Even if the Nasdaq Fell Another 10%",
+   "link": "https://www.fool.com/investing/2026/11/29/meet-the-2-consumer-stocks-id-keep-buying-even-if-the-nasdaq-fell-another-10/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T15:49:19Z",
+   "source": "CNBC",
+   "title": "4 big things we're watching in the stock market in the week ahead",
+   "link": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html"
+  },
+  {
+   "published": "2026-11-29T15:35:01Z",
+   "source": "Yahoo Finance",
+   "title": "Not Alphabet. Not Meta. This Is the Magnificent Seven Stock I’d Buy Right Now.",
+   "link": "https://www.fool.com/investing/2026/11/29/not-alphabet-not-meta-this-is-the-magnificent-seven-stock-id-buy-right-now/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T15:32:49Z",
+   "source": "Yahoo Finance",
+   "title": "The Phone Company That Started Building Cars",
+   "link": "https://thehustle.videonest.co/videos/2499230/the-phone-company-that-started-building-cars-_uzgW4yRte?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T15:30:02Z",
+   "source": "Yahoo Finance",
+   "title": "Jensen Huang Is Back at Nvidia: Here Are 3 Beaten-Up AI Infrastructure Stocks to Buy Now (You've Probably Never Heard of 2 of Them)",
+   "link": "https://www.fool.com/investing/2026/11/29/jensen-huang-is-back-at-nvidia-here-are-3-beaten-up-ai-infrastructure-stocks-to-buy-now-you-ve-probably-never-heard-of-2-of-them/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T15:20:02Z",
+   "source": "Yahoo Finance",
+   "title": "Netflix's Advertising Business Was Supposed to Be Its Next Growth Engine. What Went Wrong?",
+   "link": "https://www.fool.com/investing/2026/11/29/netflix-advertising-business-was-supposed-to-be-its-next-growth-engine-what-went-wrong/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T15:15:02Z",
+   "source": "Yahoo Finance",
+   "title": "Stock Prices and Earnings Estimates Are Moving in Opposite Directions. Here’s What That Means for Investors.",
+   "link": "https://www.fool.com/investing/2026/11/29/stock-prices-earnings-estimates-moving-opposite-directions-what-means-investors/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T14:57:02Z",
+   "source": "Yahoo Finance",
+   "title": "What History Says Happens to Big IPOs in Their First Year -- and What It Means for Anthropic",
+   "link": "https://www.fool.com/investing/2026/11/29/what-history-says-happens-to-big-ipos-in-their-first-year-and-what-it-means-for-anthropic/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T14:43:02Z",
+   "source": "Yahoo Finance",
+   "title": "AI Sell-Off: Here Are the 4 Best Stocks to Buy With $10,000 Right Now",
+   "link": "https://www.fool.com/investing/2026/11/29/ai-sell-off-here-are-the-4-best-stocks-to-buy-with-10000-right-now/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T14:32:02Z",
+   "source": "Yahoo Finance",
+   "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027.",
+   "link": "https://www.fool.com/investing/2026/11/29/not-nvidia-not-amd-this-is-the-artificial-intelligence-ai-chip-stock-id-buy-before-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T14:29:42Z",
+   "source": "Yahoo Finance",
+   "title": "She Thinks Her $700,000 Target-Date 2030 Fund Is Playing It Safe at 62 as AI Stocks Slide. About 59% Sits in Stocks, So a 20% Market Drop Would Cost Her About $82,500",
+   "link": "https://247wallst.com/personal-finance/2026/11/29/she-thinks-her-700000-target-date-2030-fund-is-playing-it-safe-at-62-as-ai-stocks-slide-about-59-is-still-in-stocks-so-a-20-market-drop-would-cost-her-about-83000/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T14:28:45Z",
    "source": "CNBC",
    "title": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
    "link": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html"
   },
   {
-   "published": "2026-11-29T13:35:02Z",
+   "published": "2026-11-29T14:26:02Z",
    "source": "Yahoo Finance",
-   "title": "Great News for Tesla Investors (and Why Its Robotaxi Service Could Hugely Scale Up in 2027)",
-   "link": "https://www.fool.com/investing/2026/11/29/great-news-for-tesla-investors-and-why-its-robotaxi-could-hugely-scale-up-in-2027/?.tsrc=rss"
+   "title": "Social Security's Trump Bump-Driven 2027 COLA Is Historically High, but It Comes With Unintended Consequences",
+   "link": "https://www.fool.com/retirement/2026/11/29/social-security-trump-bump-driven-2027-cola-historically-high-comes-with-unintended-consequences/?.tsrc=rss"
   },
   {
-   "published": "2026-11-29T13:28:02Z",
+   "published": "2026-11-29T14:07:02Z",
    "source": "Yahoo Finance",
-   "title": "Disney Just Raised Its Dividend 33%. Here’s How Many Shares It Now Takes to Cover Your Disney+ Subscription.",
-   "link": "https://www.fool.com/investing/2026/11/29/disney-just-raised-its-dividend-33-here-s-how-many-shares-it-now-takes-to-cover-your-disney-subscription/?.tsrc=rss"
+   "title": "Walmart Is a Great Business. Is It a Great Stock for 2027?",
+   "link": "https://www.fool.com/investing/2026/11/29/walmart-is-a-great-business-is-it-a-great-stock-for-2027/?.tsrc=rss"
   },
   {
-   "published": "2026-11-29T13:25:02Z",
+   "published": "2026-11-29T14:05:56Z",
    "source": "Yahoo Finance",
-   "title": "Prediction: A Year-End Rally Will Be Driven by These 3 Artificial Intelligence (AI) Stocks",
-   "link": "https://www.fool.com/investing/2026/11/29/prediction-a-year-end-rally-will-be-driven-by-these-3-artificial-intelligence-ai-stocks/?.tsrc=rss"
+   "title": "Why Is Nvidia (NVDA) Tied To A $44 Billion Space AI Build?",
+   "link": "https://finance.yahoo.com/technology/ai/articles/why-nvidia-nvda-tied-44-140556040.html?.tsrc=rss"
   },
   {
-   "published": "2026-11-29T13:22:19Z",
+   "published": "2026-11-29T14:04:54Z",
    "source": "Yahoo Finance",
-   "title": "Democrats target ’GRATs’ tax loophole favored by US tech billionaires, FT reports",
-   "link": "https://finance.yahoo.com/economy/policy/articles/democrats-target-grats-tax-loophole-132219624.html?.tsrc=rss"
+   "title": "Dow Jones Futures Due After Big Market Rally; Nvidia CEO Jensen Huang Heads To Congress",
+   "link": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures-due-after.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T14:02:34Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia-Backed Neoclouds CoreWeave, Nebius Face Nasdaq 100 Axe",
+   "link": "https://finance.yahoo.com/m/43ef927e-4aea-3539-8018-bdf5c43fc34a/nvidia-backed-neoclouds.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T14:02:01Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia Stock Fell Below $150 Again, Even With Jensen Huang Back. Is It a Bargain Buy?",
+   "link": "https://www.fool.com/investing/2026/11/29/nvidia-stock-fell-below-usd150-again-even-with-jensen-huang-back-is-it-a-bargain-buy/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T13:56:02Z",
+   "source": "Yahoo Finance",
+   "title": "Can Nebius Reach $500 per Share by 2030?",
+   "link": "https://www.fool.com/investing/2026/11/29/can-nebius-reach-usd500-per-share-by-2030/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T13:48:01Z",
+   "source": "CNBC",
+   "title": "I’m a psychologist who studies couples: People in the happiest relationships avoid 4 types of apologies that make things worse—and do this instead",
+   "link": "https://www.cnbc.com/make-it/2026/11/29/relationship-apology-mistakes.html"
+  },
+  {
+   "published": "2026-11-29T13:47:57Z",
+   "source": "Yahoo Finance",
+   "title": "Barron’s Jack Hough Says the AI Boom Has a Playbook: the Dot-Com Bubble",
+   "link": "https://247wallst.com/investing/2026/11/29/barrons-jack-hough-says-the-ai-boom-has-a-playbook-the-dot-com-bubble/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T13:46:53Z",
+   "source": "Yahoo Finance",
+   "title": "Musk Says Superintelligent AI Erases Software Moats. What That Means for Nvidia’s CUDA Edge.",
+   "link": "https://247wallst.com/investing/2026/11/29/musk-says-superintelligent-ai-erases-software-moats-what-that-means-for-nvidias-cuda-edge/?.tsrc=rss"
   },
   {
    "published": "2026-11-29T13:22:00Z",
@@ -816,18 +919,6 @@
    "link": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "published": "2026-11-29T13:11:02Z",
-   "source": "Yahoo Finance",
-   "title": "I Predicted the S&P 500 Correction. Here’s What I Think Comes Next.",
-   "link": "https://www.fool.com/investing/2026/11/29/i-predicted-the-sp-500-correction-heres-what-i-think-comes-next/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T13:05:00Z",
-   "source": "Yahoo Finance",
-   "title": "Prediction: Here's What $1,000 Invested in Nvidia Could Be Worth by 2030",
-   "link": "https://www.fool.com/investing/2026/11/29/prediction-heres-what-1000-invested-in-nvidia-coul/?.tsrc=rss"
-  },
-  {
    "published": "2026-11-29T13:00:01Z",
    "source": "CNBC",
    "title": "Netflix's gaming strategy is maturing. Will it pay off?",
@@ -840,100 +931,16 @@
    "link": "https://www.cnbc.com/make-it/2026/11/29/limit-kids-smartphone-use-home.html"
   },
   {
-   "published": "2026-11-29T12:50:02Z",
-   "source": "Yahoo Finance",
-   "title": "The Stock Market Fear Index Is Sending a Clear Signal to Investors: The Pain Might Not Be Over, but Buy Anyway",
-   "link": "https://www.fool.com/investing/2026/11/29/the-stock-market-fear-index-is-sending-a-clear-signal-to-investors/?.tsrc=rss"
-  },
-  {
    "published": "2026-11-29T12:43:57Z",
    "source": "CoinDesk",
    "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
    "link": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists"
   },
   {
-   "published": "2026-11-29T12:35:19Z",
-   "source": "Yahoo Finance",
-   "title": "Nomura Lifts Its 2027 Nvidia Rack Forecast to 75,000, Mostly on SpaceX. Can SpaceX Pay for 10 More Gigawatts?",
-   "link": "https://www.tikr.com/blog/nomura-lifts-its-2027-nvidia-rack-forecast-to-75000-mostly-on-spacex-can-spacex-pay-for-10-more-gigawatts?ref=yahoofinance&tlnk=yf-261129-r59qx8cr&.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T12:30:00Z",
-   "source": "Yahoo Finance",
-   "title": "Cathie Wood bought Nvidia at $227 and sold as it hit $125 — right before its best day since 2003. Avoid the same mistake",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-bought-nvidia-227-123000771.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T12:27:02Z",
-   "source": "Yahoo Finance",
-   "title": "Once Upon a Time, Google Helped Create SpaceX Starlink. Google's Next Move: Use Blue Origin to Put AI in Space.",
-   "link": "https://www.fool.com/investing/2026/11/29/google-helped-create-spacex-starlink-next-move-use-blue-origin-to-put-ai-in-space/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T12:25:02Z",
-   "source": "Yahoo Finance",
-   "title": "Should You Buy SentinelOne Stock Before Dec. 3? Palo Alto Networks Just Gave You a Big Hint.",
-   "link": "https://www.fool.com/investing/2026/11/29/should-buy-sentinelone-stock-before-dec-3-palo-alto-networks-big-hint/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T12:03:02Z",
-   "source": "Yahoo Finance",
-   "title": "Procter & Gamble Plans to Return $15 Billion to Shareholders in Fiscal 2027",
-   "link": "https://www.fool.com/investing/2026/11/29/procter-and-gamble-plans-to-return-15-billion-to-shareholders-in-fiscal-2027/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T11:56:02Z",
-   "source": "Yahoo Finance",
-   "title": "The Stock Market Is Doing Something for Only the 3rd Time in 156 Years, and History Makes It Clear What Comes Next for Stocks",
-   "link": "https://www.fool.com/investing/2026/11/29/stock-market-doing-something-3rd-time-in-156-years-history-clear-what-next-for-stocks/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T11:41:02Z",
-   "source": "Yahoo Finance",
-   "title": "If I Were Building a Portfolio From Scratch With $10,000, I’d Anchor It With This Unassuming Value Stock",
-   "link": "https://www.fool.com/investing/2026/11/29/if-i-were-building-portfolio-from-scratch-usd10-000-anchor-with-this-unassuming-value-stock/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T11:36:08Z",
-   "source": "Yahoo Finance",
-   "title": "Musk: Super Intelligent AI “Eliminates Any Company’s Software Advantage.” That’s a Warning for Nvidia’s CUDA Moat",
-   "link": "https://www.tikr.com/blog/musk-super-intelligent-ai-eliminates-any-companys-software-advantage-thats-a-warning-for-nvidias-cuda-moat?ref=yahoofinance&tlnk=yf-261129-6xr5w6w9&.tsrc=rss"
-  },
-  {
    "published": "2026-11-29T11:30:00Z",
    "source": "Cointelegraph",
    "title": "AI agents can already move money — who is accountable when they get it wrong?",
    "link": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-11-29T11:25:02Z",
-   "source": "Yahoo Finance",
-   "title": "Here's How Many PepsiCo Shares You'd Need for $1,000 a Year in Dividends",
-   "link": "https://www.fool.com/investing/2026/11/29/here-s-how-many-pepsico-shares-you-d-need-for-usd1-000-a-year-in-dividends/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T11:09:12Z",
-   "source": "Yahoo Finance",
-   "title": "3 Stocks Tied To Export Controls As Chip Rules Raise Compliance Demand",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-tied-export-controls-110912071.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T11:09:02Z",
-   "source": "Yahoo Finance",
-   "title": "The Best 3 Dividend ETFs to Buy for Income in 2027",
-   "link": "https://www.fool.com/investing/2026/11/29/the-best-3-dividend-etfs-to-buy-for-income-in-2027/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T11:05:02Z",
-   "source": "Yahoo Finance",
-   "title": "Prediction: Dec. 1 Will Be a Big Day for the Stock Market (for 2 Reasons Related to Nvidia)",
-   "link": "https://www.fool.com/investing/2026/11/29/prediction-dec-1-will-be-a-big-day-for-the-stock-market-for-2-reasons-related-to-nvidia/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T11:00:00Z",
-   "source": "Yahoo Finance",
-   "title": "Is Nvidia a generational buying opportunity — or the AI trade's biggest trap?",
-   "link": "https://finance.yahoo.com/technology/article/is-nvidia-a-generational-buying-opportunity--or-the-ai-trades-biggest-trap-110000612.html?.tsrc=rss"
   },
   {
    "published": "2026-11-29T10:38:00Z",
@@ -946,12 +953,6 @@
    "source": "CNBC",
    "title": "Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington",
    "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
-  },
-  {
-   "published": "2026-11-29T07:55:00Z",
-   "source": "Cointelegraph",
-   "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
-   "link": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   }
  ]
 }
