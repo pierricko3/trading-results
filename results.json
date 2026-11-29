@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T12:00:35Z",
+ "generated_at": "2026-11-29T13:50:48Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 98.51,
   "cash": 79.98,
   "perf_pct": -0.0149,
-  "bench_pct": -0.1656,
+  "bench_pct": -0.162,
   "drawdown": 0.0172,
   "halted": false,
   "trade_count": 9
@@ -24,7 +24,7 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 59050.3,
+   "price": 59499.91,
    "trend": "baissière",
    "score": -0.155,
    "news_score": -0.25,
@@ -39,7 +39,7 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1637.3,
+   "price": 1650.31,
    "trend": "baissière",
    "score": -0.091,
    "news_score": 0.0,
@@ -54,7 +54,7 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 70.45,
+   "price": 71.4,
    "trend": "neutre",
    "score": -0.11,
    "news_score": 0.0,
@@ -70,8 +70,8 @@
    "symbol": "NVDA",
    "price": 149.35000610351562,
    "trend": "baissière",
-   "score": -0.414,
-   "news_score": -0.25,
+   "score": -0.381,
+   "news_score": 0.25,
    "news_conf": 0.12,
    "tech_score": -0.883,
    "in_position": false,
@@ -83,9 +83,9 @@
    "symbol": "AAPL",
    "price": 357.989990234375,
    "trend": "haussière",
-   "score": 0.322,
-   "news_score": 0.333,
-   "news_conf": 0.6,
+   "score": 0.212,
+   "news_score": 0.0,
+   "news_conf": 0.48,
    "tech_score": 0.471,
    "in_position": true,
    "patterns": [
@@ -184,11 +184,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1795153843,
-   99.75,
-   84.26
-  ],
   [
    1795161630,
    99.75,
@@ -633,13 +628,18 @@
    1795953630,
    98.51,
    83.44
+  ],
+  [
+   1795960243,
+   98.51,
+   83.8
   ]
  ],
  "last_directive": {
   "regime": "neutral",
   "assets_annotated": 0,
-  "text": "3 sources : Yahoo Finance, CNBC, CoinDesk. Dimanche matin, marchés US fermés ; titres surtout éditoriaux (Nvidia, S&P 500 sur plus bas depuis 2022 selon Yahoo, Iran/pétrole), rien de convergent pour risk_off. — Au 29/11 (dimanche) : titres Yahoo Finance sur Nvidia (pire mois depuis avril 2022, retou",
-  "received_at": "2026-11-29T05:50:43Z"
+  "text": "Dimanche, marchés US fermés. Titres datés (Yahoo Finance, CNBC, Cointelegraph) surtout éditoriaux, aucun fait de marché convergent pour risk_off ou risk_on. — Au 29/11 (dimanche) : titres Yahoo Finance sur Nvidia (CUDA, restrictions export de puces, prédictions pour le 1er déc.) et inquiétudes de co",
+  "received_at": "2026-11-29T13:50:43Z"
  },
  "indicators": {
   "fear_greed": {
@@ -774,6 +774,120 @@
  },
  "headlines": [
   {
+   "published": "2026-11-29T13:36:33Z",
+   "source": "CNBC",
+   "title": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
+   "link": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html"
+  },
+  {
+   "published": "2026-11-29T13:35:02Z",
+   "source": "Yahoo Finance",
+   "title": "Great News for Tesla Investors (and Why Its Robotaxi Service Could Hugely Scale Up in 2027)",
+   "link": "https://www.fool.com/investing/2026/11/29/great-news-for-tesla-investors-and-why-its-robotaxi-could-hugely-scale-up-in-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T13:28:02Z",
+   "source": "Yahoo Finance",
+   "title": "Disney Just Raised Its Dividend 33%. Here’s How Many Shares It Now Takes to Cover Your Disney+ Subscription.",
+   "link": "https://www.fool.com/investing/2026/11/29/disney-just-raised-its-dividend-33-here-s-how-many-shares-it-now-takes-to-cover-your-disney-subscription/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T13:25:02Z",
+   "source": "Yahoo Finance",
+   "title": "Prediction: A Year-End Rally Will Be Driven by These 3 Artificial Intelligence (AI) Stocks",
+   "link": "https://www.fool.com/investing/2026/11/29/prediction-a-year-end-rally-will-be-driven-by-these-3-artificial-intelligence-ai-stocks/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T13:22:19Z",
+   "source": "Yahoo Finance",
+   "title": "Democrats target ’GRATs’ tax loophole favored by US tech billionaires, FT reports",
+   "link": "https://finance.yahoo.com/economy/policy/articles/democrats-target-grats-tax-loophole-132219624.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T13:22:00Z",
+   "source": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-11-29T13:18:00Z",
+   "source": "Cointelegraph",
+   "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
+   "link": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-11-29T13:11:02Z",
+   "source": "Yahoo Finance",
+   "title": "I Predicted the S&P 500 Correction. Here’s What I Think Comes Next.",
+   "link": "https://www.fool.com/investing/2026/11/29/i-predicted-the-sp-500-correction-heres-what-i-think-comes-next/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T13:05:00Z",
+   "source": "Yahoo Finance",
+   "title": "Prediction: Here's What $1,000 Invested in Nvidia Could Be Worth by 2030",
+   "link": "https://www.fool.com/investing/2026/11/29/prediction-heres-what-1000-invested-in-nvidia-coul/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T13:00:01Z",
+   "source": "CNBC",
+   "title": "Netflix's gaming strategy is maturing. Will it pay off?",
+   "link": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html"
+  },
+  {
+   "published": "2026-11-29T13:00:01Z",
+   "source": "CNBC",
+   "title": "How to limit kids’ smartphone use at home—and raise happier, more successful children, from a psychiatrist",
+   "link": "https://www.cnbc.com/make-it/2026/11/29/limit-kids-smartphone-use-home.html"
+  },
+  {
+   "published": "2026-11-29T12:50:02Z",
+   "source": "Yahoo Finance",
+   "title": "The Stock Market Fear Index Is Sending a Clear Signal to Investors: The Pain Might Not Be Over, but Buy Anyway",
+   "link": "https://www.fool.com/investing/2026/11/29/the-stock-market-fear-index-is-sending-a-clear-signal-to-investors/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T12:43:57Z",
+   "source": "CoinDesk",
+   "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
+   "link": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists"
+  },
+  {
+   "published": "2026-11-29T12:35:19Z",
+   "source": "Yahoo Finance",
+   "title": "Nomura Lifts Its 2027 Nvidia Rack Forecast to 75,000, Mostly on SpaceX. Can SpaceX Pay for 10 More Gigawatts?",
+   "link": "https://www.tikr.com/blog/nomura-lifts-its-2027-nvidia-rack-forecast-to-75000-mostly-on-spacex-can-spacex-pay-for-10-more-gigawatts?ref=yahoofinance&tlnk=yf-261129-r59qx8cr&.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T12:30:00Z",
+   "source": "Yahoo Finance",
+   "title": "Cathie Wood bought Nvidia at $227 and sold as it hit $125 — right before its best day since 2003. Avoid the same mistake",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-bought-nvidia-227-123000771.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T12:27:02Z",
+   "source": "Yahoo Finance",
+   "title": "Once Upon a Time, Google Helped Create SpaceX Starlink. Google's Next Move: Use Blue Origin to Put AI in Space.",
+   "link": "https://www.fool.com/investing/2026/11/29/google-helped-create-spacex-starlink-next-move-use-blue-origin-to-put-ai-in-space/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T12:25:02Z",
+   "source": "Yahoo Finance",
+   "title": "Should You Buy SentinelOne Stock Before Dec. 3? Palo Alto Networks Just Gave You a Big Hint.",
+   "link": "https://www.fool.com/investing/2026/11/29/should-buy-sentinelone-stock-before-dec-3-palo-alto-networks-big-hint/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T12:03:02Z",
+   "source": "Yahoo Finance",
+   "title": "Procter & Gamble Plans to Return $15 Billion to Shareholders in Fiscal 2027",
+   "link": "https://www.fool.com/investing/2026/11/29/procter-and-gamble-plans-to-return-15-billion-to-shareholders-in-fiscal-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-29T11:56:02Z",
+   "source": "Yahoo Finance",
+   "title": "The Stock Market Is Doing Something for Only the 3rd Time in 156 Years, and History Makes It Clear What Comes Next for Stocks",
+   "link": "https://www.fool.com/investing/2026/11/29/stock-market-doing-something-3rd-time-in-156-years-history-clear-what-next-for-stocks/?.tsrc=rss"
+  },
+  {
    "published": "2026-11-29T11:41:02Z",
    "source": "Yahoo Finance",
    "title": "If I Were Building a Portfolio From Scratch With $10,000, I’d Anchor It With This Unassuming Value Stock",
@@ -822,58 +936,10 @@
    "link": "https://finance.yahoo.com/technology/article/is-nvidia-a-generational-buying-opportunity--or-the-ai-trades-biggest-trap-110000612.html?.tsrc=rss"
   },
   {
-   "published": "2026-11-29T10:51:02Z",
-   "source": "Yahoo Finance",
-   "title": "Bear Market Fears Are Back. Here's How I'm Preparing for the Next Downturn.",
-   "link": "https://www.fool.com/investing/2026/11/29/bear-market-fears-are-back-heres-how-im-preparing-for-the-next-downturn/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T10:43:02Z",
-   "source": "Yahoo Finance",
-   "title": "The Federal Reserve Just Exposed a Major Problem with the AI Boom. Is This the Knock-Out Punch Wall Street Feared?",
-   "link": "https://www.fool.com/investing/2026/11/29/the-federal-reserve-just-exposed-a-major-problem-with-the-ai-boom-is-this-the-knock-out-punch-wall-street-feared/?.tsrc=rss"
-  },
-  {
    "published": "2026-11-29T10:38:00Z",
    "source": "Cointelegraph",
    "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
    "link": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-11-29T10:38:00Z",
-   "source": "Yahoo Finance",
-   "title": "Warren Buffett's \"Unwavering Conclusion\" Is 4 Words Long. It's His Answer to Stock Market Scares.",
-   "link": "https://www.fool.com/investing/2026/11/29/warren-buffetts-unwavering-conclusion-is-4-words-l/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T10:30:03Z",
-   "source": "Yahoo Finance",
-   "title": "Street Calls of the Week",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/street-calls-week-103003037.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T10:20:02Z",
-   "source": "Yahoo Finance",
-   "title": "Dan Ives Says SpaceX Could Become the Biggest AI Hyperscaler. A $10,000 Investment Could Be Worth This Much if He's Right.",
-   "link": "https://www.fool.com/investing/2026/11/29/dan-ives-says-spacex-could-become-the-biggest-ai-hyperscaler-a-10000-investment-could-be-worth-this-much-if-hes-right/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T10:08:01Z",
-   "source": "Yahoo Finance",
-   "title": "The Stock Market Is Doing Something for Only the 2nd Time in 145 Years, and History Says It's Clear What Happens Next",
-   "link": "https://www.fool.com/investing/2026/11/29/stock-market-2nd-time-145-years-what-happens-next/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T10:04:02Z",
-   "source": "Yahoo Finance",
-   "title": "Prediction: This Will Be Nvidia’s Stock Price by the End of 2028",
-   "link": "https://www.fool.com/investing/2026/11/29/prediction-this-will-be-nvidias-stock-price-by-the-end-of-2028/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T09:57:02Z",
-   "source": "Yahoo Finance",
-   "title": "Amazon Stock Is Up 6% in November While the Nasdaq Is Down 5%. History Says What Followed the Other 7 Times.",
-   "link": "https://www.fool.com/investing/2026/11/29/amazon-stock-is-up-6-in-november-while-the-nasdaq-is-down-5-history-says-what-followed-the-other-7-times/?.tsrc=rss"
   },
   {
    "published": "2026-11-29T09:49:53Z",
@@ -882,76 +948,10 @@
    "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
   },
   {
-   "published": "2026-11-29T09:32:02Z",
-   "source": "Yahoo Finance",
-   "title": "Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron)",
-   "link": "https://www.fool.com/investing/2026/11/29/stanley-druckenmiller-sell-alphabet-stock-buy-ai-stock-soar-112/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T09:26:02Z",
-   "source": "Yahoo Finance",
-   "title": "President Donald Trump Recently Proclaimed That \"Inflation Is Solved\" -- but Economists and Several Economic Data Points Strongly Disagree",
-   "link": "https://www.fool.com/investing/2026/11/29/donald-trump-recently-proclaimed-inflation-is-solved-economists-several-economic-data-points-strongly-disagree/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T09:22:02Z",
-   "source": "Yahoo Finance",
-   "title": "Stock Market Correction: History Says Investors Who Make This 1 Decision Will Win.",
-   "link": "https://www.fool.com/investing/2026/11/29/stock-market-correction-history-says-investors-who-make-this-1-decision-will-win/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T09:07:02Z",
-   "source": "Yahoo Finance",
-   "title": "Micron Stock Has Fallen About 47% Since June. Here's My Price Target for the End of 2030.",
-   "link": "https://www.fool.com/investing/2026/11/29/micron-stock-has-fallen-about-47-since-june-here-s-my-price-target-for-the-end-of-2030/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T09:06:31Z",
-   "source": "Yahoo Finance",
-   "title": "CoreWeave (CRWV) Now Faces Tighter US Rules On AI Chip Access",
-   "link": "https://finance.yahoo.com/technology/ai/articles/coreweave-crwv-now-faces-tighter-090631054.html?.tsrc=rss"
-  },
-  {
    "published": "2026-11-29T07:55:00Z",
    "source": "Cointelegraph",
    "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
    "link": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-11-29T06:00:02Z",
-   "source": "CNBC",
-   "title": "K-beauty’s global boom draws investors — but can the growth last?",
-   "link": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html"
-  },
-  {
-   "published": "2026-11-29T06:00:02Z",
-   "source": "CNBC",
-   "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
-   "link": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html"
-  },
-  {
-   "published": "2026-11-29T04:23:00Z",
-   "source": "Yahoo Finance",
-   "title": "Apple Just Closed at a Record High. The 700 Shares a 66-Year-Old Bought 10 Years Ago Are Now Worth $1 Million and Pay Him $252 a Month. Selling It All at Once Would Cost $183,000 in Federal Tax",
-   "link": "https://247wallst.com/investing/2026/11/28/apple-just-closed-at-a-record-high-the-700-shares-a-66-year-old-bought-10-years-ago-are-now-worth-1-million-and-pay-him-252-a-month-selling-it-all-at-once-would-cost-183000-in-federal-tax/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T04:12:40Z",
-   "source": "Yahoo Finance",
-   "title": "OpenAI Countersues Apple, Saying It Pushed Suppliers to Shun Its Jony Ive Devices. Here’s What’s at Stake",
-   "link": "https://www.tikr.com/blog/openai-countersues-apple-saying-it-pushed-suppliers-to-shun-its-jony-ive-devices-heres-whats-at-stake?ref=yahoofinance&tlnk=yf-261129-3284fwwp&.tsrc=rss"
-  },
-  {
-   "published": "2026-11-29T02:18:59Z",
-   "source": "Yahoo Finance",
-   "title": "She Plans to Retire in Early 2028 With a $1.2 Million 401(k), 80% in Stocks. If Wall Street’s Record-Profit Bet Snaps Back and Stocks Fall 10%, She Loses $96,000 Just as Withdrawals Begin",
-   "link": "https://247wallst.com/personal-finance/2026/11/28/she-plans-to-retire-in-early-2028-with-a-1-2-million-401k-80-in-stocks-if-wall-streets-record-profit-bet-snaps-back-and-stocks-fall-10-she-loses-96000-just-as-withdrawals-begin/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-28T22:08:07Z",
-   "source": "Yahoo Finance",
-   "title": "Apple (AAPL) Faces Trade Secret And Supplier Interference Countersuit",
-   "link": "https://finance.yahoo.com/technology/ai/articles/apple-aapl-faces-trade-secret-220807321.html?.tsrc=rss"
   }
  ]
 }
