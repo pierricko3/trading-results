@@ -1,43 +1,46 @@
 {
  "bot": "B (day trading, simulation)",
- "generated_at": "2026-11-30T19:45:21+00:00",
+ "generated_at": "2026-11-30T20:20:21+00:00",
  "capital_depart": 100.0,
- "equity": 99.8806,
- "cash": 69.9391,
- "perf_pct": -0.00119,
+ "equity": 99.8495,
+ "cash": 99.8495,
+ "perf_pct": -0.0015,
  "reference_cash_pct": 0.0,
- "trades_clotures": 1,
+ "trades_clotures": 2,
  "gagnants": 0,
  "taux_reussite": 0.0,
- "pnl_moyen": -0.0656,
- "gain_brut_trades": -0.0656,
- "cout_glissement": 0.045,
+ "pnl_moyen": -0.0752,
+ "gain_brut_trades": -0.1505,
+ "cout_glissement": 0.0599,
  "impot_estime": 0.0,
- "net_apres_impot": -0.1194,
- "positions": {
-  "QQQ": {
-   "symbol": "QQQ",
-   "units": 0.045439191884674886,
-   "entry": 659.7899780273438,
-   "entry_ts": 1796065500,
-   "stop": 658.5804966517857,
-   "target": 661.6042000906809,
-   "reason": "cassure 658.30, VWAP 657.28, volume x1.6, ATR 1.21"
-  }
- },
+ "net_apres_impot": -0.1505,
+ "positions": {},
  "critere": {
   "jours": 0,
   "jours_requis": 28,
-  "trades_clotures": 1,
+  "trades_clotures": 2,
   "trades_requis": 50,
   "net_positif": false,
-  "baisse_max": 0.0013,
+  "baisse_max": 0.0015,
   "baisse_max_limite": 0.1,
   "baisse_ok": true,
   "periode_ok": false,
   "a_comparer_au_bot_A": true
  },
  "derniers_trades": [
+  {
+   "id": 4,
+   "ts": 1796068200,
+   "day": "2026-11-30",
+   "symbol": "QQQ",
+   "side": "SELL",
+   "units": 0.045439191884674886,
+   "price": 658.2512064034598,
+   "slip_cost": 0.014962682779429772,
+   "pnl": -0.08491070079193719,
+   "pnl_pct": -0.0028307989037791685,
+   "reason": "stop touché"
+  },
   {
    "id": 3,
    "ts": 1796065500,
@@ -334,6 +337,34 @@
   {
    "ts": 1796067920,
    "equity": 99.8806
+  },
+  {
+   "ts": 1796068220,
+   "equity": 99.8495
+  },
+  {
+   "ts": 1796068520,
+   "equity": 99.8495
+  },
+  {
+   "ts": 1796068820,
+   "equity": 99.8495
+  },
+  {
+   "ts": 1796069120,
+   "equity": 99.8495
+  },
+  {
+   "ts": 1796069420,
+   "equity": 99.8495
+  },
+  {
+   "ts": 1796069720,
+   "equity": 99.8495
+  },
+  {
+   "ts": 1796070020,
+   "equity": 99.8495
   }
  ]
 }
