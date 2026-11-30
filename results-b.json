@@ -1,10 +1,10 @@
 {
  "bot": "B (day trading, simulation)",
- "generated_at": "2026-11-30T19:10:21+00:00",
+ "generated_at": "2026-11-30T19:45:21+00:00",
  "capital_depart": 100.0,
- "equity": 99.9067,
+ "equity": 99.8806,
  "cash": 69.9391,
- "perf_pct": -0.00093,
+ "perf_pct": -0.00119,
  "reference_cash_pct": 0.0,
  "trades_clotures": 1,
  "gagnants": 0,
@@ -13,7 +13,7 @@
  "gain_brut_trades": -0.0656,
  "cout_glissement": 0.045,
  "impot_estime": 0.0,
- "net_apres_impot": -0.0933,
+ "net_apres_impot": -0.1194,
  "positions": {
   "QQQ": {
    "symbol": "QQQ",
@@ -31,7 +31,7 @@
   "trades_clotures": 1,
   "trades_requis": 50,
   "net_positif": false,
-  "baisse_max": 0.0009,
+  "baisse_max": 0.0013,
   "baisse_max_limite": 0.1,
   "baisse_ok": true,
   "periode_ok": false,
@@ -306,6 +306,34 @@
   {
    "ts": 1796065820,
    "equity": 99.9067
+  },
+  {
+   "ts": 1796066120,
+   "equity": 99.9058
+  },
+  {
+   "ts": 1796066420,
+   "equity": 99.8953
+  },
+  {
+   "ts": 1796066720,
+   "equity": 99.874
+  },
+  {
+   "ts": 1796067020,
+   "equity": 99.899
+  },
+  {
+   "ts": 1796067320,
+   "equity": 99.9144
+  },
+  {
+   "ts": 1796067620,
+   "equity": 99.8906
+  },
+  {
+   "ts": 1796067920,
+   "equity": 99.8806
   }
  ]
 }
