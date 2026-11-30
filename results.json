@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T08:00:34Z",
+ "generated_at": "2026-11-30T08:17:01Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 98.51,
   "cash": 79.98,
   "perf_pct": -0.0149,
-  "bench_pct": -0.1598,
+  "bench_pct": -0.1603,
   "drawdown": 0.0172,
   "halted": false,
   "trade_count": 9
@@ -24,22 +24,22 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 59728.07,
+   "price": 59644.07,
    "trend": "baissière",
-   "score": -0.371,
+   "score": -0.349,
    "news_score": 0.0,
    "news_conf": 0.24,
-   "tech_score": -0.825,
+   "tech_score": -0.776,
    "in_position": false,
    "patterns": [
-    "Avalement haussier",
-    "Pendu (retournement possible)",
-    "Avalement baissier"
+    "Avalement haussier · volume fort",
+    "Pendu (retournement possible) · volume fort",
+    "Avalement baissier · volume faible"
    ]
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1664.91,
+   "price": 1662.68,
    "trend": "baissière",
    "score": -0.252,
    "news_score": -0.25,
@@ -47,14 +47,14 @@
    "tech_score": -0.523,
    "in_position": false,
    "patterns": [
-    "Avalement haussier",
+    "Avalement haussier · volume fort",
     "Pendu (retournement possible)",
     "Avalement baissier"
    ]
   },
   {
    "symbol": "SOL/USDT",
-   "price": 71.75,
+   "price": 71.68,
    "trend": "haussière",
    "score": 0.184,
    "news_score": -0.25,
@@ -70,13 +70,13 @@
    "symbol": "NVDA",
    "price": 149.35000610351562,
    "trend": "baissière",
-   "score": -0.447,
+   "score": -0.415,
    "news_score": -0.25,
    "news_conf": 0.36,
-   "tech_score": -0.883,
+   "tech_score": -0.813,
    "in_position": false,
    "patterns": [
-    "Pendu (retournement possible)"
+    "Pendu (retournement possible) · volume faible"
    ]
   },
   {
@@ -91,21 +91,21 @@
    "patterns": [
     "Étoile du matin (retournement haussier)",
     "Pendu (retournement possible)",
-    "Doji (indécision)"
+    "Doji (indécision) · volume faible"
    ]
   },
   {
    "symbol": "SPY",
    "price": 726.9190063476562,
    "trend": "baissière",
-   "score": -0.335,
+   "score": -0.303,
    "news_score": 0.0,
    "news_conf": 0.48,
-   "tech_score": -0.743,
+   "tech_score": -0.673,
    "in_position": false,
    "patterns": [
     "Étoile du matin (retournement haussier)",
-    "Pendu (retournement possible)"
+    "Pendu (retournement possible) · volume faible"
    ]
   }
  ],
@@ -184,11 +184,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1795233630,
-   99.41,
-   78.3
-  ],
   [
    1795240243,
    99.41,
@@ -633,6 +628,11 @@
    1796025630,
    98.51,
    84.02
+  ],
+  [
+   1796026612,
+   98.51,
+   83.97
   ]
  ],
  "last_directive": {
@@ -773,6 +773,18 @@
   }
  },
  "headlines": [
+  {
+   "published": "2026-11-30T08:07:02Z",
+   "source": "Yahoo Finance",
+   "title": "Anthropic's IPO Was Supposed to Boost the AI Trade. Nvidia's Rebound Did Instead. Here's What I'm Doing With ANT.",
+   "link": "https://www.fool.com/investing/2026/11/30/anthropic-s-ipo-was-supposed-to-boost-the-ai-trade-nvidia-s-rebound-did-instead-here-s-what-i-m-doing-with-ant/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-30T07:52:02Z",
+   "source": "Yahoo Finance",
+   "title": "History Shows: The S&P 500 Could Earn 18% Annualized Returns In the Next 5 Years (Even After a Bear Market)",
+   "link": "https://www.fool.com/investing/2026/11/30/history-shows-the-s-and-p-500-could-earn-18-annualized-returns-in-the-next-5-years-even-after-a-bear-market/?.tsrc=rss"
+  },
   {
    "published": "2026-11-30T07:27:33Z",
    "source": "CNBC",
@@ -922,18 +934,6 @@
    "source": "Yahoo Finance",
    "title": "‘Another Moment of Truth’: Dan Ives Says Nvidia CEO Jensen Huang’s Washington Trip Could Clear the ‘Black Cloud’ Over Tech Stocks",
    "link": "https://finance.yahoo.com/technology/articles/another-moment-truth-dan-ives-040953085.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-30T04:06:27Z",
-   "source": "Yahoo Finance",
-   "title": "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close.",
-   "link": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures-rise-after.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-30T03:50:02Z",
-   "source": "Yahoo Finance",
-   "title": "Here's Why the AI Stock Meltdown Has Created a Generational Buying Opportunity",
-   "link": "https://www.fool.com/investing/2026/11/29/here-s-why-the-ai-stock-meltdown-has-created-a-generational-buying-opportunity/?.tsrc=rss"
   },
   {
    "published": "2026-11-30T03:00:46Z",
