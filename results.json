@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T04:00:35Z",
+ "generated_at": "2026-11-30T05:50:48Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 98.51,
   "cash": 79.98,
   "perf_pct": -0.0149,
-  "bench_pct": -0.1568,
+  "bench_pct": -0.1577,
   "drawdown": 0.0172,
   "halted": false,
   "trade_count": 9
@@ -24,7 +24,7 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 60478.66,
+   "price": 60165.92,
    "trend": "neutre",
    "score": -0.116,
    "news_score": -0.25,
@@ -39,7 +39,7 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1676.43,
+   "price": 1677.04,
    "trend": "neutre",
    "score": -0.049,
    "news_score": -0.25,
@@ -54,7 +54,7 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 72.05,
+   "price": 71.93,
    "trend": "haussière",
    "score": 0.152,
    "news_score": -0.25,
@@ -71,8 +71,8 @@
    "symbol": "NVDA",
    "price": 149.35000610351562,
    "trend": "baissière",
-   "score": -0.288,
-   "news_score": 0.333,
+   "score": -0.398,
+   "news_score": 0.0,
    "news_conf": 0.6,
    "tech_score": -0.883,
    "in_position": false,
@@ -84,9 +84,9 @@
    "symbol": "AAPL",
    "price": 357.989990234375,
    "trend": "haussière",
-   "score": 0.212,
-   "news_score": 0.0,
-   "news_conf": 0.48,
+   "score": 0.163,
+   "news_score": -0.25,
+   "news_conf": 0.36,
    "tech_score": 0.471,
    "in_position": true,
    "patterns": [
@@ -185,11 +185,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1795210249,
-   99.41,
-   79.22
-  ],
   [
    1795219230,
    99.41,
@@ -634,13 +629,18 @@
    1796011230,
    98.51,
    84.32
+  ],
+  [
+   1796017843,
+   98.51,
+   84.23
   ]
  ],
  "last_directive": {
   "regime": "neutral",
   "assets_annotated": 0,
-  "text": "Dimanche soir, marchés US fermés. Aucune source datée de moins de 36 h et fiable ; résultats du bot inaccessibles. Pas de base pour risk_on ou risk_off. — Au 29/11 (dimanche soir) : recherches sans article daté et vérifiable de moins de 36 h (résultats surtout anciens ou sans date). Aucune annotatio",
-  "received_at": "2026-11-29T20:50:39Z"
+  "text": "Futures US en hausse après le rallye de Thanksgiving mais signaux mitigés (tensions Ormuz, usine chinoise en contraction). 2 sources : Yahoo Finance, CNBC. Pas de base pour risk_on/off. — Au 30/11 (titres datés < 6 h : Yahoo Finance, CNBC) : futures US en hausse après le rallye de Thanksgiving, rebo",
+  "received_at": "2026-11-30T05:50:43Z"
  },
  "indicators": {
   "fear_greed": {
@@ -775,7 +775,91 @@
  },
  "headlines": [
   {
-   "published": "2026-11-30T03:53:09Z",
+   "published": "2026-11-30T05:28:42Z",
+   "source": "CNBC",
+   "title": "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
+   "link": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html"
+  },
+  {
+   "published": "2026-11-30T05:27:55Z",
+   "source": "Yahoo Finance",
+   "title": "Asian stocks caught between U.S. export controls and China localisation",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/asian-stocks-caught-between-u-052755824.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-30T05:20:02Z",
+   "source": "Yahoo Finance",
+   "title": "Anthropic’s Unique Corporate Governance Structure Insulates the Company From a Leadership Crisis Like Nvidia Had With Jensen Huang. Is That Reason Alone to Buy the Stock?",
+   "link": "https://www.fool.com/investing/2026/11/30/anthropic-s-unique-corporate-governance-structure-insulates-the-company-from-a-leadership-crisis-like-nvidia-had-with-jensen-huang-is-that-reason-alone-to-buy-the-stock/?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-30T05:15:05Z",
+   "source": "Yahoo Finance",
+   "title": "Markets extend gains as technology firms build on recovery",
+   "link": "https://www.euronews.com/2026/11/30/markets-extend-gains-as-technology-firms-build-on-recovery?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-30T05:13:26Z",
+   "source": "CoinDesk",
+   "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+   "link": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger"
+  },
+  {
+   "published": "2026-11-30T05:11:28Z",
+   "source": "CNBC",
+   "title": "'Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year",
+   "link": "https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html"
+  },
+  {
+   "published": "2026-11-30T05:07:42Z",
+   "source": "Yahoo Finance",
+   "title": "Taiwan’s Gigabyte slides amid row over banned Nvidia AI chips in China",
+   "link": "https://finance.yahoo.com/technology/ai/articles/taiwan-gigabyte-slides-amid-row-050742216.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-30T04:44:54Z",
+   "source": "Cointelegraph",
+   "title": "Buda says hacker accessed 190K customers’ data by guessing a password",
+   "link": "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-11-30T04:41:45Z",
+   "source": "Yahoo Finance",
+   "title": "Asian stocks extend rebound as AI recovery, Korean fund plans lift sentiment",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/asian-stocks-extend-rebound-ai-044145812.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-30T04:37:24Z",
+   "source": "Yahoo Finance",
+   "title": "NVDA Stock: Cathie Wood Sees 25% Five-Year Returns, CEO Jensen Huang Faces Congress In High-Stakes AI Week",
+   "link": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-cathie-wood-sees-25-five-year-returns-ceo-jensen-huang-faces-congress-in-high-stakes-ai-week/cNR4TIsR9nv?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-30T04:20:43Z",
+   "source": "CNBC",
+   "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
+   "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
+  },
+  {
+   "published": "2026-11-30T04:15:23Z",
+   "source": "CoinDesk",
+   "title": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
+   "link": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks"
+  },
+  {
+   "published": "2026-11-30T04:12:00Z",
+   "source": "CNBC",
+   "title": "Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election",
+   "link": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html"
+  },
+  {
+   "published": "2026-11-30T04:09:53Z",
+   "source": "Yahoo Finance",
+   "title": "‘Another Moment of Truth’: Dan Ives Says Nvidia CEO Jensen Huang’s Washington Trip Could Clear the ‘Black Cloud’ Over Tech Stocks",
+   "link": "https://finance.yahoo.com/technology/articles/another-moment-truth-dan-ives-040953085.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-30T04:06:27Z",
    "source": "Yahoo Finance",
    "title": "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close.",
    "link": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures-rise-after.html?.tsrc=rss"
@@ -785,24 +869,6 @@
    "source": "Yahoo Finance",
    "title": "Here's Why the AI Stock Meltdown Has Created a Generational Buying Opportunity",
    "link": "https://www.fool.com/investing/2026/11/29/here-s-why-the-ai-stock-meltdown-has-created-a-generational-buying-opportunity/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-30T03:44:41Z",
-   "source": "CNBC",
-   "title": "Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election",
-   "link": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html"
-  },
-  {
-   "published": "2026-11-30T03:30:44Z",
-   "source": "CNBC",
-   "title": "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
-   "link": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html"
-  },
-  {
-   "published": "2026-11-30T03:26:34Z",
-   "source": "CNBC",
-   "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
-   "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
   },
   {
    "published": "2026-11-30T03:20:02Z",
@@ -877,82 +943,16 @@
    "link": "https://stocktwits.com/news-articles/markets/equity/spcx-aapl-nvda-vz-pltr-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cNREUoaR9nF?.tsrc=rss"
   },
   {
-   "published": "2026-11-30T01:41:00Z",
-   "source": "Yahoo Finance",
-   "title": "'Apparently the President Owns a Great Deal of Nvidia Stock': Jim Himes Questions Trump's Financial Interest in Jensen Huang's Return",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/apparently-president-owns-great-deal-014100960.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-30T01:20:02Z",
-   "source": "Yahoo Finance",
-   "title": "3 Artificial Intelligence Stocks I’d Buy Before Nvidia, Even After Jensen Huang’s Return",
-   "link": "https://www.fool.com/investing/2026/11/29/3-artificial-intelligence-stocks-id-buy-before-nvidia-even-after-jensen-huangs-return/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-30T01:17:00Z",
-   "source": "Yahoo Finance",
-   "title": "‘I Have Not Felt This Gut Punched Since 2008,’ Says ‘Big Short’ Investor Steve Eisman. He Wants Nvidia’s Board to Resign for Rehiring Jensen Huang and Says 60% of the S&P 500 Now Rides on One Trade",
-   "link": "https://247wallst.com/investing/2026/11/29/i-have-not-felt-this-gut-punched-since-2008-says-big-short-investor-steve-eisman-he-wants-nvidias-board-to-resign-for-rehiring-jensen-huang-and-says-60-of-the-sp-500-now-rides-on-one-trad/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-30T01:12:40Z",
-   "source": "Yahoo Finance",
-   "title": "U.S. stock index futures rise with tech rebound, Nvidia in focus",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-011240454.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-30T01:07:49Z",
-   "source": "Yahoo Finance",
-   "title": "Why Retail Investors Are Watching AI Infrastructure Stocks For The Inference Shift",
-   "link": "https://finance.yahoo.com/technology/ai/articles/why-retail-investors-watching-ai-010749325.html?.tsrc=rss"
-  },
-  {
    "published": "2026-11-30T01:03:00Z",
    "source": "Yahoo Finance",
    "title": "OpenAI just fired back at Apple with a serious claim",
    "link": "https://www.thestreet.com/investing/stocks/openai-just-fired-back-at-apple-with-a-serious-claim?.tsrc=rss"
   },
   {
-   "published": "2026-11-30T01:01:02Z",
-   "source": "Yahoo Finance",
-   "title": "The 3 Things That Would Make Me Rethink Adobe Stock",
-   "link": "https://www.fool.com/investing/2026/11/29/the-3-things-that-would-make-me-rethink-adobe-stock/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-30T00:34:18Z",
-   "source": "Yahoo Finance",
-   "title": "U.S. Export Controls Create a $70 Billion Opening for Nvidia’s Chinese Competitors",
-   "link": "https://247wallst.com/investing/2026/11/29/u-s-export-controls-create-a-70-billion-opening-for-nvidias-chinese-competitors/?.tsrc=rss"
-  },
-  {
    "published": "2026-11-29T23:43:42Z",
    "source": "CNBC",
    "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
    "link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
-  },
-  {
-   "published": "2026-11-29T23:10:47Z",
-   "source": "Cointelegraph",
-   "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
-   "link": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-11-29T23:03:44Z",
-   "source": "CNBC",
-   "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
-   "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html"
-  },
-  {
-   "published": "2026-11-29T22:37:00Z",
-   "source": "CoinDesk",
-   "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
-   "link": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says"
-  },
-  {
-   "published": "2026-11-29T22:26:45Z",
-   "source": "CNBC",
-   "title": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
-   "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
   }
  ]
 }
