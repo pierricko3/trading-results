@@ -1,74 +1,81 @@
 {
- "generated_at": "2026-12-01T16:00:34Z",
+ "generated_at": "2026-12-01T20:00:34Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 98.14,
-  "cash": 79.98,
-  "perf_pct": -0.0186,
-  "bench_pct": -0.1449,
-  "drawdown": 0.0209,
+  "equity": 98.08,
+  "cash": 61.34,
+  "perf_pct": -0.0192,
+  "bench_pct": -0.1468,
+  "drawdown": 0.0215,
   "halted": false,
-  "trade_count": 9
+  "trade_count": 10
  },
  "positions": [
   {
    "symbol": "AAPL",
-   "value": 18.16,
-   "pnl_pct": -0.0101,
+   "value": 18.19,
+   "pnl_pct": -0.0087,
    "entry_price": 354.3671,
    "stop": 335.7826
+  },
+  {
+   "symbol": "SOL/USDT",
+   "value": 18.55,
+   "pnl_pct": -0.0045,
+   "entry_price": 73.7268,
+   "stop": 69.817
   }
  ],
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 61044.28,
+   "price": 60659.11,
    "trend": "neutre",
-   "score": -0.175,
-   "news_score": -0.156,
-   "news_conf": 0.367,
-   "tech_score": -0.32,
+   "score": -0.142,
+   "news_score": -0.328,
+   "news_conf": 0.423,
+   "tech_score": -0.146,
    "in_position": false,
    "patterns": [
-    "Avalement haussier · volume fort",
     "Pendu (retournement possible)",
     "Pendu (retournement possible) · volume fort"
    ]
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1699.87,
+   "price": 1689.08,
    "trend": "neutre",
-   "score": -0.077,
-   "news_score": -0.445,
-   "news_conf": 0.214,
-   "tech_score": -0.053,
+   "score": -0.042,
+   "news_score": -0.473,
+   "news_conf": 0.227,
+   "tech_score": 0.037,
    "in_position": false,
    "patterns": [
-    "Avalement haussier · volume fort",
     "Pendu (retournement possible) · volume fort"
    ]
   },
   {
    "symbol": "SOL/USDT",
-   "price": 73.47,
+   "price": 73.69,
    "trend": "haussière",
-   "score": 0.246,
-   "news_score": -0.008,
-   "news_conf": 0.004,
-   "tech_score": 0.546,
-   "in_position": false,
-   "patterns": []
+   "score": 0.356,
+   "news_score": -0.004,
+   "news_conf": 0.002,
+   "tech_score": 0.792,
+   "in_position": true,
+   "patterns": [
+    "Avalement haussier"
+   ]
   },
   {
    "symbol": "NVDA",
-   "price": 158.72999572753906,
+   "price": 157.3101043701172,
    "trend": "baissière",
-   "score": -0.221,
-   "news_score": 0.287,
-   "news_conf": 0.264,
+   "score": -0.217,
+   "news_score": 0.269,
+   "news_conf": 0.312,
    "tech_score": -0.585,
    "in_position": false,
    "patterns": [
@@ -78,11 +85,11 @@
   },
   {
    "symbol": "AAPL",
-   "price": 350.79998779296875,
+   "price": 351.2950134277344,
    "trend": "haussière",
-   "score": 0.116,
-   "news_score": 0.176,
-   "news_conf": 0.093,
+   "score": 0.133,
+   "news_score": 0.213,
+   "news_conf": 0.226,
    "tech_score": 0.237,
    "in_position": true,
    "patterns": [
@@ -93,11 +100,11 @@
   },
   {
    "symbol": "SPY",
-   "price": 738.10498046875,
+   "price": 739.1862182617188,
    "trend": "baissière",
-   "score": -0.3,
-   "news_score": -0.07,
-   "news_conf": 0.271,
+   "score": -0.245,
+   "news_score": 0.215,
+   "news_conf": 0.375,
    "tech_score": -0.643,
    "in_position": false,
    "patterns": [
@@ -107,6 +114,14 @@
   }
  ],
  "recent_trades": [
+  {
+   "time": "2026-12-01T20:00:30Z",
+   "symbol": "SOL/USDT",
+   "side": "buy",
+   "price": 73.7268,
+   "pnl_pct": 0.0,
+   "reason": "Score +0.36 (actus -0.00, technique +0.79), tendance haussière, chandeliers : Avalement haussier. IA : Titres sans signal clair (mode sans IA)."
+  },
   {
    "time": "2026-11-29T04:00:30Z",
    "symbol": "SOL/USDT",
@@ -181,11 +196,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1795377630,
-   99.41,
-   80.88
-  ],
   [
    1795383041,
    99.41,
@@ -630,6 +640,11 @@
    1796140830,
    98.14,
    85.51
+  ],
+  [
+   1796155230,
+   98.08,
+   85.32
   ]
  ],
  "last_directive": {
@@ -643,7 +658,7 @@
    "value": 12,
    "label": "Extreme Fear"
   },
-  "vix": 19.75
+  "vix": 19.34
  },
  "indicator_stress": "",
  "directive_track_record": {
@@ -679,61 +694,61 @@
  "costs": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 98.13899660700056,
+  "equity": 98.08111239742168,
   "profiles": {
    "crypto": "Kraken, ordres au marché",
    "stock": "Alpaca, actions et ETF américains"
   },
-  "fees": 0.29079530065815873,
-  "slippage": 0.08401761693699906,
-  "fees_pct_capital": 0.0029079530065815873,
-  "gross_pl": -1.486190475404278,
-  "before_fees": -1.5702080923412771,
-  "net_pl": -1.8610033929994358,
+  "fees": 0.3650325985732944,
+  "slippage": 0.0932926416640274,
+  "fees_pct_capital": 0.003650325985732944,
+  "gross_pl": -1.4605623623410013,
+  "before_fees": -1.5538550040050287,
+  "net_pl": -1.918887602578323,
   "tax_rate": 0.314,
   "tax_est": 0.0,
-  "net_after_tax": -1.8610033929994358,
-  "trade_count": 9,
+  "net_after_tax": -1.918887602578323,
+  "trade_count": 10,
   "platforms": {
    "crypto": [
     {
      "key": "kraken",
      "label": "Kraken, ordres au marché",
      "note": "0,40 % taker sous 50 000 $/mois ; accessible depuis la France (agrément irlandais, passeport UE)",
-     "fees": 0.29079530065815873,
-     "net": -1.8610033929994358,
+     "fees": 0.3650325985732944,
+     "net": -1.918887602578323,
      "active": true
     },
     {
      "key": "kraken_limit",
      "label": "Kraken, ordres à cours limité",
      "note": "0,25 % maker, mais un ordre limite peut ne pas être exécuté",
-     "fees": 0.18174706291134918,
-     "net": -1.7519551552526262,
+     "fees": 0.22814537410830898,
+     "net": -1.7820003781133378,
      "active": false
     },
     {
      "key": "coinbase",
      "label": "Coinbase Advanced",
      "note": "0,50 % taker au palier de base",
-     "fees": 0.36349412582269836,
-     "net": -1.9337022181639756,
+     "fees": 0.45629074821661797,
+     "net": -2.010145752221647,
      "active": false
     },
     {
      "key": "binance",
      "label": "Binance",
      "note": "0,10 % : mais n'accepte plus de nouveaux clients en France d'après plusieurs sources",
-     "fees": 0.07269882516453968,
-     "net": -1.6429069175058169,
+     "fees": 0.0912581496433236,
+     "net": -1.6451131536483523,
      "active": false
     },
     {
      "key": "etoro_crypto",
      "label": "eToro, crypto réelle",
      "note": "1 % par position, soit 2 % l'aller-retour, spread en plus",
-     "fees": 0.7269882516453967,
-     "net": -2.297196343986674,
+     "fees": 0.9125814964332359,
+     "net": -2.466436500438265,
      "active": false
     }
    ],
@@ -743,7 +758,7 @@
      "label": "Alpaca, actions et ETF américains",
      "note": "0 commission ; compte à déclarer (3916-bis), pas de marge",
      "fees": 0.0,
-     "net": -1.8610033929994358,
+     "net": -1.918887602578323,
      "active": true
     },
     {
@@ -751,7 +766,7 @@
      "label": "Interactive Brokers, tarif fixe",
      "note": "0,005 $/action, minimum 1 $, plafonné à 1 % du montant",
      "fees": 0.9534623248773252,
-     "net": -2.814465717876761,
+     "net": -2.872349927455648,
      "active": false
     },
     {
@@ -759,7 +774,7 @@
      "label": "eToro, actions réelles",
      "note": "1 $ (parfois 2 $) par ordre, achat et vente",
      "fees": 5.0,
-     "net": -6.861003392999436,
+     "net": -6.918887602578323,
      "active": false
     }
    ]
@@ -771,184 +786,184 @@
  },
  "headlines": [
   {
-   "published": "2026-12-01T15:58:53Z",
-   "source": "Yahoo Finance",
-   "title": "3 reasons why Nvidia's board is so hard to shake up",
-   "link": "https://finance.yahoo.com/video/3-reasons-why-nvidias-board-is-so-hard-to-shake-up-155853971.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-01T15:58:34Z",
+   "published": "2026-12-01T19:57:38Z",
    "source": "CNBC",
-   "title": "Democrats elect Chuck Schumer as Senate majority leader over Chris Van Hollen",
-   "link": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html"
+   "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+   "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html"
   },
   {
-   "published": "2026-12-01T15:49:41Z",
+   "published": "2026-12-01T19:56:46Z",
    "source": "Yahoo Finance",
-   "title": "This Vanguard ETF Might Be Even Better For Investors Using Warren Buffett’s 90/10 Portfolio Than An S&P 500 Index Fund",
-   "link": "https://247wallst.com/investing/etf/2026/12/01/this-vanguard-etf-might-be-even-better-for-investors-using-warren-buffetts-90-10-portfolio-than-an-sp-500-index-fund/?.tsrc=rss"
+   "title": "NVIDIA Is Testing the $150 Floor. Could NVDA Stock Break Below the 52-Week Low of $124.50?",
+   "link": "https://247wallst.com/investing/2026/12/01/nvidia-is-testing-the-150-floor-could-nvda-stock-break-below-the-52-week-low-of-124-50/?.tsrc=rss"
   },
   {
-   "published": "2026-12-01T15:46:00Z",
-   "source": "Yahoo Finance",
-   "title": "ASUS Unveils NVIDIA Vera RTX PRO Server with New XA P8N-E2X for Agentic AI at NVIDIA GTC Washington, D.C. 2026",
-   "link": "https://finance.yahoo.com/technology/ai/articles/asus-unveils-nvidia-vera-rtx-154600078.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-01T15:45:35Z",
-   "source": "Yahoo Finance",
-   "title": "Why Palantir Stock Just Popped",
-   "link": "https://www.fool.com/investing/2026/12/01/why-palantir-stock-just-popped/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-01T15:45:00Z",
-   "source": "Yahoo Finance",
-   "title": "Abdul El-Sayed wants to pause AI and tax AI stocks — Anthropic staff sent his fundraising committee $87,800",
-   "link": "https://finance.yahoo.com/technology/ai/articles/abdul-el-sayed-wants-pause-154500546.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-01T15:41:32Z",
-   "source": "Yahoo Finance",
-   "title": "No Turnaround For Netflix",
-   "link": "https://247wallst.com/investing/2026/12/01/no-turnaround-for-netflix/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-01T15:41:00Z",
-   "source": "Yahoo Finance",
-   "title": "Mosaic Clinical Technologies Advances Access to AI-Powered Radiology With NVIDIA",
-   "link": "https://finance.yahoo.com/healthcare/articles/mosaic-clinical-technologies-advances-access-154100680.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-01T15:40:27Z",
-   "source": "Yahoo Finance",
-   "title": "Megaspeed Made $13 Billion Worth of Deals With Nvidia for AI-Related Hardware: Report",
-   "link": "https://www.ibtimes.com/megaspeed-nvidia-ai-hardware-contracts-reuters-3810353?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-01T15:38:52Z",
-   "source": "Yahoo Finance",
-   "title": "Stock Market Today: Dow Up, Nvidia Jumps As Jensen Huang Says This; Chip Plays Shine (Live Coverage)",
-   "link": "https://finance.yahoo.com/m/f2e0a298-4338-38d4-9367-cf8d288fe159/stock-market-today%3A-dow-up%2C.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-01T15:38:03Z",
-   "source": "CoinDesk",
-   "title": "Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
-   "link": "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting"
-  },
-  {
-   "published": "2026-12-01T15:37:08Z",
+   "published": "2026-12-01T19:55:32Z",
    "source": "CNBC",
-   "title": "China restricts exports of humanoid robots — and underlying tech",
-   "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+   "title": "FAA head links 'bad' router installation, faulty cable to nationwide flight halt last month",
+   "link": "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html"
   },
   {
-   "published": "2026-12-01T15:35:07Z",
-   "source": "CNBC",
-   "title": "Job openings rose in October to highest level in more than two years",
-   "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
-  },
-  {
-   "published": "2026-12-01T15:35:02Z",
-   "source": "Yahoo Finance",
-   "title": "Not Nvidia. Not AMD. 2 Chip Stocks I'd Buy Before the End of the Year.",
-   "link": "https://www.fool.com/investing/2026/12/01/not-nvidia-not-amd-2-chip-stocks-id-buy-before-the-end-of-the-year/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-01T15:30:18Z",
-   "source": "Yahoo Finance",
-   "title": "BC-Most Active Stocks",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153018148.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-01T15:23:38Z",
-   "source": "Yahoo Finance",
-   "title": "Trump Admin is Reportedly Considering Acquiring a Stake in Nvidia. Its Stock is Climbing.",
-   "link": "https://www.ibtimes.com/nvidia-stock-rises-trump-administration-stake-report-3810351?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-01T15:21:12Z",
-   "source": "Yahoo Finance",
-   "title": "Insider Alert: Apple COO Sabih Khan Dumps Nearly $39 Million in Stock",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/insider-alert-apple-coo-sabih-152112472.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-01T15:20:51Z",
+   "published": "2026-12-01T19:51:17Z",
    "source": "CNBC",
    "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
    "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
   },
   {
-   "published": "2026-12-01T15:20:02Z",
+   "published": "2026-12-01T19:40:02Z",
    "source": "Yahoo Finance",
-   "title": "Prediction: An Early Santa Claus Rally Will Begin After Dec. 3 (Hint: Nvidia Will Be the Catalyst)",
-   "link": "https://www.fool.com/investing/2026/12/01/prediction-an-early-santa-claus-rally-will-begin-after-dec-3-hint-nvidia-will-be-the-catalyst/?.tsrc=rss"
+   "title": "Anthropic Just Cut Prices. Here's Why That's Good News.",
+   "link": "https://www.fool.com/investing/2026/12/01/anthropic-just-cut-prices-here-s-why-that-s-good-news/?.tsrc=rss"
   },
   {
-   "published": "2026-12-01T15:20:02Z",
+   "published": "2026-12-01T19:39:29Z",
    "source": "Yahoo Finance",
-   "title": "Is Your Stock Portfolio Down 10% or More? Here Are 3 Important Thoughts to Keep in Mind.",
-   "link": "https://www.fool.com/investing/2026/12/01/is-your-stock-portfolio-down-10-or-more-here-are-3-important-thoughts-to-keep-in-mind/?.tsrc=rss"
+   "title": "Nvidia Stock Falls Below $160: Is It a Bargain Buy Right Now?",
+   "link": "https://www.fool.com/investing/2026/12/01/nvidia-stock-falls-below-usd153-is-it-a-bargain-buy-right-now/?.tsrc=rss"
   },
   {
-   "published": "2026-12-01T15:19:23Z",
+   "published": "2026-12-01T19:39:01Z",
    "source": "Yahoo Finance",
-   "title": "Stratum Narrows Third-Quarter Operating Loss by 64% as It Expands GPU Leasing and Targets Profitability in 2027",
-   "link": "https://investorshub.advfn.com/market-news/article/41027/stratum-narrows-third-quarter-operating-loss-by-64-as-it-expands-gpu-leasing-and-targets-profitability-in-2027?.tsrc=rss"
+   "title": "Why Rubrik Stock Fell 16% Today",
+   "link": "https://www.fool.com/investing/2026/12/01/why-rubrik-stock-fell-16-today/?.tsrc=rss"
   },
   {
-   "published": "2026-12-01T15:19:09Z",
+   "published": "2026-12-01T19:37:01Z",
    "source": "Yahoo Finance",
-   "title": "The Founder Discount: When a founder becomes a company's biggest risk",
-   "link": "https://finance.yahoo.com/video/the-founder-discount-when-a-founder-becomes-a-companys-biggest-risk-151909334.html?.tsrc=rss"
+   "title": "Anthropic Stock Swung From $115 to $74 in a Week. Here's the Price I'd Pay Now.",
+   "link": "https://www.fool.com/investing/2026/12/01/anthropic-stock-swung-from-usd115-to-usd74-in-a-week-here-s-the-price-i-d-pay-now/?.tsrc=rss"
   },
   {
-   "published": "2026-12-01T15:13:13Z",
-   "source": "Yahoo Finance",
-   "title": "Before Salesforce Reports on Dec. 2, Check Its Debt",
-   "link": "https://www.fool.com/investing/2026/12/01/before-salesforce-reports-on-dec-2-check-its-debt/?.tsrc=rss"
+   "published": "2026-12-01T19:36:03Z",
+   "source": "Decrypt",
+   "title": "Canada Detects Suspected AI-Powered Cyberattacks on Government Networks, Confirms Data Theft",
+   "link": "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks"
   },
   {
-   "published": "2026-12-01T15:13:02Z",
+   "published": "2026-12-01T19:33:54Z",
    "source": "Yahoo Finance",
-   "title": "Nasdaq Correction: 3 Tech Stocks I'd Buy if the Sell-Off Deepens",
-   "link": "https://www.fool.com/investing/2026/12/01/nasdaq-correction-3-tech-stocks-i-d-buy-if-the-sell-off-deepens/?.tsrc=rss"
+   "title": "Trump Backs Jensen Huang Amid Capitol Hill Scrutiny, Says The Nvidia Chief Is The ‘Babe Ruth’ Of That World",
+   "link": "https://stocktwits.com/news-articles/markets/equity/trump-backs-jensen-huang-amid-capitol-hill-scrutiny-says-the-nvidia-chief-is-the-babe-ruth-of-that-world/cNP6ZK0R9Y3?.tsrc=rss"
   },
   {
-   "published": "2026-12-01T15:07:46Z",
+   "published": "2026-12-01T19:28:57Z",
    "source": "CNBC",
-   "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
-   "link": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html"
+   "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
+   "link": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html"
   },
   {
-   "published": "2026-12-01T15:06:18Z",
-   "source": "CoinDesk",
-   "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
-   "link": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead"
-  },
-  {
-   "published": "2026-12-01T15:02:19Z",
-   "source": "Yahoo Finance",
-   "title": "Want $9,000 in Passive Income? Invest $10,000 Into These 5 Dividend Stocks.",
-   "link": "https://247wallst.com/investing/2026/12/01/want-9000-in-passive-income-invest-10000-into-these-5-dividend-stocks/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-01T14:47:56Z",
-   "source": "Yahoo Finance",
-   "title": "Joe Terranova Warns Investors to “Beware of December”",
-   "link": "https://247wallst.com/investing/2026/12/01/joe-terranova-warns-investors-to-beware-of-december/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-01T14:35:02Z",
-   "source": "Yahoo Finance",
-   "title": "TSMC Is Over 24% Off Its High. I'd Buy the Dip.",
-   "link": "https://www.fool.com/investing/2026/12/01/taiwan-semiconductor-tsmc-over-24-off-high-i-d-buy-the-dip/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-01T14:32:54Z",
+   "published": "2026-12-01T19:27:27Z",
    "source": "CNBC",
-   "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
-   "link": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html"
+   "title": "Disney shares are nearing a once-improbable milestone",
+   "link": "https://www.cnbc.com/2026/12/01/disney-shares-are-nearing-a-once-improbable-milestone.html"
+  },
+  {
+   "published": "2026-12-01T19:26:48Z",
+   "source": "Cointelegraph",
+   "title": "Cypherpunk brings Zcash mining home with $8M data center deal",
+   "link": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-01T19:25:39Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia's Huang Says Affair Didn't Compromise National Security",
+   "link": "https://finance.yahoo.com/video/nvidias-huang-says-affair-didnt-192539976.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-01T19:24:00Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia CFO’s Endorsement Sends CoreWeave and Nebius Stocks Soaring",
+   "link": "https://finance.yahoo.com/m/805e1ecc-af76-3685-b8cd-ec9d8123d771/nvidia-cfo%E2%80%99s-endorsement.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-01T19:20:02Z",
+   "source": "Yahoo Finance",
+   "title": "Want to Survive the Stock Market Correction? You Need to Hold These 3 Ideas in Your Head at the Same Time",
+   "link": "https://www.fool.com/investing/2026/12/01/want-to-survive-the-stock-market-correction-you-need-to-hold-these-3-ideas-in-your-head-at-the-same-time/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-01T19:20:00Z",
+   "source": "Yahoo Finance",
+   "title": "Nasdaq Rises as Markets Continue to Stabilize",
+   "link": "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-01T19:19:53Z",
+   "source": "Yahoo Finance",
+   "title": "Stock Market Today: Dow Up As Amazon Unveils Open AI Model; This Stock Soars On SpaceX Move (Live Coverage)",
+   "link": "https://finance.yahoo.com/m/f2e0a298-4338-38d4-9367-cf8d288fe159/stock-market-today%3A-dow-up-as.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-01T19:19:33Z",
+   "source": "Yahoo Finance",
+   "title": "Lionsgate, Stock Of The Day, Flirts With Breakout On Earnings, Movie Momentum",
+   "link": "https://finance.yahoo.com/m/e1047b3f-b50b-30bf-b715-06df7bc30e5d/lionsgate%2C-stock-of-the-day%2C.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-01T19:18:00Z",
+   "source": "Yahoo Finance",
+   "title": "Stock ‘Perps’ Are Simple to Use. They Pose New Risks to Traders.",
+   "link": "https://finance.yahoo.com/m/77570091-da37-3f13-8556-cfdb4f3375a0/stock-%E2%80%98perps%E2%80%99-are-simple-to.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-01T19:17:47Z",
+   "source": "Yahoo Finance",
+   "title": "Jensen Huang tells US lawmakers he 'does not believe' he leaked secrets to suspected spy",
+   "link": "https://www.euronews.com/2026/12/01/jensen-huang-tells-us-lawmakers-he-does-not-believe-he-leaked-secrets-to-suspected-spy?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-01T19:16:01Z",
+   "source": "Yahoo Finance",
+   "title": "SpaceX Just Sent Bloom Energy Stock Price Soaring, but You May Not Be Too Late for Liftoff",
+   "link": "https://www.fool.com/investing/2026/12/01/spacex-just-sent-bloom-energy-stock-price-soaring-but-you-may-not-be-too-late-for-liftoff/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-01T19:15:49Z",
+   "source": "Yahoo Finance",
+   "title": "Update: Equities Rise Intraday as Markets Parse Nvidia CEO Huang's Remarks",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/equities-rise-intraday-markets-parse-191549469.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-01T19:15:33Z",
+   "source": "Yahoo Finance",
+   "title": "Amazon's AI chip rival to Nvidia is coming in 2027: AWS CEO Matt Garman",
+   "link": "https://finance.yahoo.com/technology/article/amazons-ai-chip-rival-to-nvidia-is-coming-in-2027-aws-ceo-matt-garman-191533454.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-01T19:14:02Z",
+   "source": "Yahoo Finance",
+   "title": "Own Kimberly-Clark Stock Before Dec. 4 to Qualify for Its Next Dividend Payment. Here's How Many Shares You'd Need for $500 in Yearly Dividends.",
+   "link": "https://www.fool.com/investing/2026/12/01/own-kimberly-clark-stock-before-dec-4-to-qualify-for-its-next-dividend-payment-here-s-how-many-shares-you-d-need-for-usd500-in-yearly-dividends/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-01T19:12:26Z",
+   "source": "Yahoo Finance",
+   "title": "Billionaire Duan Yongping’s H&H International Cut Its Nvidia Shares 63% to 2.3 Million",
+   "link": "https://247wallst.com/investing/2026/12/01/billionaire-duan-yongpings-hh-international-cut-its-nvidia-shares-63-to-2-3-million/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-01T19:11:09Z",
+   "source": "Yahoo Finance",
+   "title": "What Is Driving Micron Stock?",
+   "link": "https://www.trefis.com/stock/mu/articles/630197/what-is-driving-micron-stock/2026-12-01?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-01T18:50:15Z",
+   "source": "Yahoo Finance",
+   "title": "How Much Of The S&P 500's Gain Is AI?",
+   "link": "https://www.trefis.com/stock/spy/articles/629988/how-much-of-the-s-p-500-s-gain-is-ai/2026-12-01?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-01T18:47:02Z",
+   "source": "Yahoo Finance",
+   "title": "Nasdaq Correction: 1 Growth ETF I'd Buy With $1,000 Right Now",
+   "link": "https://www.fool.com/investing/2026/12/01/nasdaq-correction-1-growth-etf-i-d-buy-with-usd1-000-right-now/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-01T18:42:31Z",
+   "source": "CNBC",
+   "title": "Constellation’s new CEO is going outside the brewer’s sweet spot for the next leg of growth",
+   "link": "https://www.cnbc.com/investingclub/2026/12/01/constellation-ceo-going-outside-brewer-sweet-spot-for-next-leg-of-growth.html"
   }
  ]
 }
