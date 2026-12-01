@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T21:30:56Z",
+ "generated_at": "2026-12-01T00:00:35Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 98.22,
   "cash": 79.98,
   "perf_pct": -0.0178,
-  "bench_pct": -0.1645,
+  "bench_pct": -0.158,
   "drawdown": 0.0201,
   "halted": false,
   "trade_count": 9
@@ -24,38 +24,39 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 58737.08,
-   "trend": "baissière",
-   "score": -0.37,
-   "news_score": -0.4,
-   "news_conf": 0.48,
-   "tech_score": -0.587,
+   "price": 59571.05,
+   "trend": "neutre",
+   "score": -0.018,
+   "news_score": -0.5,
+   "news_conf": 0.54,
+   "tech_score": 0.291,
    "in_position": false,
    "patterns": [
-    "Avalement baissier · volume faible"
+    "Avalement baissier · volume faible",
+    "Avalement haussier · volume fort"
    ]
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1637.68,
-   "trend": "baissière",
-   "score": -0.29,
+   "price": 1665.07,
+   "trend": "neutre",
+   "score": 0.113,
    "news_score": -0.25,
-   "news_conf": 0.188,
-   "tech_score": -0.588,
+   "news_conf": 0.154,
+   "tech_score": 0.297,
    "in_position": false,
    "patterns": [
-    "Avalement haussier"
+    "Avalement haussier · volume fort"
    ]
   },
   {
    "symbol": "SOL/USDT",
-   "price": 71.02,
-   "trend": "neutre",
-   "score": 0.046,
-   "news_score": -0.031,
-   "news_conf": 0.083,
-   "tech_score": 0.105,
+   "price": 72.54,
+   "trend": "haussière",
+   "score": 0.273,
+   "news_score": -0.016,
+   "news_conf": 0.041,
+   "tech_score": 0.607,
    "in_position": false,
    "patterns": [
     "Marteau inversé (rebond possible) · volume faible"
@@ -65,23 +66,24 @@
    "symbol": "NVDA",
    "price": 152.3699951171875,
    "trend": "baissière",
-   "score": -0.3,
-   "news_score": 0.264,
-   "news_conf": 0.452,
-   "tech_score": -0.813,
+   "score": -0.101,
+   "news_score": 0.632,
+   "news_conf": 0.466,
+   "tech_score": -0.585,
    "in_position": false,
    "patterns": [
-    "Pendu (retournement possible) · volume faible"
+    "Pendu (retournement possible) · volume faible",
+    "Avalement haussier · volume faible"
    ]
   },
   {
    "symbol": "AAPL",
    "price": 352.3858947753906,
    "trend": "haussière",
-   "score": 0.241,
-   "news_score": 0.23,
-   "news_conf": 0.231,
-   "tech_score": 0.471,
+   "score": 0.13,
+   "news_score": 0.24,
+   "news_conf": 0.175,
+   "tech_score": 0.237,
    "in_position": true,
    "patterns": [
     "Étoile du matin (retournement haussier)",
@@ -93,10 +95,10 @@
    "symbol": "SPY",
    "price": 732.0549926757812,
    "trend": "baissière",
-   "score": -0.304,
-   "news_score": -0.016,
-   "news_conf": 0.105,
-   "tech_score": -0.673,
+   "score": -0.29,
+   "news_score": -0.008,
+   "news_conf": 0.052,
+   "tech_score": -0.643,
    "in_position": false,
    "patterns": [
     "Étoile du matin (retournement haussier)",
@@ -179,11 +181,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1795294244,
-   99.41,
-   80.61
-  ],
   [
    1795296652,
    99.41,
@@ -628,6 +625,11 @@
    1796074251,
    98.22,
    83.55
+  ],
+  [
+   1796083230,
+   98.22,
+   84.2
   ]
  ],
  "last_directive": {
@@ -638,7 +640,7 @@
  },
  "indicators": {
   "fear_greed": {
-   "value": 19,
+   "value": 12,
    "label": "Extreme Fear"
   },
   "vix": 21.96
@@ -769,184 +771,184 @@
  },
  "headlines": [
   {
-   "published": "2026-11-30T21:26:02Z",
-   "source": "Decrypt",
-   "title": "Anthropic Delays Its Next AI Model’s Training, Puts Speed Limit on Self-Improving AI",
-   "link": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai"
+   "published": "2026-11-30T23:54:05Z",
+   "source": "Cointelegraph",
+   "title": "Cosmos Hub validators halt blockchain to patch security flaw",
+   "link": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "published": "2026-11-30T21:16:49Z",
+   "published": "2026-11-30T23:42:51Z",
    "source": "Yahoo Finance",
-   "title": "US stocks climb as tech firms extend recovery",
-   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-extend-gains-tech-024123882.html?.tsrc=rss"
+   "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
+   "link": "https://finance.yahoo.com/m/931aa0a7-7c36-3fb3-8c5b-44795d9c2189/dow-jones-futures%3A-anthropic%2C.html?.tsrc=rss"
   },
   {
-   "published": "2026-11-30T21:16:20Z",
+   "published": "2026-11-30T23:39:36Z",
    "source": "CNBC",
-   "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
-   "link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+   "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+   "link": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
   },
   {
-   "published": "2026-11-30T21:11:33Z",
+   "published": "2026-11-30T23:34:58Z",
+   "source": "Yahoo Finance",
+   "title": "Why Moving Fast is the Secret",
+   "link": "https://myfirstmillion.videonest.co/videos/2509689/why-moving-fast-is-the-secret-aJRtLCdOT4?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-30T23:29:27Z",
+   "source": "CoinDesk",
+   "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
+   "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences"
+  },
+  {
+   "published": "2026-11-30T23:26:02Z",
+   "source": "Decrypt",
+   "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
+   "link": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures"
+  },
+  {
+   "published": "2026-11-30T23:14:31Z",
+   "source": "CoinDesk",
+   "title": "U.S. Senate committee advances CFTC nominees to final vote",
+   "link": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote"
+  },
+  {
+   "published": "2026-11-30T23:00:01Z",
+   "source": "CNBC",
+   "title": "CNBC's The China Connection newsletter: World after Nvidia",
+   "link": "https://www.cnbc.com/2026/11/30/cnbcs-the-china-connection-newsletter-world-after-nvidia.html"
+  },
+  {
+   "published": "2026-11-30T22:54:35Z",
+   "source": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-11-30T22:49:05Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia-Backed CoreWeave To Exit Nasdaq 100; Nebius Makes The Cut",
+   "link": "https://finance.yahoo.com/m/43ef927e-4aea-3539-8018-bdf5c43fc34a/nvidia-backed-coreweave-to.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-30T22:46:03Z",
+   "source": "Decrypt",
+   "title": "This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet",
+   "link": "https://decrypt.co/384276/ai-chatbot-process-encrypted-prompts-dont-share-your-secrets"
+  },
+  {
+   "published": "2026-11-30T22:45:14Z",
+   "source": "Yahoo Finance",
+   "title": "Apple Inc. (AAPL) is Officially the #12 Stock Among Hedge Funds",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/apple-inc-aapl-officially-12-224514330.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-30T22:42:35Z",
+   "source": "Cointelegraph",
+   "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
+   "link": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-11-30T22:37:43Z",
+   "source": "Cointelegraph",
+   "title": "Mercado Bitcoin restores more trading services after $49M hack",
+   "link": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-11-30T22:34:10Z",
    "source": "CNBC",
    "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
    "link": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html"
   },
   {
-   "published": "2026-11-30T21:08:37Z",
-   "source": "Cointelegraph",
-   "title": "Anthropic plans announcement on post-quantum encryption security: Reuters",
-   "link": "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-11-30T20:58:36Z",
-   "source": "CNBC",
-   "title": "Netflix taps seasoned WBD execs for new film label",
-   "link": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html"
-  },
-  {
-   "published": "2026-11-30T20:56:25Z",
+   "published": "2026-11-30T22:24:58Z",
    "source": "Yahoo Finance",
-   "title": "Two pairs trades to watch: memory vs. AI and two banks at the same P/E",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/two-pairs-trades-watch-memory-205625233.html?.tsrc=rss"
+   "title": "OpenAI and Anthropic hit the brakes: Is AI moving too fast?",
+   "link": "https://finance.yahoo.com/video/openai-and-anthropic-hit-the-brakes-is-ai-moving-too-fast-222458812.html?.tsrc=rss"
   },
   {
-   "published": "2026-11-30T20:54:55Z",
-   "source": "Yahoo Finance",
-   "title": "Sector Update: Tech Stocks Gain Late Afternoon",
-   "link": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-gain-afternoon-205455354.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-30T20:53:28Z",
-   "source": "CNBC",
-   "title": "Black Friday sales point to a strong holiday season for our favorite retail stocks",
-   "link": "https://www.cnbc.com/investingclub/2026/11/30/black-friday-sales-point-to-strong-holiday-season-for-top-retail-stocks.html"
-  },
-  {
-   "published": "2026-11-30T20:51:29Z",
-   "source": "Yahoo Finance",
-   "title": "US warns companies of rising business risks in China ahead of Trump-Xi summit",
-   "link": "https://finance.yahoo.com/economy/policy/articles/us-warns-companies-rising-business-205129876.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-30T20:50:01Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia vs. Taiwan Semiconductor: Which Is the Better Buy for 2027?",
-   "link": "https://www.fool.com/investing/2026/11/30/nvidia-vs-taiwan-semiconductor-which-is-the-better-buy-for-2027/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-30T20:49:38Z",
-   "source": "Yahoo Finance",
-   "title": "Canadian tech stocks: outlook and top picks amid market volatility",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/canadian-tech-stocks-outlook-top-204938956.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-30T20:48:34Z",
-   "source": "Yahoo Finance",
-   "title": "Advanced Micro Devices vs. NVIDIA: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
-   "link": "https://www.fool.com/coverage/better-buy/2026/11/30/advanced-micro-devices-vs-nvidia-which-artificial-intelligence-stock-is-a-better-buy-for-2027/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-30T20:42:47Z",
-   "source": "Yahoo Finance",
-   "title": "Wall Street tech stocks suffer worst November in 18 years",
-   "link": "https://uk.finance.yahoo.com/news/wall-street-tech-stocks-suffer-204247617.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-30T20:40:12Z",
-   "source": "Yahoo Finance",
-   "title": "Tech rally into 2027 thesis: what works and what doesn’t",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/tech-rally-2027-thesis-works-204012053.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-30T20:38:01Z",
-   "source": "CoinDesk",
-   "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
-   "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe"
-  },
-  {
-   "published": "2026-11-30T20:35:02Z",
-   "source": "Yahoo Finance",
-   "title": "This Is the Simplest ETF Strategy for Building a $1 Million Portfolio Without Picking a Single Individual Stock",
-   "link": "https://www.fool.com/investing/2026/11/30/this-is-the-simplest-etf-strategy-for-building-a-1-million-portfolio-without-picking-a-single-individual-stock/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-30T20:34:21Z",
-   "source": "Yahoo Finance",
-   "title": "5 Stocks That Will Make You Rich in 10 Years",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-10-years-203421454.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-30T20:26:02Z",
+   "published": "2026-11-30T22:19:34Z",
    "source": "Decrypt",
-   "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
-   "link": "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes"
+   "title": "Jensen Huang Survived His Affair Scandal. Nvidia’s Board May Not Be So Lucky",
+   "link": "https://decrypt.co/384277/jensen-huang-affair-scandal-nvidia-board-could-lose-seats"
   },
   {
-   "published": "2026-11-30T20:21:33Z",
-   "source": "Yahoo Finance",
-   "title": "Why Micron Stock Moved on Monday",
-   "link": "https://www.fool.com/investing/2026/11/30/why-micron-stock-moved-on-monday/?.tsrc=rss"
+   "published": "2026-11-30T22:16:24Z",
+   "source": "Cointelegraph",
+   "title": "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch",
+   "link": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "published": "2026-11-30T20:19:07Z",
-   "source": "Yahoo Finance",
-   "title": "Stock Market Today: Dow Rises, Alphabet Surges As AI Trade Heats Up; These Plays Offers Entries (Live Coverage)",
-   "link": "https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-dow.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-30T20:15:01Z",
-   "source": "Yahoo Finance",
-   "title": "Anthropic’s CEO Just Warned AI Is Moving Too Fast Again. Should You Buy ANT Stock?",
-   "link": "https://www.fool.com/investing/2026/11/30/anthropic-s-ceo-just-warned-ai-is-moving-too-fast-again-should-you-buy-ant-stock/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-30T20:13:09Z",
-   "source": "CNBC",
-   "title": "U.S. crude oil posts biggest monthly loss since March 2020",
-   "link": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
-  },
-  {
-   "published": "2026-11-30T20:13:00Z",
+   "published": "2026-11-30T22:15:00Z",
    "source": "Yahoo Finance",
    "title": "The Real Nvidia GTC Is Happening on Capitol Hill This Week",
    "link": "https://finance.yahoo.com/m/f1edce31-b379-388e-81d5-68de4ced9588/the-real-nvidia-gtc-is.html?.tsrc=rss"
   },
   {
-   "published": "2026-11-30T20:09:59Z",
+   "published": "2026-11-30T22:14:09Z",
    "source": "Yahoo Finance",
-   "title": "3 AI Stocks Retail Investors May Watch If SpaceX And Tesla Merge",
-   "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-retail-investors-200959692.html?.tsrc=rss"
+   "title": "TSX closes higher as AI optimism offsets rate concerns after strong GDP data",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/tsx-closes-higher-ai-optimism-221409654.html?.tsrc=rss"
   },
   {
-   "published": "2026-11-30T20:09:32Z",
-   "source": "Yahoo Finance",
-   "title": "FuelCell Energy Tumbled 27% in November. Can FCEL Stock Get Back to $20 in 2027?",
-   "link": "https://247wallst.com/investing/2026/11/30/fuelcell-energy-tumbled-27-in-november-can-fcel-stock-get-back-to-20-in-2027/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-30T19:55:38Z",
+   "published": "2026-11-30T22:02:52Z",
    "source": "CNBC",
-   "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
-   "link": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html"
+   "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+   "link": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html"
   },
   {
-   "published": "2026-11-30T19:51:29Z",
+   "published": "2026-11-30T22:00:35Z",
    "source": "CNBC",
    "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
    "link": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html"
   },
   {
-   "published": "2026-11-30T19:39:18Z",
-   "source": "CNBC",
-   "title": "He fought the Education Department — and won back his student loan forgiveness credit. What other borrowers can learn",
-   "link": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html"
+   "published": "2026-11-30T22:00:06Z",
+   "source": "Yahoo Finance",
+   "title": "Tom Lee Sees Potential for S&P500 to Hit 8,900 in 2027—But How Reliable Are His Calls?",
+   "link": "https://www.benzinga.com/markets/prediction-markets/26/11/63730572/tom-lee-2027-stock-market-forecast?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
   },
   {
-   "published": "2026-11-30T19:36:02Z",
+   "published": "2026-11-30T21:52:38Z",
+   "source": "Yahoo Finance",
+   "title": "Stock Market Today: Dow Gains As Alphabet Surges; Bill Ackman Makes This Bullish Call (Live Coverage)",
+   "link": "https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-dow-gains.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-30T21:50:26Z",
+   "source": "Yahoo Finance",
+   "title": "NVIDIA (NVDA) Is Expanding Its Buyback Program as AI Spending Drives Revenue Growth",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-expanding-buyback-program-215026906.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-30T21:47:29Z",
+   "source": "Yahoo Finance",
+   "title": "Point72 Makes a Big Bet as NVIDIA (NVDA) Continues to Benefit from Strong AI Demand",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/point72-makes-big-bet-nvidia-214729156.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-30T21:40:01Z",
+   "source": "Yahoo Finance",
+   "title": "U.S. Stock Futures Build on Last Week’s Tech Recovery; All Eyes on Huang’s Congressional Hearings",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-build-last-214001540.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-30T21:37:59Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia Strengthens Export Controls Before Congressional Grilling",
+   "link": "https://finance.yahoo.com/m/f77f8177-77d3-3b94-a55a-d9f2695e3282/nvidia-strengthens-export.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-30T21:32:00Z",
+   "source": "Yahoo Finance",
+   "title": "Broadcom Replaces Nvidia as Morgan Stanley’s Top Chip Pick, Sees 61.7% Upside",
+   "link": "https://finance.yahoo.com/technology/articles/broadcom-replaces-nvidia-morgan-stanley-213200980.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-11-30T21:26:02Z",
    "source": "Decrypt",
-   "title": "This AI System Automatically Finds Ways to Beat Nation-State Internet Censorship",
-   "link": "https://decrypt.co/384265/ai-system-circumvolve-beat-nation-state-internet-censorship"
+   "title": "Anthropic Delays Its Next AI Model’s Training, Puts Speed Limit on Self-Improving AI",
+   "link": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai"
   }
  ]
 }
