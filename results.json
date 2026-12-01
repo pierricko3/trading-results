@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T05:50:48Z",
+ "generated_at": "2026-12-01T08:00:35Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -24,38 +24,40 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 60603.23,
+   "price": 60738.0,
    "trend": "neutre",
-   "score": -0.068,
-   "news_score": -0.489,
-   "news_conf": 0.585,
-   "tech_score": 0.198,
+   "score": -0.127,
+   "news_score": -0.245,
+   "news_conf": 0.532,
+   "tech_score": -0.123,
    "in_position": false,
    "patterns": [
-    "Avalement haussier · volume fort"
+    "Avalement haussier · volume fort",
+    "Pendu (retournement possible)"
    ]
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1701.67,
+   "price": 1706.01,
    "trend": "neutre",
-   "score": 0.057,
-   "news_score": -0.375,
-   "news_conf": 0.188,
-   "tech_score": 0.213,
+   "score": -0.105,
+   "news_score": -0.312,
+   "news_conf": 0.154,
+   "tech_score": -0.175,
    "in_position": false,
    "patterns": [
-    "Avalement haussier · volume fort"
+    "Avalement haussier · volume fort",
+    "Pendu (retournement possible) · volume fort"
    ]
   },
   {
    "symbol": "SOL/USDT",
-   "price": 73.53,
+   "price": 73.21,
    "trend": "haussière",
-   "score": 0.26,
-   "news_score": -0.129,
-   "news_conf": 0.07,
-   "tech_score": 0.588,
+   "score": 0.238,
+   "news_score": -0.064,
+   "news_conf": 0.035,
+   "tech_score": 0.532,
    "in_position": false,
    "patterns": [
     "Marteau inversé (rebond possible) · volume faible"
@@ -65,9 +67,9 @@
    "symbol": "NVDA",
    "price": 152.3699951171875,
    "trend": "baissière",
-   "score": -0.243,
-   "news_score": 0.095,
-   "news_conf": 0.386,
+   "score": -0.192,
+   "news_score": 0.298,
+   "news_conf": 0.433,
    "tech_score": -0.585,
    "in_position": false,
    "patterns": [
@@ -79,9 +81,9 @@
    "symbol": "AAPL",
    "price": 352.3858947753906,
    "trend": "haussière",
-   "score": 0.155,
-   "news_score": 0.31,
-   "news_conf": 0.284,
+   "score": 0.165,
+   "news_score": 0.405,
+   "news_conf": 0.262,
    "tech_score": 0.237,
    "in_position": true,
    "patterns": [
@@ -94,9 +96,9 @@
    "symbol": "SPY",
    "price": 732.0549926757812,
    "trend": "baissière",
-   "score": -0.307,
-   "news_score": -0.127,
-   "news_conf": 0.253,
+   "score": -0.298,
+   "news_score": -0.063,
+   "news_conf": 0.247,
    "tech_score": -0.643,
    "in_position": false,
    "patterns": [
@@ -180,11 +182,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1795320030,
-   99.41,
-   80.05
-  ],
   [
    1795334430,
    99.41,
@@ -629,6 +626,11 @@
    1796104243,
    98.22,
    84.87
+  ],
+  [
+   1796112030,
+   98.22,
+   84.87
   ]
  ],
  "last_directive": {
@@ -770,6 +772,78 @@
  },
  "headlines": [
   {
+   "published": "2026-12-01T07:38:02Z",
+   "source": "Yahoo Finance",
+   "title": "Warren Buffett’s Successor, Greg Abel, Has 37% of Berkshire Hathaway’s $304 Billion Portfolio Invested in These 2 Artificial Intelligence (AI) Stocks",
+   "link": "https://www.fool.com/investing/2026/12/01/warren-buffett-s-successor-greg-abel-has-37-of-berkshire-hathaway-s-usd304-billion-portfolio-invested-in-these-2-artificial-intelligence-ai-stocks/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-01T07:20:57Z",
+   "source": "Yahoo Finance",
+   "title": "Most Asian stocks rise as traders build on tech rebound",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/most-asian-stocks-rise-traders-021234556.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-01T07:14:29Z",
+   "source": "Yahoo Finance",
+   "title": "Huang to Answer Questions on Ties to Alleged Spy, Trump",
+   "link": "https://finance.yahoo.com/video/huang-answer-questions-ties-alleged-071429625.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-01T06:50:02Z",
+   "source": "Yahoo Finance",
+   "title": "Should You Buy Micron Stock Before Dec. 9?",
+   "link": "https://www.fool.com/investing/2026/12/01/should-you-buy-micron-stock-before-dec-9/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-01T06:37:00Z",
+   "source": "Yahoo Finance",
+   "title": "Zacks Investment Ideas feature highlights: Nvidia",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-063700121.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-01T06:35:42Z",
+   "source": "CoinDesk",
+   "title": "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
+   "link": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical"
+  },
+  {
+   "published": "2026-12-01T06:20:02Z",
+   "source": "Yahoo Finance",
+   "title": "Prediction: These 2 Consumer Stocks Will Beat the S&P 500 in 2027. Here's Why I'd Buy Them Now.",
+   "link": "https://www.fool.com/investing/2026/12/01/prediction-these-2-consumer-stocks-will-beat-the-s-and-p-500-in-2027-here-s-why-i-d-buy-them-now/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-01T06:07:50Z",
+   "source": "Yahoo Finance",
+   "title": "How AI Design Gains Will Impact AMD Stock Investors",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/ai-design-gains-impact-amd-060750186.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-01T06:00:01Z",
+   "source": "CNBC",
+   "title": "Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers",
+   "link": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html"
+  },
+  {
+   "published": "2026-12-01T06:00:00Z",
+   "source": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-01T05:50:51Z",
+   "source": "CNBC",
+   "title": "Firm blamed for U.S. air-traffic stoppage last month points to router failure",
+   "link": "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html"
+  },
+  {
+   "published": "2026-12-01T05:50:02Z",
+   "source": "Yahoo Finance",
+   "title": "Move Over, Nvidia. This Top Wall Street Bank Thinks This Is the Best AI Stock To Buy Now",
+   "link": "https://www.fool.com/investing/2026/12/01/move-over-nvidia-this-top-wall-street-bank-thinks-this-is-the-best-ai-stock-to-buy-now/?.tsrc=rss"
+  },
+  {
    "published": "2026-12-01T05:41:39Z",
    "source": "CoinDesk",
    "title": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
@@ -848,64 +922,10 @@
    "link": "https://www.fool.com/investing/2026/11/30/broadcom-stock-has-bounced-about-11-off-its-november-closing-low-here-s-what-i-think-of-it-now/?.tsrc=rss"
   },
   {
-   "published": "2026-12-01T03:50:44Z",
-   "source": "Yahoo Finance",
-   "title": "Asian stocks rise as chip demand lifts Korea, Taiwan; China shares lag",
-   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rise-chip-demand-035044793.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-01T03:34:22Z",
-   "source": "Yahoo Finance",
-   "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
-   "link": "https://finance.yahoo.com/m/931aa0a7-7c36-3fb3-8c5b-44795d9c2189/dow-jones-futures%3A-anthropic%2C.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-01T03:25:18Z",
-   "source": "Yahoo Finance",
-   "title": "Dow, S&P 500, Nasdaq Futures Climb After November Rout, AI Stocks Face A Test As Huang Heads To Congress: BE, LULU, IBRX, RBRK Stocks In Focus",
-   "link": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-climb-after-november-rout-be-lulu-ibrx-rbrk/cNPCxnfR98N?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-01T03:20:02Z",
-   "source": "Yahoo Finance",
-   "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
-   "link": "https://www.fool.com/investing/2026/11/30/how-amazon-alphabet-microsoft-and-nvidia-stock-has-moved-since-the-anthropic-ipo/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-01T03:11:02Z",
-   "source": "Yahoo Finance",
-   "title": "VanEck Semiconductor ETF Just Had Its Worst Month of 2026. Here's Why I See It as the Best Buying Opportunity of the Year.",
-   "link": "https://www.fool.com/investing/2026/11/30/vaneck-semiconductor-etf-just-had-its-worst-month-of-2026-here-s-why-i-see-it-as-the-best-buying-opportunity-of-the-year/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-01T03:08:01Z",
-   "source": "Yahoo Finance",
-   "title": "Warning for TSMC: SemiAnalysis Sees “Order Cancellations and Freezes” After a US Rule on Chinese Chip Designers",
-   "link": "https://www.tikr.com/blog/warning-for-tsmc-semianalysis-sees-order-cancellations-and-freezes-after-a-us-rule-on-chinese-chip-designers?ref=yahoofinance&tlnk=yf-261130-53886x73&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-01T03:07:15Z",
-   "source": "Yahoo Finance",
-   "title": "Michael Burry Sees More Pain Ahead if Nvidia Chip Rental Rates Really Are Collapsing: 'Prices Have Some Catching Up to Do'",
-   "link": "https://finance.yahoo.com/technology/ai/articles/michael-burry-sees-more-pain-030715705.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-01T03:07:02Z",
-   "source": "Yahoo Finance",
-   "title": "SpaceX vs. Anthropic: Which Is the Better Recent IPO to Buy?",
-   "link": "https://www.fool.com/investing/2026/11/30/spacex-vs-anthropic-which-is-the-better-recent-ipo-to-buy/?.tsrc=rss"
-  },
-  {
    "published": "2026-12-01T02:56:04Z",
    "source": "CNBC",
    "title": "China restricts exports of humanoid robots — and underlying tech",
    "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
-  },
-  {
-   "published": "2026-12-01T02:41:36Z",
-   "source": "Yahoo Finance",
-   "title": "Michael Burry Flags Nvidia Stock Risk After Report Of 40% Drop In AI Chip Rental Prices",
-   "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-flags-nvidia-stock-risk-after-report-of-40-drop-in-ai-chip-rental-prices/cNPCw0dR98l?.tsrc=rss"
   },
   {
    "published": "2026-12-01T02:39:40Z",
@@ -930,24 +950,6 @@
    "source": "Yahoo Finance",
    "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 6 Pick.",
    "link": "https://www.fool.com/investing/2026/11/30/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-6-pick/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-01T00:03:19Z",
-   "source": "Yahoo Finance",
-   "title": "QQQE’s Equal-Weight Nasdaq Gave Up $81,210 on $300,000 Against QQQ Over Five Years",
-   "link": "https://247wallst.com/investing/etf/2026/11/30/qqqes-equal-weight-nasdaq-gave-up-81210-on-300000-against-qqq-over-five-years/?.tsrc=rss"
-  },
-  {
-   "published": "2026-11-30T23:54:05Z",
-   "source": "Cointelegraph",
-   "title": "Cosmos Hub eyes restart after 12-hour emergency shutdown",
-   "link": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-11-30T23:49:26Z",
-   "source": "Yahoo Finance",
-   "title": "S&P 500, Nasdaq Gain As AI Trade Steams Ahead, But Drop For Second Straight Month — ANT, NVDA, HOOD, BE In Focus",
-   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-gain-as-ai-trade-steams-ahead-but-drop-for-second-straight-month-ant-nvda-hood-be-in-focus/cNR4HyoR98L?.tsrc=rss"
   }
  ]
 }
