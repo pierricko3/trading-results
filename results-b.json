@@ -1,34 +1,34 @@
 {
  "bot": "B (day trading, simulation)",
- "generated_at": "2026-12-01T18:35:21+00:00",
+ "generated_at": "2026-12-01T19:10:21+00:00",
  "capital_depart": 100.0,
- "equity": 99.7075,
- "cash": 69.771,
- "perf_pct": -0.00292,
+ "equity": 99.7278,
+ "cash": 69.8258,
+ "perf_pct": -0.00272,
  "reference_cash_pct": 0.0,
- "trades_clotures": 3,
- "gagnants": 0,
- "taux_reussite": 0.0,
- "pnl_moyen": -0.1019,
- "gain_brut_trades": -0.3058,
- "cout_glissement": 0.1048,
+ "trades_clotures": 4,
+ "gagnants": 1,
+ "taux_reussite": 0.25,
+ "pnl_moyen": -0.0599,
+ "gain_brut_trades": -0.2395,
+ "cout_glissement": 0.1347,
  "impot_estime": 0.0,
- "net_apres_impot": -0.2925,
+ "net_apres_impot": -0.2722,
  "positions": {
-  "QQQ": {
-   "symbol": "QQQ",
-   "units": 0.04485073423771686,
-   "entry": 666.8400268554688,
-   "entry_ts": 1796144400,
-   "stop": 665.4088963099888,
-   "target": 668.9867226736887,
-   "reason": "cassure 666.66, VWAP 664.01, volume x1.5, ATR 1.43"
+  "SPY": {
+   "symbol": "SPY",
+   "units": 0.040463864948658036,
+   "entry": 739.4199829101562,
+   "entry_ts": 1796151900,
+   "stop": 738.8083365304129,
+   "target": 740.3374524797712,
+   "reason": "cassure 738.61, VWAP 737.18, volume x2.7, ATR 0.61"
   }
  },
  "critere": {
   "jours": 1,
   "jours_requis": 28,
-  "trades_clotures": 3,
+  "trades_clotures": 4,
   "trades_requis": 50,
   "net_positif": false,
   "baisse_max": 0.0035,
@@ -38,6 +38,32 @@
   "a_comparer_au_bot_A": true
  },
  "derniers_trades": [
+  {
+   "id": 9,
+   "ts": 1796151900,
+   "day": "2026-12-01",
+   "symbol": "QQQ",
+   "side": "SELL",
+   "units": 0.04485073423771686,
+   "price": 668.6522293123519,
+   "slip_cost": 0.015002272853599832,
+   "pnl": 0.06632447836682331,
+   "pnl_pct": 0.00221648875625302,
+   "reason": "objectif atteint"
+  },
+  {
+   "id": 8,
+   "ts": 1796151900,
+   "day": "2026-12-01",
+   "symbol": "SPY",
+   "side": "BUY",
+   "units": 0.040463864948658036,
+   "price": 739.7896929016113,
+   "slip_cost": 0.014959895164407797,
+   "pnl": 0.0,
+   "pnl_pct": 0.0,
+   "reason": "cassure 738.61, VWAP 737.18, volume x2.7, ATR 0.61"
+  },
   {
    "id": 7,
    "ts": 1796144400,
@@ -654,6 +680,34 @@
   {
    "ts": 1796150120,
    "equity": 99.7075
+  },
+  {
+   "ts": 1796150420,
+   "equity": 99.7075
+  },
+  {
+   "ts": 1796150720,
+   "equity": 99.7224
+  },
+  {
+   "ts": 1796151020,
+   "equity": 99.7483
+  },
+  {
+   "ts": 1796151320,
+   "equity": 99.7456
+  },
+  {
+   "ts": 1796151620,
+   "equity": 99.7326
+  },
+  {
+   "ts": 1796151920,
+   "equity": 99.7456
+  },
+  {
+   "ts": 1796152220,
+   "equity": 99.7278
   }
  ]
 }
