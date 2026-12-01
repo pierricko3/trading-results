@@ -1,33 +1,56 @@
 {
  "bot": "B (day trading, simulation)",
- "generated_at": "2026-12-01T16:50:21+00:00",
+ "generated_at": "2026-12-01T17:25:21+00:00",
  "capital_depart": 100.0,
- "equity": 99.6942,
- "cash": 99.6942,
- "perf_pct": -0.00306,
+ "equity": 99.6775,
+ "cash": 69.771,
+ "perf_pct": -0.00323,
  "reference_cash_pct": 0.0,
  "trades_clotures": 3,
  "gagnants": 0,
  "taux_reussite": 0.0,
  "pnl_moyen": -0.1019,
  "gain_brut_trades": -0.3058,
- "cout_glissement": 0.0898,
+ "cout_glissement": 0.1048,
  "impot_estime": 0.0,
- "net_apres_impot": -0.3058,
- "positions": {},
+ "net_apres_impot": -0.3225,
+ "positions": {
+  "QQQ": {
+   "symbol": "QQQ",
+   "units": 0.04485073423771686,
+   "entry": 666.8400268554688,
+   "entry_ts": 1796144400,
+   "stop": 665.4088963099888,
+   "target": 668.9867226736887,
+   "reason": "cassure 666.66, VWAP 664.01, volume x1.5, ATR 1.43"
+  }
+ },
  "critere": {
   "jours": 1,
   "jours_requis": 28,
   "trades_clotures": 3,
   "trades_requis": 50,
   "net_positif": false,
-  "baisse_max": 0.0031,
+  "baisse_max": 0.0035,
   "baisse_max_limite": 0.1,
   "baisse_ok": true,
   "periode_ok": false,
   "a_comparer_au_bot_A": true
  },
  "derniers_trades": [
+  {
+   "id": 7,
+   "ts": 1796144400,
+   "day": "2026-12-01",
+   "symbol": "QQQ",
+   "side": "BUY",
+   "units": 0.04485073423771686,
+   "price": 667.1734468688965,
+   "slip_cost": 0.014954132411783302,
+   "pnl": 0.0,
+   "pnl_pct": 0.0,
+   "reason": "cassure 666.66, VWAP 664.01, volume x1.5, ATR 1.43"
+  },
   {
    "id": 6,
    "ts": 1796143200,
@@ -547,6 +570,34 @@
   {
    "ts": 1796143820,
    "equity": 99.6942
+  },
+  {
+   "ts": 1796144120,
+   "equity": 99.6942
+  },
+  {
+   "ts": 1796144420,
+   "equity": 99.6793
+  },
+  {
+   "ts": 1796144720,
+   "equity": 99.6885
+  },
+  {
+   "ts": 1796145020,
+   "equity": 99.6636
+  },
+  {
+   "ts": 1796145320,
+   "equity": 99.6519
+  },
+  {
+   "ts": 1796145620,
+   "equity": 99.6582
+  },
+  {
+   "ts": 1796145920,
+   "equity": 99.6775
   }
  ]
 }
