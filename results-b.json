@@ -1,20 +1,30 @@
 {
  "bot": "B (day trading, simulation)",
- "generated_at": "2026-12-02T17:25:21+00:00",
+ "generated_at": "2026-12-02T18:00:22+00:00",
  "capital_depart": 100.0,
- "equity": 99.7059,
- "cash": 99.7059,
- "perf_pct": -0.00294,
+ "equity": 99.6909,
+ "cash": 69.7792,
+ "perf_pct": -0.00309,
  "reference_cash_pct": 0.0,
  "trades_clotures": 5,
  "gagnants": 1,
  "taux_reussite": 0.2,
  "pnl_moyen": -0.0588,
  "gain_brut_trades": -0.2941,
- "cout_glissement": 0.1497,
+ "cout_glissement": 0.1646,
  "impot_estime": 0.0,
- "net_apres_impot": -0.2941,
- "positions": {},
+ "net_apres_impot": -0.3091,
+ "positions": {
+  "TSLA": {
+   "symbol": "TSLA",
+   "units": 0.07041480367280696,
+   "entry": 424.793701171875,
+   "entry_ts": 1796234400,
+   "stop": 424.02066476004467,
+   "target": 425.95325578962047,
+   "reason": "cassure 422.00, VWAP 421.24, volume x2.5, ATR 0.77"
+  }
+ },
  "critere": {
   "jours": 2,
   "jours_requis": 28,
@@ -28,6 +38,19 @@
   "a_comparer_au_bot_A": true
  },
  "derniers_trades": [
+  {
+   "id": 11,
+   "ts": 1796234400,
+   "day": "2026-12-02",
+   "symbol": "TSLA",
+   "side": "BUY",
+   "units": 0.07041480367280696,
+   "price": 425.0060980224609,
+   "slip_cost": 0.014955882534731305,
+   "pnl": 0.0,
+   "pnl_pct": 0.0,
+   "reason": "cassure 422.00, VWAP 421.24, volume x2.5, ATR 0.77"
+  },
   {
    "id": 10,
    "ts": 1796152800,
@@ -951,6 +974,34 @@
   {
    "ts": 1796232320,
    "equity": 99.7059
+  },
+  {
+   "ts": 1796232620,
+   "equity": 99.7059
+  },
+  {
+   "ts": 1796232920,
+   "equity": 99.7059
+  },
+  {
+   "ts": 1796233220,
+   "equity": 99.7059
+  },
+  {
+   "ts": 1796233520,
+   "equity": 99.7059
+  },
+  {
+   "ts": 1796233820,
+   "equity": 99.7059
+  },
+  {
+   "ts": 1796234120,
+   "equity": 99.7059
+  },
+  {
+   "ts": 1796234420,
+   "equity": 99.6909
   }
  ]
 }
