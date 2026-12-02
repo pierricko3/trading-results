@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-02T05:51:38Z",
+ "generated_at": "2026-12-02T08:00:34Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 97.74,
+  "equity": 97.9,
   "cash": 61.34,
-  "perf_pct": -0.0226,
-  "bench_pct": -0.1532,
-  "drawdown": 0.0249,
+  "perf_pct": -0.021,
+  "bench_pct": -0.15,
+  "drawdown": 0.0233,
   "halted": false,
   "trade_count": 10
  },
@@ -22,8 +22,8 @@
   },
   {
    "symbol": "SOL/USDT",
-   "value": 18.22,
-   "pnl_pct": -0.0224,
+   "value": 18.37,
+   "pnl_pct": -0.0139,
    "entry_price": 73.7268,
    "stop": 69.8958
   }
@@ -31,38 +31,40 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 59813.5,
-   "trend": "baissière",
-   "score": -0.315,
-   "news_score": -0.293,
-   "news_conf": 0.594,
-   "tech_score": -0.487,
+   "price": 60267.7,
+   "trend": "neutre",
+   "score": 0.068,
+   "news_score": -0.046,
+   "news_conf": 0.597,
+   "tech_score": 0.184,
    "in_position": false,
    "patterns": [
-    "Pendu (retournement possible) · volume fort"
+    "Pendu (retournement possible) · volume fort",
+    "Étoile du matin (retournement haussier) · volume faible"
    ]
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1667.34,
-   "trend": "baissière",
-   "score": -0.308,
-   "news_score": -0.569,
-   "news_conf": 0.288,
-   "tech_score": -0.484,
+   "price": 1681.64,
+   "trend": "neutre",
+   "score": 0.04,
+   "news_score": -0.41,
+   "news_conf": 0.204,
+   "tech_score": 0.191,
    "in_position": false,
    "patterns": [
-    "Doji (indécision) · volume faible"
+    "Doji (indécision) · volume faible",
+    "Étoile du matin (retournement haussier) · volume faible"
    ]
   },
   {
    "symbol": "SOL/USDT",
-   "price": 72.36,
+   "price": 72.99,
    "trend": "haussière",
-   "score": 0.192,
-   "news_score": -0.258,
-   "news_conf": 0.139,
-   "tech_score": 0.47,
+   "score": 0.315,
+   "news_score": -0.129,
+   "news_conf": 0.069,
+   "tech_score": 0.712,
    "in_position": true,
    "patterns": [
     "Avalement haussier",
@@ -74,9 +76,9 @@
    "symbol": "NVDA",
    "price": 156.63499450683594,
    "trend": "baissière",
-   "score": -0.266,
-   "news_score": 0.024,
-   "news_conf": 0.355,
+   "score": -0.253,
+   "news_score": 0.137,
+   "news_conf": 0.237,
    "tech_score": -0.601,
    "in_position": false,
    "patterns": [
@@ -89,9 +91,9 @@
    "symbol": "AAPL",
    "price": 351.2099914550781,
    "trend": "haussière",
-   "score": 0.165,
-   "news_score": -0.231,
-   "news_conf": 0.18,
+   "score": 0.182,
+   "news_score": -0.115,
+   "news_conf": 0.09,
    "tech_score": 0.417,
    "in_position": true,
    "patterns": [
@@ -104,9 +106,9 @@
    "symbol": "SPY",
    "price": 739.1400146484375,
    "trend": "neutre",
-   "score": 0.024,
-   "news_score": 0.182,
-   "news_conf": 0.574,
+   "score": 0.022,
+   "news_score": 0.216,
+   "news_conf": 0.467,
    "tech_score": -0.075,
    "in_position": false,
    "patterns": [
@@ -198,11 +200,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1795435230,
-   99.41,
-   81.48
-  ],
   [
    1795441844,
    99.41,
@@ -647,6 +644,11 @@
    1796190693,
    97.74,
    84.68
+  ],
+  [
+   1796198430,
+   97.9,
+   85.0
   ]
  ],
  "last_directive": {
@@ -696,7 +698,7 @@
  "costs": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 97.74190861390342,
+  "equity": 97.90049907605643,
   "profiles": {
    "crypto": "Kraken, ordres au marché",
    "stock": "Alpaca, actions et ETF américains"
@@ -704,12 +706,12 @@
   "fees": 0.3650325985732944,
   "slippage": 0.0932926416640274,
   "fees_pct_capital": 0.003650325985732944,
-  "gross_pl": -1.799766145859259,
-  "before_fees": -1.8930587875232865,
-  "net_pl": -2.2580913860965808,
+  "gross_pl": -1.6411756837062443,
+  "before_fees": -1.7344683253702717,
+  "net_pl": -2.099500923943566,
   "tax_rate": 0.314,
   "tax_est": 0.0,
-  "net_after_tax": -2.2580913860965808,
+  "net_after_tax": -2.099500923943566,
   "trade_count": 10,
   "platforms": {
    "crypto": [
@@ -718,7 +720,7 @@
      "label": "Kraken, ordres au marché",
      "note": "0,40 % taker sous 50 000 $/mois ; accessible depuis la France (agrément irlandais, passeport UE)",
      "fees": 0.3650325985732944,
-     "net": -2.2580913860965808,
+     "net": -2.099500923943566,
      "active": true
     },
     {
@@ -726,7 +728,7 @@
      "label": "Kraken, ordres à cours limité",
      "note": "0,25 % maker, mais un ordre limite peut ne pas être exécuté",
      "fees": 0.22814537410830898,
-     "net": -2.1212041616315953,
+     "net": -1.9626136994785808,
      "active": false
     },
     {
@@ -734,7 +736,7 @@
      "label": "Coinbase Advanced",
      "note": "0,50 % taker au palier de base",
      "fees": 0.45629074821661797,
-     "net": -2.3493495357399046,
+     "net": -2.19075907358689,
      "active": false
     },
     {
@@ -742,7 +744,7 @@
      "label": "Binance",
      "note": "0,10 % : mais n'accepte plus de nouveaux clients en France d'après plusieurs sources",
      "fees": 0.0912581496433236,
-     "net": -1.98431693716661,
+     "net": -1.8257264750135953,
      "active": false
     },
     {
@@ -750,7 +752,7 @@
      "label": "eToro, crypto réelle",
      "note": "1 % par position, soit 2 % l'aller-retour, spread en plus",
      "fees": 0.9125814964332359,
-     "net": -2.8056402839565227,
+     "net": -2.647049821803508,
      "active": false
     }
    ],
@@ -760,7 +762,7 @@
      "label": "Alpaca, actions et ETF américains",
      "note": "0 commission ; compte à déclarer (3916-bis), pas de marge",
      "fees": 0.0,
-     "net": -2.2580913860965808,
+     "net": -2.099500923943566,
      "active": true
     },
     {
@@ -768,7 +770,7 @@
      "label": "Interactive Brokers, tarif fixe",
      "note": "0,005 $/action, minimum 1 $, plafonné à 1 % du montant",
      "fees": 0.9534623248773252,
-     "net": -3.211553710973906,
+     "net": -3.052963248820891,
      "active": false
     },
     {
@@ -776,7 +778,7 @@
      "label": "eToro, actions réelles",
      "note": "1 $ (parfois 2 $) par ordre, achat et vente",
      "fees": 5.0,
-     "net": -7.258091386096581,
+     "net": -7.099500923943566,
      "active": false
     }
    ]
@@ -788,10 +790,106 @@
  },
  "headlines": [
   {
+   "published": "2026-12-02T07:51:27Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia to double Israeli workforce in run-up to 2030 ambition",
+   "link": "http://www.intellinews.com/nvidia-to-double-israeli-workforce-in-run-up-to-2030-ambition-490200/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-02T07:50:02Z",
+   "source": "Yahoo Finance",
+   "title": "Should You Buy Nvidia Stock as CEO Jensen Huang Testifies Before Congress?",
+   "link": "https://www.fool.com/investing/2026/12/02/should-you-buy-nvidia-stock-as-ceo-jensen-huang-testifies-before-congress/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-02T07:27:33Z",
+   "source": "Yahoo Finance",
+   "title": "Tech firms extend rally but AI trade jolted by remarks on Huang",
+   "link": "https://finance.yahoo.com/technology/ai/articles/tech-firms-extend-rally-ai-024809317.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-02T07:13:47Z",
+   "source": "CoinDesk",
+   "title": "Kalshi to stop taking sports bets from New Yorkers under 21",
+   "link": "https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21"
+  },
+  {
+   "published": "2026-12-02T07:03:17Z",
+   "source": "CoinDesk",
+   "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
+   "link": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments"
+  },
+  {
+   "published": "2026-12-02T06:51:22Z",
+   "source": "Yahoo Finance",
+   "title": "LMT Stock In Focus: Lockheed Martin CEO Says US Defense Needs A Tech Makeover, And Nvidia Is Already In The Picture",
+   "link": "https://stocktwits.com/news-articles/markets/equity/lmt-stock-lockheed-martin-ceo-us-defense-tech-makeover-nvidia-microsoft/cN5TJB7R9Yt?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-02T06:48:00Z",
+   "source": "Yahoo Finance",
+   "title": "Zacks Investment Ideas feature highlights: Western Digital and Sandisk",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-064800578.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-02T06:43:32Z",
+   "source": "CNBC",
+   "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+   "link": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html"
+  },
+  {
+   "published": "2026-12-02T06:42:00Z",
+   "source": "Yahoo Finance",
+   "title": "Zacks Investment Ideas feature highlights: Advanced Energy, Nvidia and Taiwan Semi",
+   "link": "https://finance.yahoo.com/technology/ai/articles/zacks-investment-ideas-feature-highlights-064200511.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-02T06:22:33Z",
+   "source": "Yahoo Finance",
+   "title": "Michael Burry Says ‘I Will Short PANW Today’ After Waiting For Better Entry — Insiders Line Up Over $19M In Share Sales",
+   "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-short-panw-today-waiting-better-entry-insiders-share-sales/cN5T7SnR9Yp?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-02T06:12:54Z",
+   "source": "Yahoo Finance",
+   "title": "European AI stocks: Here are the 10 biggest winners since ChatGPT's launch",
+   "link": "https://www.euronews.com/2026/12/02/european-ai-stocks-here-are-the-10-biggest-winners-since-chatgpts-launch?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-02T06:06:01Z",
+   "source": "Yahoo Finance",
+   "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
+   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63779227/stock-market-will-sp-500-open-up-or-down-today-86?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-02T06:05:00Z",
+   "source": "Yahoo Finance",
+   "title": "SEW.AI and NVIDIA Enter into Strategic Partnership to Accelerate Vertical Agentic AI for Energy, Water, and Billions of People",
+   "link": "https://finance.yahoo.com/technology/ai/articles/sew-ai-nvidia-enter-strategic-060500692.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-02T06:00:01Z",
+   "source": "CNBC",
+   "title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
+   "link": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html"
+  },
+  {
+   "published": "2026-12-02T06:00:00Z",
+   "source": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
    "published": "2026-12-02T05:34:20Z",
    "source": "CNBC",
    "title": "MLB begins player lockout after failing to reach new labor deal",
    "link": "https://www.cnbc.com/2026/12/02/mlb-agreement-players-lockout.html"
+  },
+  {
+   "published": "2026-12-02T05:28:18Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia reportedly subpoenaed by DOJ as lawmakers flag ’robust’ investigation",
+   "link": "https://finance.yahoo.com/news/nvidia-reportedly-subpoenaed-doj-lawmakers-052818037.html?.tsrc=rss"
   },
   {
    "published": "2026-12-02T05:24:02Z",
@@ -802,7 +900,7 @@
   {
    "published": "2026-12-02T05:21:19Z",
    "source": "Yahoo Finance",
-   "title": "Asia FX weakens with yen above 160; dollar steady as rate hike bets persist",
+   "title": "Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels",
    "link": "https://finance.yahoo.com/markets/currencies/articles/asia-fx-weakens-yen-above-052119303.html?.tsrc=rss"
   },
   {
@@ -848,28 +946,10 @@
    "link": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound"
   },
   {
-   "published": "2026-12-02T04:43:03Z",
-   "source": "Yahoo Finance",
-   "title": "Jeff Bezos Says People Are ‘Sleeping’ On Amazon’s Chip Business as New Open-Weight AI Model Takes Aim At Nvidia, Chinese Rivals",
-   "link": "https://finance.yahoo.com/technology/ai/articles/jeff-bezos-says-people-sleeping-044303624.html?.tsrc=rss"
-  },
-  {
    "published": "2026-12-02T04:39:13Z",
    "source": "CoinDesk",
    "title": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
    "link": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks"
-  },
-  {
-   "published": "2026-12-02T04:34:49Z",
-   "source": "Yahoo Finance",
-   "title": "NOK Stock Kicks Off December With A Pop — Nokia, Nvidia Push AI-RAN Forward With Real-World Physical AI Trials",
-   "link": "https://stocktwits.com/news-articles/markets/equity/nok-stock-nokia-nvidia-ai-ran-physical-ai-t-mobile-serve-robotics-trials/cN5T3V8R9Yl?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-02T04:23:37Z",
-   "source": "Yahoo Finance",
-   "title": "‘A Corporate Matter’: Marco Rubio Says He Had ‘Nothing to Do’ With Jensen Huang’s Return as Crypto Bettors Wager on Nvidia CEO’s Exit",
-   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63778748/a-corporate-matter-marco-rubio-says-he-had-nothing-to-do-with-jensen-huangs-return-as-crypto-bettors-wager-on-nvidia-ceos-exit?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
   },
   {
    "published": "2026-12-02T04:21:06Z",
@@ -888,84 +968,6 @@
    "source": "CNBC",
    "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
    "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
-  },
-  {
-   "published": "2026-12-02T04:07:18Z",
-   "source": "Yahoo Finance",
-   "title": "Dow Jones Futures: Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
-   "link": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-techs-fall.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-02T04:07:00Z",
-   "source": "Yahoo Finance",
-   "title": "Bank of America sends a strong signal to Nvidia stock investors",
-   "link": "https://www.thestreet.com/investing/stocks/bank-of-america-sends-strong-signal-to-nvidia-stock-investors?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-02T03:33:02Z",
-   "source": "Yahoo Finance",
-   "title": "Tesla, SpaceX, and Rocket Lab Stock: Only 1 Is a Buy to Me",
-   "link": "https://www.fool.com/investing/2026/12/01/tesla-spacex-and-rocket-lab-stock-only-1-is-a-buy-to-me/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-02T03:32:08Z",
-   "source": "CNBC",
-   "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
-   "link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
-  },
-  {
-   "published": "2026-12-02T03:29:42Z",
-   "source": "Yahoo Finance",
-   "title": "Nasdaq, S&P 500 Futures Slip After Strong December Start, Markets Watch Huang’s Congress Testimony: BRK.B, CRDO, NLST, BB Stocks In Focus",
-   "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-s-and-p-500-futures-slip-after-strong-december-start-markets-watch-huang-s-congress-testimony-brk-b-crdo-nlst-bb-stocks-in-focus/cN5TPDIR9Yi?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-02T03:21:54Z",
-   "source": "Yahoo Finance",
-   "title": "‘China Doesn’t Operate That Way’: Daniel Newman Reacts to Jensen Huang’s Warning, Says Beijing Didn’t Skip EVs Over Tesla, Won’t Skip AI Over Nvidia",
-   "link": "https://finance.yahoo.com/technology/ai/articles/china-doesn-t-operate-way-032154968.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-02T01:54:00Z",
-   "source": "Yahoo Finance",
-   "title": "Tim Cook, Jamie Dimon, Bill Gates, and More Pay Tribute to Warren Buffett",
-   "link": "https://finance.yahoo.com/m/da4c5584-cacf-3929-8398-33972e3728db/tim-cook%2C-jamie-dimon%2C-bill.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-02T01:42:59Z",
-   "source": "Cointelegraph",
-   "title": "Amazon enters open-weight AI race with first frontier model, Ergo",
-   "link": "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-02T01:15:17Z",
-   "source": "CNBC",
-   "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-   "link": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html"
-  },
-  {
-   "published": "2026-12-02T01:10:27Z",
-   "source": "CNBC",
-   "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-   "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
-  },
-  {
-   "published": "2026-12-02T00:59:00Z",
-   "source": "Yahoo Finance",
-   "title": "Remembering Warren Buffett, the World’s Greatest Investor",
-   "link": "https://finance.yahoo.com/m/df4803c7-29aa-32ad-b158-915574deb6ba/remembering-warren-buffett%2C.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-02T00:43:56Z",
-   "source": "Yahoo Finance",
-   "title": "Microsoft CEO Satya Nadella honors Warren Buffett",
-   "link": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-honors-warren-buffett-004356832.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-02T00:42:10Z",
-   "source": "CNBC",
-   "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
-   "link": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html"
   }
  ]
 }
