@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T08:00:34Z",
+ "generated_at": "2026-12-03T12:00:34Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 97.19,
   "cash": 79.02,
   "perf_pct": -0.0281,
-  "bench_pct": -0.1815,
+  "bench_pct": -0.1985,
   "drawdown": 0.0303,
   "halted": false,
   "trade_count": 11
@@ -24,12 +24,12 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 56139.4,
+   "price": 52491.17,
    "trend": "baissière",
-   "score": -0.495,
-   "news_score": -0.324,
-   "news_conf": 0.509,
-   "tech_score": -0.899,
+   "score": -0.525,
+   "news_score": -0.495,
+   "news_conf": 0.554,
+   "tech_score": -0.832,
    "in_position": false,
    "patterns": [
     "Avalement baissier · volume fort"
@@ -37,26 +37,25 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1575.64,
+   "price": 1520.91,
    "trend": "baissière",
-   "score": -0.412,
-   "news_score": -0.255,
-   "news_conf": 0.135,
-   "tech_score": -0.874,
+   "score": -0.386,
+   "news_score": -0.253,
+   "news_conf": 0.127,
+   "tech_score": -0.819,
    "in_position": false,
    "patterns": [
-    "Avalement baissier",
     "Avalement baissier · volume fort"
    ]
   },
   {
    "symbol": "SOL/USDT",
-   "price": 66.98,
+   "price": 64.14,
    "trend": "neutre",
-   "score": -0.198,
-   "news_score": 0.01,
-   "news_conf": 0.008,
-   "tech_score": -0.441,
+   "score": -0.149,
+   "news_score": 0.005,
+   "news_conf": 0.004,
+   "tech_score": -0.332,
    "in_position": false,
    "patterns": [
     "Avalement haussier · volume faible",
@@ -68,9 +67,9 @@
    "symbol": "NVDA",
    "price": 151.8300018310547,
    "trend": "baissière",
-   "score": -0.271,
-   "news_score": -0.0,
-   "news_conf": 0.387,
+   "score": -0.249,
+   "news_score": 0.087,
+   "news_conf": 0.448,
    "tech_score": -0.601,
    "in_position": false,
    "patterns": [
@@ -83,9 +82,9 @@
    "symbol": "AAPL",
    "price": 351.0400085449219,
    "trend": "neutre",
-   "score": -0.024,
-   "news_score": 0.217,
-   "news_conf": 0.35,
+   "score": 0.018,
+   "news_score": 0.323,
+   "news_conf": 0.475,
    "tech_score": -0.147,
    "in_position": true,
    "patterns": [
@@ -98,9 +97,9 @@
    "symbol": "SPY",
    "price": 738.8499755859375,
    "trend": "neutre",
-   "score": 0.049,
-   "news_score": 0.484,
-   "news_conf": 0.237,
+   "score": 0.051,
+   "news_score": 0.492,
+   "news_conf": 0.238,
    "tech_score": -0.031,
    "in_position": false,
    "patterns": [
@@ -199,11 +198,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1795528244,
-   99.75,
-   84.75
-  ],
   [
    1795536030,
    99.75,
@@ -648,6 +642,11 @@
    1796284830,
    97.19,
    81.85
+  ],
+  [
+   1796299230,
+   97.19,
+   80.15
   ]
  ],
  "last_directive": {
@@ -661,7 +660,7 @@
    "value": 13,
    "label": "Extreme Fear"
   },
-  "vix": 18.38
+  "vix": 20.7
  },
  "indicator_stress": "",
  "directive_track_record": {
@@ -789,184 +788,184 @@
  },
  "headlines": [
   {
-   "published": "2026-12-03T07:45:48Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia CEO Jensen Huang to testify publicly as US chip inquiry widens",
-   "link": "https://www.euronews.com/2026/12/03/nvidia-ceo-jensen-huang-to-testify-publicly-as-us-chip-inquiry-widens?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T07:28:07Z",
+   "published": "2026-12-03T11:48:26Z",
    "source": "CoinDesk",
-   "title": "U.S. says AI discoveries affect cryptography in use. Is bitcoin's math at risk",
-   "link": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk"
+   "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
+   "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears"
   },
   {
-   "published": "2026-12-03T07:19:46Z",
+   "published": "2026-12-03T11:47:35Z",
+   "source": "CNBC",
+   "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+   "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
+  },
+  {
+   "published": "2026-12-03T11:45:15Z",
    "source": "Yahoo Finance",
-   "title": "Jensen Huang, Nvidia General Counsel Testimonies Show ‘Alarming Cluelessness’ Over China Threats’; Cathie Wood Trims NVDA Stake",
-   "link": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-nvidia-general-counsel-testimonies-show-alarming-cluelessness-over-china-threats-cathie-wood-trims-nvda-stake/cN55K4fR9qZ?.tsrc=rss"
+   "title": "Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing",
+   "link": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-03T07:12:18Z",
+   "published": "2026-12-03T11:44:01Z",
    "source": "Yahoo Finance",
-   "title": "Asian tech firms lead markets higher as traders brush off Wall St swoon",
-   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-tech-firms-lead-markets-024110827.html?.tsrc=rss"
+   "title": "Tencent Stocks Slip 1.43% as It Weighs Moving Half Its Nvidia Budget Home",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/tencent-stocks-slip-1-43-114401155.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-03T07:11:13Z",
+   "published": "2026-12-03T11:42:25Z",
    "source": "Yahoo Finance",
-   "title": "Beyond Nvidia: Where the AI Boom Goes Next",
-   "link": "https://finance.yahoo.com/video/beyond-nvidia-where-ai-boom-071113427.html?.tsrc=rss"
+   "title": "Why Wealthy Investors Own 500 Individual Stocks Instead of an S&P 500 Fund: The Losers Erase the Tax Bill on the Winners",
+   "link": "https://247wallst.com/personal-finance/2026/12/03/why-wealthy-investors-own-500-individual-stocks-instead-of-an-sp-500-fund-the-losers-erase-the-tax-bill-on-the-winners/?.tsrc=rss"
   },
   {
-   "published": "2026-12-03T06:54:23Z",
+   "published": "2026-12-03T11:40:14Z",
+   "source": "CNBC",
+   "title": "Disney's Super Bowl blitz",
+   "link": "https://www.cnbc.com/2026/12/03/disneys-super-bowl-blitz.html"
+  },
+  {
+   "published": "2026-12-03T11:38:44Z",
    "source": "Yahoo Finance",
-   "title": "BB Stock Eyes Best Year Since 2003: Traders See A BlackBerry Payday In Trump’s Push To Guard US Secrets",
-   "link": "https://stocktwits.com/news-articles/markets/equity/bb-stock-traders-blackberry-payday-trump-push-guard-us-secrets/cN55i15R9qk?.tsrc=rss"
+   "title": "Will The New Permitting Bill Cut Your Power Bill?",
+   "link": "https://www.trefis.com/stock/lng/articles/630377/will-the-new-permitting-bill-cut-your-power-bill/2026-12-03?.tsrc=rss"
   },
   {
-   "published": "2026-12-03T06:46:21Z",
-   "source": "CoinDesk",
-   "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
-   "link": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work"
+   "published": "2026-12-03T11:37:51Z",
+   "source": "CNBC",
+   "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+   "link": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html"
   },
   {
-   "published": "2026-12-03T06:14:28Z",
+   "published": "2026-12-03T11:36:54Z",
    "source": "Yahoo Finance",
-   "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
-   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63819133/stock-market-will-sp-500-open-up-or-down-today-87?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
+   "title": "Social Buzz: Wallstreetbets Stocks Mixed Pre-Bell; Snowflake to Rise, Strategy to Fall",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mixed-113654723.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-03T06:06:07Z",
+   "published": "2026-12-03T11:36:48Z",
+   "source": "CNBC",
+   "title": "Lockheed Martin unveils cheaper long-range strike missile as defense demand surges",
+   "link": "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html"
+  },
+  {
+   "published": "2026-12-03T11:36:39Z",
    "source": "Yahoo Finance",
-   "title": "State Street's Paglia: AI Trade Alive and Well",
-   "link": "https://finance.yahoo.com/video/state-streets-paglia-ai-trade-060607492.html?.tsrc=rss"
+   "title": "Shelter Takes 36% Of Spending. Can Inflation Reach 2%?",
+   "link": "https://www.trefis.com/stock/invh/articles/630360/shelter-takes-36-of-spending-can-inflation-reach-2/2026-12-03?.tsrc=rss"
   },
   {
-   "published": "2026-12-03T06:00:00Z",
+   "published": "2026-12-03T11:35:02Z",
+   "source": "Yahoo Finance",
+   "title": "Prediction: This Will Be Taiwan Semiconductor's Stock Price by the End of 2027",
+   "link": "https://www.fool.com/investing/2026/12/03/prediction-this-will-be-taiwan-semiconductor-s-stock-price-by-the-end-of-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T11:34:08Z",
+   "source": "Yahoo Finance",
+   "title": "Bitcoin Crashes Below $54K To Two-Year Low, $1.8B In Crypto Liquidations Hit Traders: Arthur Hayes Says ‘Rip Up Your Charts’",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-crash-btc-eth-xrp-hit-over-2-year-lows-mstr-bmnr-slip-crypto-selloff/cN55nCcR9qw?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T11:32:24Z",
+   "source": "Yahoo Finance",
+   "title": "5 Of Buffett's 14 Famous Buys Beat The Market",
+   "link": "https://www.trefis.com/stock/brk-b/articles/630526/5-of-buffett-s-14-famous-buys-beat-the-market/2026-12-03?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T11:29:10Z",
+   "source": "Yahoo Finance",
+   "title": "SK hynix Stocks Rise 2.46% as Korea's Chip Exports Hit Record $63 Billion",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stocks-rise-2-112910143.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T11:28:20Z",
+   "source": "Decrypt",
+   "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
+   "link": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography"
+  },
+  {
+   "published": "2026-12-03T11:26:46Z",
+   "source": "Yahoo Finance",
+   "title": "Bitcoin Dives, Cryptocurrency Stocks Jump: Tech Giants, U.S. Government Urge 'Post Quantum' Shift Amid AI Gains",
+   "link": "https://finance.yahoo.com/m/81456489-61b7-3ae6-ac05-bc3288a04514/bitcoin-dives%2C-cryptocurrency.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T11:23:42Z",
+   "source": "Yahoo Finance",
+   "title": "Does A Strong Dollar Hurt Apple Stock?",
+   "link": "https://www.trefis.com/stock/aapl/articles/630862/does-a-strong-dollar-hurt-apple-stock/2026-12-03?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T11:23:21Z",
    "source": "Cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "title": "Quantum fears flare as 650 BTC moves after nearly 17 years of dormancy",
+   "link": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "published": "2026-12-03T05:47:02Z",
-   "source": "CNBC",
-   "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
-   "link": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html"
+   "published": "2026-12-03T11:21:50Z",
+   "source": "Yahoo Finance",
+   "title": "TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-slide-2-62-112150655.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-03T05:46:06Z",
-   "source": "Cointelegraph",
-   "title": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
-   "link": "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "published": "2026-12-03T11:21:35Z",
+   "source": "Yahoo Finance",
+   "title": "Should Nvidia Owners Worry About Broadcom's Report?",
+   "link": "https://www.trefis.com/stock/avgo/articles/630838/should-nvidia-owners-worry-about-broadcom-s-report/2026-12-03?.tsrc=rss"
   },
   {
-   "published": "2026-12-03T05:45:09Z",
+   "published": "2026-12-03T11:18:48Z",
    "source": "CoinDesk",
-   "title": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
-   "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
+   "title": "South Korea delays crypto income tax for fourth time",
+   "link": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time"
   },
   {
-   "published": "2026-12-03T05:43:28Z",
-   "source": "CNBC",
-   "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
-   "link": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html"
-  },
-  {
-   "published": "2026-12-03T05:35:13Z",
+   "published": "2026-12-03T11:18:13Z",
    "source": "Yahoo Finance",
-   "title": "Iran Could Be ‘Emboldened and Enabled’ By Chips Sent to China, Says Richard Blumenthal Amid Nvidia Probe: ‘May Put At Risk Our Own Troops’",
-   "link": "https://finance.yahoo.com/technology/ai/articles/iran-could-emboldened-enabled-chips-053513641.html?.tsrc=rss"
+   "title": "Nvidia CEO Jensen Huang Faces Senate Showdown as China Chip Scandal Deepens",
+   "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-ceo-jensen-huang-faces-111813124.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-03T05:25:36Z",
+   "published": "2026-12-03T11:17:15Z",
    "source": "Yahoo Finance",
-   "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US",
-   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-nvidia-inquiry-052536701.html?.tsrc=rss"
+   "title": "Wes Moss Explains How One Stock Can Sink the Dow on a Good Market Day",
+   "link": "https://247wallst.com/investing/2026/12/03/wes-moss-explains-how-one-stock-can-sink-the-dow-on-a-good-market-day/?.tsrc=rss"
   },
   {
-   "published": "2026-12-03T05:16:21Z",
+   "published": "2026-12-03T11:13:13Z",
    "source": "Yahoo Finance",
-   "title": "DayOne Data Centers moves to cut ties with Megaspeed unit after U.S. blacklist",
-   "link": "https://finance.yahoo.com/technology/ai/articles/dayone-data-centers-moves-cut-051621038.html?.tsrc=rss"
+   "title": "Pending Huang Capitol Show Dents Wall Street Pre-Bell; Asia, Europe Up",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/pending-huang-capitol-show-dents-111313886.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-03T05:14:50Z",
+   "published": "2026-12-03T11:12:24Z",
    "source": "Yahoo Finance",
-   "title": "Jim Cramer Picks Micron Over SK Hynix — Analyst Sees NVDA And GOOG Driving 75% Of AI Memory Demand Next Year",
-   "link": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-micron-over-sk-hynix-analyst-nvda-goog-ai-memory-demand-next-year/cN55gHAR9qg?.tsrc=rss"
+   "title": "Skyworks Solutions CEO Sees $500 Million in Qorvo Savings, Targets Growth Beyond Smartphones",
+   "link": "https://www.marketbeat.com/instant-alerts/event-skyworks-solutions-ceo-sees-500-million-in-qorvo-savings-targets-growth-beyond-smartphones-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
   },
   {
-   "published": "2026-12-03T05:14:43Z",
-   "source": "CoinDesk",
-   "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
-   "link": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan"
+   "published": "2026-12-03T11:11:40Z",
+   "source": "Decrypt",
+   "title": "Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto",
+   "link": "https://decrypt.co/384463/algorand-rallies-double-digits-as-fears-of-ai-threat-to-encryption-rattle-crypto"
   },
   {
-   "published": "2026-12-03T05:04:23Z",
+   "published": "2026-12-03T11:10:01Z",
    "source": "Yahoo Finance",
-   "title": "Dollar hits 20-mth high on rate hike bets; yen on intervention watch",
-   "link": "https://finance.yahoo.com/markets/currencies/articles/dollar-hits-20-mth-high-050423920.html?.tsrc=rss"
+   "title": "2 Fintech Stocks to Buy After Falling More Than 20% Since the Stock Market Peaked in October",
+   "link": "https://www.fool.com/investing/2026/12/03/2-fintech-stocks-to-buy-after-falling-more-than-20-since-the-stock-market-peaked-in-october/?.tsrc=rss"
   },
   {
-   "published": "2026-12-03T05:03:00Z",
+   "published": "2026-12-03T11:09:56Z",
    "source": "Yahoo Finance",
-   "title": "Jim Cramer flags a 'very tough call' for Nvidia stock investors",
-   "link": "https://www.thestreet.com/investing/stocks/jim-cramer-flags-a-very-tough-call-for-nvidia-stock-investors?.tsrc=rss"
+   "title": "Cybersecurity Stocks Surge As Apple, Google And Other Tech Giants Back Encryption Upgrades Amid AI Threats",
+   "link": "https://stocktwits.com/news-articles/markets/equity/cybersecurity-stocks-surge-as-apple-google-and-other-tech-giants-back-encryption-upgrades-amid-ai-threats/cN55nfjR9qt?.tsrc=rss"
   },
   {
-   "published": "2026-12-03T05:00:00Z",
+   "published": "2026-12-03T11:05:31Z",
    "source": "Yahoo Finance",
-   "title": "AP Top Extended Financial Headlines at 2:14 a.m. EST",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/ap-top-extended-financial-headlines-050000967.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T05:00:00Z",
-   "source": "Yahoo Finance",
-   "title": "AP Top Financial News at 2:14 a.m. EST",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/ap-top-financial-news-12-050000520.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T04:34:27Z",
-   "source": "Yahoo Finance",
-   "title": "Jensen Huang Wants China Hooked on Nvidia Chips, but Tom Cotton Says It's 'Not a Credible Argument'",
-   "link": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-wants-china-hooked-043427519.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T04:32:44Z",
-   "source": "Yahoo Finance",
-   "title": "Asian stocks advance as chipmakers rebound, Nvidia scrutiny keeps AI trade on edge",
-   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rise-korea-taiwan-043244348.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T04:32:15Z",
-   "source": "CoinDesk",
-   "title": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
-   "link": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress"
-  },
-  {
-   "published": "2026-12-03T03:51:36Z",
-   "source": "CNBC",
-   "title": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
-   "link": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html"
-  },
-  {
-   "published": "2026-12-03T03:30:30Z",
-   "source": "CoinDesk",
-   "title": "Cash is getting tight again and the Dollar Index is rallying",
-   "link": "https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying"
-  },
-  {
-   "published": "2026-12-03T03:20:02Z",
-   "source": "Yahoo Finance",
-   "title": "Only Two \"Magnificent Seven\" Stocks Are Beating the S&P 500 This Year. Are the Losers Smart Buys Now?",
-   "link": "https://www.fool.com/investing/2026/12/02/only-two-magnificent-seven-stocks-are-beating-the-s-and-p-500-this-year-are-the-losers-smart-buys-now/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T02:44:30Z",
-   "source": "CNBC",
-   "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
-   "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html"
+   "title": "Meta’s Muse Charm Is “the Clearest Sign Yet” AI Devices Could Take Over Phones. That’s a Risk for Apple",
+   "link": "https://www.tikr.com/blog/metas-muse-charm-is-the-clearest-sign-yet-ai-devices-could-take-over-phones-thats-a-risk-for-apple?ref=yahoofinance&tlnk=yf-261203-c37ghmwv&.tsrc=rss"
   }
  ]
 }
