@@ -1,43 +1,69 @@
 {
  "bot": "B (day trading, simulation)",
- "generated_at": "2026-12-03T18:00:22+00:00",
+ "generated_at": "2026-12-03T18:35:21+00:00",
  "capital_depart": 100.0,
- "equity": 99.473,
- "cash": 69.6319,
- "perf_pct": -0.00527,
+ "equity": 99.4184,
+ "cash": 69.5892,
+ "perf_pct": -0.00582,
  "reference_cash_pct": 0.0,
- "trades_clotures": 7,
+ "trades_clotures": 8,
  "gagnants": 1,
- "taux_reussite": 0.143,
- "pnl_moyen": -0.0721,
- "gain_brut_trades": -0.5046,
- "cout_glissement": 0.2243,
+ "taux_reussite": 0.125,
+ "pnl_moyen": -0.0707,
+ "gain_brut_trades": -0.5656,
+ "cout_glissement": 0.2542,
  "impot_estime": 0.0,
- "net_apres_impot": -0.527,
+ "net_apres_impot": -0.5816,
  "positions": {
-  "SPY": {
-   "symbol": "SPY",
-   "units": 0.04034605835755143,
-   "entry": 739.8151245117188,
-   "entry_ts": 1796318700,
-   "stop": 739.0418831961496,
-   "target": 740.9749864850726,
-   "reason": "cassure 736.41, VWAP 736.51, volume x2.8, ATR 0.77"
+  "QQQ": {
+   "symbol": "QQQ",
+   "units": 0.04442406520087372,
+   "entry": 671.489990234375,
+   "entry_ts": 1796322000,
+   "stop": 670.4390869140625,
+   "target": 673.0663452148438,
+   "reason": "cassure 669.00, VWAP 669.72, volume x2.2, ATR 1.05"
   }
  },
  "critere": {
   "jours": 3,
   "jours_requis": 28,
-  "trades_clotures": 7,
+  "trades_clotures": 8,
   "trades_requis": 50,
   "net_positif": false,
-  "baisse_max": 0.0053,
+  "baisse_max": 0.0058,
   "baisse_max_limite": 0.1,
   "baisse_ok": true,
   "periode_ok": false,
   "a_comparer_au_bot_A": true
  },
  "derniers_trades": [
+  {
+   "id": 17,
+   "ts": 1796322000,
+   "day": "2026-12-03",
+   "symbol": "QQQ",
+   "side": "BUY",
+   "units": 0.04442406520087372,
+   "price": 671.8257352294921,
+   "slip_cost": 0.014915157553952967,
+   "pnl": 0.0,
+   "pnl_pct": 0.0,
+   "reason": "cassure 669.00, VWAP 669.72, volume x2.2, ATR 1.05"
+  },
+  {
+   "id": 16,
+   "ts": 1796322000,
+   "day": "2026-12-03",
+   "symbol": "SPY",
+   "side": "SELL",
+   "units": 0.04034605835755143,
+   "price": 738.6723622545516,
+   "slip_cost": 0.014908713474050731,
+   "pnl": -0.06103026481014595,
+   "pnl_pct": -0.002043637406696159,
+   "reason": "stop touché"
+  },
   {
    "id": 15,
    "ts": 1796318700,
@@ -1378,6 +1404,34 @@
   {
    "ts": 1796320820,
    "equity": 99.473
+  },
+  {
+   "ts": 1796321120,
+   "equity": 99.4968
+  },
+  {
+   "ts": 1796321420,
+   "equity": 99.4702
+  },
+  {
+   "ts": 1796321720,
+   "equity": 99.4694
+  },
+  {
+   "ts": 1796322020,
+   "equity": 99.4195
+  },
+  {
+   "ts": 1796322320,
+   "equity": 99.4543
+  },
+  {
+   "ts": 1796322620,
+   "equity": 99.4288
+  },
+  {
+   "ts": 1796322920,
+   "equity": 99.4184
   }
  ]
 }
