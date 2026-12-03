@@ -1,35 +1,27 @@
 {
- "generated_at": "2026-12-03T12:00:34Z",
+ "generated_at": "2026-12-03T16:00:35Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 97.19,
-  "cash": 79.02,
-  "perf_pct": -0.0281,
-  "bench_pct": -0.1985,
-  "drawdown": 0.0303,
+  "equity": 96.85,
+  "cash": 96.85,
+  "perf_pct": -0.0315,
+  "bench_pct": -0.1848,
+  "drawdown": 0.0337,
   "halted": false,
-  "trade_count": 11
+  "trade_count": 12
  },
- "positions": [
-  {
-   "symbol": "AAPL",
-   "value": 18.17,
-   "pnl_pct": -0.0094,
-   "entry_price": 354.3671,
-   "stop": 335.7826
-  }
- ],
+ "positions": [],
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 52491.17,
+   "price": 54571.39,
    "trend": "baissière",
-   "score": -0.525,
-   "news_score": -0.495,
-   "news_conf": 0.554,
-   "tech_score": -0.832,
+   "score": -0.56,
+   "news_score": -0.748,
+   "news_conf": 0.577,
+   "tech_score": -0.717,
    "in_position": false,
    "patterns": [
     "Avalement baissier · volume fort"
@@ -37,12 +29,12 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1520.91,
+   "price": 1609.82,
    "trend": "baissière",
-   "score": -0.386,
-   "news_score": -0.253,
-   "news_conf": 0.127,
-   "tech_score": -0.819,
+   "score": -0.305,
+   "news_score": -0.251,
+   "news_conf": 0.124,
+   "tech_score": -0.639,
    "in_position": false,
    "patterns": [
     "Avalement baissier · volume fort"
@@ -50,26 +42,26 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 64.14,
+   "price": 68.11,
    "trend": "neutre",
-   "score": -0.149,
-   "news_score": 0.005,
-   "news_conf": 0.004,
-   "tech_score": -0.332,
+   "score": 0.062,
+   "news_score": 0.002,
+   "news_conf": 0.002,
+   "tech_score": 0.137,
    "in_position": false,
    "patterns": [
-    "Avalement haussier · volume faible",
     "Avalement baissier",
-    "Avalement baissier · volume fort"
+    "Avalement baissier · volume fort",
+    "Avalement haussier · volume fort"
    ]
   },
   {
    "symbol": "NVDA",
-   "price": 151.8300018310547,
+   "price": 150.82000732421875,
    "trend": "baissière",
-   "score": -0.249,
-   "news_score": 0.087,
-   "news_conf": 0.448,
+   "score": -0.272,
+   "news_score": -0.007,
+   "news_conf": 0.399,
    "tech_score": -0.601,
    "in_position": false,
    "patterns": [
@@ -80,13 +72,13 @@
   },
   {
    "symbol": "AAPL",
-   "price": 351.0400085449219,
+   "price": 344.6317138671875,
    "trend": "neutre",
-   "score": 0.018,
-   "news_score": 0.323,
-   "news_conf": 0.475,
+   "score": -0.058,
+   "news_score": 0.036,
+   "news_conf": 0.418,
    "tech_score": -0.147,
-   "in_position": true,
+   "in_position": false,
    "patterns": [
     "Pendu (retournement possible)",
     "Doji (indécision) · volume faible",
@@ -95,11 +87,11 @@
   },
   {
    "symbol": "SPY",
-   "price": 738.8499755859375,
+   "price": 736.9749755859375,
    "trend": "neutre",
-   "score": 0.051,
-   "news_score": 0.492,
-   "news_conf": 0.238,
+   "score": 0.023,
+   "news_score": 0.371,
+   "news_conf": 0.179,
    "tech_score": -0.031,
    "in_position": false,
    "patterns": [
@@ -108,6 +100,14 @@
   }
  ],
  "recent_trades": [
+  {
+   "time": "2026-12-03T16:00:30Z",
+   "symbol": "AAPL",
+   "side": "sell",
+   "price": 344.4594,
+   "pnl_pct": -0.028,
+   "reason": "Signal retombé. Score -0.06 (actus +0.02, technique -0.15), tendance neutre, chandeliers : Pendu (retournement possible), Doji (indécision) · volume faible, Avalement baissier, Doji (indécision) · volume faible, Avalemen"
+  },
   {
    "time": "2026-12-03T00:00:30Z",
    "symbol": "SOL/USDT",
@@ -198,11 +198,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1795536030,
-   99.75,
-   83.22
-  ],
   [
    1795550430,
    99.75,
@@ -647,6 +642,11 @@
    1796299230,
    97.19,
    80.15
+  ],
+  [
+   1796313630,
+   96.85,
+   81.52
   ]
  ],
  "last_directive": {
@@ -660,14 +660,14 @@
    "value": 13,
    "label": "Extreme Fear"
   },
-  "vix": 20.7
+  "vix": 19.44
  },
  "indicator_stress": "",
  "directive_track_record": {
-  "n": 66,
-  "pending": 4,
-  "hit_rate": 0.4696969696969697,
-  "mean_signed": 0.005147202145491695,
+  "n": 68,
+  "pending": 2,
+  "hit_rate": 0.4852941176470588,
+  "mean_signed": 0.006833473677641472,
   "enough": true,
   "min_sample": 20,
   "by_symbol": {
@@ -680,12 +680,12 @@
     "hit_rate": 0.25
    },
    "BTC/USDT": {
-    "n": 22,
-    "hit_rate": 0.5909090909090909
+    "n": 23,
+    "hit_rate": 0.6086956521739131
    },
    "NVDA": {
-    "n": 27,
-    "hit_rate": 0.4444444444444444
+    "n": 28,
+    "hit_rate": 0.4642857142857143
    },
    "ETH/USDT": {
     "n": 2,
@@ -696,21 +696,21 @@
  "costs": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 97.19258074725467,
+  "equity": 96.85189408587055,
   "profiles": {
    "crypto": "Kraken, ordres au marché",
    "stock": "Alpaca, actions et ETF américains"
   },
   "fees": 0.4360154087511006,
-  "slippage": 0.10216993158121063,
+  "slippage": 0.11109094486606606,
   "fees_pct_capital": 0.004360154087511006,
-  "gross_pl": -2.269233912413022,
-  "before_fees": -2.3714038439942327,
-  "net_pl": -2.8074192527453334,
+  "gross_pl": -2.600999560512278,
+  "before_fees": -2.7120905053783444,
+  "net_pl": -3.148105914129445,
   "tax_rate": 0.314,
   "tax_est": 0.0,
-  "net_after_tax": -2.8074192527453334,
-  "trade_count": 11,
+  "net_after_tax": -3.148105914129445,
+  "trade_count": 12,
   "platforms": {
    "crypto": [
     {
@@ -718,7 +718,7 @@
      "label": "Kraken, ordres au marché",
      "note": "0,40 % taker sous 50 000 $/mois ; accessible depuis la France (agrément irlandais, passeport UE)",
      "fees": 0.4360154087511006,
-     "net": -2.8074192527453334,
+     "net": -3.148105914129445,
      "active": true
     },
     {
@@ -726,7 +726,7 @@
      "label": "Kraken, ordres à cours limité",
      "note": "0,25 % maker, mais un ordre limite peut ne pas être exécuté",
      "fees": 0.2725096304694379,
-     "net": -2.6439134744636705,
+     "net": -2.9846001358477823,
      "active": false
     },
     {
@@ -734,7 +734,7 @@
      "label": "Coinbase Advanced",
      "note": "0,50 % taker au palier de base",
      "fees": 0.5450192609388758,
-     "net": -2.9164231049331084,
+     "net": -3.25710976631722,
      "active": false
     },
     {
@@ -742,7 +742,7 @@
      "label": "Binance",
      "note": "0,10 % : mais n'accepte plus de nouveaux clients en France d'après plusieurs sources",
      "fees": 0.10900385218777515,
-     "net": -2.4804076961820076,
+     "net": -2.8210943575661194,
      "active": false
     },
     {
@@ -750,7 +750,7 @@
      "label": "eToro, crypto réelle",
      "note": "1 % par position, soit 2 % l'aller-retour, spread en plus",
      "fees": 1.0900385218777515,
-     "net": -3.461442365871984,
+     "net": -3.802129027256096,
      "active": false
     }
    ],
@@ -760,23 +760,23 @@
      "label": "Alpaca, actions et ETF américains",
      "note": "0 commission ; compte à déclarer (3916-bis), pas de marge",
      "fees": 0.0,
-     "net": -2.8074192527453334,
+     "net": -3.148105914129445,
      "active": true
     },
     {
      "key": "ibkr_fixed",
      "label": "Interactive Brokers, tarif fixe",
      "note": "0,005 $/action, minimum 1 $, plafonné à 1 % du montant",
-     "fees": 0.9534623248773252,
-     "net": -3.7608815776226585,
+     "fees": 1.1317933804416298,
+     "net": -4.279899294571075,
      "active": false
     },
     {
      "key": "etoro_stock",
      "label": "eToro, actions réelles",
      "note": "1 $ (parfois 2 $) par ordre, achat et vente",
-     "fees": 5.0,
-     "net": -7.807419252745333,
+     "fees": 6.0,
+     "net": -9.148105914129445,
      "active": false
     }
    ]
@@ -788,184 +788,184 @@
  },
  "headlines": [
   {
-   "published": "2026-12-03T11:48:26Z",
+   "published": "2026-12-03T16:00:00Z",
    "source": "CoinDesk",
-   "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
-   "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears"
+   "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
+   "link": "https://www.coindesk.com/coindesk-indices/2026/12/03/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did"
   },
   {
-   "published": "2026-12-03T11:47:35Z",
+   "published": "2026-12-03T15:59:54Z",
    "source": "CNBC",
-   "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-   "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
+   "title": "AI, quantum computing and encryption security explained",
+   "link": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html"
   },
   {
-   "published": "2026-12-03T11:45:15Z",
-   "source": "Yahoo Finance",
-   "title": "Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing",
-   "link": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T11:44:01Z",
-   "source": "Yahoo Finance",
-   "title": "Tencent Stocks Slip 1.43% as It Weighs Moving Half Its Nvidia Budget Home",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/tencent-stocks-slip-1-43-114401155.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T11:42:25Z",
-   "source": "Yahoo Finance",
-   "title": "Why Wealthy Investors Own 500 Individual Stocks Instead of an S&P 500 Fund: The Losers Erase the Tax Bill on the Winners",
-   "link": "https://247wallst.com/personal-finance/2026/12/03/why-wealthy-investors-own-500-individual-stocks-instead-of-an-sp-500-fund-the-losers-erase-the-tax-bill-on-the-winners/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T11:40:14Z",
+   "published": "2026-12-03T15:58:18Z",
    "source": "CNBC",
-   "title": "Disney's Super Bowl blitz",
-   "link": "https://www.cnbc.com/2026/12/03/disneys-super-bowl-blitz.html"
+   "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+   "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html"
   },
   {
-   "published": "2026-12-03T11:38:44Z",
+   "published": "2026-12-03T15:54:25Z",
    "source": "Yahoo Finance",
-   "title": "Will The New Permitting Bill Cut Your Power Bill?",
-   "link": "https://www.trefis.com/stock/lng/articles/630377/will-the-new-permitting-bill-cut-your-power-bill/2026-12-03?.tsrc=rss"
+   "title": "Nvidia's Jensen Huang to Senate: 'America must win the global AI competition'",
+   "link": "https://finance.yahoo.com/video/nvidias-jensen-huang-to-senate-america-must-win-the-global-ai-competition-155425451.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-03T11:37:51Z",
-   "source": "CNBC",
-   "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
-   "link": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html"
-  },
-  {
-   "published": "2026-12-03T11:36:54Z",
+   "published": "2026-12-03T15:52:30Z",
    "source": "Yahoo Finance",
-   "title": "Social Buzz: Wallstreetbets Stocks Mixed Pre-Bell; Snowflake to Rise, Strategy to Fall",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mixed-113654723.html?.tsrc=rss"
+   "title": "Apple Faces Costly Problem With Its Most Expensive iPhone",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/apple-faces-costly-problem-most-155230079.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-03T11:36:48Z",
-   "source": "CNBC",
-   "title": "Lockheed Martin unveils cheaper long-range strike missile as defense demand surges",
-   "link": "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html"
-  },
-  {
-   "published": "2026-12-03T11:36:39Z",
+   "published": "2026-12-03T15:49:09Z",
    "source": "Yahoo Finance",
-   "title": "Shelter Takes 36% Of Spending. Can Inflation Reach 2%?",
-   "link": "https://www.trefis.com/stock/invh/articles/630360/shelter-takes-36-of-spending-can-inflation-reach-2/2026-12-03?.tsrc=rss"
+   "title": "Target and Uber Both Have Bull Cases. Here's Which Stock I Prefer.",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/03/target-and-uber-both-have-bull-cases-here-s-which-stock-i-prefer/?.tsrc=rss"
   },
   {
-   "published": "2026-12-03T11:35:02Z",
+   "published": "2026-12-03T15:48:51Z",
    "source": "Yahoo Finance",
-   "title": "Prediction: This Will Be Taiwan Semiconductor's Stock Price by the End of 2027",
-   "link": "https://www.fool.com/investing/2026/12/03/prediction-this-will-be-taiwan-semiconductor-s-stock-price-by-the-end-of-2027/?.tsrc=rss"
+   "title": "Cybersecurity stocks pop on new encryption warnings",
+   "link": "https://finance.yahoo.com/video/cybersecurity-stocks-pop-on-new-encryption-warnings-154851297.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-03T11:34:08Z",
+   "published": "2026-12-03T15:48:19Z",
    "source": "Yahoo Finance",
-   "title": "Bitcoin Crashes Below $54K To Two-Year Low, $1.8B In Crypto Liquidations Hit Traders: Arthur Hayes Says ‘Rip Up Your Charts’",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-crash-btc-eth-xrp-hit-over-2-year-lows-mstr-bmnr-slip-crypto-selloff/cN55nCcR9qw?.tsrc=rss"
+   "title": "Coinbase CEO Drops Crucial Update as Bitcoin Tumbles",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/coinbase-ceo-drops-crucial-bitcoin-154819760.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-03T11:32:24Z",
+   "published": "2026-12-03T15:47:54Z",
    "source": "Yahoo Finance",
-   "title": "5 Of Buffett's 14 Famous Buys Beat The Market",
-   "link": "https://www.trefis.com/stock/brk-b/articles/630526/5-of-buffett-s-14-famous-buys-beat-the-market/2026-12-03?.tsrc=rss"
+   "title": "Jensen Huang: 'It's important' that Nvidia partners with US to enforce export controls",
+   "link": "https://finance.yahoo.com/video/jensen-huang-its-important-that-nvidia-partners-with-us-to-enforce-export-controls-154754475.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-03T11:29:10Z",
+   "published": "2026-12-03T15:47:28Z",
    "source": "Yahoo Finance",
-   "title": "SK hynix Stocks Rise 2.46% as Korea's Chip Exports Hit Record $63 Billion",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stocks-rise-2-112910143.html?.tsrc=rss"
+   "title": "Dow Jones Today: What Investors Should Watch After the Opening Bell",
+   "link": "https://247wallst.com/investing/2026/12/03/dow-jones-today-what-investors-should-watch-after-of-the-opening-bell/?.tsrc=rss"
   },
   {
-   "published": "2026-12-03T11:28:20Z",
-   "source": "Decrypt",
-   "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
-   "link": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography"
-  },
-  {
-   "published": "2026-12-03T11:26:46Z",
+   "published": "2026-12-03T15:46:19Z",
    "source": "Yahoo Finance",
-   "title": "Bitcoin Dives, Cryptocurrency Stocks Jump: Tech Giants, U.S. Government Urge 'Post Quantum' Shift Amid AI Gains",
-   "link": "https://finance.yahoo.com/m/81456489-61b7-3ae6-ac05-bc3288a04514/bitcoin-dives%2C-cryptocurrency.html?.tsrc=rss"
+   "title": "Nvidia CEO Jensen Huang's Senate Testimony Kicks Off: Dan Ives Lays Out 5 Questions That Matter",
+   "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-ceo-jensen-huang-s-senate-testimony-kicks-off-dan-ives-lays-out-5-questions-that-matter/cN55MorR9A9?.tsrc=rss"
   },
   {
-   "published": "2026-12-03T11:23:42Z",
+   "published": "2026-12-03T15:44:27Z",
    "source": "Yahoo Finance",
-   "title": "Does A Strong Dollar Hurt Apple Stock?",
-   "link": "https://www.trefis.com/stock/aapl/articles/630862/does-a-strong-dollar-hurt-apple-stock/2026-12-03?.tsrc=rss"
+   "title": "Nvidia Slips As CEO Jensen Huang Appears Before Senate Committee",
+   "link": "https://finance.yahoo.com/m/6a6e8ab6-91f2-3757-ba46-4b83979eabcd/nvidia-slips-as-ceo-jensen.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-03T11:23:21Z",
-   "source": "Cointelegraph",
-   "title": "Quantum fears flare as 650 BTC moves after nearly 17 years of dormancy",
-   "link": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-03T11:21:50Z",
+   "published": "2026-12-03T15:42:22Z",
    "source": "Yahoo Finance",
-   "title": "TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-slide-2-62-112150655.html?.tsrc=rss"
+   "title": "4 key risks Nvidia investors should keep an eye on",
+   "link": "https://finance.yahoo.com/video/4-key-risks-nvidia-investors-should-keep-an-eye-on-154222516.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-03T11:21:35Z",
+   "published": "2026-12-03T15:39:00Z",
    "source": "Yahoo Finance",
-   "title": "Should Nvidia Owners Worry About Broadcom's Report?",
-   "link": "https://www.trefis.com/stock/avgo/articles/630838/should-nvidia-owners-worry-about-broadcom-s-report/2026-12-03?.tsrc=rss"
+   "title": "Nvidia’s Jensen Huang Denies Any Wrongdoing Regarding China",
+   "link": "https://finance.yahoo.com/video/nvidia-jensen-huang-denies-wrongdoing-153900913.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-03T11:18:48Z",
+   "published": "2026-12-03T15:38:00Z",
+   "source": "Yahoo Finance",
+   "title": "Sen. Elizabeth Warren: Jensen Huang ‘Has Repeatedly Lied to American People’",
+   "link": "https://finance.yahoo.com/video/sen-elizabeth-warren-jensen-huang-153800300.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T15:36:00Z",
+   "source": "Yahoo Finance",
+   "title": "Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings",
+   "link": "https://finance.yahoo.com/m/ea109eda-3478-35c6-8ecb-faa3d818d9d2/crypto-leaders-call-for.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T15:35:02Z",
+   "source": "Yahoo Finance",
+   "title": "Should You Buy Nvidia After Its Stock Price Fell 25% in a Month?",
+   "link": "https://www.fool.com/investing/2026/12/03/should-you-buy-nvidia-after-its-stock-price-fell-25-in-a-month/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T15:33:23Z",
+   "source": "Yahoo Finance",
+   "title": "If I Had $9,000 to Invest Today, These Are the 3 Stocks I’d Consider",
+   "link": "https://247wallst.com/investing/2026/12/03/if-i-had-9000-to-invest-today-these-are-the-3-stocks-id-consider/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T15:32:54Z",
+   "source": "Yahoo Finance",
+   "title": "Why Nvidia Stock is Falling Today",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-nvidia-stock-falling-today-153254413.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T15:31:42Z",
+   "source": "Yahoo Finance",
+   "title": "Sen. Scott: 'Our National Security Was Jeopardized'",
+   "link": "https://finance.yahoo.com/video/sen-scott-national-security-jeopardized-153142122.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T15:31:02Z",
+   "source": "Yahoo Finance",
+   "title": "Here's How Many Shares of Nvidia You'd Need for $1,000 in Yearly Dividends (It's Far Fewer Than It Used to Be)",
+   "link": "https://www.fool.com/investing/2026/12/03/here-s-how-many-shares-of-nvidia-you-d-need-for-usd1-000-in-yearly-dividends-it-s-far-fewer-than-it-used-to-be/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T15:30:20Z",
+   "source": "Yahoo Finance",
+   "title": "BC-Most Active Stocks",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153020572.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T15:28:50Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia CEO Jensen Huang tells Senate: 'America's national security comes first'",
+   "link": "https://finance.yahoo.com/video/nvidia-ceo-jensen-huang-tells-senate-americas-national-security-comes-first-152850409.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T15:26:36Z",
    "source": "CoinDesk",
-   "title": "South Korea delays crypto income tax for fourth time",
-   "link": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time"
+   "title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
+   "link": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says"
   },
   {
-   "published": "2026-12-03T11:18:13Z",
+   "published": "2026-12-03T15:19:28Z",
    "source": "Yahoo Finance",
-   "title": "Nvidia CEO Jensen Huang Faces Senate Showdown as China Chip Scandal Deepens",
-   "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-ceo-jensen-huang-faces-111813124.html?.tsrc=rss"
+   "title": "Apple, Google, Microsoft Urge Encryption Overhaul Over AI Threat",
+   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63833337/big-tech-ai-encryption-threat?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
   },
   {
-   "published": "2026-12-03T11:17:15Z",
+   "published": "2026-12-03T15:17:54Z",
    "source": "Yahoo Finance",
-   "title": "Wes Moss Explains How One Stock Can Sink the Dow on a Good Market Day",
-   "link": "https://247wallst.com/investing/2026/12/03/wes-moss-explains-how-one-stock-can-sink-the-dow-on-a-good-market-day/?.tsrc=rss"
+   "title": "Bitcoin Slides and Cybersecurity Stocks Jump on Encryption Warning",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slides-cybersecurity-stocks-jump-151754641.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-03T11:13:13Z",
+   "published": "2026-12-03T15:07:05Z",
    "source": "Yahoo Finance",
-   "title": "Pending Huang Capitol Show Dents Wall Street Pre-Bell; Asia, Europe Up",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/pending-huang-capitol-show-dents-111313886.html?.tsrc=rss"
+   "title": "Apple's new iPhone Duo is already showing cracking signs",
+   "link": "https://finance.yahoo.com/video/apples-new-iphone-duo-is-already-showing-cracking-signs-150705968.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-03T11:12:24Z",
+   "published": "2026-12-03T15:01:35Z",
    "source": "Yahoo Finance",
-   "title": "Skyworks Solutions CEO Sees $500 Million in Qorvo Savings, Targets Growth Beyond Smartphones",
-   "link": "https://www.marketbeat.com/instant-alerts/event-skyworks-solutions-ceo-sees-500-million-in-qorvo-savings-targets-growth-beyond-smartphones-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
+   "title": "S&P 500 Today: What Investors Need to Know After the Stock Market Opened",
+   "link": "https://247wallst.com/investing/2026/12/03/sp-500-today-what-investors-need-to-know-after-the-stock-market-opened/?.tsrc=rss"
   },
   {
-   "published": "2026-12-03T11:11:40Z",
-   "source": "Decrypt",
-   "title": "Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto",
-   "link": "https://decrypt.co/384463/algorand-rallies-double-digits-as-fears-of-ai-threat-to-encryption-rattle-crypto"
+   "published": "2026-12-03T15:00:11Z",
+   "source": "CNBC",
+   "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+   "link": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
   },
   {
-   "published": "2026-12-03T11:10:01Z",
-   "source": "Yahoo Finance",
-   "title": "2 Fintech Stocks to Buy After Falling More Than 20% Since the Stock Market Peaked in October",
-   "link": "https://www.fool.com/investing/2026/12/03/2-fintech-stocks-to-buy-after-falling-more-than-20-since-the-stock-market-peaked-in-october/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T11:09:56Z",
-   "source": "Yahoo Finance",
-   "title": "Cybersecurity Stocks Surge As Apple, Google And Other Tech Giants Back Encryption Upgrades Amid AI Threats",
-   "link": "https://stocktwits.com/news-articles/markets/equity/cybersecurity-stocks-surge-as-apple-google-and-other-tech-giants-back-encryption-upgrades-amid-ai-threats/cN55nfjR9qt?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T11:05:31Z",
-   "source": "Yahoo Finance",
-   "title": "Meta’s Muse Charm Is “the Clearest Sign Yet” AI Devices Could Take Over Phones. That’s a Risk for Apple",
-   "link": "https://www.tikr.com/blog/metas-muse-charm-is-the-clearest-sign-yet-ai-devices-could-take-over-phones-thats-a-risk-for-apple?ref=yahoofinance&tlnk=yf-261203-c37ghmwv&.tsrc=rss"
+   "published": "2026-12-03T14:58:49Z",
+   "source": "CNBC",
+   "title": "Warren Buffett mourned as far more than a great investor",
+   "link": "https://www.cnbc.com/2026/12/03/warren-buffett-mourned-as-far-more-than-a-great-investor.html"
   }
  ]
 }
