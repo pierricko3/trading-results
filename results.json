@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T20:50:45Z",
+ "generated_at": "2026-12-03T21:30:54Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.85,
   "cash": 96.85,
   "perf_pct": -0.0315,
-  "bench_pct": -0.1884,
+  "bench_pct": -0.1794,
   "drawdown": 0.0337,
   "halted": false,
   "trade_count": 12
@@ -16,11 +16,11 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 52439.14,
+   "price": 54271.04,
    "trend": "baissière",
-   "score": -0.488,
-   "news_score": -0.633,
-   "news_conf": 0.562,
+   "score": -0.462,
+   "news_score": -0.561,
+   "news_conf": 0.549,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": [
@@ -29,11 +29,11 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1616.59,
+   "price": 1644.49,
    "trend": "baissière",
-   "score": -0.307,
-   "news_score": -0.313,
-   "news_conf": 0.271,
+   "score": -0.29,
+   "news_score": -0.281,
+   "news_conf": 0.195,
    "tech_score": -0.578,
    "in_position": false,
    "patterns": [
@@ -42,11 +42,11 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 68.23,
+   "price": 69.38,
    "trend": "baissière",
-   "score": -0.191,
-   "news_score": -0.062,
-   "news_conf": 0.15,
+   "score": -0.188,
+   "news_score": -0.031,
+   "news_conf": 0.075,
    "tech_score": -0.414,
    "in_position": false,
    "patterns": [
@@ -56,11 +56,11 @@
   },
   {
    "symbol": "NVDA",
-   "price": 150.14500427246094,
+   "price": 150.47000122070312,
    "trend": "baissière",
-   "score": -0.295,
-   "news_score": -0.109,
-   "news_conf": 0.414,
+   "score": -0.298,
+   "news_score": -0.142,
+   "news_conf": 0.352,
    "tech_score": -0.601,
    "in_position": false,
    "patterns": [
@@ -71,11 +71,11 @@
   },
   {
    "symbol": "AAPL",
-   "price": 345.6000061035156,
+   "price": 346.7650146484375,
    "trend": "neutre",
-   "score": -0.032,
-   "news_score": 0.134,
-   "news_conf": 0.464,
+   "score": -0.053,
+   "news_score": 0.067,
+   "news_conf": 0.352,
    "tech_score": -0.147,
    "in_position": false,
    "patterns": [
@@ -86,11 +86,11 @@
   },
   {
    "symbol": "SPY",
-   "price": 738.22998046875,
+   "price": 739.030029296875,
    "trend": "neutre",
-   "score": 0.02,
-   "news_score": 0.218,
-   "news_conf": 0.285,
+   "score": 0.012,
+   "news_score": 0.234,
+   "news_conf": 0.202,
    "tech_score": -0.031,
    "in_position": false,
    "patterns": [
@@ -197,11 +197,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1795555851,
-   99.75,
-   83.92
-  ],
   [
    1795564830,
    99.75,
@@ -646,6 +641,11 @@
    1796331040,
    96.85,
    81.16
+  ],
+  [
+   1796333449,
+   96.85,
+   82.06
   ]
  ],
  "last_directive": {
@@ -659,7 +659,7 @@
    "value": 13,
    "label": "Extreme Fear"
   },
-  "vix": 18.72
+  "vix": 18.46
  },
  "indicator_stress": "",
  "directive_track_record": {
@@ -787,22 +787,160 @@
  },
  "headlines": [
   {
+   "published": "2026-12-03T21:28:10Z",
+   "source": "CNBC",
+   "title": "The big November jobs report will be released Friday. Here's what to expect",
+   "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html"
+  },
+  {
+   "published": "2026-12-03T21:25:31Z",
+   "source": "Yahoo Finance",
+   "title": "What to make of Jensen Huang's admission on Chinese smuggling",
+   "link": "https://finance.yahoo.com/video/what-to-make-of-jensen-huangs-admission-on-chinese-smuggling-212531744.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T21:25:14Z",
+   "source": "CNBC",
+   "title": "Robot soldier startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+   "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html"
+  },
+  {
+   "published": "2026-12-03T21:20:14Z",
+   "source": "Yahoo Finance",
+   "title": "How major US stock indexes fared Thursday 12/3/2026",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212014343.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T21:18:28Z",
+   "source": "Yahoo Finance",
+   "title": "US Equity Markets Mixed After Nvidia CEO's Testimony, Crypto Concerns",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-mixed-nvidia-211828019.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T21:18:08Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia says CEO Huang's testimony shows commitment to 'promote national security'",
+   "link": "https://finance.yahoo.com/technology/article/nvidia-says-ceo-huangs-testimony-shows-commitment-to-promote-national-security-211808178.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T21:16:02Z",
+   "source": "Decrypt",
+   "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
+   "link": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum"
+  },
+  {
+   "published": "2026-12-03T21:15:32Z",
+   "source": "Yahoo Finance",
+   "title": "Analyst warns Nvidia could face 10-Q filing complications after Senate hearing",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/analyst-warns-nvidia-could-face-211532827.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T21:13:49Z",
+   "source": "CNBC",
+   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+   "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
+  },
+  {
+   "published": "2026-12-03T21:09:30Z",
+   "source": "CNBC",
+   "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
+   "link": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html"
+  },
+  {
+   "published": "2026-12-03T21:09:19Z",
+   "source": "Cointelegraph",
+   "title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
+   "link": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-03T21:08:21Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia’s policy overhang shifts shape after Huang’s congressional testimony",
+   "link": "https://finance.yahoo.com/economy/policy/articles/nvidia-policy-overhang-shifts-shape-210821304.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T21:06:53Z",
+   "source": "CNBC",
+   "title": "Bitcoin drops 12% as quantum security worries grow",
+   "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
+  },
+  {
+   "published": "2026-12-03T21:05:01Z",
+   "source": "Yahoo Finance",
+   "title": "Alphabet: Stock to Avoid or Once-in-a-Decade Buying Opportunity?",
+   "link": "https://www.fool.com/investing/2026/12/03/alphabet-stock-to-avoid-or-once-in-a-decade-buying-opportunity/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T21:04:24Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia's Huang Faced a Grilling in Congress. Stocks Were Mixed.",
+   "link": "https://www.ibtimes.com/stocks-mixed-nvidia-testimony-tesla-spacex-merger-3810499?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T21:03:22Z",
+   "source": "CNBC",
+   "title": "Jensen Huang hearing takeaways: Nvidia CEO's interrogation shows probe ramping up",
+   "link": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
+  },
+  {
+   "published": "2026-12-03T21:00:00Z",
+   "source": "Yahoo Finance",
+   "title": "Perpetuals.com and Compute Desk Bring Benchmark-Settled GPU Compute Futures to an EU-Regulated Trading Venue",
+   "link": "https://finance.yahoo.com/markets/options/articles/perpetuals-com-compute-desk-bring-210000594.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T20:59:41Z",
+   "source": "CNBC",
+   "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
+   "link": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html"
+  },
+  {
+   "published": "2026-12-03T20:55:47Z",
+   "source": "CNBC",
+   "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
+   "link": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html"
+  },
+  {
+   "published": "2026-12-03T20:53:46Z",
+   "source": "Yahoo Finance",
+   "title": "Sector Update: Tech Stocks Rise Late Afternoon",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-rise-afternoon-205346436.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T20:53:44Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony today",
+   "link": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-today-205344790.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T20:52:57Z",
+   "source": "Yahoo Finance",
+   "title": "Update: US Equity Indexes Mixed Amid Huang's Senate Hearing; Bitcoin Sinks Amid Cryptography Warning",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-amid-205257406.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T20:51:00Z",
+   "source": "Yahoo Finance",
+   "title": "Rockwell Automation Demonstrates Secure, Fully Offline Agentic AI for Industrial Automation with NVIDIA",
+   "link": "https://finance.yahoo.com/technology/ai/articles/rockwell-automation-demonstrates-secure-fully-205100927.html?.tsrc=rss"
+  },
+  {
    "published": "2026-12-03T20:49:14Z",
    "source": "CNBC",
    "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
    "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
   },
   {
-   "published": "2026-12-03T20:41:09Z",
-   "source": "CNBC",
-   "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
-   "link": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html"
-  },
-  {
    "published": "2026-12-03T20:41:01Z",
    "source": "Yahoo Finance",
    "title": "MP Materials Insiders Just Spent Millions Buying the Dip. Peter Lynch Knew What That Means.",
    "link": "https://www.fool.com/investing/2026/12/03/mp-materials-insiders-just-spent-millions-buying-the-dip-peter-lynch-knew-what-that-means/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T20:40:00Z",
+   "source": "Yahoo Finance",
+   "title": "Jensen Huang Tells Senators “I Don’t Think I’m Irreplaceable.” Now They Want to Subpoena His Board",
+   "link": "https://www.tikr.com/blog/jensen-huang-tells-senators-i-dont-think-im-irreplaceable-now-they-want-to-subpoena-his-board?ref=yahoofinance&tlnk=yf-261203-g795xphv&.tsrc=rss"
   },
   {
    "published": "2026-12-03T20:39:15Z",
@@ -827,144 +965,6 @@
    "source": "Yahoo Finance",
    "title": "Pentagon Official: “More Than 60% of Tokens” in America Run on Chinese Open Models. That’s Amazon’s Opening",
    "link": "https://www.tikr.com/blog/pentagon-official-more-than-60-of-tokens-in-america-run-on-chinese-open-models-thats-amazons-opening?ref=yahoofinance&tlnk=yf-261203-h48xmcxq&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T20:33:00Z",
-   "source": "Yahoo Finance",
-   "title": "01 Quantum Ahead of the Curve as AI Reshapes the Global Cybersecurity Landscape",
-   "link": "https://finance.yahoo.com/technology/ai/articles/01-quantum-ahead-curve-ai-203300895.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T20:31:42Z",
-   "source": "CNBC",
-   "title": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
-   "link": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html"
-  },
-  {
-   "published": "2026-12-03T20:30:00Z",
-   "source": "Yahoo Finance",
-   "title": "AZIO AI Holdings (AZIO) Receives Additional $4.4M Deposit Under $90.1M Enterprise GPU Compute Agreement",
-   "link": "https://finance.yahoo.com/technology/ai/articles/azio-ai-holdings-azio-receives-203000239.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T20:23:42Z",
-   "source": "Yahoo Finance",
-   "title": "Stock Market Today: Dow Slips As Nasdaq Rebounds; Encryption Fears Spread To Big Banks (Live Coverage)",
-   "link": "https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow-slips.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T20:19:09Z",
-   "source": "Cointelegraph",
-   "title": "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China",
-   "link": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-03T20:16:55Z",
-   "source": "Yahoo Finance",
-   "title": "Senator Warren Says Nvidia's Huang Has No Credibility",
-   "link": "https://finance.yahoo.com/video/senator-warren-says-nvidias-huang-201655843.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T20:12:02Z",
-   "source": "Yahoo Finance",
-   "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2028",
-   "link": "https://www.fool.com/investing/2026/12/03/prediction-nvidia-stock-will-be-worth-this-much-by-the-end-of-2028/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T20:11:59Z",
-   "source": "CNBC",
-   "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
-   "link": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html"
-  },
-  {
-   "published": "2026-12-03T20:11:29Z",
-   "source": "Yahoo Finance",
-   "title": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%",
-   "link": "https://247wallst.com/investing/2026/12/03/jim-cramer-picks-micron-over-sk-hynix-as-both-rise-5-sandisk-surges-11/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T20:11:23Z",
-   "source": "Yahoo Finance",
-   "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
-   "link": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T20:06:21Z",
-   "source": "Yahoo Finance",
-   "title": "Sen. Coons Calls for Sec. Lutnick to Resign Over Nvidia Exports",
-   "link": "https://finance.yahoo.com/video/sen-coons-calls-sec-lutnick-200621190.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T20:05:02Z",
-   "source": "Yahoo Finance",
-   "title": "Got $1,000? Here's How Many Big Macs You Can Buy With McDonald's Dividend Each Year.",
-   "link": "https://www.fool.com/investing/2026/12/03/got-usd1-000-here-s-how-many-big-macs-you-can-buy-with-mcdonald-s-dividend-each-year/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T20:04:53Z",
-   "source": "CNBC",
-   "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-   "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html"
-  },
-  {
-   "published": "2026-12-03T20:03:13Z",
-   "source": "Yahoo Finance",
-   "title": "Congress Won't Relent on Nvidia Scrutiny Warns Sen. Todd Young",
-   "link": "https://finance.yahoo.com/video/congress-wont-relent-nvidia-scrutiny-200313613.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T19:59:55Z",
-   "source": "Yahoo Finance",
-   "title": "The most important indicator in AI hasn’t turned red yet",
-   "link": "https://finance.yahoo.com/technology/ai/articles/most-important-indicator-ai-hasn-195955388.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T19:55:57Z",
-   "source": "CNBC",
-   "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-   "link": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
-  },
-  {
-   "published": "2026-12-03T19:52:11Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-   "link": "https://finance.yahoo.com/technology/articles/nvidia-ceo-jensen-huang-blamed-195211952.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T19:49:00Z",
-   "source": "Yahoo Finance",
-   "title": "Rockwell Automation Demonstrates Secure, Fully Offline Agentic AI for Industrial Automation with NVIDIA",
-   "link": "https://finance.yahoo.com/technology/ai/articles/rockwell-automation-demonstrates-secure-fully-194900685.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T19:38:02Z",
-   "source": "Decrypt",
-   "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
-   "link": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly"
-  },
-  {
-   "published": "2026-12-03T19:34:47Z",
-   "source": "Yahoo Finance",
-   "title": "Cloudflare CEO’s Ominous Cryptography Tweet Nukes Bitcoin",
-   "link": "https://app.moby.co/home/news/news-cloudflare-ceos-ominous-cryptography-tweet-nukes-bitcoin?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T19:30:05Z",
-   "source": "Yahoo Finance",
-   "title": "Mark Cuban Once Picked Up Warren Buffett’s Dairy Queen Tab: ‘Nothing Was Better Than Eating Ice Cream and Talking About Everything’",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/mark-cuban-once-picked-warren-193005843.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T19:22:42Z",
-   "source": "CNBC",
-   "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
-   "link": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html"
-  },
-  {
-   "published": "2026-12-03T19:20:48Z",
-   "source": "CNBC",
-   "title": "Bitcoin drops 13% as quantum security worries grow",
-   "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
   }
  ]
 }
