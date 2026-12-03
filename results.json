@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T05:50:48Z",
+ "generated_at": "2026-12-03T08:00:34Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 97.19,
   "cash": 79.02,
   "perf_pct": -0.0281,
-  "bench_pct": -0.1758,
+  "bench_pct": -0.1815,
   "drawdown": 0.0303,
   "halted": false,
   "trade_count": 11
@@ -24,49 +24,53 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 57227.86,
+   "price": 56139.4,
    "trend": "baissière",
-   "score": -0.281,
-   "news_score": -0.148,
-   "news_conf": 0.537,
-   "tech_score": -0.527,
+   "score": -0.495,
+   "news_score": -0.324,
+   "news_conf": 0.509,
+   "tech_score": -0.899,
    "in_position": false,
-   "patterns": []
+   "patterns": [
+    "Avalement baissier · volume fort"
+   ]
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1592.55,
+   "price": 1575.64,
    "trend": "baissière",
-   "score": -0.248,
-   "news_score": -0.26,
-   "news_conf": 0.149,
-   "tech_score": -0.505,
+   "score": -0.412,
+   "news_score": -0.255,
+   "news_conf": 0.135,
+   "tech_score": -0.874,
    "in_position": false,
    "patterns": [
-    "Avalement baissier"
+    "Avalement baissier",
+    "Avalement baissier · volume fort"
    ]
   },
   {
    "symbol": "SOL/USDT",
-   "price": 68.14,
+   "price": 66.98,
    "trend": "neutre",
-   "score": -0.05,
-   "news_score": 0.019,
-   "news_conf": 0.015,
-   "tech_score": -0.111,
+   "score": -0.198,
+   "news_score": 0.01,
+   "news_conf": 0.008,
+   "tech_score": -0.441,
    "in_position": false,
    "patterns": [
     "Avalement haussier · volume faible",
-    "Avalement baissier"
+    "Avalement baissier",
+    "Avalement baissier · volume fort"
    ]
   },
   {
    "symbol": "NVDA",
    "price": 151.8300018310547,
    "trend": "baissière",
-   "score": -0.234,
-   "news_score": 0.137,
-   "news_conf": 0.483,
+   "score": -0.271,
+   "news_score": -0.0,
+   "news_conf": 0.387,
    "tech_score": -0.601,
    "in_position": false,
    "patterns": [
@@ -79,9 +83,9 @@
    "symbol": "AAPL",
    "price": 351.0400085449219,
    "trend": "neutre",
-   "score": -0.032,
-   "news_score": 0.184,
-   "news_conf": 0.34,
+   "score": -0.024,
+   "news_score": 0.217,
+   "news_conf": 0.35,
    "tech_score": -0.147,
    "in_position": true,
    "patterns": [
@@ -94,9 +98,9 @@
    "symbol": "SPY",
    "price": 738.8499755859375,
    "trend": "neutre",
-   "score": 0.046,
-   "news_score": 0.468,
-   "news_conf": 0.234,
+   "score": 0.049,
+   "news_score": 0.484,
+   "news_conf": 0.237,
    "tech_score": -0.031,
    "in_position": false,
    "patterns": [
@@ -195,11 +199,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1795521630,
-   99.75,
-   85.07
-  ],
   [
    1795528244,
    99.75,
@@ -644,6 +643,11 @@
    1796277043,
    97.19,
    82.42
+  ],
+  [
+   1796284830,
+   97.19,
+   81.85
   ]
  ],
  "last_directive": {
@@ -785,6 +789,66 @@
  },
  "headlines": [
   {
+   "published": "2026-12-03T07:45:48Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia CEO Jensen Huang to testify publicly as US chip inquiry widens",
+   "link": "https://www.euronews.com/2026/12/03/nvidia-ceo-jensen-huang-to-testify-publicly-as-us-chip-inquiry-widens?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T07:28:07Z",
+   "source": "CoinDesk",
+   "title": "U.S. says AI discoveries affect cryptography in use. Is bitcoin's math at risk",
+   "link": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk"
+  },
+  {
+   "published": "2026-12-03T07:19:46Z",
+   "source": "Yahoo Finance",
+   "title": "Jensen Huang, Nvidia General Counsel Testimonies Show ‘Alarming Cluelessness’ Over China Threats’; Cathie Wood Trims NVDA Stake",
+   "link": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-nvidia-general-counsel-testimonies-show-alarming-cluelessness-over-china-threats-cathie-wood-trims-nvda-stake/cN55K4fR9qZ?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T07:12:18Z",
+   "source": "Yahoo Finance",
+   "title": "Asian tech firms lead markets higher as traders brush off Wall St swoon",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-tech-firms-lead-markets-024110827.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T07:11:13Z",
+   "source": "Yahoo Finance",
+   "title": "Beyond Nvidia: Where the AI Boom Goes Next",
+   "link": "https://finance.yahoo.com/video/beyond-nvidia-where-ai-boom-071113427.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T06:54:23Z",
+   "source": "Yahoo Finance",
+   "title": "BB Stock Eyes Best Year Since 2003: Traders See A BlackBerry Payday In Trump’s Push To Guard US Secrets",
+   "link": "https://stocktwits.com/news-articles/markets/equity/bb-stock-traders-blackberry-payday-trump-push-guard-us-secrets/cN55i15R9qk?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T06:46:21Z",
+   "source": "CoinDesk",
+   "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
+   "link": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work"
+  },
+  {
+   "published": "2026-12-03T06:14:28Z",
+   "source": "Yahoo Finance",
+   "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
+   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63819133/stock-market-will-sp-500-open-up-or-down-today-87?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T06:06:07Z",
+   "source": "Yahoo Finance",
+   "title": "State Street's Paglia: AI Trade Alive and Well",
+   "link": "https://finance.yahoo.com/video/state-streets-paglia-ai-trade-060607492.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T06:00:00Z",
+   "source": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
    "published": "2026-12-03T05:47:02Z",
    "source": "CNBC",
    "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
@@ -799,7 +863,7 @@
   {
    "published": "2026-12-03T05:45:09Z",
    "source": "CoinDesk",
-   "title": "Bitcoin falls under $58,000 as 50-basis-point Fed hike talk resurfaces",
+   "title": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
    "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
   },
   {
@@ -807,6 +871,12 @@
    "source": "CNBC",
    "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
    "link": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html"
+  },
+  {
+   "published": "2026-12-03T05:35:13Z",
+   "source": "Yahoo Finance",
+   "title": "Iran Could Be ‘Emboldened and Enabled’ By Chips Sent to China, Says Richard Blumenthal Amid Nvidia Probe: ‘May Put At Risk Our Own Troops’",
+   "link": "https://finance.yahoo.com/technology/ai/articles/iran-could-emboldened-enabled-chips-053513641.html?.tsrc=rss"
   },
   {
    "published": "2026-12-03T05:25:36Z",
@@ -845,6 +915,18 @@
    "link": "https://www.thestreet.com/investing/stocks/jim-cramer-flags-a-very-tough-call-for-nvidia-stock-investors?.tsrc=rss"
   },
   {
+   "published": "2026-12-03T05:00:00Z",
+   "source": "Yahoo Finance",
+   "title": "AP Top Extended Financial Headlines at 2:14 a.m. EST",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/ap-top-extended-financial-headlines-050000967.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T05:00:00Z",
+   "source": "Yahoo Finance",
+   "title": "AP Top Financial News at 2:14 a.m. EST",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/ap-top-financial-news-12-050000520.html?.tsrc=rss"
+  },
+  {
    "published": "2026-12-03T04:34:27Z",
    "source": "Yahoo Finance",
    "title": "Jensen Huang Wants China Hooked on Nvidia Chips, but Tom Cotton Says It's 'Not a Credible Argument'",
@@ -853,7 +935,7 @@
   {
    "published": "2026-12-03T04:32:44Z",
    "source": "Yahoo Finance",
-   "title": "Asian stocks rise as Korea, Taiwan rally; Nvidia probe clouds AI trade",
+   "title": "Asian stocks advance as chipmakers rebound, Nvidia scrutiny keeps AI trade on edge",
    "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rise-korea-taiwan-043244348.html?.tsrc=rss"
   },
   {
@@ -861,12 +943,6 @@
    "source": "CoinDesk",
    "title": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
    "link": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress"
-  },
-  {
-   "published": "2026-12-03T03:53:51Z",
-   "source": "Yahoo Finance",
-   "title": "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing",
-   "link": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss"
   },
   {
    "published": "2026-12-03T03:51:36Z",
@@ -887,82 +963,10 @@
    "link": "https://www.fool.com/investing/2026/12/02/only-two-magnificent-seven-stocks-are-beating-the-s-and-p-500-this-year-are-the-losers-smart-buys-now/?.tsrc=rss"
   },
   {
-   "published": "2026-12-03T03:14:35Z",
-   "source": "Yahoo Finance",
-   "title": "AI Chip Loan Worth $3.1 Billion Stalls Despite Nvidia Backstop",
-   "link": "https://finance.yahoo.com/technology/ai/articles/ai-chip-loan-worth-3-031435377.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T03:11:14Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia CEO Jensen Huang commits to stopping chip smuggling ahead of Senate testimony",
-   "link": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-commits-to-stopping-chip-smuggling-ahead-of-senate-testimony-031114430.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T02:47:19Z",
-   "source": "Yahoo Finance",
-   "title": "Dow, S&P 500 Futures Slip, Nasdaq Futures Gain Amid Focus On Huang’s Congress Testimony And Fed Policy Decision: BB, CRM, SNOW, MDB Garner Attention",
-   "link": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-futures-slip-nasdaq-futures-gain-amid-focus-on-huang-s-congress-testimony-and-fed-policy-decision-bb-crm-snow-mdb-garner-attention/cN55BDNR9qe?.tsrc=rss"
-  },
-  {
    "published": "2026-12-03T02:44:30Z",
    "source": "CNBC",
    "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
    "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html"
-  },
-  {
-   "published": "2026-12-03T02:41:10Z",
-   "source": "Yahoo Finance",
-   "title": "Asian tech firms lead markets higher as traders brush off Wall St swoon",
-   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-tech-firms-lead-markets-024110827.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T01:41:54Z",
-   "source": "Cointelegraph",
-   "title": "California becomes 14th state to sue Kalshi over sports contracts",
-   "link": "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-03T00:39:07Z",
-   "source": "CNBC",
-   "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
-   "link": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html"
-  },
-  {
-   "published": "2026-12-03T00:34:53Z",
-   "source": "CNBC",
-   "title": "Inside India newsletter: Why frontier AI won’t break India’s IT industry",
-   "link": "https://www.cnbc.com/2026/12/03/india-ai-software-niftyit-tech.html"
-  },
-  {
-   "published": "2026-12-03T00:22:01Z",
-   "source": "Yahoo Finance",
-   "title": "What Is Apple (AAPL) Planning With AI Chatbots For Hardware Shopping?",
-   "link": "https://finance.yahoo.com/technology/ai/articles/apple-aapl-planning-ai-chatbots-002201200.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T00:13:48Z",
-   "source": "CNBC",
-   "title": "Warren Buffett’s wealth grew over decades. Here’s how investors can apply his approach",
-   "link": "https://www.cnbc.com/2026/12/02/warren-buffett-investing-compounding.html"
-  },
-  {
-   "published": "2026-12-03T00:07:29Z",
-   "source": "Yahoo Finance",
-   "title": "George Kamel to a 70-Year-Old Who Wants Out: “Time in the Market Beats Timing the Market”",
-   "link": "https://247wallst.com/investing/2026/12/02/george-kamel-to-a-70-year-old-who-wants-out-time-in-the-market-beats-timing-the-market/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-02T23:43:02Z",
-   "source": "Yahoo Finance",
-   "title": "RSP Has Nearly Doubled VOO's 2026 Gain. Should You Switch?",
-   "link": "https://www.fool.com/investing/2026/12/02/rsp-has-nearly-doubled-voo-s-2026-gain-should-you-switch/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-02T23:34:08Z",
-   "source": "CNBC",
-   "title": "Cramer gives his take on Berkshire's 5 biggest stocks — and the conglomerate's own shares",
-   "link": "https://www.cnbc.com/2026/12/02/cramer-berkshire-buffett-top-stock-holdings.html"
   }
  ]
 }
