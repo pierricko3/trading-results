@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T04:00:34Z",
+ "generated_at": "2026-12-03T05:50:48Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 97.19,
   "cash": 79.02,
   "perf_pct": -0.0281,
-  "bench_pct": -0.1604,
+  "bench_pct": -0.1758,
   "drawdown": 0.0303,
   "halted": false,
   "trade_count": 11
@@ -24,22 +24,22 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 59378.62,
+   "price": 57227.86,
    "trend": "baissière",
-   "score": -0.17,
-   "news_score": 0.204,
-   "news_conf": 0.595,
+   "score": -0.281,
+   "news_score": -0.148,
+   "news_conf": 0.537,
    "tech_score": -0.527,
    "in_position": false,
    "patterns": []
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1663.56,
+   "price": 1592.55,
    "trend": "baissière",
-   "score": -0.254,
-   "news_score": -0.27,
-   "news_conf": 0.178,
+   "score": -0.248,
+   "news_score": -0.26,
+   "news_conf": 0.149,
    "tech_score": -0.505,
    "in_position": false,
    "patterns": [
@@ -48,11 +48,11 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 71.28,
+   "price": 68.14,
    "trend": "neutre",
-   "score": -0.049,
-   "news_score": 0.039,
-   "news_conf": 0.03,
+   "score": -0.05,
+   "news_score": 0.019,
+   "news_conf": 0.015,
    "tech_score": -0.111,
    "in_position": false,
    "patterns": [
@@ -64,9 +64,9 @@
    "symbol": "NVDA",
    "price": 151.8300018310547,
    "trend": "baissière",
-   "score": -0.224,
-   "news_score": 0.185,
-   "news_conf": 0.459,
+   "score": -0.234,
+   "news_score": 0.137,
+   "news_conf": 0.483,
    "tech_score": -0.601,
    "in_position": false,
    "patterns": [
@@ -79,9 +79,9 @@
    "symbol": "AAPL",
    "price": 351.0400085449219,
    "trend": "neutre",
-   "score": -0.045,
-   "news_score": 0.119,
-   "news_conf": 0.32,
+   "score": -0.032,
+   "news_score": 0.184,
+   "news_conf": 0.34,
    "tech_score": -0.147,
    "in_position": true,
    "patterns": [
@@ -94,9 +94,9 @@
    "symbol": "SPY",
    "price": 738.8499755859375,
    "trend": "neutre",
-   "score": 0.041,
-   "news_score": 0.436,
-   "news_conf": 0.228,
+   "score": 0.046,
+   "news_score": 0.468,
+   "news_conf": 0.234,
    "tech_score": -0.031,
    "in_position": false,
    "patterns": [
@@ -195,11 +195,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1795507230,
-   99.75,
-   85.09
-  ],
   [
    1795521630,
    99.75,
@@ -644,13 +639,18 @@
    1796270430,
    97.19,
    83.96
+  ],
+  [
+   1796277043,
+   97.19,
+   82.42
   ]
  ],
  "last_directive": {
   "regime": "neutral",
   "assets_annotated": 1,
-  "text": "Indices mixtes avec rotation défensive, rendements et pétrole en hausse, VIX bas ; pas de stress concret. 2 sources : Yahoo Finance, CNBC. — Au 02/12 (titres datés < 1 h) : Nasdaq pressé par l'enquête sur Nvidia, mais la tech limite ses pertes après l'apparition de Huang (Yahoo Finance, CNBC) ; rota",
-  "received_at": "2026-12-02T20:50:40Z"
+  "text": "Futures mixtes (Dow/S&P en baisse, Nasdaq en hausse), craintes de hausse de taux de la Fed ; pas de stress concret. 2 sources : Yahoo Finance, CNBC. — Au 03/12 (titres datés < 2 h) : Huang face au Sénat sur le détournement de puces (Yahoo Finance, CNBC) ; futures Dow/S&P en baisse, Nasdaq en hausse,",
+  "received_at": "2026-12-03T05:50:43Z"
  },
  "indicators": {
   "fear_greed": {
@@ -662,7 +662,7 @@
  "indicator_stress": "",
  "directive_track_record": {
   "n": 66,
-  "pending": 3,
+  "pending": 4,
   "hit_rate": 0.4696969696969697,
   "mean_signed": 0.005147202145491695,
   "enough": true,
@@ -785,6 +785,84 @@
  },
  "headlines": [
   {
+   "published": "2026-12-03T05:47:02Z",
+   "source": "CNBC",
+   "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
+   "link": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html"
+  },
+  {
+   "published": "2026-12-03T05:46:06Z",
+   "source": "Cointelegraph",
+   "title": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
+   "link": "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-03T05:45:09Z",
+   "source": "CoinDesk",
+   "title": "Bitcoin falls under $58,000 as 50-basis-point Fed hike talk resurfaces",
+   "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
+  },
+  {
+   "published": "2026-12-03T05:43:28Z",
+   "source": "CNBC",
+   "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
+   "link": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html"
+  },
+  {
+   "published": "2026-12-03T05:25:36Z",
+   "source": "Yahoo Finance",
+   "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-nvidia-inquiry-052536701.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T05:16:21Z",
+   "source": "Yahoo Finance",
+   "title": "DayOne Data Centers moves to cut ties with Megaspeed unit after U.S. blacklist",
+   "link": "https://finance.yahoo.com/technology/ai/articles/dayone-data-centers-moves-cut-051621038.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T05:14:50Z",
+   "source": "Yahoo Finance",
+   "title": "Jim Cramer Picks Micron Over SK Hynix — Analyst Sees NVDA And GOOG Driving 75% Of AI Memory Demand Next Year",
+   "link": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-micron-over-sk-hynix-analyst-nvda-goog-ai-memory-demand-next-year/cN55gHAR9qg?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T05:14:43Z",
+   "source": "CoinDesk",
+   "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
+   "link": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan"
+  },
+  {
+   "published": "2026-12-03T05:04:23Z",
+   "source": "Yahoo Finance",
+   "title": "Dollar hits 20-mth high on rate hike bets; yen on intervention watch",
+   "link": "https://finance.yahoo.com/markets/currencies/articles/dollar-hits-20-mth-high-050423920.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T05:03:00Z",
+   "source": "Yahoo Finance",
+   "title": "Jim Cramer flags a 'very tough call' for Nvidia stock investors",
+   "link": "https://www.thestreet.com/investing/stocks/jim-cramer-flags-a-very-tough-call-for-nvidia-stock-investors?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T04:34:27Z",
+   "source": "Yahoo Finance",
+   "title": "Jensen Huang Wants China Hooked on Nvidia Chips, but Tom Cotton Says It's 'Not a Credible Argument'",
+   "link": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-wants-china-hooked-043427519.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T04:32:44Z",
+   "source": "Yahoo Finance",
+   "title": "Asian stocks rise as Korea, Taiwan rally; Nvidia probe clouds AI trade",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rise-korea-taiwan-043244348.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T04:32:15Z",
+   "source": "CoinDesk",
+   "title": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
+   "link": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress"
+  },
+  {
    "published": "2026-12-03T03:53:51Z",
    "source": "Yahoo Finance",
    "title": "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing",
@@ -807,6 +885,12 @@
    "source": "Yahoo Finance",
    "title": "Only Two \"Magnificent Seven\" Stocks Are Beating the S&P 500 This Year. Are the Losers Smart Buys Now?",
    "link": "https://www.fool.com/investing/2026/12/02/only-two-magnificent-seven-stocks-are-beating-the-s-and-p-500-this-year-are-the-losers-smart-buys-now/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-03T03:14:35Z",
+   "source": "Yahoo Finance",
+   "title": "AI Chip Loan Worth $3.1 Billion Stalls Despite Nvidia Backstop",
+   "link": "https://finance.yahoo.com/technology/ai/articles/ai-chip-loan-worth-3-031435377.html?.tsrc=rss"
   },
   {
    "published": "2026-12-03T03:11:14Z",
@@ -833,58 +917,10 @@
    "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-tech-firms-lead-markets-024110827.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-03T02:09:52Z",
-   "source": "CNBC",
-   "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
-   "link": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html"
-  },
-  {
    "published": "2026-12-03T01:41:54Z",
    "source": "Cointelegraph",
    "title": "California becomes 14th state to sue Kalshi over sports contracts",
    "link": "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-03T01:37:13Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia Lawyer Says Suspected Spy Alice Huang Asked Jensen Huang for Job During Trump’s China Visit — ‘I Find That Incredible,’ Says Lawmaker",
-   "link": "https://finance.yahoo.com/technology/articles/nvidia-lawyer-says-suspected-spy-013713406.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T01:25:03Z",
-   "source": "Yahoo Finance",
-   "title": "Why Investors Punished Asana Stock Today",
-   "link": "https://www.fool.com/investing/2026/12/02/why-investors-punished-asana-stock-today/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T01:24:40Z",
-   "source": "Yahoo Finance",
-   "title": "Snowflake Stock Surges on Soaring Sales",
-   "link": "https://www.fool.com/investing/2026/12/02/snowflake-stock-surges-on-soaring-sales/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T01:05:00Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia, Marvell, Astera Labs, Berkshire, MongoDB, and More Stocks That Explain Today’s Market",
-   "link": "https://finance.yahoo.com/m/c7f11444-dd8a-3953-90b5-4c69dd0eea2d/nvidia%2C-marvell%2C-astera-labs%2C.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T00:59:06Z",
-   "source": "Yahoo Finance",
-   "title": "U.S. stock futures fall as Nvidia faces more scrutiny, rate hike jitters grow",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-nvidia-005906420.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T00:55:00Z",
-   "source": "Yahoo Finance",
-   "title": "Review & Preview: An Old-School Win",
-   "link": "https://finance.yahoo.com/m/19e07286-4ebb-3a7e-b310-44c609b85752/review-%26-preview%3A-an.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-03T00:41:01Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia Is Down 35% From Its High. History Suggests a $5,000 Investment Made Now Will Be Worth This Much by 2027.",
-   "link": "https://www.fool.com/investing/2026/12/02/nvidia-is-down-35-from-its-high-history-suggests-a-usd5-000-investment-now-will-be-worth-this-much-by-2027/?.tsrc=rss"
   },
   {
    "published": "2026-12-03T00:39:07Z",
@@ -917,12 +953,6 @@
    "link": "https://247wallst.com/investing/2026/12/02/george-kamel-to-a-70-year-old-who-wants-out-time-in-the-market-beats-timing-the-market/?.tsrc=rss"
   },
   {
-   "published": "2026-12-02T23:49:00Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia Could Learn A Few Things From Berkshire Hathaway’s Succession Planning",
-   "link": "https://finance.yahoo.com/m/2d2beb01-bc03-366c-96ff-8d2c8e075314/nvidia-could-learn-a-few.html?.tsrc=rss"
-  },
-  {
    "published": "2026-12-02T23:43:02Z",
    "source": "Yahoo Finance",
    "title": "RSP Has Nearly Doubled VOO's 2026 Gain. Should You Switch?",
@@ -933,36 +963,6 @@
    "source": "CNBC",
    "title": "Cramer gives his take on Berkshire's 5 biggest stocks — and the conglomerate's own shares",
    "link": "https://www.cnbc.com/2026/12/02/cramer-berkshire-buffett-top-stock-holdings.html"
-  },
-  {
-   "published": "2026-12-02T23:19:29Z",
-   "source": "Cointelegraph",
-   "title": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
-   "link": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-02T23:16:08Z",
-   "source": "CNBC",
-   "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
-   "link": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
-  },
-  {
-   "published": "2026-12-02T23:09:21Z",
-   "source": "CNBC",
-   "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
-   "link": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
-  },
-  {
-   "published": "2026-12-02T22:46:46Z",
-   "source": "CNBC",
-   "title": "Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admitted Nvidia chips were smuggled to China",
-   "link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
-  },
-  {
-   "published": "2026-12-02T22:46:05Z",
-   "source": "Decrypt",
-   "title": "OpenAI’s GPT-6.2 Astra Cracked the UK’s Toughest Hacking Test in Five Hours for $50",
-   "link": "https://decrypt.co/384448/openai-gpt-6-2-astra-cracked-uk-toughest-hacking-test"
   }
  ]
 }
