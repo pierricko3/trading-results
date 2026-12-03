@@ -1,33 +1,56 @@
 {
  "bot": "B (day trading, simulation)",
- "generated_at": "2026-12-03T16:15:22+00:00",
+ "generated_at": "2026-12-03T16:50:21+00:00",
  "capital_depart": 100.0,
- "equity": 99.6216,
- "cash": 99.6216,
- "perf_pct": -0.00378,
+ "equity": 99.6066,
+ "cash": 69.7202,
+ "perf_pct": -0.00393,
  "reference_cash_pct": 0.0,
  "trades_clotures": 6,
  "gagnants": 1,
  "taux_reussite": 0.167,
  "pnl_moyen": -0.0631,
  "gain_brut_trades": -0.3784,
- "cout_glissement": 0.1796,
+ "cout_glissement": 0.1945,
  "impot_estime": 0.0,
- "net_apres_impot": -0.3784,
- "positions": {},
+ "net_apres_impot": -0.3934,
+ "positions": {
+  "TSLA": {
+   "symbol": "TSLA",
+   "units": 0.06948725719287373,
+   "entry": 430.1000061035156,
+   "entry_ts": 1796316600,
+   "stop": 428.7139456612723,
+   "target": 432.1790967668806,
+   "reason": "cassure 425.94, VWAP 424.12, volume x4.1, ATR 1.39"
+  }
+ },
  "critere": {
   "jours": 3,
   "jours_requis": 28,
   "trades_clotures": 6,
   "trades_requis": 50,
   "net_positif": false,
-  "baisse_max": 0.0038,
+  "baisse_max": 0.0039,
   "baisse_max_limite": 0.1,
   "baisse_ok": true,
   "periode_ok": false,
   "a_comparer_au_bot_A": true
  },
  "derniers_trades": [
+  {
+   "id": 13,
+   "ts": 1796316600,
+   "day": "2026-12-03",
+   "symbol": "TSLA",
+   "side": "BUY",
+   "units": 0.06948725719287373,
+   "price": 430.31505610656734,
+   "slip_cost": 0.014943234871385776,
+   "pnl": 0.0,
+   "pnl_pct": 0.0,
+   "reason": "cassure 425.94, VWAP 424.12, volume x4.1, ATR 1.39"
+  },
   {
    "id": 12,
    "ts": 1796236500,
@@ -1245,6 +1268,34 @@
   {
    "ts": 1796314520,
    "equity": 99.6216
+  },
+  {
+   "ts": 1796314820,
+   "equity": 99.6216
+  },
+  {
+   "ts": 1796315120,
+   "equity": 99.6216
+  },
+  {
+   "ts": 1796315420,
+   "equity": 99.6216
+  },
+  {
+   "ts": 1796315720,
+   "equity": 99.6216
+  },
+  {
+   "ts": 1796316020,
+   "equity": 99.6216
+  },
+  {
+   "ts": 1796316320,
+   "equity": 99.6216
+  },
+  {
+   "ts": 1796316620,
+   "equity": 99.6066
   }
  ]
 }
