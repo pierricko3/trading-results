@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T08:00:34Z",
+ "generated_at": "2026-12-04T12:00:35Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.85,
   "cash": 96.85,
   "perf_pct": -0.0315,
-  "bench_pct": -0.1987,
+  "bench_pct": -0.1968,
   "drawdown": 0.0337,
   "halted": false,
   "trade_count": 12
@@ -16,23 +16,23 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 50617.84,
+   "price": 51133.41,
    "trend": "baissière",
-   "score": -0.412,
-   "news_score": -0.414,
-   "news_conf": 0.525,
+   "score": -0.396,
+   "news_score": -0.389,
+   "news_conf": 0.484,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": []
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1547.13,
+   "price": 1567.01,
    "trend": "baissière",
-   "score": -0.235,
-   "news_score": -0.064,
-   "news_conf": 0.095,
-   "tech_score": -0.515,
+   "score": -0.281,
+   "news_score": -0.032,
+   "news_conf": 0.047,
+   "tech_score": -0.622,
    "in_position": false,
    "patterns": [
     "Avalement haussier · volume fort"
@@ -40,15 +40,14 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 66.95,
+   "price": 66.57,
    "trend": "baissière",
-   "score": -0.342,
-   "news_score": -0.033,
-   "news_conf": 0.08,
-   "tech_score": -0.757,
+   "score": -0.355,
+   "news_score": -0.017,
+   "news_conf": 0.04,
+   "tech_score": -0.788,
    "in_position": false,
    "patterns": [
-    "Avalement haussier · volume fort",
     "Avalement haussier · volume fort",
     "Étoile du soir (retournement baissier)"
    ]
@@ -57,9 +56,9 @@
    "symbol": "NVDA",
    "price": 150.47000122070312,
    "trend": "baissière",
-   "score": -0.438,
-   "news_score": -0.626,
-   "news_conf": 0.423,
+   "score": -0.396,
+   "news_score": -0.369,
+   "news_conf": 0.512,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": [
@@ -72,9 +71,9 @@
    "symbol": "AAPL",
    "price": 346.7650146484375,
    "trend": "neutre",
-   "score": -0.015,
-   "news_score": 0.115,
-   "news_conf": 0.547,
+   "score": -0.037,
+   "news_score": 0.057,
+   "news_conf": 0.394,
    "tech_score": -0.109,
    "in_position": false,
    "patterns": [
@@ -87,9 +86,9 @@
    "symbol": "SPY",
    "price": 739.030029296875,
    "trend": "neutre",
-   "score": -0.025,
-   "news_score": -0.017,
-   "news_conf": 0.088,
+   "score": -0.032,
+   "news_score": -0.133,
+   "news_conf": 0.104,
    "tech_score": -0.054,
    "in_position": false,
    "patterns": [
@@ -196,11 +195,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1795608030,
-   99.75,
-   82.93
-  ],
   [
    1795614644,
    99.75,
@@ -645,6 +639,11 @@
    1796371230,
    96.85,
    80.13
+  ],
+  [
+   1796385630,
+   96.85,
+   80.32
   ]
  ],
  "last_directive": {
@@ -658,7 +657,7 @@
    "value": 6,
    "label": "Extreme Fear"
   },
-  "vix": 18.46
+  "vix": 20.03
  },
  "indicator_stress": "",
  "directive_track_record": {
@@ -786,184 +785,184 @@
  },
  "headlines": [
   {
-   "published": "2026-12-04T07:52:32Z",
-   "source": "Cointelegraph",
-   "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
-   "link": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-04T07:41:15Z",
-   "source": "Yahoo Finance",
-   "title": "What’s next for Nvidia after Jensen Huang’s Senate grilling?",
-   "link": "https://www.euronews.com/2026/12/04/whats-next-for-nvidia-after-jensen-huangs-senate-grilling?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-04T07:20:03Z",
-   "source": "Yahoo Finance",
-   "title": "NVDA Stock Tumbles Overnight: Morningstar Says Nvidia’s November Selloff Sent Shockwaves Through ETFs",
-   "link": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-tumbles-overnight-morningstar-says-nvidia-november-selloff-sent-shockwaves-through-et-fs/cN548Q9R9rK?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-04T07:19:03Z",
-   "source": "Yahoo Finance",
-   "title": "Asian tech sinks as ChatGPT report sparks fresh AI panic",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/most-asian-stocks-build-gains-024809051.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-04T07:17:55Z",
-   "source": "Cointelegraph",
-   "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
-   "link": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-04T07:10:02Z",
-   "source": "Yahoo Finance",
-   "title": "Bristol Myers' Next Blood Thinner Could Challenge Eliquis. Should You Buy the Stock Before Its 2027 Results?",
-   "link": "https://www.fool.com/investing/2026/12/04/bristol-myers-next-blood-thinner-could-challenge-eliquis-should-you-buy-the-stock-before-its-2027-results/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-04T06:57:20Z",
+   "published": "2026-12-04T11:57:37Z",
    "source": "CNBC",
-   "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
-   "link": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html"
+   "title": "CNBC’s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team worth $5.4 billion",
+   "link": "https://www.cnbc.com/2026/12/04/formula-1-team-valuations-2026-ferrari-leads-at-10-billion.html"
   },
   {
-   "published": "2026-12-04T06:55:42Z",
-   "source": "CNBC",
-   "title": "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
-   "link": "https://www.cnbc.com/2026/12/04/max-verstappen-f1-data-driven-ai.html"
-  },
-  {
-   "published": "2026-12-04T06:54:01Z",
+   "published": "2026-12-04T11:56:37Z",
    "source": "Yahoo Finance",
-   "title": "Passport Portfolio: Wall Street Weathers Nvidia Fallout This Week As Korean Stocks Lead Asian Peers Amid AI Frenzy",
-   "link": "https://stocktwits.com/news-articles/markets/equity/spy-qqq-dia-asian-markets-south-korea-leads-ai-frenzy/cN54nVtR9r0?.tsrc=rss"
+   "title": "US Department of State Reportedly Concerned Over UK Government Proposal to Extend BBC Licensing Fee to Streaming Platforms",
+   "link": "https://finance.yahoo.com/media-advertising/articles/us-department-state-reportedly-concerned-115637722.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-04T06:50:38Z",
-   "source": "CNBC",
-   "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
-   "link": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html"
-  },
-  {
-   "published": "2026-12-04T06:48:07Z",
+   "published": "2026-12-04T11:55:07Z",
    "source": "CoinDesk",
-   "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
-   "link": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold"
+   "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
+   "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally"
   },
   {
-   "published": "2026-12-04T06:19:31Z",
+   "published": "2026-12-04T11:52:59Z",
    "source": "CNBC",
-   "title": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
-   "link": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html"
+   "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
+   "link": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html"
   },
   {
-   "published": "2026-12-04T06:15:18Z",
+   "published": "2026-12-04T11:50:45Z",
    "source": "Yahoo Finance",
-   "title": "Apple (AAPL) Stock Could Be 31% Overvalued Following Encryption Push",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-could-31-061518354.html?.tsrc=rss"
+   "title": "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks",
+   "link": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-rise-but.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-04T06:10:13Z",
+   "published": "2026-12-04T11:50:02Z",
    "source": "Yahoo Finance",
-   "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
-   "link": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW?.tsrc=rss"
+   "title": "Why 1 Great Bank Stock Can Beat a Bank ETF",
+   "link": "https://www.fool.com/investing/2026/12/04/why-1-great-bank-stock-can-beat-a-bank-etf/?.tsrc=rss"
   },
   {
-   "published": "2026-12-04T06:05:43Z",
+   "published": "2026-12-04T11:49:49Z",
+   "source": "Yahoo Finance",
+   "title": "Goldman loves Nvidia. But don't expect the stock to beat its peers anytime soon",
+   "link": "https://finance.yahoo.com/markets/article/goldman-loves-nvidia-but-dont-expect-the-stock-to-beat-its-peers-anytime-soon-114949292.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-04T11:45:30Z",
+   "source": "CNBC",
+   "title": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
+   "link": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html"
+  },
+  {
+   "published": "2026-12-04T11:42:02Z",
+   "source": "Yahoo Finance",
+   "title": "I’m a CFP®. Here Are 7 Smart Money Moves to Make Before the End of 2026.",
+   "link": "https://www.fool.com/investing/2026/12/04/i-m-a-cfp-r-here-are-7-smart-money-moves-to-make-before-the-end-of-2026/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-04T11:35:59Z",
+   "source": "Yahoo Finance",
+   "title": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall",
+   "link": "https://finance.yahoo.com/m/efed5da5-0a61-3c28-b0f3-42ca1bd67437/openai-revenue-report-revives.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-04T11:35:02Z",
+   "source": "Yahoo Finance",
+   "title": "VOO vs. QQQ: Which ETF Is the Better Buy After the AI Selloff?",
+   "link": "https://www.fool.com/investing/2026/12/04/voo-vs-qqq-which-etf-is-the-better-buy-after-the-ai-selloff/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-04T11:25:16Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street",
+   "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-micron-stocks-tumble-112516509.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-04T11:20:46Z",
    "source": "CoinDesk",
-   "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
-   "link": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning"
+   "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
+   "link": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift"
   },
   {
-   "published": "2026-12-04T06:03:37Z",
-   "source": "CNBC",
-   "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-   "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
+   "published": "2026-12-04T11:20:45Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia makes a surprising move after brutal 30% stock sell-off",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-makes-surprising-move-brutal-112045024.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-04T06:00:00Z",
+   "published": "2026-12-04T11:20:02Z",
+   "source": "Yahoo Finance",
+   "title": "The Fed Could Hike Interest Rates Yet Again in December. Here's What That Means for Bitcoin.",
+   "link": "https://www.fool.com/investing/2026/12/04/the-fed-could-hike-interest-rates-yet-again-in-december-heres-what-that-means-for-bitcoin/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-04T11:15:24Z",
+   "source": "Yahoo Finance",
+   "title": "Palo Alto Up 31% In 6 Days. Too Late?",
+   "link": "https://www.trefis.com/stock/panw/articles/631188/palo-alto-up-31-in-6-days-too-late/2026-12-04?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-04T11:14:45Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia slips 3% amid renewed AI jitters, Huang testimony fallout",
+   "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-slips-3-amid-renewed-111445605.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-04T11:13:43Z",
+   "source": "Yahoo Finance",
+   "title": "Rockwell Automation (ROK) Expands AI Partnership, Is It Still Above Fair Value?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/rockwell-automation-rok-expands-ai-111343534.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-04T11:13:17Z",
+   "source": "Yahoo Finance",
+   "title": "Bloom Energy Rose 38-Fold. Next Nvidia Or Super Micro?",
+   "link": "https://www.trefis.com/stock/be/articles/631258/bloom-energy-rose-38-fold-next-nvidia-or-super-micro/2026-12-04?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-04T11:09:07Z",
+   "source": "Yahoo Finance",
+   "title": "What's Next With Nvidia Stock?",
+   "link": "https://www.trefis.com/stock/nvda/articles/631214/what-s-next-with-nvidia-stock/2026-12-04?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-04T11:07:02Z",
+   "source": "Yahoo Finance",
+   "title": "Can Apple Turn $10,000 Into $11 Million Again?",
+   "link": "https://www.trefis.com/stock/aapl/articles/631200/can-apple-turn-10-000-into-11-million-again/2026-12-04?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-04T11:04:57Z",
+   "source": "Yahoo Finance",
+   "title": "Buy Gold Now? What $1 Million In GLD Became",
+   "link": "https://www.trefis.com/stock/gld/articles/631283/buy-gold-now-what-1-million-in-gld-became/2026-12-04?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-04T11:01:10Z",
+   "source": "CoinDesk",
+   "title": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
+   "link": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months"
+  },
+  {
+   "published": "2026-12-04T11:00:40Z",
+   "source": "Yahoo Finance",
+   "title": "Is The Stock Market Fall Over?",
+   "link": "https://www.trefis.com/stock/spy/articles/629553/is-the-stock-market-fall-over/2026-12-04?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-04T11:00:40Z",
+   "source": "Yahoo Finance",
+   "title": "Inflation Fell All 8 Times Gas Price Gains Faded",
+   "link": "https://www.trefis.com/stock/xom/articles/629954/inflation-fell-all-8-times-gas-price-gains-faded/2026-12-04?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-04T11:00:12Z",
+   "source": "CoinDesk",
+   "title": "Live news: Bitcoin tests $50,000 as OpenAI revenue report sparks global tech selloff",
+   "link": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff"
+  },
+  {
+   "published": "2026-12-04T11:00:01Z",
+   "source": "Yahoo Finance",
+   "title": "With Jensen Huang Back, Should You Buy Nvidia Before 2027?",
+   "link": "https://www.fool.com/investing/2026/12/04/with-jensen-huang-back-should-you-buy-nvidia-before-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-04T10:54:21Z",
    "source": "Cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
+   "link": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "published": "2026-12-04T05:58:39Z",
+   "published": "2026-12-04T10:52:28Z",
    "source": "Yahoo Finance",
-   "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
-   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63861647/stock-market-will-sp-500-open-up-or-down-today-88?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
+   "title": "Mark Cuban still owns millions in crypto. His brutal warning should worry bitcoin bulls",
+   "link": "https://finance.yahoo.com/markets/crypto/article/mark-cuban-still-owns-millions-in-crypto-his-brutal-warning-should-worry-bitcoin-bulls-105228158.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-04T05:53:02Z",
-   "source": "Yahoo Finance",
-   "title": "Want to Get Better at Buying Stocks? Learn What an Income Statement Can Hide.",
-   "link": "https://www.fool.com/investing/2026/12/04/want-to-get-better-at-buying-stocks-learn-what-an-income-statement-can-hide/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-04T05:36:00Z",
-   "source": "Yahoo Finance",
-   "title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles to a 2-year low",
-   "link": "https://finance.yahoo.com/markets/articles/asian-shares-fall-us-stocks-053600516.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-04T05:23:20Z",
-   "source": "Yahoo Finance",
-   "title": "SpaceX’s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks — But RKLB, FLY And ASTS Leave It In The Dust",
-   "link": "https://stocktwits.com/news-articles/markets/equity/spacex-week-nvidia-orbital-computer-tesla-merger-talks-rklb-fly-asts-leave-it-in-dust/cN54ZeMR9re?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-04T05:20:02Z",
-   "source": "Yahoo Finance",
-   "title": "This 1 Projection Could Be Why Micron Is the Best-Performing S&P 500 Stock of 2027",
-   "link": "https://www.fool.com/investing/2026/12/04/this-1-projection-could-be-why-micron-is-the-best-performing-s-and-p-500-stock-of-2027/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-04T05:17:33Z",
-   "source": "CNBC",
-   "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
-   "link": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html"
-  },
-  {
-   "published": "2026-12-04T05:14:22Z",
-   "source": "Yahoo Finance",
-   "title": "NVIDIA Partnership Could Be A Game Changer For Corsair Stock (CRSR)",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-partnership-could-game-changer-051422129.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-04T05:12:29Z",
-   "source": "Yahoo Finance",
-   "title": "MP Materials Sees Robotics Demand Grow as China Export Curbs Drive Magnet Supply Concerns",
-   "link": "https://www.marketbeat.com/instant-alerts/event-mp-materials-sees-robotics-demand-grow-as-china-export-curbs-drive-magnet-supply-concerns-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-04T05:00:00Z",
-   "source": "Yahoo Finance",
-   "title": "AP Top Extended Financial Headlines at 2:23 a.m. EST",
-   "link": "https://finance.yahoo.com/economy/articles/ap-top-extended-financial-headlines-050000928.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-04T05:00:00Z",
-   "source": "Yahoo Finance",
-   "title": "AP Top Financial News at 2:23 a.m. EST",
-   "link": "https://finance.yahoo.com/economy/articles/ap-top-financial-news-12-050000189.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-04T04:58:00Z",
-   "source": "Yahoo Finance",
-   "title": "01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades",
-   "link": "https://www.cryptoprowl.com/releases/01-quantum-says-its-quantum-safe-products-are-ready-as-nsa-urges-faster-encryption-upgrades-8214?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-04T04:57:36Z",
-   "source": "CNBC",
-   "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
-   "link": "https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html"
-  },
-  {
-   "published": "2026-12-04T04:53:55Z",
+   "published": "2026-12-04T10:45:01Z",
    "source": "CoinDesk",
-   "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
-   "link": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning"
+   "title": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
+   "link": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay"
   }
  ]
 }
