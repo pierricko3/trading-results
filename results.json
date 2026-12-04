@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T20:50:44Z",
+ "generated_at": "2026-12-04T21:30:55Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.85,
   "cash": 96.85,
   "perf_pct": -0.0315,
-  "bench_pct": -0.2262,
+  "bench_pct": -0.2304,
   "drawdown": 0.0337,
   "halted": false,
   "trade_count": 12
@@ -16,11 +16,11 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 48483.96,
+   "price": 47960.52,
    "trend": "baissière",
-   "score": -0.402,
-   "news_score": -0.403,
-   "news_conf": 0.495,
+   "score": -0.414,
+   "news_score": -0.44,
+   "news_conf": 0.501,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": [
@@ -29,11 +29,11 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1536.84,
+   "price": 1504.61,
    "trend": "baissière",
    "score": -0.155,
-   "news_score": 0.31,
-   "news_conf": 0.303,
+   "news_score": 0.28,
+   "news_conf": 0.331,
    "tech_score": -0.459,
    "in_position": false,
    "patterns": [
@@ -42,11 +42,11 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 61.76,
+   "price": 61.19,
    "trend": "baissière",
-   "score": -0.282,
-   "news_score": 0.093,
-   "news_conf": 0.197,
+   "score": -0.287,
+   "news_score": 0.046,
+   "news_conf": 0.219,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": [
@@ -55,11 +55,11 @@
   },
   {
    "symbol": "NVDA",
-   "price": 138.13999938964844,
+   "price": 138.6300048828125,
    "trend": "baissière",
-   "score": -0.33,
-   "news_score": -0.132,
-   "news_conf": 0.51,
+   "score": -0.313,
+   "news_score": -0.08,
+   "news_conf": 0.46,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": [
@@ -70,11 +70,11 @@
   },
   {
    "symbol": "AAPL",
-   "price": 345.5899963378906,
+   "price": 345.69000244140625,
    "trend": "neutre",
-   "score": -0.098,
-   "news_score": -0.221,
-   "news_conf": 0.4,
+   "score": -0.136,
+   "news_score": -0.361,
+   "news_conf": 0.44,
    "tech_score": -0.109,
    "in_position": false,
    "patterns": [
@@ -85,11 +85,11 @@
   },
   {
    "symbol": "SPY",
-   "price": 728.6199951171875,
+   "price": 728.1599731445312,
    "trend": "neutre",
-   "score": -0.008,
-   "news_score": 0.059,
-   "news_conf": 0.509,
+   "score": 0.015,
+   "news_score": 0.13,
+   "news_conf": 0.554,
    "tech_score": -0.054,
    "in_position": false,
    "patterns": [
@@ -196,11 +196,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1795642250,
-   99.81,
-   83.79
-  ],
   [
    1795651230,
    99.81,
@@ -645,6 +640,11 @@
    1796417440,
    96.85,
    77.38
+  ],
+  [
+   1796419850,
+   96.85,
+   76.96
   ]
  ],
  "last_directive": {
@@ -658,7 +658,7 @@
    "value": 6,
    "label": "Extreme Fear"
   },
-  "vix": 22.04
+  "vix": 21.67
  },
  "indicator_stress": "",
  "directive_track_record": {
@@ -786,6 +786,90 @@
  },
  "headlines": [
   {
+   "published": "2026-12-04T21:28:07Z",
+   "source": "CNBC",
+   "title": "Bitcoin faces a race against time to prepare for quantum threat",
+   "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html"
+  },
+  {
+   "published": "2026-12-04T21:18:52Z",
+   "source": "Cointelegraph",
+   "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
+   "link": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-04T21:18:29Z",
+   "source": "Yahoo Finance",
+   "title": "How major US stock indexes fared Friday 12/4/2026",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-04T21:11:46Z",
+   "source": "CNBC",
+   "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+   "link": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
+  },
+  {
+   "published": "2026-12-04T21:08:17Z",
+   "source": "CNBC",
+   "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+   "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
+  },
+  {
+   "published": "2026-12-04T21:05:59Z",
+   "source": "CNBC",
+   "title": "CFTC finalizes rules for reviewing prediction-market event contracts",
+   "link": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html"
+  },
+  {
+   "published": "2026-12-04T21:05:03Z",
+   "source": "Decrypt",
+   "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
+   "link": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule"
+  },
+  {
+   "published": "2026-12-04T21:03:08Z",
+   "source": "Yahoo Finance",
+   "title": "Stocks Plummet as OpenAI and Nvidia Drag the Market and Bring Renewed Jitters to the AI Trade",
+   "link": "https://www.ibtimes.com/stocks-slide-nvidia-openai-ai-trade-jitters-3810540?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-04T21:00:02Z",
+   "source": "Yahoo Finance",
+   "title": "3 Ways to Invest in AI Chips Without Buying Nvidia Stock",
+   "link": "https://www.fool.com/investing/2026/12/04/3-ways-to-invest-in-ai-chips-without-buying-nvidia-stock/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-04T20:58:49Z",
+   "source": "Yahoo Finance",
+   "title": "Grifols Has Another Trust Problem to Fix",
+   "link": "https://app.moby.co/home/news/news-grifols-has-another-trust-problem-to-fix?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-04T20:53:02Z",
+   "source": "Yahoo Finance",
+   "title": "AMD Stock Is Down Around 30% From Its All-Time High. Is It Time to Buy This Beaten-Down AI Giant?",
+   "link": "https://www.fool.com/investing/2026/12/04/amd-stock-is-down-around-30-from-its-all-time-high-is-it-time-to-buy-this-beaten-down-ai-giant/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-04T20:51:32Z",
+   "source": "CNBC",
+   "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
+   "link": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html"
+  },
+  {
+   "published": "2026-12-04T20:50:02Z",
+   "source": "Yahoo Finance",
+   "title": "On the Day He Died, Warren Buffett Still Had About $156 Billion of His Fortune in Berkshire Hathaway Stock",
+   "link": "https://www.fool.com/investing/2026/12/04/on-the-day-he-died-warren-buffett-still-had-about-usd156-billion-of-his-fortune-in-berkshire-hathaway-stock/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-04T20:47:46Z",
+   "source": "Yahoo Finance",
+   "title": "1 Reason D-Wave Could Be the Best Quantum Computing Stock to Buy Before 2027",
+   "link": "https://www.fool.com/investing/2026/12/04/1-reason-d-wave-could-be-the-best-quantum-computing-stock-to-buy-before-2027/?.tsrc=rss"
+  },
+  {
    "published": "2026-12-04T20:45:30Z",
    "source": "CNBC",
    "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
@@ -834,12 +918,6 @@
    "link": "https://www.fool.com/investing/2026/12/04/warren-buffett-s-greatest-lesson-to-investors-powered-his-biggest-ever-win-and-still-rings-true-today/?.tsrc=rss"
   },
   {
-   "published": "2026-12-04T20:28:01Z",
-   "source": "CNBC",
-   "title": "10-year Treasury yield slides after unexpected November decline in jobs",
-   "link": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
-  },
-  {
    "published": "2026-12-04T20:26:02Z",
    "source": "Yahoo Finance",
    "title": "5 Top AI Semiconductor Stocks to Buy for 2027",
@@ -864,12 +942,6 @@
    "link": "https://247wallst.com/investing/etf/2026/12/04/docusign-jumped-14-after-earnings-heres-how-much-that-move-was-worth-to-wcld/?.tsrc=rss"
   },
   {
-   "published": "2026-12-04T20:17:42Z",
-   "source": "CNBC",
-   "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
-   "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
-  },
-  {
    "published": "2026-12-04T20:16:19Z",
    "source": "Yahoo Finance",
    "title": "Apple's Biggest Cash Cow Faces Bold New Threat From Meta",
@@ -888,82 +960,10 @@
    "link": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "published": "2026-12-04T20:12:02Z",
-   "source": "CNBC",
-   "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
-   "link": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html"
-  },
-  {
    "published": "2026-12-04T20:11:40Z",
    "source": "CNBC",
    "title": "Warren Buffett said buying his home was one of his best investments—but not because of how much money it made him",
    "link": "https://www.cnbc.com/make-it/2026/12/04/warren-buffet-rent-buy-home.html"
-  },
-  {
-   "published": "2026-12-04T20:08:06Z",
-   "source": "Yahoo Finance",
-   "title": "Beijing-Linked Tech Distributor Reportedly Emerges As Key Nvidia Partner",
-   "link": "https://stocktwits.com/news-articles/markets/equity/beijing-linked-tech-distributor-reportedly-emerges-as-key-nvidia-partner/cN5IIHAR9sj?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-04T20:06:06Z",
-   "source": "Decrypt",
-   "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
-   "link": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf"
-  },
-  {
-   "published": "2026-12-04T20:05:25Z",
-   "source": "Yahoo Finance",
-   "title": "Stock Market Today: Nasdaq Sinks As S&P 500 Breaks A Key Benchmark, Fortinet Vaults Higher (Live Coverage)",
-   "link": "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-nasdaq.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-04T20:03:26Z",
-   "source": "Yahoo Finance",
-   "title": "Why are consoles, phones so expensive this holiday season?",
-   "link": "https://www.usatoday.com/story/tech/2026/12/04/holiday-shopping-console-phone-prices-high/93020628007/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-04T20:02:56Z",
-   "source": "Yahoo Finance",
-   "title": "At 63, He Moves $800,000 From His 401(k) Into a Sports-Team Fund. Teams Have Beaten the S&P 500 for 20 Years. After Manager Fees, a Plain S&P 500 Fund Leaves Him $181,000 Richer in 10 Years",
-   "link": "https://247wallst.com/personal-finance/2026/12/04/at-63-he-moves-800000-from-his-401k-into-a-sports-team-fund-teams-have-beaten-the-sp-500-for-20-years-after-manager-fees-a-plain-sp-500-fund-leaves-him-181000-richer-in-10-years/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-04T19:53:37Z",
-   "source": "CNBC",
-   "title": "Are ‘zero-sugar’ foods actually healthier? What nutrition experts say",
-   "link": "https://www.cnbc.com/make-it/2026/12/04/allulose-sugar-free-sweetener-health.html"
-  },
-  {
-   "published": "2026-12-04T19:52:10Z",
-   "source": "Cointelegraph",
-   "title": "Token Terminal to acquire Artemis’ crypto data business",
-   "link": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-04T19:49:21Z",
-   "source": "CNBC",
-   "title": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
-   "link": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html"
-  },
-  {
-   "published": "2026-12-04T19:46:31Z",
-   "source": "CNBC",
-   "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
-   "link": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html"
-  },
-  {
-   "published": "2026-12-04T19:46:15Z",
-   "source": "Yahoo Finance",
-   "title": "‘If You Gave Me All the Crypto in the World for Free, I Wouldn’t Take It’: Ramsey Replays Buffett’s Line as Bitcoin Crashes 12%",
-   "link": "https://247wallst.com/personal-finance/2026/12/04/if-you-gave-me-all-the-crypto-in-the-world-for-free-i-wouldnt-take-it-ramsey-replays-buffetts-line-as-bitcoin-crashes-12/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-04T19:45:09Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia's Delayed 10-Q Adds to Anxiety",
-   "link": "https://finance.yahoo.com/video/nvidias-delayed-10-q-adds-194509661.html?.tsrc=rss"
   }
  ]
 }
