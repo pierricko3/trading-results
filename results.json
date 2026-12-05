@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T00:00:34Z",
+ "generated_at": "2026-12-05T04:00:35Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.85,
   "cash": 96.85,
   "perf_pct": -0.0315,
-  "bench_pct": -0.2493,
+  "bench_pct": -0.2562,
   "drawdown": 0.0337,
   "halted": false,
   "trade_count": 12
@@ -16,11 +16,11 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 45464.99,
+   "price": 44101.2,
    "trend": "baissière",
-   "score": -0.393,
-   "news_score": -0.396,
-   "news_conf": 0.463,
+   "score": -0.365,
+   "news_score": -0.344,
+   "news_conf": 0.384,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": [
@@ -29,12 +29,12 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1413.27,
+   "price": 1388.1,
    "trend": "baissière",
-   "score": -0.219,
-   "news_score": 0.265,
-   "news_conf": 0.226,
-   "tech_score": -0.559,
+   "score": -0.268,
+   "news_score": 0.258,
+   "news_conf": 0.173,
+   "tech_score": -0.65,
    "in_position": false,
    "patterns": [
     "Marteau inversé (rebond possible) · volume fort"
@@ -42,24 +42,22 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 57.4,
+   "price": 56.18,
    "trend": "baissière",
-   "score": -0.291,
-   "news_score": 0.023,
-   "news_conf": 0.109,
+   "score": -0.292,
+   "news_score": 0.012,
+   "news_conf": 0.055,
    "tech_score": -0.65,
    "in_position": false,
-   "patterns": [
-    "Étoile du soir (retournement baissier)"
-   ]
+   "patterns": []
   },
   {
    "symbol": "NVDA",
    "price": 138.6300048828125,
    "trend": "baissière",
-   "score": -0.332,
-   "news_score": -0.165,
-   "news_conf": 0.435,
+   "score": -0.349,
+   "news_score": -0.251,
+   "news_conf": 0.406,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": [
@@ -71,9 +69,9 @@
    "symbol": "AAPL",
    "price": 345.69000244140625,
    "trend": "neutre",
-   "score": -0.041,
-   "news_score": -0.18,
-   "news_conf": 0.22,
+   "score": -0.024,
+   "news_score": -0.09,
+   "news_conf": 0.11,
    "tech_score": -0.042,
    "in_position": false,
    "patterns": [
@@ -86,9 +84,9 @@
    "symbol": "SPY",
    "price": 728.1599731445312,
    "trend": "baissière",
-   "score": -0.215,
-   "news_score": 0.065,
-   "news_conf": 0.397,
+   "score": -0.224,
+   "news_score": 0.032,
+   "news_conf": 0.319,
    "tech_score": -0.51,
    "in_position": false,
    "patterns": []
@@ -193,11 +191,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1795665630,
-   99.81,
-   84.03
-  ],
   [
    1795672242,
    99.81,
@@ -642,6 +635,11 @@
    1796428830,
    96.85,
    75.07
+  ],
+  [
+   1796443230,
+   96.85,
+   74.38
   ]
  ],
  "last_directive": {
@@ -783,6 +781,102 @@
  },
  "headlines": [
   {
+   "published": "2026-12-05T03:14:35Z",
+   "source": "Yahoo Finance",
+   "title": "3 AI Infrastructure Stocks Investors Are Watching Beyond Nvidia Stock",
+   "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-investors-031435599.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-05T02:58:01Z",
+   "source": "Yahoo Finance",
+   "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
+   "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-05T02:15:17Z",
+   "source": "Yahoo Finance",
+   "title": "Alibaba (BABA) Shifts From Nvidia Chips And Signs Vehicle AI Deal",
+   "link": "https://finance.yahoo.com/technology/ai/articles/alibaba-baba-shifts-nvidia-chips-021517894.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-05T02:11:09Z",
+   "source": "CoinDesk",
+   "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+   "link": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
+  },
+  {
+   "published": "2026-12-05T02:06:04Z",
+   "source": "Yahoo Finance",
+   "title": "Cerebras Systems (CBRS) Just Fell 18%. Is Confidence Cracking?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cerebras-systems-cbrs-just-fell-020604318.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-05T01:49:02Z",
+   "source": "Yahoo Finance",
+   "title": "The $25,000 Social Security Income Limit That Could Cost You",
+   "link": "https://www.fool.com/retirement/2026/12/04/the-25000-social-security-income-limit-that-could-cost-you/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-05T01:34:49Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia delays quarterly report over Huang’s affair",
+   "link": "https://www.telegraph.co.uk/business/2026/12/05/nvidia-delays-quarterly-report-over-jensen-huang-affair/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-05T01:34:31Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
+   "link": "https://www.cbsnews.com/news/nvidia-delays-sec-quarterly-report-material-weaknesses-internal-controls-jensen-huang/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-05T01:33:03Z",
+   "source": "CoinDesk",
+   "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+   "link": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says"
+  },
+  {
+   "published": "2026-12-05T01:29:08Z",
+   "source": "Yahoo Finance",
+   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "link": "https://finance.yahoo.com/technology/ai/articles/sec-filing-nvidia-faults-own-012908626.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-05T01:28:26Z",
+   "source": "Yahoo Finance",
+   "title": "Nebius Group (NBIS) is Losing Big Ahead of This Crucial Event",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nebius-group-nbis-losing-big-012826309.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-05T01:27:00Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia Stock Extends Losses as Lawmakers Release Huang’s House Testimony",
+   "link": "https://finance.yahoo.com/m/f0363f37-a907-3488-80bd-cb1c375d4eb1/nvidia-stock-extends-losses.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-05T01:20:02Z",
+   "source": "Yahoo Finance",
+   "title": "Is a Japan-Style Downturn Possible in the U.S.?",
+   "link": "https://www.fool.com/investing/2026/12/04/is-a-japan-style-downturn-possible-in-the-us/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-05T00:55:00Z",
+   "source": "Yahoo Finance",
+   "title": "Review & Preview: Endless Volatility",
+   "link": "https://finance.yahoo.com/m/b9e906b6-1b42-3bf7-831d-2dec91d04d8e/review-%26-preview%3A-endless.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-05T00:42:01Z",
+   "source": "Yahoo Finance",
+   "title": "Warren Buffett Said He Didn't Understand Tech. Here's How Apple Became Berkshire Hathaway's Biggest Winner of All Time.",
+   "link": "https://www.fool.com/investing/2026/12/04/warren-buffett-said-he-didn-t-understand-tech-here-s-how-apple-became-berkshire-hathaway-s-biggest-winner-of-all-time/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-05T00:06:51Z",
+   "source": "Yahoo Finance",
+   "title": "Standard Chartered revises Bitcoin price targets on AI threats",
+   "link": "https://www.thestreet.com/crypto/markets/standard-chartered-revises-bitcoin-price-targets-on-ai-threats?.tsrc=rss"
+  },
+  {
    "published": "2026-12-04T23:59:34Z",
    "source": "CoinDesk",
    "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
@@ -801,52 +895,10 @@
    "link": "https://www.trefis.com/stock/spy/articles/631316/buying-spy-at-once-won-38-of-47-dips/2026-12-04?.tsrc=rss"
   },
   {
-   "published": "2026-12-04T23:35:02Z",
-   "source": "Yahoo Finance",
-   "title": "Prediction: Nvidia Will Be a $5 Trillion Company Again. Here's When I Think It'll Happen.",
-   "link": "https://www.fool.com/investing/2026/12/04/prediction-nvidia-will-be-a-5-trillion-company-again-here-s-when-i-think-it-ll-happen/?.tsrc=rss"
-  },
-  {
    "published": "2026-12-04T23:34:48Z",
    "source": "CNBC",
    "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
    "link": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html"
-  },
-  {
-   "published": "2026-12-04T23:30:00Z",
-   "source": "Yahoo Finance",
-   "title": "Trump tells Congress to go easy on Jensen Huang after blistering testimony: 'I personally don’t want to lose Babe Ruth'",
-   "link": "https://finance.yahoo.com/technology/ai/articles/trump-tells-congress-easy-jensen-233000527.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-04T23:29:19Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia delays 10-Q report after revealing a breakdown in internal safeguards. What else don't investors know?",
-   "link": "https://finance.yahoo.com/technology/article/nvidia-delays-10-q-report-after-revealing-a-breakdown-in-internal-safeguards-what-else-dont-investors-know-232919684.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-04T23:25:02Z",
-   "source": "Yahoo Finance",
-   "title": "Only 1 of These 2 eVTOL Stocks Is Likely to Set Investors Up for Life. Here's My Pick.",
-   "link": "https://www.fool.com/investing/2026/12/04/only-1-of-these-2-evtol-stocks-is-likely-to-set-investors-up-for-life-here-s-my-pick/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-04T23:22:00Z",
-   "source": "Yahoo Finance",
-   "title": "Jensen Huang and Good Governance",
-   "link": "https://finance.yahoo.com/m/98ef54f5-01ae-3b65-b1d2-6d523d9282e3/jensen-huang-and-good.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-04T23:19:50Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-misses-sec-deadline-filing-231950246.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-04T23:10:25Z",
-   "source": "Yahoo Finance",
-   "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q Filing; Fed Rate Hike, 23-Hour Trading Ahead",
-   "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss"
   },
   {
    "published": "2026-12-04T23:08:22Z",
@@ -855,46 +907,16 @@
    "link": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank"
   },
   {
-   "published": "2026-12-04T23:07:00Z",
-   "source": "Yahoo Finance",
-   "title": "Jim Cramer sends strong signal on 3 popular AI stocks",
-   "link": "https://www.thestreet.com/investing/jim-cramer-sends-strong-signal-on-3-popular-ai-stocks?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-04T23:05:02Z",
-   "source": "Yahoo Finance",
-   "title": "Why Bitcoin Keeps Falling",
-   "link": "https://www.fool.com/investing/2026/12/04/why-bitcoin-keeps-falling/?.tsrc=rss"
-  },
-  {
    "published": "2026-12-04T22:58:08Z",
    "source": "Yahoo Finance",
    "title": "S&P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin — NVDA, TSLA, IBM, ANT In Focus",
    "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN?.tsrc=rss"
   },
   {
-   "published": "2026-12-04T22:55:00Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia Stock Drops Further on 10-Q Delay. The Huang 2.0 Era Is Looking Chaotic.",
-   "link": "https://finance.yahoo.com/m/f0363f37-a907-3488-80bd-cb1c375d4eb1/nvidia-stock-drops-further-on.html?.tsrc=rss"
-  },
-  {
    "published": "2026-12-04T22:54:00Z",
    "source": "Yahoo Finance",
    "title": "Warren Buffett: How He Did It",
    "link": "https://finance.yahoo.com/m/77cb51a3-c2dc-3788-b534-0006350f94b0/warren-buffett%3A-how-he-did-it.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-04T22:52:09Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia Stock (NVDA) Dives over 7% Despite Praise from Goldman Sachs",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-nvda-dives-over-225209736.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-04T22:50:00Z",
-   "source": "Yahoo Finance",
-   "title": "We Found a Use for AI: SEC Filings",
-   "link": "https://finance.yahoo.com/m/765dedca-3249-3335-81c4-66dc2101f9b6/we-found-a-use-for-ai%3A-sec.html?.tsrc=rss"
   },
   {
    "published": "2026-12-04T22:49:55Z",
@@ -909,18 +931,6 @@
    "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "published": "2026-12-04T22:43:46Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia is investigating Jensen Huang over conflicts of interest",
-   "link": "https://www.cnn.com/2026/12/04/tech/nvidia-investigates-jensen-huang-delays-report?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-04T22:41:00Z",
-   "source": "Yahoo Finance",
-   "title": "Samsung Weighs Buying AI Cooling Firm Modexus for $15 Billion, Report Says",
-   "link": "https://finance.yahoo.com/m/82fd964d-1afb-3d1b-a4dd-e1b6dddfc287/samsung-weighs-buying-ai.html?.tsrc=rss"
-  },
-  {
    "published": "2026-12-04T22:35:00Z",
    "source": "Yahoo Finance",
    "title": "Post-AI Encryption: What the Federal Warning Means for Your Organization, and What to Do First",
@@ -931,12 +941,6 @@
    "source": "Cointelegraph",
    "title": "Here’s what happened in crypto today",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-04T22:27:36Z",
-   "source": "Yahoo Finance",
-   "title": "NVIDIA delays quarterly filing amid Huang probe and control failures",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-delays-quarterly-filing-amid-222736785.html?.tsrc=rss"
   },
   {
    "published": "2026-12-04T22:19:12Z",
@@ -955,12 +959,6 @@
    "source": "CNBC",
    "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
    "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
-  },
-  {
-   "published": "2026-12-04T21:59:18Z",
-   "source": "Yahoo Finance",
-   "title": "Trump Says TSMC Has “Close to 100% of the Market.” Its $265 Billion U.S. Investment Has a Price",
-   "link": "https://www.tikr.com/blog/trump-says-tsmc-has-close-to-100-of-the-market-its-265-billion-u-s-investment-has-a-price?ref=yahoofinance&tlnk=yf-261204-gxc934gm&.tsrc=rss"
   }
  ]
 }
