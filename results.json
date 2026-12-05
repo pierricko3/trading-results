@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T04:00:35Z",
+ "generated_at": "2026-12-05T05:50:48Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.85,
   "cash": 96.85,
   "perf_pct": -0.0315,
-  "bench_pct": -0.2562,
+  "bench_pct": -0.2519,
   "drawdown": 0.0337,
   "halted": false,
   "trade_count": 12
@@ -16,11 +16,11 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 44101.2,
+   "price": 44532.36,
    "trend": "baissière",
-   "score": -0.365,
-   "news_score": -0.344,
-   "news_conf": 0.384,
+   "score": -0.364,
+   "news_score": -0.341,
+   "news_conf": 0.381,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": [
@@ -29,11 +29,11 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1388.1,
+   "price": 1404.75,
    "trend": "baissière",
-   "score": -0.268,
-   "news_score": 0.258,
-   "news_conf": 0.173,
+   "score": -0.272,
+   "news_score": 0.254,
+   "news_conf": 0.146,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": [
@@ -42,11 +42,11 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 56.18,
+   "price": 57.38,
    "trend": "baissière",
    "score": -0.292,
-   "news_score": 0.012,
-   "news_conf": 0.055,
+   "news_score": 0.006,
+   "news_conf": 0.027,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": []
@@ -55,9 +55,9 @@
    "symbol": "NVDA",
    "price": 138.6300048828125,
    "trend": "baissière",
-   "score": -0.349,
-   "news_score": -0.251,
-   "news_conf": 0.406,
+   "score": -0.347,
+   "news_score": -0.25,
+   "news_conf": 0.393,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": [
@@ -69,9 +69,9 @@
    "symbol": "AAPL",
    "price": 345.69000244140625,
    "trend": "neutre",
-   "score": -0.024,
-   "news_score": -0.09,
-   "news_conf": 0.11,
+   "score": -0.02,
+   "news_score": -0.045,
+   "news_conf": 0.055,
    "tech_score": -0.042,
    "in_position": false,
    "patterns": [
@@ -84,9 +84,9 @@
    "symbol": "SPY",
    "price": 728.1599731445312,
    "trend": "baissière",
-   "score": -0.224,
-   "news_score": 0.032,
-   "news_conf": 0.319,
+   "score": -0.227,
+   "news_score": 0.016,
+   "news_conf": 0.279,
    "tech_score": -0.51,
    "in_position": false,
    "patterns": []
@@ -191,11 +191,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1795672242,
-   99.81,
-   83.99
-  ],
   [
    1795680030,
    99.81,
@@ -640,13 +635,18 @@
    1796443230,
    96.85,
    74.38
+  ],
+  [
+   1796449843,
+   96.85,
+   74.81
   ]
  ],
  "last_directive": {
   "regime": "neutral",
   "assets_annotated": 2,
-  "text": "Stress concentré sur techs IA, Nvidia et bitcoin ; pas de stress macro concret confirmé. Titres datés < 3 h. 3 sources : Yahoo Finance, CNBC, Decrypt. — Au 04/12 (titres datés < 3 h) : ventes sur les techs IA après le rapport sur les revenus d'OpenAI ; Nvidia en baisse, 10-Q en retard (Yahoo Finance",
-  "received_at": "2026-12-04T20:50:40Z"
+  "text": "Stress concentré sur Nvidia et le bitcoin (appels de marge), S&P 500 sous support ; pas d'indicateur macro concret confirmé. Titres datés < 3 h. 3 sources : Yahoo Finance, CoinDesk, CNBC. — Au 05/12 (titres datés < 3 h) : Nasdaq et S&P 500 clôturent en baisse, Nvidia faible (10-Q reporté, enquête su",
+  "received_at": "2026-12-05T05:50:43Z"
  },
  "indicators": {
   "fear_greed": {
@@ -657,10 +657,10 @@
  },
  "indicator_stress": "",
  "directive_track_record": {
-  "n": 72,
-  "pending": 4,
-  "hit_rate": 0.5138888888888888,
-  "mean_signed": 0.008981650060720794,
+  "n": 73,
+  "pending": 5,
+  "hit_rate": 0.5205479452054794,
+  "mean_signed": 0.010790630051696774,
   "enough": true,
   "min_sample": 20,
   "by_symbol": {
@@ -673,8 +673,8 @@
     "hit_rate": 0.25
    },
    "BTC/USDT": {
-    "n": 24,
-    "hit_rate": 0.625
+    "n": 25,
+    "hit_rate": 0.64
    },
    "NVDA": {
     "n": 31,
@@ -781,6 +781,18 @@
  },
  "headlines": [
   {
+   "published": "2026-12-05T04:55:39Z",
+   "source": "Yahoo Finance",
+   "title": "Jensen Huang Reveals Nvidia’s New Chip-Tracking Technology Is Monitoring 100K GPUs Amid China Smuggling Concerns",
+   "link": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-reveals-nvidia-chip-tracking-tech-china-smuggling-concerns/cN5JANKR9sp?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-05T04:13:21Z",
+   "source": "Yahoo Finance",
+   "title": "3 AI Chip Stocks Investors May Watch After Nvidia Control Weakness Disclosure",
+   "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-investors-041321943.html?.tsrc=rss"
+  },
+  {
    "published": "2026-12-05T03:14:35Z",
    "source": "Yahoo Finance",
    "title": "3 AI Infrastructure Stocks Investors Are Watching Beyond Nvidia Stock",
@@ -820,7 +832,7 @@
    "published": "2026-12-05T01:34:49Z",
    "source": "Yahoo Finance",
    "title": "Nvidia delays quarterly report over Huang’s affair",
-   "link": "https://www.telegraph.co.uk/business/2026/12/05/nvidia-delays-quarterly-report-over-jensen-huang-affair/?.tsrc=rss"
+   "link": "https://uk.finance.yahoo.com/news/nvidia-delays-quarterly-report-over-013449566.html?.tsrc=rss"
   },
   {
    "published": "2026-12-05T01:34:31Z",
@@ -857,12 +869,6 @@
    "source": "Yahoo Finance",
    "title": "Is a Japan-Style Downturn Possible in the U.S.?",
    "link": "https://www.fool.com/investing/2026/12/04/is-a-japan-style-downturn-possible-in-the-us/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-05T00:55:00Z",
-   "source": "Yahoo Finance",
-   "title": "Review & Preview: Endless Volatility",
-   "link": "https://finance.yahoo.com/m/b9e906b6-1b42-3bf7-831d-2dec91d04d8e/review-%26-preview%3A-endless.html?.tsrc=rss"
   },
   {
    "published": "2026-12-05T00:42:01Z",
@@ -953,12 +959,6 @@
    "source": "Decrypt",
    "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
    "link": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation"
-  },
-  {
-   "published": "2026-12-04T22:03:36Z",
-   "source": "CNBC",
-   "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
-   "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
   }
  ]
 }
