@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T20:00:34Z",
+ "generated_at": "2026-12-05T20:50:44Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.85,
   "cash": 96.85,
   "perf_pct": -0.0315,
-  "bench_pct": -0.2632,
+  "bench_pct": -0.2627,
   "drawdown": 0.0337,
   "halted": false,
   "trade_count": 12
@@ -16,22 +16,22 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 43243.5,
+   "price": 43277.54,
    "trend": "baissière",
-   "score": -0.341,
-   "news_score": -0.305,
-   "news_conf": 0.29,
+   "score": -0.315,
+   "news_score": -0.152,
+   "news_conf": 0.265,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": []
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1314.53,
+   "price": 1319.11,
    "trend": "baissière",
-   "score": -0.197,
-   "news_score": 0.227,
-   "news_conf": 0.252,
+   "score": -0.179,
+   "news_score": 0.363,
+   "news_conf": 0.246,
    "tech_score": -0.508,
    "in_position": false,
    "patterns": [
@@ -41,11 +41,11 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 56.3,
+   "price": 56.38,
    "trend": "baissière",
-   "score": -0.294,
-   "news_score": -0.023,
-   "news_conf": 0.132,
+   "score": -0.285,
+   "news_score": 0.113,
+   "news_conf": 0.126,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": []
@@ -54,9 +54,9 @@
    "symbol": "NVDA",
    "price": 138.6300048828125,
    "trend": "baissière",
-   "score": -0.228,
-   "news_score": 0.267,
-   "news_conf": 0.44,
+   "score": -0.236,
+   "news_score": 0.259,
+   "news_conf": 0.4,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": [
@@ -68,9 +68,9 @@
    "symbol": "AAPL",
    "price": 345.69000244140625,
    "trend": "neutre",
-   "score": -0.076,
-   "news_score": -0.222,
-   "news_conf": 0.47,
+   "score": -0.073,
+   "news_score": -0.236,
+   "news_conf": 0.415,
    "tech_score": -0.042,
    "in_position": false,
    "patterns": [
@@ -83,9 +83,9 @@
    "symbol": "SPY",
    "price": 728.1599731445312,
    "trend": "baissière",
-   "score": -0.199,
-   "news_score": 0.211,
-   "news_conf": 0.26,
+   "score": -0.181,
+   "news_score": 0.356,
+   "news_conf": 0.25,
    "tech_score": -0.51,
    "in_position": false,
    "patterns": []
@@ -190,11 +190,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1795726241,
-   99.81,
-   84.1
-  ],
   [
    1795728650,
    99.81,
@@ -639,13 +634,18 @@
    1796500830,
    96.85,
    73.68
+  ],
+  [
+   1796503839,
+   96.85,
+   73.73
   ]
  ],
  "last_directive": {
   "regime": "neutral",
   "assets_annotated": 0,
-  "text": "Aucune source récente à date vérifiable (résultats RSS du bot inaccessibles, recherche web sans dates fiables). Pas d'indicateur concret : régime neutre par prudence. — Au 05/12 : aucun article à date vérifiable (< 36 h) n'a pu être confirmé ; aucun actif annoté, le bot applique ses propres règles. ",
-  "received_at": "2026-12-05T13:50:43Z"
+  "text": "Aucune source récente à date vérifiable (RSS du bot inaccessible, recherche web sans dates fiables ni contenu). Pas d'indicateur concret : neutre par prudence. — Au 05/12 soir : aucun article à date vérifiable (< 36 h) confirmé ; aucun actif annoté, le bot applique ses propres règles. · Samedi : mar",
+  "received_at": "2026-12-05T20:50:39Z"
  },
  "indicators": {
   "fear_greed": {
@@ -780,10 +780,46 @@
  },
  "headlines": [
   {
+   "published": "2026-12-05T20:20:02Z",
+   "source": "Yahoo Finance",
+   "title": "What $5,000 Invested in Enterprise Products Partners Pays You in Dividends Every Year",
+   "link": "https://www.fool.com/investing/2026/12/05/what-usd5000-invested-in-enterprise-products-partners-pays-you-in-dividends-every-year/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-05T20:19:47Z",
+   "source": "Yahoo Finance",
+   "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do",
+   "link": "https://www.fool.com/investing/2026/12/05/microsoft-stock-just-lost-usd320-billion-in-a-week-more-than-nvidia-here-s-what-investors-should-do/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-05T20:18:02Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia Is 42% Off Its All-Time High. What Would Make This Dip Worth Buying?",
+   "link": "https://www.fool.com/investing/2026/12/05/nvidia-is-37-off-its-all-time-high-what-would-make-this-dip-worth-buying/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-05T20:09:51Z",
+   "source": "Yahoo Finance",
+   "title": "What Apple Shareholders Got Right",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/apple-shareholders-got-200951763.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-05T20:01:32Z",
+   "source": "Yahoo Finance",
+   "title": "Billionaire Duan Yongping’s H&H International Has 78% of Its $17.2 Billion Stock Portfolio in 3 Stocks, Led by Apple",
+   "link": "https://247wallst.com/investing/2026/12/05/billionaire-duan-yongpings-hh-international-has-78-of-its-17-2-billion-stock-portfolio-in-3-stocks-led-by-apple/?.tsrc=rss"
+  },
+  {
    "published": "2026-12-05T19:53:50Z",
    "source": "CNBC",
    "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
    "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html"
+  },
+  {
+   "published": "2026-12-05T19:50:02Z",
+   "source": "Yahoo Finance",
+   "title": "PepsiCo Stock Lagged the S&P 500 in 2026. Here's Why I'd Buy It Before the Year Ends.",
+   "link": "https://www.fool.com/investing/2026/12/05/pepsico-stock-lagged-the-sp-500-in-2026-heres-why-id-buy-it-before-the-year-ends/?.tsrc=rss"
   },
   {
    "published": "2026-12-05T19:38:02Z",
@@ -906,34 +942,10 @@
    "link": "https://finance.yahoo.com/markets/article/a-us-government-stake-in-nvidia-would-cost-more-than-300-billion-chart-of-the-day-162754505.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-05T16:22:48Z",
-   "source": "Yahoo Finance",
-   "title": "Retail investors dump stocks as AI buying surges",
-   "link": "https://www.usatoday.com/story/money/personal-finance/2026/12/05/retail-investors-dump-stocks-ai-nvidia/93090269007/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-05T16:11:41Z",
-   "source": "Yahoo Finance",
-   "title": "Getting a Year-End Bonus? What Vanguard Found About Investing It All at Once",
-   "link": "https://www.fool.com/investing/2026/12/05/getting-year-end-bonus-what-vanguard-found-about-investing-all-at-once/?.tsrc=rss"
-  },
-  {
    "published": "2026-12-05T16:10:48Z",
    "source": "CoinDesk",
    "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
    "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar"
-  },
-  {
-   "published": "2026-12-05T16:09:27Z",
-   "source": "Yahoo Finance",
-   "title": "Is Nvidia (NVDA) Entering Its Biggest Governance Crisis Yet?",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-entering-biggest-governance-160927264.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-05T16:08:35Z",
-   "source": "Yahoo Finance",
-   "title": "Chip Stocks Plunge as the SOX Falls 6.4% a Day After Topping 10,000",
-   "link": "https://247wallst.com/investing/2026/12/05/chip-stocks-plunge-as-the-sox-falls-6-4-a-day-after-topping-10000/?.tsrc=rss"
   },
   {
    "published": "2026-12-05T16:01:02Z",
@@ -946,18 +958,6 @@
    "source": "Yahoo Finance",
    "title": "A Government Shutdown Could Hit Dec. 11, the Same Week as the Fed Decision and CPI",
    "link": "https://247wallst.com/investing/2026/12/05/a-government-shutdown-could-hit-dec-11-the-same-week-as-the-fed-decision-and-cpi/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-05T15:23:35Z",
-   "source": "CNBC",
-   "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-   "link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
-  },
-  {
-   "published": "2026-12-05T15:01:02Z",
-   "source": "CNBC",
-   "title": "Trump names Michael Waltz as White House press secretary",
-   "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html"
   }
  ]
 }
