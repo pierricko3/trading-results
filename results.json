@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T05:50:47Z",
+ "generated_at": "2026-12-06T08:01:24Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.85,
   "cash": 96.85,
   "perf_pct": -0.0315,
-  "bench_pct": -0.2519,
+  "bench_pct": -0.2498,
   "drawdown": 0.0337,
   "halted": false,
   "trade_count": 12
@@ -16,12 +16,12 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 43967.67,
+   "price": 43999.61,
    "trend": "baissière",
-   "score": -0.22,
-   "news_score": -0.01,
-   "news_conf": 0.242,
-   "tech_score": -0.487,
+   "score": -0.282,
+   "news_score": -0.255,
+   "news_conf": 0.241,
+   "tech_score": -0.552,
    "in_position": false,
    "patterns": [
     "Doji (indécision) · volume faible",
@@ -30,38 +30,38 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1387.14,
+   "price": 1401.92,
    "trend": "baissière",
-   "score": -0.236,
-   "news_score": 0.304,
-   "news_conf": 0.15,
-   "tech_score": -0.58,
+   "score": -0.286,
+   "news_score": 0.152,
+   "news_conf": 0.075,
+   "tech_score": -0.65,
    "in_position": false,
    "patterns": [
-    "Avalement baissier · volume fort",
     "Marteau inversé (rebond possible)"
    ]
   },
   {
    "symbol": "SOL/USDT",
-   "price": 58.77,
+   "price": 59.29,
    "trend": "baissière",
-   "score": -0.232,
-   "news_score": 0.241,
-   "news_conf": 0.12,
-   "tech_score": -0.552,
+   "score": -0.266,
+   "news_score": 0.121,
+   "news_conf": 0.06,
+   "tech_score": -0.601,
    "in_position": false,
    "patterns": [
-    "Marteau inversé (rebond possible) · volume faible"
+    "Marteau inversé (rebond possible) · volume faible",
+    "Doji (indécision) · volume faible"
    ]
   },
   {
    "symbol": "NVDA",
    "price": 138.6300048828125,
    "trend": "baissière",
-   "score": -0.247,
-   "news_score": 0.292,
-   "news_conf": 0.283,
+   "score": -0.28,
+   "news_score": 0.071,
+   "news_conf": 0.316,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": [
@@ -73,9 +73,9 @@
    "symbol": "AAPL",
    "price": 345.69000244140625,
    "trend": "neutre",
-   "score": 0.179,
-   "news_score": 0.745,
-   "news_conf": 0.483,
+   "score": 0.155,
+   "news_score": 0.747,
+   "news_conf": 0.422,
    "tech_score": -0.042,
    "in_position": false,
    "patterns": [
@@ -88,9 +88,9 @@
    "symbol": "SPY",
    "price": 728.1599731445312,
    "trend": "baissière",
-   "score": -0.106,
-   "news_score": 0.678,
-   "news_conf": 0.331,
+   "score": -0.137,
+   "news_score": 0.589,
+   "news_conf": 0.285,
    "tech_score": -0.51,
    "in_position": false,
    "patterns": []
@@ -195,11 +195,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1795766430,
-   99.66,
-   84.87
-  ],
   [
    1795780830,
    99.53,
@@ -644,6 +639,11 @@
    1796536242,
    96.85,
    74.81
+  ],
+  [
+   1796544030,
+   96.85,
+   75.02
   ]
  ],
  "last_directive": {
@@ -661,10 +661,10 @@
  },
  "indicator_stress": "",
  "directive_track_record": {
-  "n": 76,
-  "pending": 3,
-  "hit_rate": 0.5263157894736842,
-  "mean_signed": 0.014188656618758655,
+  "n": 78,
+  "pending": 1,
+  "hit_rate": 0.5256410256410257,
+  "mean_signed": 0.013978219405113115,
   "enough": true,
   "min_sample": 20,
   "by_symbol": {
@@ -677,12 +677,12 @@
     "hit_rate": 0.25
    },
    "BTC/USDT": {
-    "n": 27,
-    "hit_rate": 0.6666666666666666
+    "n": 28,
+    "hit_rate": 0.6785714285714286
    },
    "NVDA": {
-    "n": 32,
-    "hit_rate": 0.5
+    "n": 33,
+    "hit_rate": 0.48484848484848486
    },
    "ETH/USDT": {
     "n": 2,
@@ -785,6 +785,42 @@
  },
  "headlines": [
   {
+   "published": "2026-12-06T07:50:02Z",
+   "source": "Yahoo Finance",
+   "title": "Why Is Nobody Talking About the Hidden Risk in a SpaceX and Tesla Merger?",
+   "link": "https://www.fool.com/investing/2026/12/06/why-is-nobody-talking-about-the-hidden-risk-in-a-spacex-and-tesla-merger/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T07:40:00Z",
+   "source": "Cointelegraph",
+   "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+   "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-06T07:00:00Z",
+   "source": "Yahoo Finance",
+   "title": "Trump’s crackdown on Chinese AI puts $300m Nscale funding deal at risk",
+   "link": "https://uk.finance.yahoo.com/news/trump-crackdown-chinese-ai-puts-070000200.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T06:58:02Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia Is Now the Cheapest of the \"Magnificent Seven\" Stocks. Is This a Once-in-a-Generation Buying Opportunity?",
+   "link": "https://www.fool.com/investing/2026/12/06/nvidia-is-now-the-cheapest-of-the-magnificent-seven-stocks-is-this-a-once-in-a-generation-buying-opportunity/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T06:00:01Z",
+   "source": "CNBC",
+   "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+   "link": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html"
+  },
+  {
+   "published": "2026-12-06T06:00:01Z",
+   "source": "CNBC",
+   "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+   "link": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html"
+  },
+  {
    "published": "2026-12-06T04:23:00Z",
    "source": "Yahoo Finance",
    "title": "Kevin O’Leary Says He ‘Got Slaughtered’ Before He Capped Every Stock at 5%. A 66-Year-Old With $1 Million in an S&P 500 Index Fund Is Over That Line 3 Times",
@@ -881,12 +917,6 @@
    "link": "https://247wallst.com/investing/2026/12/05/jim-cramer-says-put-half-your-savings-in-index-funds-as-a-hedge-against-your-own-mistakes/?.tsrc=rss"
   },
   {
-   "published": "2026-12-05T23:40:01Z",
-   "source": "Yahoo Finance",
-   "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
-   "link": "https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors/?.tsrc=rss"
-  },
-  {
    "published": "2026-12-05T23:33:04Z",
    "source": "Yahoo Finance",
    "title": "VTI Owns About 3,500 Stocks. This S&P Fund Owns About 1,500 for the Same 0.03% Fee",
@@ -933,36 +963,6 @@
    "source": "CNBC",
    "title": "Warren Buffett buried in 'small ceremony,' according to the AP",
    "link": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html"
-  },
-  {
-   "published": "2026-12-05T17:01:02Z",
-   "source": "Decrypt",
-   "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
-   "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp"
-  },
-  {
-   "published": "2026-12-05T17:00:02Z",
-   "source": "Yahoo Finance",
-   "title": "Palo Alto Jumped 14% as Cybersecurity Stocks Rallied. Fundamentals Don’t Fully Justify the Rally.",
-   "link": "https://www.barchart.com/story/news/9157017/palo-alto-jumped-14-as-cybersecurity-stocks-rallied-fundamentals-dont-fully-justify-the-rally?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-05T16:58:33Z",
-   "source": "CNBC",
-   "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-   "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
-  },
-  {
-   "published": "2026-12-05T16:10:48Z",
-   "source": "CoinDesk",
-   "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
-   "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar"
-  },
-  {
-   "published": "2026-12-05T16:01:02Z",
-   "source": "Decrypt",
-   "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
-   "link": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies"
   }
  ]
 }
