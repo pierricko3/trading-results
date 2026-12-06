@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T00:00:34Z",
+ "generated_at": "2026-12-06T04:00:34Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.85,
   "cash": 96.85,
   "perf_pct": -0.0315,
-  "bench_pct": -0.2623,
+  "bench_pct": -0.2504,
   "drawdown": 0.0337,
   "halted": false,
   "trade_count": 12
@@ -16,25 +16,26 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 43034.03,
+   "price": 44153.51,
    "trend": "baissière",
-   "score": -0.298,
-   "news_score": -0.038,
-   "news_conf": 0.246,
-   "tech_score": -0.65,
+   "score": -0.222,
+   "news_score": -0.019,
+   "news_conf": 0.243,
+   "tech_score": -0.487,
    "in_position": false,
    "patterns": [
-    "Doji (indécision) · volume faible"
+    "Doji (indécision) · volume faible",
+    "Avalement haussier · volume faible"
    ]
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1327.68,
+   "price": 1392.34,
    "trend": "baissière",
-   "score": -0.168,
-   "news_score": 0.466,
-   "news_conf": 0.242,
-   "tech_score": -0.51,
+   "score": -0.225,
+   "news_score": 0.358,
+   "news_conf": 0.181,
+   "tech_score": -0.58,
    "in_position": false,
    "patterns": [
     "Avalement baissier · volume fort",
@@ -43,12 +44,12 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 56.54,
+   "price": 59.2,
    "trend": "baissière",
-   "score": -0.205,
-   "news_score": 0.216,
-   "news_conf": 0.122,
-   "tech_score": -0.487,
+   "score": -0.233,
+   "news_score": 0.233,
+   "news_conf": 0.121,
+   "tech_score": -0.552,
    "in_position": false,
    "patterns": [
     "Marteau inversé (rebond possible) · volume faible"
@@ -59,8 +60,8 @@
    "price": 138.6300048828125,
    "trend": "baissière",
    "score": -0.225,
-   "news_score": 0.44,
-   "news_conf": 0.28,
+   "news_score": 0.47,
+   "news_conf": 0.26,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": [
@@ -72,9 +73,9 @@
    "symbol": "AAPL",
    "price": 345.69000244140625,
    "trend": "neutre",
-   "score": -0.025,
-   "news_score": -0.021,
-   "news_conf": 0.494,
+   "score": 0.112,
+   "news_score": 0.489,
+   "news_conf": 0.487,
    "tech_score": -0.042,
    "in_position": false,
    "patterns": [
@@ -87,9 +88,9 @@
    "symbol": "SPY",
    "price": 728.1599731445312,
    "trend": "baissière",
-   "score": -0.168,
-   "news_score": 0.464,
-   "news_conf": 0.242,
+   "score": -0.129,
+   "news_score": 0.607,
+   "news_conf": 0.301,
    "tech_score": -0.51,
    "in_position": false,
    "patterns": []
@@ -194,11 +195,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1795752030,
-   99.81,
-   84.68
-  ],
   [
    1795758643,
    99.72,
@@ -643,6 +639,11 @@
    1796515230,
    96.85,
    73.77
+  ],
+  [
+   1796529630,
+   96.85,
+   74.96
   ]
  ],
  "last_directive": {
@@ -784,16 +785,94 @@
  },
  "headlines": [
   {
+   "published": "2026-12-06T03:47:20Z",
+   "source": "Yahoo Finance",
+   "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
+   "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T03:46:14Z",
+   "source": "Yahoo Finance",
+   "title": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat?",
+   "link": "https://www.fool.com/investing/2026/12/05/could-ethereum-be-among-the-best-bets-to-survive-the-quantum-threat/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T03:31:34Z",
+   "source": "Yahoo Finance",
+   "title": "Cathie Wood and 19 Other Big Funds Bought Cerebras Last Quarter. George Soros and 9 Others Sold. Who’s Right?",
+   "link": "https://www.tikr.com/blog/cathie-wood-and-19-other-big-funds-bought-cerebras-last-quarter-george-soros-and-9-others-sold-whos-right?ref=yahoofinance&tlnk=yf-261205-j9m3r7gj&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T03:27:02Z",
+   "source": "Yahoo Finance",
+   "title": "I Wouldn't Sell Vanguard's Tech ETF Now. Here's What Would Change My Mind.",
+   "link": "https://www.fool.com/investing/2026/12/05/i-wouldn-t-sell-vanguard-s-tech-etf-now-here-s-what-would-change-my-mind/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T03:13:00Z",
+   "source": "Yahoo Finance",
+   "title": "‘It Would Be Precisely the Wrong Person Today,’ Jensen Huang Just Sent Nvidia Shareholders a Message About Who Runs the Company After Him. The Stock Lost More Than $1 Trillion While He Was Gone",
+   "link": "https://247wallst.com/investing/2026/12/05/it-would-be-precisely-the-wrong-person-today-jensen-huang-just-sent-nvidia-shareholders-a-message-about-who-runs-the-company-after-him-the-stock-lost-more-than-1-trillion-while-he-was-gone/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T02:59:02Z",
+   "source": "Yahoo Finance",
+   "title": "This AI Crypto Beat Bitcoin Over the Past 90 Days. But Does That Make It a Buy?",
+   "link": "https://www.fool.com/investing/2026/12/05/this-ai-crypto-beat-bitcoin-over-the-past-90-days-but-does-that-make-it-a-buy/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T02:03:00Z",
+   "source": "Yahoo Finance",
+   "title": "Apple, Google and Microsoft issue a rare warning on encryption",
+   "link": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T01:35:02Z",
+   "source": "Yahoo Finance",
+   "title": "3 Businesses That Get Better as They Get Bigger. I’d Hold Them for a Decade.",
+   "link": "https://www.fool.com/investing/2026/12/05/3-businesses-that-get-better-as-they-get-bigger-i-d-hold-them-for-a-decade/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T01:25:02Z",
+   "source": "Yahoo Finance",
+   "title": "Does Elon Musk Have the Votes for a Tesla-SpaceX Merger?",
+   "link": "https://www.fool.com/investing/2026/12/05/does-elon-musk-have-the-votes-for-a-tesla-spacex-merger/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T01:01:02Z",
+   "source": "Yahoo Finance",
+   "title": "Here's What Would Get Me off the Sidelines on Palantir Stock",
+   "link": "https://www.fool.com/investing/2026/12/05/here-s-what-would-get-me-off-the-sidelines-on-palantir-stock/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T00:50:02Z",
+   "source": "Yahoo Finance",
+   "title": "History Shows: Since 1946, 8 of 13 S&P 500 Bear Markets Also Had Recessions. Here's Why the Recent Stock Market Correction Might Not Be That Bad.",
+   "link": "https://www.fool.com/investing/2026/12/05/history-shows-since-1946-8-of-13-s-and-p-500-bear-markets-also-had-recessions-here-s-why-the-recent-stock-market-correction-might-not-be-that-bad/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T00:35:02Z",
+   "source": "Yahoo Finance",
+   "title": "Ford's Latest Move in Europe Shows Why Detroit Wants Chinese Cars Banned in America",
+   "link": "https://www.fool.com/investing/2026/12/05/ford-s-latest-move-in-europe-shows-why-detroit-wants-chinese-cars-banned-in-america/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T00:20:02Z",
+   "source": "Yahoo Finance",
+   "title": "Prediction: The AI Trade Will Do This by the End of 2027",
+   "link": "https://www.fool.com/investing/2026/12/05/prediction-the-ai-trade-will-do-this-by-the-end-of-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T00:17:56Z",
+   "source": "Yahoo Finance",
+   "title": "Jim Cramer Says Put Half Your Savings in Index Funds as a Hedge Against Your Own Mistakes",
+   "link": "https://247wallst.com/investing/2026/12/05/jim-cramer-says-put-half-your-savings-in-index-funds-as-a-hedge-against-your-own-mistakes/?.tsrc=rss"
+  },
+  {
    "published": "2026-12-05T23:40:01Z",
    "source": "Yahoo Finance",
    "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
    "link": "https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-05T23:36:05Z",
-   "source": "Yahoo Finance",
-   "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
-   "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss"
   },
   {
    "published": "2026-12-05T23:33:04Z",
@@ -820,76 +899,10 @@
    "link": "https://www.fool.com/investing/2026/12/05/amd-and-nvidia-are-2-of-the-leading-ai-chip-companies-here-s-the-one-i-d-invest-in-today/?.tsrc=rss"
   },
   {
-   "published": "2026-12-05T23:11:37Z",
-   "source": "Yahoo Finance",
-   "title": "3 AI Chip Stocks to Watch Beyond Nvidia Stock้อน",
-   "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-watch-231137793.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-05T22:38:00Z",
-   "source": "Yahoo Finance",
-   "title": "‘I Don’t Dispute That There Is Smuggling’: 5 Takeaways From Nvidia CEO Jensen Huang’s House Interview",
-   "link": "https://finance.yahoo.com/m/6d78d3e2-1995-3655-9cbc-580ff46b31fc/%E2%80%98i-don%E2%80%99t-dispute-that-there.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-05T22:30:05Z",
-   "source": "Yahoo Finance",
-   "title": "Maybe We'd Like to See These Guys Broken Up': Elizabeth Warren Takes Aim at Nvidia",
-   "link": "https://finance.yahoo.com/technology/articles/maybe-wed-see-guys-broken-223005021.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-05T21:51:33Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia faces major governance and financial transparency risk",
-   "link": "https://www.thestreet.com/investing/nvidia-sec-filing-governance-crisis?.tsrc=rss"
-  },
-  {
    "published": "2026-12-05T21:33:46Z",
    "source": "CNBC",
    "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
    "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html"
-  },
-  {
-   "published": "2026-12-05T21:30:02Z",
-   "source": "Yahoo Finance",
-   "title": "Better AI Stock: Anthropic vs. Nvidia",
-   "link": "https://www.fool.com/investing/2026/12/05/better-ai-stock-anthropic-vs-nvidia/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-05T21:25:02Z",
-   "source": "Yahoo Finance",
-   "title": "Lucid’s Deliveries Slipped. Gravity Gave Investors an Intriguing Silver Lining.",
-   "link": "https://www.fool.com/investing/2026/12/05/lucid-s-deliveries-slipped-gravity-gave-investors-an-intriguing-silver-lining/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-05T21:05:02Z",
-   "source": "Yahoo Finance",
-   "title": "SpaceX’s Starlink Nearly Doubled Its Subscribers While Revenue per User Slid 17%",
-   "link": "https://www.fool.com/investing/2026/12/05/spacex-starlink-doubled-subscribers-while-revenue-per-user-slid-17/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-05T20:50:02Z",
-   "source": "Yahoo Finance",
-   "title": "Eli Lilly Stock Is Near $1,400 a Share. Is a Stock Split Next?",
-   "link": "https://www.fool.com/investing/2026/12/05/eli-lilly-stock-is-near-1400-a-share-is-a-stock-split-next/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-05T20:20:02Z",
-   "source": "Yahoo Finance",
-   "title": "What $5,000 Invested in Enterprise Products Partners Pays You in Dividends Every Year",
-   "link": "https://www.fool.com/investing/2026/12/05/what-usd5000-invested-in-enterprise-products-partners-pays-you-in-dividends-every-year/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-05T20:19:47Z",
-   "source": "Yahoo Finance",
-   "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do",
-   "link": "https://www.fool.com/investing/2026/12/05/microsoft-stock-just-lost-usd320-billion-in-a-week-more-than-nvidia-here-s-what-investors-should-do/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-05T20:18:02Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia Is 42% Off Its All-Time High. What Would Make This Dip Worth Buying?",
-   "link": "https://www.fool.com/investing/2026/12/05/nvidia-is-37-off-its-all-time-high-what-would-make-this-dip-worth-buying/?.tsrc=rss"
   },
   {
    "published": "2026-12-05T20:09:51Z",
@@ -904,22 +917,16 @@
    "link": "https://247wallst.com/investing/2026/12/05/billionaire-duan-yongpings-hh-international-has-78-of-its-17-2-billion-stock-portfolio-in-3-stocks-led-by-apple/?.tsrc=rss"
   },
   {
-   "published": "2026-12-05T19:50:02Z",
-   "source": "Yahoo Finance",
-   "title": "PepsiCo Stock Lagged the S&P 500 in 2026. Here's Why I'd Buy It Before the Year Ends.",
-   "link": "https://www.fool.com/investing/2026/12/05/pepsico-stock-lagged-the-sp-500-in-2026-heres-why-id-buy-it-before-the-year-ends/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-05T19:38:02Z",
-   "source": "Yahoo Finance",
-   "title": "Down 27% in the Past Month, Is Nvidia a No-Brainer Buy After Its Latest Earnings Report?",
-   "link": "https://www.fool.com/investing/2026/12/05/down-27-in-the-past-month-is-nvidia-a-no-brainer-buy-after-its-latest-earnings-report/?.tsrc=rss"
-  },
-  {
    "published": "2026-12-05T19:16:29Z",
    "source": "CNBC",
    "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
    "link": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html"
+  },
+  {
+   "published": "2026-12-05T18:30:02Z",
+   "source": "Yahoo Finance",
+   "title": "Siri, Buy Me an iPhone: What Apple’s Bet on AI Commerce Means for AAPL Stock",
+   "link": "https://www.barchart.com/story/news/9157524/siri-buy-me-an-iphone-what-apples-bet-on-ai-commerce-means-for-aapl-stock?.tsrc=rss"
   },
   {
    "published": "2026-12-05T17:56:00Z",
@@ -956,12 +963,6 @@
    "source": "CoinDesk",
    "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
    "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar"
-  },
-  {
-   "published": "2026-12-05T16:01:02Z",
-   "source": "Decrypt",
-   "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
-   "link": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies"
   }
  ]
 }
