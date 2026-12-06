@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T20:50:46Z",
+ "generated_at": "2026-12-06T21:30:55Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.85,
   "cash": 96.85,
   "perf_pct": -0.0315,
-  "bench_pct": -0.2351,
+  "bench_pct": -0.2362,
   "drawdown": 0.0337,
   "halted": false,
   "trade_count": 12
@@ -16,11 +16,11 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 46729.04,
+   "price": 46677.91,
    "trend": "baissière",
-   "score": -0.261,
-   "news_score": 0.156,
-   "news_conf": 0.109,
+   "score": -0.258,
+   "news_score": 0.203,
+   "news_conf": 0.114,
    "tech_score": -0.601,
    "in_position": false,
    "patterns": [
@@ -30,11 +30,11 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1452.93,
+   "price": 1444.8,
    "trend": "baissière",
    "score": -0.257,
-   "news_score": 0.005,
-   "news_conf": 0.002,
+   "news_score": 0.002,
+   "news_conf": 0.001,
    "tech_score": -0.57,
    "in_position": false,
    "patterns": [
@@ -43,11 +43,11 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 62.13,
+   "price": 61.91,
    "trend": "neutre",
    "score": -0.023,
-   "news_score": 0.004,
-   "news_conf": 0.002,
+   "news_score": 0.002,
+   "news_conf": 0.001,
    "tech_score": -0.052,
    "in_position": false,
    "patterns": [
@@ -58,9 +58,9 @@
    "symbol": "NVDA",
    "price": 138.6300048828125,
    "trend": "baissière",
-   "score": -0.304,
-   "news_score": -0.16,
-   "news_conf": 0.126,
+   "score": -0.306,
+   "news_score": -0.205,
+   "news_conf": 0.123,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": [
@@ -72,9 +72,9 @@
    "symbol": "AAPL",
    "price": 345.69000244140625,
    "trend": "neutre",
-   "score": -0.018,
-   "news_score": 0.047,
-   "news_conf": 0.024,
+   "score": -0.019,
+   "news_score": 0.023,
+   "news_conf": 0.012,
    "tech_score": -0.042,
    "in_position": false,
    "patterns": [
@@ -87,9 +87,9 @@
    "symbol": "SPY",
    "price": 728.1599731445312,
    "trend": "baissière",
-   "score": -0.177,
-   "news_score": 0.448,
-   "news_conf": 0.215,
+   "score": -0.17,
+   "news_score": 0.474,
+   "news_conf": 0.228,
    "tech_score": -0.51,
    "in_position": false,
    "patterns": []
@@ -194,11 +194,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1795815048,
-   99.06,
-   84.18
-  ],
   [
    1795824030,
    99.06,
@@ -643,6 +638,11 @@
    1796590240,
    96.85,
    76.49
+  ],
+  [
+   1796592650,
+   96.85,
+   76.38
   ]
  ],
  "last_directive": {
@@ -784,6 +784,12 @@
  },
  "headlines": [
   {
+   "published": "2026-12-06T20:59:22Z",
+   "source": "Yahoo Finance",
+   "title": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
+   "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-due-with.html?.tsrc=rss"
+  },
+  {
    "published": "2026-12-06T20:36:32Z",
    "source": "CNBC",
    "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
@@ -818,12 +824,6 @@
    "source": "Yahoo Finance",
    "title": "Nvidia Is Expected to Miss Its 10-Q Deadline. Here's What Happened the Last Time, in 2006.",
    "link": "https://www.fool.com/investing/2026/12/06/nvidia-is-expected-to-miss-its-10-q-deadline-here-s-what-happened-the-last-time-in-2006/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-06T20:10:14Z",
-   "source": "Yahoo Finance",
-   "title": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
-   "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-due-with.html?.tsrc=rss"
   },
   {
    "published": "2026-12-06T19:50:58Z",
