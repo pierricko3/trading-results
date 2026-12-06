@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T20:00:35Z",
+ "generated_at": "2026-12-06T20:50:46Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.85,
   "cash": 96.85,
   "perf_pct": -0.0315,
-  "bench_pct": -0.2356,
+  "bench_pct": -0.2351,
   "drawdown": 0.0337,
   "halted": false,
   "trade_count": 12
@@ -16,11 +16,11 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 46698.27,
+   "price": 46729.04,
    "trend": "baissière",
-   "score": -0.267,
-   "news_score": 0.062,
-   "news_conf": 0.098,
+   "score": -0.261,
+   "news_score": 0.156,
+   "news_conf": 0.109,
    "tech_score": -0.601,
    "in_position": false,
    "patterns": [
@@ -30,11 +30,11 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1450.74,
+   "price": 1452.93,
    "trend": "baissière",
    "score": -0.257,
-   "news_score": 0.009,
-   "news_conf": 0.005,
+   "news_score": 0.005,
+   "news_conf": 0.002,
    "tech_score": -0.57,
    "in_position": false,
    "patterns": [
@@ -43,11 +43,11 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 62.01,
+   "price": 62.13,
    "trend": "neutre",
    "score": -0.023,
-   "news_score": 0.008,
-   "news_conf": 0.004,
+   "news_score": 0.004,
+   "news_conf": 0.002,
    "tech_score": -0.052,
    "in_position": false,
    "patterns": [
@@ -58,9 +58,9 @@
    "symbol": "NVDA",
    "price": 138.6300048828125,
    "trend": "baissière",
-   "score": -0.298,
-   "news_score": -0.071,
-   "news_conf": 0.132,
+   "score": -0.304,
+   "news_score": -0.16,
+   "news_conf": 0.126,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": [
@@ -72,9 +72,9 @@
    "symbol": "AAPL",
    "price": 345.69000244140625,
    "trend": "neutre",
-   "score": -0.016,
-   "news_score": 0.094,
-   "news_conf": 0.049,
+   "score": -0.018,
+   "news_score": 0.047,
+   "news_conf": 0.024,
    "tech_score": -0.042,
    "in_position": false,
    "patterns": [
@@ -87,9 +87,9 @@
    "symbol": "SPY",
    "price": 728.1599731445312,
    "trend": "baissière",
-   "score": -0.188,
-   "news_score": 0.396,
-   "news_conf": 0.19,
+   "score": -0.177,
+   "news_score": 0.448,
+   "news_conf": 0.215,
    "tech_score": -0.51,
    "in_position": false,
    "patterns": []
@@ -194,11 +194,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1795812639,
-   99.06,
-   84.21
-  ],
   [
    1795815048,
    99.06,
@@ -643,13 +638,18 @@
    1796587230,
    96.85,
    76.44
+  ],
+  [
+   1796590240,
+   96.85,
+   76.49
   ]
  ],
  "last_directive": {
   "regime": "neutral",
   "assets_annotated": 0,
-  "text": "Dimanche, marchés US fermés. Titres Yahoo Finance (marché en correction, rotation hors IA) et CNBC, sans indicateur concret et confirmé pour risk_off. 2 sources : Yahoo Finance, CNBC. — Dimanche 06/12 : marchés US fermés, seul le crypto est actif. Titres datés du jour surtout des articles d'opinion ",
-  "received_at": "2026-12-06T13:50:43Z"
+  "text": "Dimanche soir, marchés US fermés. Titres datés du jour (Yahoo Finance, CNBC, CoinDesk) surtout des analyses d'opinion ; aucun indicateur concret et confirmé pour risk_off. 3 sources. — Dimanche 06/12 soir : marchés US fermés, seul le crypto est actif. Titres datés du jour (Yahoo Finance, CNBC, CoinD",
+  "received_at": "2026-12-06T20:50:40Z"
  },
  "indicators": {
   "fear_greed": {
@@ -784,10 +784,52 @@
  },
  "headlines": [
   {
-   "published": "2026-12-06T19:49:33Z",
+   "published": "2026-12-06T20:36:32Z",
+   "source": "CNBC",
+   "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
+   "link": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html"
+  },
+  {
+   "published": "2026-12-06T20:35:02Z",
+   "source": "Yahoo Finance",
+   "title": "Is Sandisk Stock a Buy Right Now?",
+   "link": "https://www.fool.com/investing/2026/12/06/is-sandisk-stock-a-buy-right-now/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T20:33:02Z",
+   "source": "Yahoo Finance",
+   "title": "1 Reason IBM Could Be the Best Quantum Computing Stock to Buy Before 2027",
+   "link": "https://www.fool.com/investing/2026/12/06/1-reason-ibm-could-be-the-best-quantum-computing-stock-to-buy-before-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T20:23:06Z",
+   "source": "CNBC",
+   "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+   "link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
+  },
+  {
+   "published": "2026-12-06T20:19:09Z",
+   "source": "Yahoo Finance",
+   "title": "She’ll Move Her $40,000 Emergency Fund Into Stocks Because Her LTC Policy Has Her Covered. The First 90 Days Will Cost Her $27,000 in Shares",
+   "link": "https://247wallst.com/personal-finance/2026/12/06/shell-move-her-40000-emergency-fund-into-stocks-because-her-ltc-policy-has-her-covered-the-first-90-days-will-cost-her-27000-in-shares/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T20:15:47Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia Is Expected to Miss Its 10-Q Deadline. Here's What Happened the Last Time, in 2006.",
+   "link": "https://www.fool.com/investing/2026/12/06/nvidia-is-expected-to-miss-its-10-q-deadline-here-s-what-happened-the-last-time-in-2006/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T20:10:14Z",
    "source": "Yahoo Finance",
    "title": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
    "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-due-with.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T19:50:58Z",
+   "source": "Yahoo Finance",
+   "title": "Walmart and Costco Trade at 40-50x, Micron at 4x. D.A. Wallach Sees “Tremendous Undervaluation”",
+   "link": "https://www.tikr.com/blog/walmart-and-costco-trade-at-40-50x-micron-at-4x-d-a-wallach-sees-tremendous-undervaluation?ref=yahoofinance&tlnk=yf-261206-686rq66v&.tsrc=rss"
   },
   {
    "published": "2026-12-06T19:35:02Z",
@@ -800,6 +842,12 @@
    "source": "Yahoo Finance",
    "title": "1 Reason Quantum Computing Inc. (QUBT) Could Be the Best Quantum Computing Stock to Buy Before 2027",
    "link": "https://www.fool.com/investing/2026/12/06/1-reason-quantum-computing-inc-qubt-could-be-the-best-quantum-computing-stock-to-buy-before-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T19:30:06Z",
+   "source": "Yahoo Finance",
+   "title": "No Customer Is as Demanding as Elon': Michael Dell on Building Musk's AI Supercomputer in 122 Days",
+   "link": "https://finance.yahoo.com/technology/ai/articles/no-customer-demanding-elon-michael-193006224.html?.tsrc=rss"
   },
   {
    "published": "2026-12-06T19:30:00Z",
@@ -844,6 +892,12 @@
    "link": "https://finance.yahoo.com/markets/article/the-bubble-is-not-bursting-its-deflating-making-sense-of-a-volatile-ai-trade-190139914.html?.tsrc=rss"
   },
   {
+   "published": "2026-12-06T19:00:00Z",
+   "source": "Yahoo Finance",
+   "title": "Fed Interest Rates, Home Sales, Broadcom, Costco, Toll Brothers, Lululemon, and More to Watch This Week",
+   "link": "https://finance.yahoo.com/m/0e571dc3-4ef0-373a-bc48-cb115d67ccae/fed-interest-rates%2C-home.html?.tsrc=rss"
+  },
+  {
    "published": "2026-12-06T18:50:02Z",
    "source": "Yahoo Finance",
    "title": "2 Top Cloud Stocks to Buy for 2027 and Beyond",
@@ -868,22 +922,10 @@
    "link": "https://247wallst.com/investing/2026/12/06/annaly-capital-now-yields-16-9-but-its-10-year-annualized-return-is-just-4-2/?.tsrc=rss"
   },
   {
-   "published": "2026-12-06T18:11:02Z",
-   "source": "Yahoo Finance",
-   "title": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First?",
-   "link": "https://www.fool.com/investing/2026/12/06/anthropic-at-usd121-or-nvidia-at-usd139-which-ai-stock-would-i-buy-first/?.tsrc=rss"
-  },
-  {
    "published": "2026-12-06T18:09:42Z",
    "source": "Yahoo Finance",
    "title": "Gold and Silver Have Beaten Stocks Over the Past 5 Years. Is It Time to Buy the Dip?",
    "link": "https://www.fool.com/investing/2026/12/06/gold-and-silver-have-beaten-stocks-over-the-past-5-years-is-it-time-to-buy-the-dip/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-06T17:55:01Z",
-   "source": "Yahoo Finance",
-   "title": "Intel vs. Nvidia: With the AI Trade Under Pressure, Which Stock Is the Better Buy for 2027?",
-   "link": "https://www.fool.com/coverage/better-buy/2026/12/06/intel-vs-nvidia-with-the-ai-trade-under-pressure-which-stock-is-the-better-buy-for-2027/?.tsrc=rss"
   },
   {
    "published": "2026-12-06T17:33:52Z",
@@ -896,36 +938,6 @@
    "source": "CNBC",
    "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
    "link": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html"
-  },
-  {
-   "published": "2026-12-06T17:20:02Z",
-   "source": "Yahoo Finance",
-   "title": "Meta, Reddit, or AppLovin? Why Investors May Want to Pounce on 2 of These Ad Stocks Right Now but Wait on the Third.",
-   "link": "https://www.fool.com/investing/2026/12/06/meta-reddit-or-applovin-why-investors-may-want-to-pounce-on-2-of-these-ad-stocks-right-now-but-wait-on-the-third/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-06T17:18:00Z",
-   "source": "Yahoo Finance",
-   "title": "What SpaceX’s Plans to Rent AI Computing Capacity Means for Anthropic",
-   "link": "https://finance.yahoo.com/m/38068687-b131-306b-b686-596276e08279/what-spacex%E2%80%99s-plans-to-rent.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-06T17:11:21Z",
-   "source": "Yahoo Finance",
-   "title": "Is Corning (GLW) Reasonably Priced After A 310% Run?",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/corning-glw-reasonably-priced-310-171121431.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-06T16:52:02Z",
-   "source": "Yahoo Finance",
-   "title": "Gavin Baker Warns Huawei “May Catch Nvidia” in AI Hardware. That’s a Bigger Threat Than Lost China Sales",
-   "link": "https://www.tikr.com/blog/gavin-baker-warns-huawei-may-catch-nvidia-in-ai-hardware-thats-a-bigger-threat-than-lost-china-sales?ref=yahoofinance&tlnk=yf-261206-mm9rrw56&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-06T16:51:09Z",
-   "source": "Yahoo Finance",
-   "title": "Hyperscalers Are “Most Likely to Be Surprised on the Upside,” per Paul Kedrosky. OpenAI Isn’t.",
-   "link": "https://www.tikr.com/blog/hyperscalers-are-most-likely-to-be-surprised-on-the-upside-per-paul-kedrosky-openai-isnt?ref=yahoofinance&tlnk=yf-261206-q85rp9w2&.tsrc=rss"
   },
   {
    "published": "2026-12-06T16:36:52Z",
@@ -946,22 +958,10 @@
    "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week"
   },
   {
-   "published": "2026-12-06T16:09:14Z",
-   "source": "CNBC",
-   "title": "5 big things we're watching in the stock market in the week ahead",
-   "link": "https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html"
-  },
-  {
    "published": "2026-12-06T16:01:03Z",
    "source": "Decrypt",
    "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
    "link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks"
-  },
-  {
-   "published": "2026-12-06T15:18:20Z",
-   "source": "Decrypt",
-   "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
-   "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw"
   }
  ]
 }
