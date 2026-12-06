@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T08:01:24Z",
+ "generated_at": "2026-12-06T12:00:35Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.85,
   "cash": 96.85,
   "perf_pct": -0.0315,
-  "bench_pct": -0.2498,
+  "bench_pct": -0.2464,
   "drawdown": 0.0337,
   "halted": false,
   "trade_count": 12
@@ -16,39 +16,41 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 43999.61,
+   "price": 44962.03,
    "trend": "baissière",
-   "score": -0.282,
-   "news_score": -0.255,
-   "news_conf": 0.241,
-   "tech_score": -0.552,
+   "score": -0.222,
+   "news_score": -0.252,
+   "news_conf": 0.18,
+   "tech_score": -0.438,
    "in_position": false,
    "patterns": [
     "Doji (indécision) · volume faible",
+    "Avalement haussier · volume faible",
     "Avalement haussier · volume faible"
    ]
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1401.92,
+   "price": 1404.66,
    "trend": "baissière",
-   "score": -0.286,
-   "news_score": 0.152,
-   "news_conf": 0.075,
+   "score": -0.291,
+   "news_score": 0.076,
+   "news_conf": 0.038,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": [
-    "Marteau inversé (rebond possible)"
+    "Marteau inversé (rebond possible)",
+    "Doji (indécision) · volume faible"
    ]
   },
   {
    "symbol": "SOL/USDT",
-   "price": 59.29,
+   "price": 59.96,
    "trend": "baissière",
-   "score": -0.266,
-   "news_score": 0.121,
-   "news_conf": 0.06,
-   "tech_score": -0.601,
+   "score": -0.292,
+   "news_score": 0.06,
+   "news_conf": 0.03,
+   "tech_score": -0.65,
    "in_position": false,
    "patterns": [
     "Marteau inversé (rebond possible) · volume faible",
@@ -59,9 +61,9 @@
    "symbol": "NVDA",
    "price": 138.6300048828125,
    "trend": "baissière",
-   "score": -0.28,
-   "news_score": 0.071,
-   "news_conf": 0.316,
+   "score": -0.304,
+   "news_score": -0.065,
+   "news_conf": 0.336,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": [
@@ -73,9 +75,9 @@
    "symbol": "AAPL",
    "price": 345.69000244140625,
    "trend": "neutre",
-   "score": 0.155,
-   "news_score": 0.747,
-   "news_conf": 0.422,
+   "score": 0.056,
+   "news_score": 0.499,
+   "news_conf": 0.271,
    "tech_score": -0.042,
    "in_position": false,
    "patterns": [
@@ -88,9 +90,9 @@
    "symbol": "SPY",
    "price": 728.1599731445312,
    "trend": "baissière",
-   "score": -0.137,
-   "news_score": 0.589,
-   "news_conf": 0.285,
+   "score": -0.183,
+   "news_score": 0.42,
+   "news_conf": 0.203,
    "tech_score": -0.51,
    "in_position": false,
    "patterns": []
@@ -195,11 +197,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1795780830,
-   99.53,
-   84.76
-  ],
   [
    1795787444,
    99.58,
@@ -644,6 +641,11 @@
    1796544030,
    96.85,
    75.02
+  ],
+  [
+   1796558430,
+   96.85,
+   75.36
   ]
  ],
  "last_directive": {
@@ -785,10 +787,130 @@
  },
  "headlines": [
   {
-   "published": "2026-12-06T07:50:02Z",
+   "published": "2026-12-06T11:43:02Z",
    "source": "Yahoo Finance",
-   "title": "Why Is Nobody Talking About the Hidden Risk in a SpaceX and Tesla Merger?",
-   "link": "https://www.fool.com/investing/2026/12/06/why-is-nobody-talking-about-the-hidden-risk-in-a-spacex-and-tesla-merger/?.tsrc=rss"
+   "title": "4 AI Stocks I'd Be Buying Headed Into 2027",
+   "link": "https://www.fool.com/investing/2026/12/06/4-ai-stocks-i-d-be-buying-headed-into-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T11:37:58Z",
+   "source": "Decrypt",
+   "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+   "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai"
+  },
+  {
+   "published": "2026-12-06T11:35:02Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia Surged to $165 When Jensen Huang Returned. Is It a Buy at $140? Here's What I'm Doing.",
+   "link": "https://www.fool.com/investing/2026/12/06/nvidia-surged-to-usd165-when-jensen-huang-returned-is-it-a-buy-at-usd140-here-s-what-i-m-doing/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T11:26:02Z",
+   "source": "Yahoo Finance",
+   "title": "Northrop Grumman's New Space Rocket Still Not Ready for Primetime -- So It's Asking SpaceX for Help",
+   "link": "https://www.fool.com/investing/2026/12/06/northrop-grumman-s-new-space-rocket-still-not-ready-for-primetime-so-it-s-asking-spacex-for-help/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T11:25:02Z",
+   "source": "Yahoo Finance",
+   "title": "All It Takes Is $5,000 Invested in Each of These 3 Dividend Stocks to Generate $725 in Passive Income in 2027",
+   "link": "https://www.fool.com/investing/2026/12/06/all-it-takes-is-usd5-000-invested-in-each-of-these-3-dividend-stocks-to-generate-usd725-in-passive-income-in-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T11:08:00Z",
+   "source": "Yahoo Finance",
+   "title": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",
+   "link": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T11:05:02Z",
+   "source": "Yahoo Finance",
+   "title": "How Much Do Costco Memberships Really Contribute to Profit?",
+   "link": "https://www.fool.com/investing/2026/12/06/how-much-do-costco-memberships-really-contribute-to-profit/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T10:48:02Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia’s Massive Investment Portfolio Is Really a Bet on 4 Companies",
+   "link": "https://www.fool.com/investing/2026/12/06/nvidia-massive-investment-portfolio-is-really-a-bet-on-4-companies/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T10:40:00Z",
+   "source": "Cointelegraph",
+   "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+   "link": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-06T10:27:02Z",
+   "source": "Yahoo Finance",
+   "title": "The Stock Market Dropped Into Correction Territory. Investors Should Do This Right Now.",
+   "link": "https://www.fool.com/investing/2026/12/06/stock-market-dropped-into-correction-investors-do-this-now/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T10:25:02Z",
+   "source": "Yahoo Finance",
+   "title": "Got $1,000? 2 High-Yield Pipeline Stocks to Buy Before 2027",
+   "link": "https://www.fool.com/investing/2026/12/06/got-usd1-000-2-high-yield-pipeline-stocks-to-buy-before-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T10:25:02Z",
+   "source": "Yahoo Finance",
+   "title": "With ULA and Blue Origin Grounded, Can Europe Save Amazon's LEO Satellite Plans?",
+   "link": "https://www.fool.com/investing/2026/12/06/ula-and-blue-origin-grounded-can-europe-save-amazon-leo-satellite-plans/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T10:24:14Z",
+   "source": "CNBC",
+   "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+   "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"
+  },
+  {
+   "published": "2026-12-06T10:20:02Z",
+   "source": "Yahoo Finance",
+   "title": "Is XRP Less Than $1 a 5-Year Opportunity or a Trap?",
+   "link": "https://www.fool.com/investing/2026/12/06/is-xrp-less-than-usd1-a-5-year-opportunity-or-a-trap/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T10:04:02Z",
+   "source": "Yahoo Finance",
+   "title": "1 Stock to Buy and Hold Forever Now That the AI Trade Is Cracking",
+   "link": "https://www.fool.com/investing/2026/12/06/1-stock-to-buy-and-hold-forever-now-that-the-ai-trade-is-cracking/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T09:50:02Z",
+   "source": "Yahoo Finance",
+   "title": "Why Anthropic Is a Must-Own Stock",
+   "link": "https://www.fool.com/investing/2026/12/06/why-anthropic-is-a-must-own-stock/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T09:17:16Z",
+   "source": "Yahoo Finance",
+   "title": "MU, SNDK Valuations Sink As Analysts Bet On Memory Bust — Beth Kindig Explains Why Wall Street Could Be Wrong",
+   "link": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-valuations-sink-analysts-bet-memory-bust-beth-kindig-wall-street-wrong/cN5fdraR9sU?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T08:50:02Z",
+   "source": "Yahoo Finance",
+   "title": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life",
+   "link": "https://www.fool.com/investing/2026/12/06/2-artificial-intelligence-ai-chip-stocks-that-could-help-set-you-up-for-life/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T08:35:02Z",
+   "source": "Yahoo Finance",
+   "title": "Altria Raised Its Dividend 57 Straight Years. Here's How Many Shares You Need for $1,000 in Yearly Passive Income.",
+   "link": "https://www.fool.com/investing/2026/12/06/altria-raised-its-dividend-57-straight-years-here-s-how-many-shares-you-need-for-usd1-000-in-yearly-passive-income/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T08:10:55Z",
+   "source": "Yahoo Finance",
+   "title": "Dan Ives Says to Zero Out “15 to 20%” of Nvidia’s Revenue. Here’s What the Stock Trades at Then",
+   "link": "https://www.tikr.com/blog/dan-ives-says-to-zero-out-15-to-20-of-nvidias-revenue-heres-what-the-stock-trades-at-then?ref=yahoofinance&tlnk=yf-261206-4vf99xpc&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T07:50:47Z",
+   "source": "Yahoo Finance",
+   "title": "Super Micro Has More Riding on Nvidia’s Probe of Its “Ex-Sales Chief” Than Nvidia Does",
+   "link": "https://www.tikr.com/blog/super-micro-has-more-riding-on-nvidias-probe-of-its-ex-sales-chief-than-nvidia-does?ref=yahoofinance&tlnk=yf-261206-p2c8mgfj&.tsrc=rss"
   },
   {
    "published": "2026-12-06T07:40:00Z",
@@ -797,16 +919,10 @@
    "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "published": "2026-12-06T07:00:00Z",
+   "published": "2026-12-06T06:27:42Z",
    "source": "Yahoo Finance",
-   "title": "Trump’s crackdown on Chinese AI puts $300m Nscale funding deal at risk",
-   "link": "https://uk.finance.yahoo.com/news/trump-crackdown-chinese-ai-puts-070000200.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-06T06:58:02Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia Is Now the Cheapest of the \"Magnificent Seven\" Stocks. Is This a Once-in-a-Generation Buying Opportunity?",
-   "link": "https://www.fool.com/investing/2026/12/06/nvidia-is-now-the-cheapest-of-the-magnificent-seven-stocks-is-this-a-once-in-a-generation-buying-opportunity/?.tsrc=rss"
+   "title": "Dan Ives Calls Apple “the Single Best Buy Here.” Here’s What It Has to Deliver",
+   "link": "https://www.tikr.com/blog/dan-ives-calls-apple-the-single-best-buy-here-heres-what-it-has-to-deliver?ref=yahoofinance&tlnk=yf-261206-cff38p89&.tsrc=rss"
   },
   {
    "published": "2026-12-06T06:00:01Z",
@@ -815,40 +931,10 @@
    "link": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html"
   },
   {
-   "published": "2026-12-06T06:00:01Z",
-   "source": "CNBC",
-   "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
-   "link": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html"
-  },
-  {
    "published": "2026-12-06T04:23:00Z",
    "source": "Yahoo Finance",
    "title": "Kevin O’Leary Says He ‘Got Slaughtered’ Before He Capped Every Stock at 5%. A 66-Year-Old With $1 Million in an S&P 500 Index Fund Is Over That Line 3 Times",
    "link": "https://247wallst.com/investing/2026/12/05/kevin-oleary-says-he-got-slaughtered-before-he-capped-every-stock-at-5-a-66-year-old-with-1-million-in-an-sp-500-index-fund-is-over-that-line-3-times/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-06T03:55:02Z",
-   "source": "Yahoo Finance",
-   "title": "Elon Musk and Jensen Huang Agree on AI's Biggest Bottleneck. 2 Industrial Stocks That Sell the Fix.",
-   "link": "https://www.fool.com/investing/2026/12/05/elon-musk-and-jensen-huang-agree-on-ais-biggest-bottleneck-2-industrial-stocks-that-sell-the-fix/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-06T03:47:20Z",
-   "source": "Yahoo Finance",
-   "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
-   "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-06T03:46:14Z",
-   "source": "Yahoo Finance",
-   "title": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat?",
-   "link": "https://www.fool.com/investing/2026/12/05/could-ethereum-be-among-the-best-bets-to-survive-the-quantum-threat/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-06T03:31:34Z",
-   "source": "Yahoo Finance",
-   "title": "Cathie Wood and 19 Other Big Funds Bought Cerebras Last Quarter. George Soros and 9 Others Sold. Who’s Right?",
-   "link": "https://www.tikr.com/blog/cathie-wood-and-19-other-big-funds-bought-cerebras-last-quarter-george-soros-and-9-others-sold-whos-right?ref=yahoofinance&tlnk=yf-261205-j9m3r7gj&.tsrc=rss"
   },
   {
    "published": "2026-12-06T03:27:02Z",
@@ -857,58 +943,10 @@
    "link": "https://www.fool.com/investing/2026/12/05/i-wouldn-t-sell-vanguard-s-tech-etf-now-here-s-what-would-change-my-mind/?.tsrc=rss"
   },
   {
-   "published": "2026-12-06T03:13:00Z",
-   "source": "Yahoo Finance",
-   "title": "‘It Would Be Precisely the Wrong Person Today,’ Jensen Huang Just Sent Nvidia Shareholders a Message About Who Runs the Company After Him. The Stock Lost More Than $1 Trillion While He Was Gone",
-   "link": "https://247wallst.com/investing/2026/12/05/it-would-be-precisely-the-wrong-person-today-jensen-huang-just-sent-nvidia-shareholders-a-message-about-who-runs-the-company-after-him-the-stock-lost-more-than-1-trillion-while-he-was-gone/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-06T02:59:02Z",
-   "source": "Yahoo Finance",
-   "title": "This AI Crypto Beat Bitcoin Over the Past 90 Days. But Does That Make It a Buy?",
-   "link": "https://www.fool.com/investing/2026/12/05/this-ai-crypto-beat-bitcoin-over-the-past-90-days-but-does-that-make-it-a-buy/?.tsrc=rss"
-  },
-  {
    "published": "2026-12-06T02:03:00Z",
    "source": "Yahoo Finance",
    "title": "Apple, Google and Microsoft issue a rare warning on encryption",
    "link": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-06T01:35:02Z",
-   "source": "Yahoo Finance",
-   "title": "3 Businesses That Get Better as They Get Bigger. I’d Hold Them for a Decade.",
-   "link": "https://www.fool.com/investing/2026/12/05/3-businesses-that-get-better-as-they-get-bigger-i-d-hold-them-for-a-decade/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-06T01:25:02Z",
-   "source": "Yahoo Finance",
-   "title": "Does Elon Musk Have the Votes for a Tesla-SpaceX Merger?",
-   "link": "https://www.fool.com/investing/2026/12/05/does-elon-musk-have-the-votes-for-a-tesla-spacex-merger/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-06T01:01:02Z",
-   "source": "Yahoo Finance",
-   "title": "Here's What Would Get Me off the Sidelines on Palantir Stock",
-   "link": "https://www.fool.com/investing/2026/12/05/here-s-what-would-get-me-off-the-sidelines-on-palantir-stock/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-06T00:50:02Z",
-   "source": "Yahoo Finance",
-   "title": "History Shows: Since 1946, 8 of 13 S&P 500 Bear Markets Also Had Recessions. Here's Why the Recent Stock Market Correction Might Not Be That Bad.",
-   "link": "https://www.fool.com/investing/2026/12/05/history-shows-since-1946-8-of-13-s-and-p-500-bear-markets-also-had-recessions-here-s-why-the-recent-stock-market-correction-might-not-be-that-bad/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-06T00:35:02Z",
-   "source": "Yahoo Finance",
-   "title": "Ford's Latest Move in Europe Shows Why Detroit Wants Chinese Cars Banned in America",
-   "link": "https://www.fool.com/investing/2026/12/05/ford-s-latest-move-in-europe-shows-why-detroit-wants-chinese-cars-banned-in-america/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-06T00:20:02Z",
-   "source": "Yahoo Finance",
-   "title": "Prediction: The AI Trade Will Do This by the End of 2027",
-   "link": "https://www.fool.com/investing/2026/12/05/prediction-the-ai-trade-will-do-this-by-the-end-of-2027/?.tsrc=rss"
   },
   {
    "published": "2026-12-06T00:17:56Z",
@@ -927,42 +965,6 @@
    "source": "CNBC",
    "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
    "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html"
-  },
-  {
-   "published": "2026-12-05T20:09:51Z",
-   "source": "Yahoo Finance",
-   "title": "What Apple Shareholders Got Right",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/apple-shareholders-got-200951763.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-05T20:01:32Z",
-   "source": "Yahoo Finance",
-   "title": "Billionaire Duan Yongping’s H&H International Has 78% of Its $17.2 Billion Stock Portfolio in 3 Stocks, Led by Apple",
-   "link": "https://247wallst.com/investing/2026/12/05/billionaire-duan-yongpings-hh-international-has-78-of-its-17-2-billion-stock-portfolio-in-3-stocks-led-by-apple/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-05T19:16:29Z",
-   "source": "CNBC",
-   "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
-   "link": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html"
-  },
-  {
-   "published": "2026-12-05T18:30:02Z",
-   "source": "Yahoo Finance",
-   "title": "Siri, Buy Me an iPhone: What Apple’s Bet on AI Commerce Means for AAPL Stock",
-   "link": "https://www.barchart.com/story/news/9157524/siri-buy-me-an-iphone-what-apples-bet-on-ai-commerce-means-for-aapl-stock?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-05T17:56:00Z",
-   "source": "CoinDesk",
-   "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
-   "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
-  },
-  {
-   "published": "2026-12-05T17:47:58Z",
-   "source": "CNBC",
-   "title": "Warren Buffett buried in 'small ceremony,' according to the AP",
-   "link": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html"
   }
  ]
 }
