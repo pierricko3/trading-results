@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T04:00:34Z",
+ "generated_at": "2026-12-06T05:50:47Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.85,
   "cash": 96.85,
   "perf_pct": -0.0315,
-  "bench_pct": -0.2504,
+  "bench_pct": -0.2519,
   "drawdown": 0.0337,
   "halted": false,
   "trade_count": 12
@@ -16,11 +16,11 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 44153.51,
+   "price": 43967.67,
    "trend": "baissière",
-   "score": -0.222,
-   "news_score": -0.019,
-   "news_conf": 0.243,
+   "score": -0.22,
+   "news_score": -0.01,
+   "news_conf": 0.242,
    "tech_score": -0.487,
    "in_position": false,
    "patterns": [
@@ -30,11 +30,11 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1392.34,
+   "price": 1387.14,
    "trend": "baissière",
-   "score": -0.225,
-   "news_score": 0.358,
-   "news_conf": 0.181,
+   "score": -0.236,
+   "news_score": 0.304,
+   "news_conf": 0.15,
    "tech_score": -0.58,
    "in_position": false,
    "patterns": [
@@ -44,11 +44,11 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 59.2,
+   "price": 58.77,
    "trend": "baissière",
-   "score": -0.233,
-   "news_score": 0.233,
-   "news_conf": 0.121,
+   "score": -0.232,
+   "news_score": 0.241,
+   "news_conf": 0.12,
    "tech_score": -0.552,
    "in_position": false,
    "patterns": [
@@ -59,9 +59,9 @@
    "symbol": "NVDA",
    "price": 138.6300048828125,
    "trend": "baissière",
-   "score": -0.225,
-   "news_score": 0.47,
-   "news_conf": 0.26,
+   "score": -0.247,
+   "news_score": 0.292,
+   "news_conf": 0.283,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": [
@@ -73,9 +73,9 @@
    "symbol": "AAPL",
    "price": 345.69000244140625,
    "trend": "neutre",
-   "score": 0.112,
-   "news_score": 0.489,
-   "news_conf": 0.487,
+   "score": 0.179,
+   "news_score": 0.745,
+   "news_conf": 0.483,
    "tech_score": -0.042,
    "in_position": false,
    "patterns": [
@@ -88,9 +88,9 @@
    "symbol": "SPY",
    "price": 728.1599731445312,
    "trend": "baissière",
-   "score": -0.129,
-   "news_score": 0.607,
-   "news_conf": 0.301,
+   "score": -0.106,
+   "news_score": 0.678,
+   "news_conf": 0.331,
    "tech_score": -0.51,
    "in_position": false,
    "patterns": []
@@ -195,11 +195,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1795758643,
-   99.72,
-   84.9
-  ],
   [
    1795766430,
    99.66,
@@ -644,13 +639,18 @@
    1796529630,
    96.85,
    74.96
+  ],
+  [
+   1796536242,
+   96.85,
+   74.81
   ]
  ],
  "last_directive": {
   "regime": "neutral",
-  "assets_annotated": 0,
-  "text": "Aucune source récente à date vérifiable (RSS du bot inaccessible, recherche web sans dates fiables ni contenu). Pas d'indicateur concret : neutre par prudence. — Au 05/12 soir : aucun article à date vérifiable (< 36 h) confirmé ; aucun actif annoté, le bot applique ses propres règles. · Samedi : mar",
-  "received_at": "2026-12-05T20:50:39Z"
+  "assets_annotated": 1,
+  "text": "Dimanche, marchés US fermés. Signaux mixtes (S&P 500 sous support, valeurs cyber en hausse, Nvidia en baisse) sans indicateur concret suffisant pour risk_off. 3 sources : CNBC, Yahoo Finance, CoinDesk. — Dimanche 06/12 : marchés US fermés, seul le crypto est actif. Titres datés exploités : CNBC (Nvi",
+  "received_at": "2026-12-06T05:50:42Z"
  },
  "indicators": {
   "fear_greed": {
@@ -662,7 +662,7 @@
  "indicator_stress": "",
  "directive_track_record": {
   "n": 76,
-  "pending": 2,
+  "pending": 3,
   "hit_rate": 0.5263157894736842,
   "mean_signed": 0.014188656618758655,
   "enough": true,
@@ -785,6 +785,18 @@
  },
  "headlines": [
   {
+   "published": "2026-12-06T04:23:00Z",
+   "source": "Yahoo Finance",
+   "title": "Kevin O’Leary Says He ‘Got Slaughtered’ Before He Capped Every Stock at 5%. A 66-Year-Old With $1 Million in an S&P 500 Index Fund Is Over That Line 3 Times",
+   "link": "https://247wallst.com/investing/2026/12/05/kevin-oleary-says-he-got-slaughtered-before-he-capped-every-stock-at-5-a-66-year-old-with-1-million-in-an-sp-500-index-fund-is-over-that-line-3-times/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T03:55:02Z",
+   "source": "Yahoo Finance",
+   "title": "Elon Musk and Jensen Huang Agree on AI's Biggest Bottleneck. 2 Industrial Stocks That Sell the Fix.",
+   "link": "https://www.fool.com/investing/2026/12/05/elon-musk-and-jensen-huang-agree-on-ais-biggest-bottleneck-2-industrial-stocks-that-sell-the-fix/?.tsrc=rss"
+  },
+  {
    "published": "2026-12-06T03:47:20Z",
    "source": "Yahoo Finance",
    "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
@@ -881,24 +893,6 @@
    "link": "https://247wallst.com/investing/etf/2026/12/05/vti-owns-about-3500-stocks-this-sp-fund-owns-about-1500-for-the-same-0-03-fee/?.tsrc=rss"
   },
   {
-   "published": "2026-12-05T23:24:02Z",
-   "source": "Yahoo Finance",
-   "title": "Costco Has Beaten the Market for Years. Can It Keep Going in 2027?",
-   "link": "https://www.fool.com/investing/2026/12/05/costco-has-beaten-the-market-for-years-can-it-keep-going-in-2027/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-05T23:17:00Z",
-   "source": "Yahoo Finance",
-   "title": "Mark Zuckerberg, Meta give Wall Street something to consider",
-   "link": "https://www.thestreet.com/technology/mark-zuckerberg-meta-give-wall-street-something-to-consider?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-05T23:15:02Z",
-   "source": "Yahoo Finance",
-   "title": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today",
-   "link": "https://www.fool.com/investing/2026/12/05/amd-and-nvidia-are-2-of-the-leading-ai-chip-companies-here-s-the-one-i-d-invest-in-today/?.tsrc=rss"
-  },
-  {
    "published": "2026-12-05T21:33:46Z",
    "source": "CNBC",
    "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
@@ -963,6 +957,12 @@
    "source": "CoinDesk",
    "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
    "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar"
+  },
+  {
+   "published": "2026-12-05T16:01:02Z",
+   "source": "Decrypt",
+   "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+   "link": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies"
   }
  ]
 }
