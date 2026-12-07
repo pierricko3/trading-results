@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T21:30:55Z",
+ "generated_at": "2026-12-07T00:00:34Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.85,
   "cash": 96.85,
   "perf_pct": -0.0315,
-  "bench_pct": -0.2362,
+  "bench_pct": -0.2392,
   "drawdown": 0.0337,
   "halted": false,
   "trade_count": 12
@@ -16,51 +16,52 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 46677.91,
+   "price": 46430.83,
    "trend": "baissière",
-   "score": -0.258,
-   "news_score": 0.203,
-   "news_conf": 0.114,
-   "tech_score": -0.601,
+   "score": -0.278,
+   "news_score": 0.227,
+   "news_conf": 0.117,
+   "tech_score": -0.65,
    "in_position": false,
    "patterns": [
-    "Avalement haussier · volume faible",
     "Avalement haussier · volume faible"
    ]
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1444.8,
+   "price": 1431.31,
    "trend": "baissière",
-   "score": -0.257,
-   "news_score": 0.002,
+   "score": -0.366,
+   "news_score": 0.001,
    "news_conf": 0.001,
-   "tech_score": -0.57,
+   "tech_score": -0.813,
    "in_position": false,
    "patterns": [
-    "Doji (indécision) · volume faible"
+    "Doji (indécision) · volume faible",
+    "Avalement baissier · volume faible"
    ]
   },
   {
    "symbol": "SOL/USDT",
-   "price": 61.91,
+   "price": 61.13,
    "trend": "neutre",
-   "score": -0.023,
-   "news_score": 0.002,
-   "news_conf": 0.001,
-   "tech_score": -0.052,
+   "score": -0.141,
+   "news_score": 0.001,
+   "news_conf": 0.0,
+   "tech_score": -0.313,
    "in_position": false,
    "patterns": [
-    "Doji (indécision) · volume faible"
+    "Doji (indécision) · volume faible",
+    "Avalement baissier · volume faible"
    ]
   },
   {
    "symbol": "NVDA",
    "price": 138.6300048828125,
    "trend": "baissière",
-   "score": -0.306,
-   "news_score": -0.205,
-   "news_conf": 0.123,
+   "score": -0.333,
+   "news_score": -0.203,
+   "news_conf": 0.361,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": [
@@ -73,8 +74,8 @@
    "price": 345.69000244140625,
    "trend": "neutre",
    "score": -0.019,
-   "news_score": 0.023,
-   "news_conf": 0.012,
+   "news_score": 0.012,
+   "news_conf": 0.006,
    "tech_score": -0.042,
    "in_position": false,
    "patterns": [
@@ -87,9 +88,9 @@
    "symbol": "SPY",
    "price": 728.1599731445312,
    "trend": "baissière",
-   "score": -0.17,
-   "news_score": 0.474,
-   "news_conf": 0.228,
+   "score": -0.167,
+   "news_score": 0.487,
+   "news_conf": 0.234,
    "tech_score": -0.51,
    "in_position": false,
    "patterns": []
@@ -194,11 +195,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1795824030,
-   99.06,
-   84.14
-  ],
   [
    1795838430,
    98.94,
@@ -643,6 +639,11 @@
    1796592650,
    96.85,
    76.38
+  ],
+  [
+   1796601630,
+   96.85,
+   76.08
   ]
  ],
  "last_directive": {
@@ -653,7 +654,7 @@
  },
  "indicators": {
   "fear_greed": {
-   "value": 8,
+   "value": 6,
    "label": "Extreme Fear"
   },
   "vix": 21.67
@@ -784,10 +785,88 @@
  },
  "headlines": [
   {
-   "published": "2026-12-06T20:59:22Z",
+   "published": "2026-12-06T23:49:31Z",
+   "source": "Cointelegraph",
+   "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+   "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-06T23:39:26Z",
    "source": "Yahoo Finance",
-   "title": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
-   "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-due-with.html?.tsrc=rss"
+   "title": "Dow Jones Futures Rise With Nvidia In Focus. 23-Hour Trading Begins Tonight.",
+   "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-rise-with.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T23:27:00Z",
+   "source": "Yahoo Finance",
+   "title": "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week",
+   "link": "https://finance.yahoo.com/m/6e85b09d-85c4-334b-8bf3-297f89687160/stock-futures-edge-higher.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T23:18:18Z",
+   "source": "Cointelegraph",
+   "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+   "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-06T23:13:15Z",
+   "source": "Yahoo Finance",
+   "title": "Why Are Broadcom (AVGO) Shares Falling On AI Demand And Regulatory Worries?",
+   "link": "https://finance.yahoo.com/technology/ai/articles/why-broadcom-avgo-shares-falling-231315731.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T23:00:00Z",
+   "source": "Yahoo Finance",
+   "title": "Cramer Says Jensen Huang Needs a Trump Pardon to Keep Running Nvidia",
+   "link": "https://beincrypto.com/cramer-jensen-huang-trump-pardon/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T22:27:02Z",
+   "source": "Yahoo Finance",
+   "title": "Prediction: Here's Where I Expect the Stock Market to Finish 2027",
+   "link": "https://www.fool.com/investing/2026/12/06/prediction-here-s-where-i-expect-the-stock-market-to-finish-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T22:20:02Z",
+   "source": "Yahoo Finance",
+   "title": "Why AI Wiz Turned Hedge Fund Manager Leopold Aschenbrenner is Bearish on Nvidia and Bullish on These AI Stocks",
+   "link": "https://www.fool.com/investing/2026/12/06/why-ai-wiz-turned-hedge-fund-manager-leopold-aschenbrenner-is-bearish-on-nvidia-and-bullish-on-these-ai-stocks/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T22:06:25Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia Turned $1,000 Into $62,810 in 10 Years, Even After Falling 42% Since October",
+   "link": "https://www.tikr.com/blog/nvidia-turned-1000-into-62484-in-10-years-even-after-falling-42-since-october?ref=yahoofinance&tlnk=yf-261206-9wx5hrm6&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T22:00:29Z",
+   "source": "Yahoo Finance",
+   "title": "Macro Hedge Funds Just Couldn’t Resist the AI Stock Boom",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/macro-hedge-funds-just-couldn-220029703.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T21:51:06Z",
+   "source": "CNBC",
+   "title": "I’ve studied over 200 kids—these 6 parenting habits add to school stress: 'Good intentions can turn into pressure'",
+   "link": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html"
+  },
+  {
+   "published": "2026-12-06T21:50:02Z",
+   "source": "Yahoo Finance",
+   "title": "1 Reason Alphabet Could Be the Best Quantum Computing Stock to Buy Before 2027",
+   "link": "https://www.fool.com/investing/2026/12/06/1-reason-alphabet-could-be-the-best-quantum-computing-stock-to-buy-before-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T21:50:02Z",
+   "source": "Yahoo Finance",
+   "title": "These 2 Stocks Dropped in 2026. Here’s Why They Could Bounce Back Next Year",
+   "link": "https://www.fool.com/investing/2026/12/06/these-2-stocks-dropped-in-2026-here-s-why-they-could-bounce-back-next-year/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-06T21:28:00Z",
+   "source": "Yahoo Finance",
+   "title": "Washington Just Approved 1 Million AI Data Centers in Space. Elon Musk's Head Start Could Be Worth Billions.",
+   "link": "https://finance.yahoo.com/technology/ai/articles/washington-just-approved-1-million-212800859.html?.tsrc=rss"
   },
   {
    "published": "2026-12-06T20:36:32Z",
@@ -856,64 +935,10 @@
    "link": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto"
   },
   {
-   "published": "2026-12-06T19:30:00Z",
-   "source": "Yahoo Finance",
-   "title": "Investors expect the Fed to pencil in about 2 hikes for 2027 — more would be ‘a hawkish signal,’ a top economist says",
-   "link": "https://finance.yahoo.com/economy/policy/articles/investors-expect-fed-pencil-2-193000129.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-06T19:20:02Z",
-   "source": "Yahoo Finance",
-   "title": "The Stock Market Is Doing Something for Only the 8th Time in 76 Years, and History Says It's Clear What Comes Next for Stocks",
-   "link": "https://www.fool.com/investing/2026/12/06/the-stock-market-is-doing-something-for-only-the-8th-time-in-76-years-and-history-says-it-s-clear-what-comes-next-for-stocks/?.tsrc=rss"
-  },
-  {
    "published": "2026-12-06T19:18:19Z",
    "source": "Yahoo Finance",
    "title": "Apple vs. ASML: Which Stock Is a Better Buy for 2027?",
    "link": "https://www.fool.com/coverage/better-buy/2026/12/06/apple-vs-asml-which-stock-is-a-better-buy-for-2027/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-06T19:17:36Z",
-   "source": "Yahoo Finance",
-   "title": "Super Micro Just Posted a $19.9 Billion Quarter. Why Is the Stock Down 48% in Six Months?",
-   "link": "https://www.tikr.com/blog/super-micro-just-posted-a-19-9-billion-quarter-why-is-the-stock-down-48-in-six-months?ref=yahoofinance&tlnk=yf-261206-j45vrg72&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-06T19:06:34Z",
-   "source": "Yahoo Finance",
-   "title": "Elon Musk Says Google Wants More SpaceX Compute. Here's What He Didn't Say.",
-   "link": "https://www.fool.com/investing/2026/12/06/elon-musk-says-google-wants-more-spacex-compute-here-s-what-he-didn-t-say/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-06T19:01:39Z",
-   "source": "Yahoo Finance",
-   "title": "'The bubble is not bursting, it's deflating': Wall Street strategists weigh in on a volatile AI trade",
-   "link": "https://finance.yahoo.com/markets/article/the-bubble-is-not-bursting-its-deflating-making-sense-of-a-volatile-ai-trade-190139914.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-06T19:00:00Z",
-   "source": "Yahoo Finance",
-   "title": "Fed Interest Rates, Home Sales, Broadcom, Costco, Toll Brothers, Lululemon, and More to Watch This Week",
-   "link": "https://finance.yahoo.com/m/0e571dc3-4ef0-373a-bc48-cb115d67ccae/fed-interest-rates%2C-home.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-06T18:50:02Z",
-   "source": "Yahoo Finance",
-   "title": "2 Top Cloud Stocks to Buy for 2027 and Beyond",
-   "link": "https://www.fool.com/investing/2026/12/06/2-top-cloud-stocks-to-buy-for-2027-and-beyond/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-06T18:35:02Z",
-   "source": "Yahoo Finance",
-   "title": "SpaceX Spent $19.6 Billion in a Single Quarter. Here's What It's Buying.",
-   "link": "https://www.fool.com/investing/2026/12/06/spacex-spent-usd19-6-billion-in-a-single-quarter-here-s-what-it-s-buying/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-06T18:21:23Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia’s Suits Could Bring “One of the Largest Settlements in Securities-Fraud History.” Here’s What That Would Cost",
-   "link": "https://www.tikr.com/blog/nvidias-suits-could-bring-one-of-the-largest-settlements-in-securities-fraud-history-heres-what-that-would-cost?ref=yahoofinance&tlnk=yf-261206-v798vp4c&.tsrc=rss"
   },
   {
    "published": "2026-12-06T18:17:53Z",
@@ -938,30 +963,6 @@
    "source": "CNBC",
    "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
    "link": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html"
-  },
-  {
-   "published": "2026-12-06T16:36:52Z",
-   "source": "Yahoo Finance",
-   "title": "Microsoft Trades at 18x and Apple at 33x. Bloomberg Intelligence Says “the Delta Is Just Too Wide”",
-   "link": "https://www.tikr.com/blog/microsoft-trades-at-18x-and-apple-at-33x-bloomberg-intelligence-says-the-delta-is-just-too-wide?ref=yahoofinance&tlnk=yf-261206-wvq3mm9f&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-06T16:35:02Z",
-   "source": "Yahoo Finance",
-   "title": "Think Apple Had No Business Surpassing Nvidia in Market Cap? Consider This Nvidia-Heavy Vanguard ETF.",
-   "link": "https://www.fool.com/investing/2026/12/06/think-apple-had-no-business-surpassing-nvidia-in-market-cap-consider-this-nvidia-heavy-vanguard-etf/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-06T16:31:23Z",
-   "source": "CoinDesk",
-   "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
-   "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week"
-  },
-  {
-   "published": "2026-12-06T16:01:03Z",
-   "source": "Decrypt",
-   "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
-   "link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks"
   }
  ]
 }
