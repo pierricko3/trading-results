@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T05:51:37Z",
+ "generated_at": "2026-12-07T08:00:35Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.85,
   "cash": 96.85,
   "perf_pct": -0.0315,
-  "bench_pct": -0.2324,
+  "bench_pct": -0.2305,
   "drawdown": 0.0337,
   "halted": false,
   "trade_count": 12
@@ -16,52 +16,51 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 47639.26,
+   "price": 47911.99,
    "trend": "neutre",
-   "score": 0.023,
-   "news_score": 0.119,
-   "news_conf": 0.059,
-   "tech_score": 0.042,
+   "score": -0.023,
+   "news_score": -0.065,
+   "news_conf": 0.09,
+   "tech_score": -0.043,
    "in_position": false,
    "patterns": [
-    "Avalement haussier · volume faible",
     "Avalement haussier · volume faible"
    ]
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1482.9,
+   "price": 1490.82,
    "trend": "neutre",
-   "score": -0.088,
-   "news_score": 0.0,
-   "news_conf": 0.0,
-   "tech_score": -0.195,
+   "score": -0.078,
+   "news_score": -0.125,
+   "news_conf": 0.06,
+   "tech_score": -0.165,
    "in_position": false,
    "patterns": [
-    "Doji (indécision) · volume faible",
     "Avalement baissier · volume faible"
    ]
   },
   {
    "symbol": "SOL/USDT",
-   "price": 61.35,
+   "price": 61.75,
    "trend": "neutre",
-   "score": -0.095,
-   "news_score": 0.0,
-   "news_conf": 0.0,
-   "tech_score": -0.212,
+   "score": -0.167,
+   "news_score": -0.125,
+   "news_conf": 0.06,
+   "tech_score": -0.362,
    "in_position": false,
    "patterns": [
-    "Avalement baissier · volume faible"
+    "Avalement baissier · volume faible",
+    "Étoile filante (essoufflement) · volume faible"
    ]
   },
   {
    "symbol": "NVDA",
    "price": 138.6300048828125,
    "trend": "baissière",
-   "score": -0.3,
-   "news_score": -0.051,
-   "news_conf": 0.27,
+   "score": -0.401,
+   "news_score": -0.525,
+   "news_conf": 0.375,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": [
@@ -73,9 +72,9 @@
    "symbol": "AAPL",
    "price": 345.69000244140625,
    "trend": "neutre",
-   "score": -0.046,
-   "news_score": -0.185,
-   "news_conf": 0.272,
+   "score": -0.089,
+   "news_score": -0.342,
+   "news_conf": 0.376,
    "tech_score": -0.042,
    "in_position": false,
    "patterns": [
@@ -88,9 +87,9 @@
    "symbol": "SPY",
    "price": 728.1599731445312,
    "trend": "baissière",
-   "score": -0.174,
-   "news_score": 0.309,
-   "news_conf": 0.328,
+   "score": -0.195,
+   "news_score": 0.155,
+   "news_conf": 0.404,
    "tech_score": -0.51,
    "in_position": false,
    "patterns": []
@@ -195,11 +194,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1795852830,
-   98.82,
-   83.9
-  ],
   [
    1795867230,
    98.76,
@@ -644,6 +638,11 @@
    1796622692,
    96.85,
    76.76
+  ],
+  [
+   1796630430,
+   96.85,
+   76.95
   ]
  ],
  "last_directive": {
@@ -785,6 +784,54 @@
  },
  "headlines": [
   {
+   "published": "2026-12-07T07:26:07Z",
+   "source": "CNBC",
+   "title": "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
+   "link": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html"
+  },
+  {
+   "published": "2026-12-07T07:05:15Z",
+   "source": "Yahoo Finance",
+   "title": "NVDA Slips After South Korean Cloud Hack Linked To GPU Flaw — CEO Jensen Huang Faces Another Congressional Hearing",
+   "link": "https://stocktwits.com/news-articles/markets/equity/nvda-slips-after-south-korean-cloud-hack-linked-to-gpu-flaw-ceo-jensen-huang-faces-another-congressional-hearing/cN5WJWgR9to?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-07T06:47:44Z",
+   "source": "CNBC",
+   "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
+   "link": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html"
+  },
+  {
+   "published": "2026-12-07T06:25:16Z",
+   "source": "Yahoo Finance",
+   "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
+   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63903538/stock-market-will-sp-500-open-up-or-down-today-89?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-07T06:23:38Z",
+   "source": "Yahoo Finance",
+   "title": "Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-slide-nvidia-reviews-062338674.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-07T06:00:11Z",
+   "source": "Cointelegraph",
+   "title": "BN254 explained: What Ethereum’s warning means for crypto",
+   "link": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-07T05:55:05Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia’s China Chip Troubles Deepen as Taiwan Teams Up With US to Probe Suspected Illegal AI Server Shipments: ‘Highly Concerned’",
+   "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-china-chip-troubles-deepen-055505851.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-07T05:49:05Z",
+   "source": "CNBC",
+   "title": "TikTok's $300 million settlement reportedly used for Trump's D.C. makeover, NYT says",
+   "link": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html"
+  },
+  {
    "published": "2026-12-07T05:34:46Z",
    "source": "Yahoo Finance",
    "title": "AI chip pullback risks: the stocks most exposed to further downside",
@@ -805,7 +852,7 @@
   {
    "published": "2026-12-07T05:02:17Z",
    "source": "Yahoo Finance",
-   "title": "Asian shares trade mixed as caution sets in over AI-related shares",
+   "title": "Asian shares mostly decline as caution sets in over AI-related shares",
    "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-trade-mixed-caution-050217810.html?.tsrc=rss"
   },
   {
@@ -841,7 +888,7 @@
   {
    "published": "2026-12-07T03:55:05Z",
    "source": "Yahoo Finance",
-   "title": "Asia stocks subdued as AI concerns, Fed rate outlook weigh",
+   "title": "Asia stocks subdued amid AI, Fed rate concerns; Taiwan underperforms",
    "link": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-subdued-ai-concerns-035505525.html?.tsrc=rss"
   },
   {
@@ -855,12 +902,6 @@
    "source": "Yahoo Finance",
    "title": "Dow, S&P 500 Futures, Nasdaq Futures Slip As Fed Rate Decision, 23-Hour Trading Launch, Nvidia Fallout Set Week’s Agenda: MSTR, GLXY, IONQ, USO In Focus",
    "link": "https://stocktwits.com/news-articles/markets/equity/dow-nasdaq-sp500-futures-slip-fed-nvidia-23-hour-trading/cN5WPeeR9tL?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-07T03:22:58Z",
-   "source": "CNBC",
-   "title": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
-   "link": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html"
   },
   {
    "published": "2026-12-07T03:19:24Z",
@@ -881,6 +922,12 @@
    "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-nyse-shift-23-hour-025352212.html?.tsrc=rss"
   },
   {
+   "published": "2026-12-07T02:53:41Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia stock falls as 23-hour U.S. trading kicks off ahead of a classified Jensen Huang hearing and the Fed’s last meeting of the year",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-falls-23-hour-025341642.html?.tsrc=rss"
+  },
+  {
    "published": "2026-12-07T02:47:29Z",
    "source": "CNBC",
    "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
@@ -899,28 +946,10 @@
    "link": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html"
   },
   {
-   "published": "2026-12-07T02:01:58Z",
-   "source": "Yahoo Finance",
-   "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
-   "link": "https://stocktwits.com/news-articles/markets/equity/ant-spcx-nvda-gme-dash-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cN5WRaER9t9?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-07T01:53:57Z",
-   "source": "Yahoo Finance",
-   "title": "Elon Musk Calls SpaceX’s GPU Rental Offers ‘Eye-Wateringly High’ — Here’s What CRWV And NBIS Are Charging",
-   "link": "https://stocktwits.com/news-articles/markets/equity/elon-musk-spacex-gpu-rental-offers-eye-wateringly-high-what-crwv-nbis-charging/cN5WbRqR9tB?.tsrc=rss"
-  },
-  {
    "published": "2026-12-07T01:33:02Z",
    "source": "Yahoo Finance",
    "title": "The Best 3 ETFs to Buy for 2027 That Don't Lean on AI Stocks",
    "link": "https://www.fool.com/investing/2026/12/06/the-best-3-etfs-to-buy-for-2027-that-don-t-lean-on-ai-stocks/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-07T01:31:08Z",
-   "source": "Yahoo Finance",
-   "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html?.tsrc=rss"
   },
   {
    "published": "2026-12-07T01:17:00Z",
@@ -933,36 +962,6 @@
    "source": "Yahoo Finance",
    "title": "They Move $800,000 Into a Medicaid Trust at the Market’s October Peak. Stocks Fall 11.6%, but if He Needs a Nursing Home Within Five Years, Medicaid’s Penalty Runs on the Full $800,000",
    "link": "https://247wallst.com/personal-finance/2026/12/06/they-move-800000-into-a-medicaid-trust-at-the-markets-october-peak-stocks-fall-11-6-but-if-he-needs-a-nursing-home-within-five-years-medicaids-penalty-runs-on-the-full-800000/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-07T00:57:00Z",
-   "source": "Cointelegraph",
-   "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
-   "link": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-07T00:56:35Z",
-   "source": "Yahoo Finance",
-   "title": "Bitcoin rises to $46.5k after encryption fears spark crypto crash",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rises-46-5k-encryption-005635596.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-07T00:52:54Z",
-   "source": "CNBC",
-   "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
-   "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html"
-  },
-  {
-   "published": "2026-12-06T23:49:31Z",
-   "source": "Cointelegraph",
-   "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
-   "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-06T23:18:18Z",
-   "source": "Cointelegraph",
-   "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
-   "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   }
  ]
 }
