@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T05:50:48Z",
+ "generated_at": "2026-12-09T08:00:34Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.85,
   "cash": 96.85,
   "perf_pct": -0.0315,
-  "bench_pct": -0.2436,
+  "bench_pct": -0.2403,
   "drawdown": 0.0337,
   "halted": false,
   "trade_count": 12
@@ -16,12 +16,12 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 47545.93,
+   "price": 48225.76,
    "trend": "neutre",
-   "score": 0.054,
-   "news_score": -0.194,
-   "news_conf": 0.112,
-   "tech_score": 0.147,
+   "score": 0.065,
+   "news_score": -0.097,
+   "news_conf": 0.056,
+   "tech_score": 0.15,
    "in_position": false,
    "patterns": [
     "Avalement baissier · volume faible",
@@ -30,38 +30,40 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1418.81,
+   "price": 1436.62,
    "trend": "baissière",
-   "score": -0.265,
-   "news_score": -0.291,
-   "news_conf": 0.14,
-   "tech_score": -0.538,
+   "score": -0.146,
+   "news_score": -0.145,
+   "news_conf": 0.07,
+   "tech_score": -0.312,
    "in_position": false,
    "patterns": [
     "Avalement baissier · volume faible",
-    "Étoile du soir (retournement baissier) · volume faible"
+    "Étoile du soir (retournement baissier) · volume faible",
+    "Avalement haussier · volume faible"
    ]
   },
   {
    "symbol": "SOL/USDT",
-   "price": 59.47,
-   "trend": "baissière",
-   "score": -0.197,
-   "news_score": -0.213,
-   "news_conf": 0.102,
-   "tech_score": -0.411,
+   "price": 60.25,
+   "trend": "neutre",
+   "score": 0.114,
+   "news_score": -0.106,
+   "news_conf": 0.051,
+   "tech_score": 0.261,
    "in_position": false,
    "patterns": [
-    "Doji (indécision) · volume faible"
+    "Doji (indécision) · volume faible",
+    "Avalement haussier · volume faible"
    ]
   },
   {
    "symbol": "NVDA",
-   "price": 130.82000732421875,
+   "price": 129.72000122070312,
    "trend": "baissière",
-   "score": -0.335,
-   "news_score": -0.182,
-   "news_conf": 0.421,
+   "score": -0.333,
+   "news_score": -0.191,
+   "news_conf": 0.388,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": []
@@ -70,9 +72,9 @@
    "symbol": "AAPL",
    "price": 354.0299987792969,
    "trend": "haussière",
-   "score": 0.318,
-   "news_score": -0.244,
-   "news_conf": 0.136,
+   "score": 0.269,
+   "news_score": -0.497,
+   "news_conf": 0.248,
    "tech_score": 0.748,
    "in_position": false,
    "patterns": [
@@ -85,9 +87,9 @@
    "symbol": "SPY",
    "price": 724.3499755859375,
    "trend": "baissière",
-   "score": -0.227,
-   "news_score": -0.429,
-   "news_conf": 0.21,
+   "score": -0.208,
+   "news_score": -0.34,
+   "news_conf": 0.165,
    "tech_score": -0.393,
    "in_position": false,
    "patterns": [
@@ -194,11 +196,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1796025630,
-   98.51,
-   84.02
-  ],
   [
    1796026612,
    98.51,
@@ -643,6 +640,11 @@
    1796795443,
    96.85,
    75.64
+  ],
+  [
+   1796803230,
+   96.85,
+   75.97
   ]
  ],
  "last_directive": {
@@ -660,10 +662,10 @@
  },
  "indicator_stress": "",
  "directive_track_record": {
-  "n": 80,
-  "pending": 4,
-  "hit_rate": 0.525,
-  "mean_signed": 0.013693877363255003,
+  "n": 81,
+  "pending": 3,
+  "hit_rate": 0.5308641975308642,
+  "mean_signed": 0.01362862636388621,
   "enough": true,
   "min_sample": 20,
   "by_symbol": {
@@ -680,8 +682,8 @@
     "hit_rate": 0.6785714285714286
    },
    "NVDA": {
-    "n": 35,
-    "hit_rate": 0.4857142857142857
+    "n": 36,
+    "hit_rate": 0.5
    },
    "ETH/USDT": {
     "n": 2,
@@ -784,9 +786,81 @@
  },
  "headlines": [
   {
+   "published": "2026-12-09T07:26:49Z",
+   "source": "Yahoo Finance",
+   "title": "NVDA Stock Could Follow Apple’s Playbook, Gene Munster Says — Even 85% Sales Growth May Not Ease 2028 Fears",
+   "link": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-apple-playbook-gene-munster-2028-fears/cN5jF7vR9vY?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-09T06:50:28Z",
+   "source": "Yahoo Finance",
+   "title": "‘Months Of Scrutiny And Headline Risks’: JPMorgan Reportedly Maintains Underweight On NVDA Stock — Analyst Flags Financial Risks Building",
+   "link": "https://stocktwits.com/news-articles/markets/equity/months-of-scrutiny-and-headline-risks-jp-morgan-reportedly-maintains-underweight-on-nvda-stock-analyst-flags-financial-risks-building/cN5jVJyR9vF?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-09T06:50:02Z",
+   "source": "Yahoo Finance",
+   "title": "If You'd Invested $10,000 in SpaceX at Its IPO, Here's How Much You'd Have Today",
+   "link": "https://www.fool.com/investing/2026/12/09/if-you-d-invested-10000-in-spacex-at-its-ipo-heres-how-much-youd-have-today/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-09T06:50:02Z",
+   "source": "Yahoo Finance",
+   "title": "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners.",
+   "link": "https://www.fool.com/investing/2026/12/09/jensen-huang-is-back-at-nvidia-these-stocks-could-be-surprise-winners/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-09T06:27:16Z",
+   "source": "Yahoo Finance",
+   "title": "Chip Stocks Plunged in November. Is It Time to Buy Semiconductor Stocks for 2027?",
+   "link": "https://www.fool.com/investing/2026/12/09/chip-stocks-plunged-in-november-is-it-time-to-buy-semiconductor-stocks-for-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-09T06:24:15Z",
+   "source": "CNBC",
+   "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+   "link": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html"
+  },
+  {
+   "published": "2026-12-09T06:03:11Z",
+   "source": "CNBC",
+   "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+   "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html"
+  },
+  {
+   "published": "2026-12-09T06:00:01Z",
+   "source": "CNBC",
+   "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
+   "link": "https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html"
+  },
+  {
+   "published": "2026-12-09T06:00:00Z",
+   "source": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-09T05:58:55Z",
+   "source": "Yahoo Finance",
+   "title": "Cathie Wood’s ARK Invest Loads Up On This Nuclear Energy Stock Even As It Offloads NVDA, META, CRWD, NET, PLTR",
+   "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-this-nuclear-energy-stock-offloads-technology-shares/cN5jmv6R9vj?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-09T05:58:20Z",
+   "source": "Yahoo Finance",
+   "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
+   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63982008/stock-market-will-sp-500-open-up-or-down-today-91?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-09T05:53:04Z",
+   "source": "Yahoo Finance",
+   "title": "GRRR Stock In Focus: Gorilla Technology Reportedly Seeks $1.7B For Nvidia Chips, India AI Rollout",
+   "link": "https://stocktwits.com/news-articles/markets/equity/grrr-stock-gorilla-technology-nvidia-chips-india-ai-rollout-funding/cN5jmqPR9vS?.tsrc=rss"
+  },
+  {
    "published": "2026-12-09T05:44:07Z",
    "source": "Cointelegraph",
-   "title": "Ethereum’s post-quantum testnet hums along for 18 hours and counting",
+   "title": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
    "link": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
@@ -800,6 +874,12 @@
    "source": "CNBC",
    "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
    "link": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html"
+  },
+  {
+   "published": "2026-12-09T04:54:00Z",
+   "source": "Yahoo Finance",
+   "title": "Zacks Value Investor Highlights: Berkshire Hathaway, and Apple",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-value-investor-highlights-berkshire-045400578.html?.tsrc=rss"
   },
   {
    "published": "2026-12-09T04:40:51Z",
@@ -868,12 +948,6 @@
    "link": "https://www.thestreet.com/investing/amazon-joins-a-10-billion-bet-on-elon-musks-biggest-rival?.tsrc=rss"
   },
   {
-   "published": "2026-12-09T03:25:45Z",
-   "source": "Yahoo Finance",
-   "title": "Asia stocks slip on tech losses ahead of Fed decision; RBNZ raises rates",
-   "link": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-slip-tech-losses-032545401.html?.tsrc=rss"
-  },
-  {
    "published": "2026-12-09T03:22:14Z",
    "source": "CNBC",
    "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
@@ -890,78 +964,6 @@
    "source": "Yahoo Finance",
    "title": "'Disaster Should Not Be an Option': Trump Presses Fed Board for Lower Rates Even as Markets Price Another Hike",
    "link": "https://finance.yahoo.com/economy/policy/articles/disaster-not-option-trump-presses-030627723.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-09T03:01:08Z",
-   "source": "CNBC",
-   "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
-   "link": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html"
-  },
-  {
-   "published": "2026-12-09T02:23:46Z",
-   "source": "Yahoo Finance",
-   "title": "Cloudflare Denies Major Disruption Even As Apple Flags Outage - NET Stock Dips",
-   "link": "https://stocktwits.com/news-articles/markets/equity/cloudflare-denies-major-disruption-even-as-apple-flags-outage-net-stock-dips/cN5ji3jR9v5?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-09T02:19:47Z",
-   "source": "CNBC",
-   "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-   "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
-  },
-  {
-   "published": "2026-12-09T02:00:07Z",
-   "source": "Yahoo Finance",
-   "title": "Trump's Consumer Watchdog Has Imposed Just $1 in Penalties, House Democrats Say. What Has It Cost Americans?",
-   "link": "https://finance.yahoo.com/economy/policy/articles/trumps-consumer-watchdog-imposed-just-020007530.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-09T01:39:55Z",
-   "source": "Yahoo Finance",
-   "title": "MSCI Just Removed Strategy Stock From Its Indexes. Here's the Contrarian Case for Buying MSTR Now.",
-   "link": "https://www.fool.com/investing/2026/12/08/msci-just-removed-strategy-stock-from-its-indexes-heres-the-contrarian-case-for-buying-mstr-now/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-09T01:35:10Z",
-   "source": "Yahoo Finance",
-   "title": "S&P 500, Nasdaq, Dow Stage Mild Comeback As Investors Brace For Fed Decision — NVDA, ANT, TSLA, LULU In Focus",
-   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-dow-stage-mild-comeback-as-investors-brace-for-fed-decision-nvda-ant-tsla-lulu-in-focus/cN5jWvGR9vT?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-09T01:27:31Z",
-   "source": "Cointelegraph",
-   "title": "Anthropic restricts frontier AI models from code-breaking research",
-   "link": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-09T01:25:14Z",
-   "source": "Yahoo Finance",
-   "title": "Why Usana Health Services Stock Zoomed Almost 14% Higher Today",
-   "link": "https://www.fool.com/investing/2026/12/08/why-usana-health-services-stock-zoomed-almost-14-higher-today/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-09T01:25:02Z",
-   "source": "Yahoo Finance",
-   "title": "22% of Berkshire Hathaway's Portfolio Is in 1 Unstoppable Stock. Here's What It Says About Warren Buffett.",
-   "link": "https://www.fool.com/investing/2026/12/08/22-of-berkshire-hathaway-portfolio-is-in-1-unstoppable-stock-heres-what-it-says-about-warren-buffett/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-09T01:25:02Z",
-   "source": "Yahoo Finance",
-   "title": "Should You Buy Anthropic Stock Before Dec. 14? Here's What History Suggests.",
-   "link": "https://www.fool.com/investing/2026/12/08/should-you-buy-anthropic-stock-before-dec-14-here-s-what-history-suggests/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-09T01:25:02Z",
-   "source": "Yahoo Finance",
-   "title": "Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here’s How Many Shares You’d Need to Earn $1,000 a Year in Dividends.",
-   "link": "https://www.fool.com/investing/2026/12/08/apple-is-still-hovering-within-3-of-an-all-time-high-despite-the-nasdaq-correction-heres-how-many-shares-youd-need-to-earn-1000-a-year-in-dividends/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-09T01:03:13Z",
-   "source": "Yahoo Finance",
-   "title": "Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia",
-   "link": "https://247wallst.com/investing/etf/2026/12/08/your-300000-in-vgt-holds-140505-in-apple-microsoft-and-nvidia/?.tsrc=rss"
   }
  ]
 }
