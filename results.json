@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T13:50:50Z",
+ "generated_at": "2026-12-09T16:00:35Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.85,
   "cash": 96.85,
   "perf_pct": -0.0315,
-  "bench_pct": -0.2303,
+  "bench_pct": -0.2221,
   "drawdown": 0.0337,
   "halted": false,
   "trade_count": 12
@@ -16,12 +16,12 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 49753.67,
+   "price": 50581.7,
    "trend": "neutre",
-   "score": -0.02,
-   "news_score": -0.087,
-   "news_conf": 0.284,
-   "tech_score": -0.013,
+   "score": -0.038,
+   "news_score": -0.293,
+   "news_conf": 0.382,
+   "tech_score": 0.052,
    "in_position": false,
    "patterns": [
     "Étoile filante (essoufflement) · volume faible"
@@ -29,12 +29,12 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1478.75,
-   "trend": "baissière",
-   "score": -0.181,
-   "news_score": -0.036,
-   "news_conf": 0.137,
-   "tech_score": -0.397,
+   "price": 1526.23,
+   "trend": "neutre",
+   "score": 0.054,
+   "news_score": -0.268,
+   "news_conf": 0.189,
+   "tech_score": 0.183,
    "in_position": false,
    "patterns": [
     "Étoile du soir (retournement baissier) · volume faible",
@@ -43,12 +43,12 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 62.26,
+   "price": 62.83,
    "trend": "neutre",
-   "score": 0.059,
-   "news_score": -0.027,
-   "news_conf": 0.133,
-   "tech_score": 0.137,
+   "score": 0.035,
+   "news_score": -0.263,
+   "news_conf": 0.186,
+   "tech_score": 0.138,
    "in_position": false,
    "patterns": [
     "Doji (indécision) · volume faible",
@@ -57,22 +57,22 @@
   },
   {
    "symbol": "NVDA",
-   "price": 129.72000122070312,
+   "price": 133.10989379882812,
    "trend": "baissière",
-   "score": -0.307,
-   "news_score": -0.067,
-   "news_conf": 0.402,
+   "score": -0.327,
+   "news_score": -0.18,
+   "news_conf": 0.353,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": []
   },
   {
    "symbol": "AAPL",
-   "price": 354.0299987792969,
+   "price": 352.1000061035156,
    "trend": "haussière",
-   "score": 0.315,
-   "news_score": -0.124,
-   "news_conf": 0.319,
+   "score": 0.293,
+   "news_score": -0.216,
+   "news_conf": 0.365,
    "tech_score": 0.748,
    "in_position": false,
    "patterns": [
@@ -83,11 +83,11 @@
   },
   {
    "symbol": "SPY",
-   "price": 724.3499755859375,
+   "price": 725.3599853515625,
    "trend": "baissière",
-   "score": -0.214,
-   "news_score": -0.227,
-   "news_conf": 0.298,
+   "score": -0.212,
+   "news_score": -0.225,
+   "news_conf": 0.285,
    "tech_score": -0.393,
    "in_position": false,
    "patterns": [
@@ -194,11 +194,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1796046644,
-   98.51,
-   83.61
-  ],
   [
    1796054430,
    98.36,
@@ -643,6 +638,11 @@
    1796824245,
    96.85,
    76.97
+  ],
+  [
+   1796832030,
+   96.85,
+   77.79
   ]
  ],
  "last_directive": {
@@ -656,7 +656,7 @@
    "value": 5,
    "label": "Extreme Fear"
   },
-  "vix": 22.06
+  "vix": 21.31
  },
  "indicator_stress": "",
  "directive_track_record": {
@@ -784,184 +784,184 @@
  },
  "headlines": [
   {
-   "published": "2026-12-09T13:41:58Z",
+   "published": "2026-12-09T15:58:44Z",
    "source": "CNBC",
-   "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
-   "link": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html"
+   "title": "November home sales plunge nearly 15%, even as prices finally fall",
+   "link": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html"
   },
   {
-   "published": "2026-12-09T13:40:05Z",
+   "published": "2026-12-09T15:56:52Z",
    "source": "Decrypt",
-   "title": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
-   "link": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k"
+   "title": "French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers",
+   "link": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers"
   },
   {
-   "published": "2026-12-09T13:30:00Z",
-   "source": "Cointelegraph",
-   "title": "Bitcoin’s race to PQAI: Will it upgrade in time?",
-   "link": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-09T13:28:01Z",
+   "published": "2026-12-09T15:51:02Z",
    "source": "Yahoo Finance",
-   "title": "Bloom Energy vs. GE Vernova: Which AI Power Stock Has the Better Path From Here?",
-   "link": "https://www.fool.com/investing/2026/12/09/bloom-energy-vs-ge-vernova-which-ai-power-stock-has-the-better-path-from-here/?.tsrc=rss"
+   "title": "SpaceX and Anthropic Opened the IPO Floodgates. Here Are 3 Tech IPOs to Watch for Next.",
+   "link": "https://www.fool.com/investing/2026/12/09/spacex-and-anthropic-opened-the-ipo-floodgates-here-are-3-tech-ipos-to-watch-next/?.tsrc=rss"
   },
   {
-   "published": "2026-12-09T13:28:01Z",
+   "published": "2026-12-09T15:51:02Z",
    "source": "Yahoo Finance",
-   "title": "Anthropic's Claude Is Close to Making a Major Cryptography Breakthrough. Here's What Crypto Investors Need to Know.",
-   "link": "https://www.fool.com/investing/2026/12/09/anthropics-claude-is-close-to-making-a-major-cryptography-breakthrough-heres-what-crypto-investors-need-to-know/?.tsrc=rss"
+   "title": "4 Stocks Down 50% or More That Could Be 2027’s Biggest Comeback Stories",
+   "link": "https://www.fool.com/investing/2026/12/09/4-stocks-down-50-or-more-that-could-be-2027-s-biggest-comeback-stories/?.tsrc=rss"
   },
   {
-   "published": "2026-12-09T13:28:00Z",
+   "published": "2026-12-09T15:50:02Z",
    "source": "Yahoo Finance",
-   "title": "Buyback surge offers a bridge for AI infrastructure stocks: UBS",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/buyback-surge-offers-bridge-ai-132800522.html?.tsrc=rss"
+   "title": "3 Stocks That Can Double in 2027 After Being Cut in Half in 2026",
+   "link": "https://www.fool.com/investing/2026/12/09/3-stocks-that-can-double-in-2027-after-being-cut-in-half-in-2026/?.tsrc=rss"
   },
   {
-   "published": "2026-12-09T13:26:27Z",
+   "published": "2026-12-09T15:50:02Z",
+   "source": "Yahoo Finance",
+   "title": "Altria Stock Is Up 35% in 2026. Is the 5.6%-Yielding Dividend King Still a Buy for 2027?",
+   "link": "https://www.fool.com/investing/2026/12/09/altria-stock-is-up-35-in-2026-is-the-5-6-yielding-dividend-king-still-a-buy-for-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-09T15:50:02Z",
+   "source": "Yahoo Finance",
+   "title": "Warren Buffett Wanted Berkshire Owners Who Think in Decades. Its Stock Has Been Higher After Every 10-Year Stretch Since 1980.",
+   "link": "https://www.fool.com/investing/2026/12/09/warren-buffett-wanted-berkshire-owners-who-think-in-decades-its-stock-has-been-higher-after-every-10-year-stretch-since-1980/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-09T15:48:44Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia Rallies As Investors Brace For 10-Q Report",
+   "link": "https://finance.yahoo.com/m/3d48863e-8202-35cb-af5f-c64ad1af4073/nvidia-rallies-as-investors.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-09T15:48:00Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia’s 10-Q and Huang Baggage Are ‘Distractions,’ Why the Stock Will Still Double",
+   "link": "https://finance.yahoo.com/m/8d1fafe9-0868-36a5-bc6c-1076a9e56b5c/nvidia%E2%80%99s-10-q-and-huang.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-09T15:46:34Z",
+   "source": "Yahoo Finance",
+   "title": "Opinion: Nvidia “May Not Grow 75% Next Year,” per Gil Luria. 50% Would Still Be a Monster Year",
+   "link": "https://www.tikr.com/blog/opinion-nvidia-may-not-grow-75-next-year-per-gil-luria-50-would-still-be-a-monster-year?ref=yahoofinance&tlnk=yf-261209-hrqv7648&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-09T15:44:07Z",
+   "source": "Yahoo Finance",
+   "title": "VIX Today: What Wall Street’s Fear Gauge Is Telling Investors After the Opening Bell",
+   "link": "https://247wallst.com/investing/2026/12/09/vix-today-what-wall-streets-fear-gauge-is-telling-investors-after-the-opening-bell-2/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-09T15:40:39Z",
+   "source": "Yahoo Finance",
+   "title": "DoorDash Went Public 6 Years Ago Today. $10,000 in the Stock Is Now Worth $9,184, While the S&P 500 Turned It Into About $21,500",
+   "link": "https://247wallst.com/investing/2026/12/09/doordash-went-public-6-years-ago-today-10000-in-the-stock-is-now-worth-9184-while-the-sp-500-turned-it-into-about-21500/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-09T15:40:15Z",
+   "source": "Yahoo Finance",
+   "title": "Why Micron Stock Suddenly Popped Today",
+   "link": "https://www.fool.com/investing/2026/12/09/why-micron-stock-suddenly-popped-today/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-09T15:40:05Z",
+   "source": "Yahoo Finance",
+   "title": "Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch",
+   "link": "https://finance.yahoo.com/video/broadcom-earnings-microns-stock-buyback-the-fed--nvidia-key-stories-to-watch-154005341.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-09T15:33:14Z",
+   "source": "Yahoo Finance",
+   "title": "BC-Most Active Stocks",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153314832.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-09T15:31:37Z",
    "source": "CNBC",
-   "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
-   "link": "https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html"
+   "title": "Options traders see historic earnings move for this Nvidia-linked giant",
+   "link": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html"
   },
   {
-   "published": "2026-12-09T13:25:39Z",
-   "source": "CNBC",
-   "title": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
-   "link": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html"
-  },
-  {
-   "published": "2026-12-09T13:24:23Z",
-   "source": "Cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-09T13:23:41Z",
-   "source": "Decrypt",
-   "title": "$62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
-   "link": "https://decrypt.co/384867/62m-crypto-fraudster-who-disguised-himself-with-wigs-on-investor-calls-pleads-guilty"
-  },
-  {
-   "published": "2026-12-09T13:21:30Z",
-   "source": "Yahoo Finance",
-   "title": "Quantum Computing Stocks: MIT To Install First Google On-Premise System",
-   "link": "https://finance.yahoo.com/m/79c852c7-05ce-3f77-948b-56db08fce258/quantum-computing-stocks%3A-mit.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-09T13:13:23Z",
-   "source": "Yahoo Finance",
-   "title": "AMD Shakes Up Its Leadership in the Middle of the AI Chip Race",
-   "link": "https://247wallst.com/investing/2026/12/09/amd-shakes-up-its-leadership-in-the-middle-of-the-ai-chip-race/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-09T13:11:54Z",
-   "source": "Yahoo Finance",
-   "title": "Stock Market Today: Dow Dips Ahead Of Fed Decision, Warsh Comments; Nvidia Report Due (Live Coverage)",
-   "link": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-dow-dips.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-09T13:11:06Z",
-   "source": "CNBC",
-   "title": "Why this investment could be a 'safe harbor'",
-   "link": "https://www.cnbc.com/2026/12/09/why-this-investment-could-be-a-safe-harbor.html"
-  },
-  {
-   "published": "2026-12-09T13:10:39Z",
-   "source": "Yahoo Finance",
-   "title": "Jensen Huang Is Nvidia’s Biggest Weakness and Greatest Strength, Deepwater Analysts Say",
-   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63988251/jensen-huang-nvidia-leadership-risk?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-09T13:10:34Z",
+   "published": "2026-12-09T15:29:27Z",
    "source": "CNBC",
    "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
    "link": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html"
   },
   {
-   "published": "2026-12-09T13:10:06Z",
+   "published": "2026-12-09T15:28:42Z",
    "source": "Yahoo Finance",
-   "title": "British AI company scraps £1.3bn takeover",
-   "link": "https://uk.finance.yahoo.com/news/british-ai-company-scraps-1-131006624.html?.tsrc=rss"
+   "title": "Nvidia is not Enron: Why JPMorgan says the comparison goes too far",
+   "link": "https://finance.yahoo.com/video/nvidia-is-not-enron-why-jpmorgan-says-the-comparison-goes-too-far-152842945.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-09T13:09:13Z",
+   "published": "2026-12-09T15:26:00Z",
    "source": "Yahoo Finance",
-   "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
-   "link": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss"
+   "title": "Lium Pays GPU Owners For Idle Time As Well As Rentals, As It Seeks B300, B200 And H200 Capacity",
+   "link": "https://finance.yahoo.com/technology/ai/articles/lium-pays-gpu-owners-idle-152600477.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-09T13:03:37Z",
+   "published": "2026-12-09T15:21:59Z",
    "source": "Yahoo Finance",
-   "title": "NVIDIA Could Be the Deal of the Decade. Here’s Why",
-   "link": "https://247wallst.com/investing/2026/12/09/nvidia-could-be-the-deal-of-the-decade-heres-why/?.tsrc=rss"
+   "title": "Stock Market Today: Nasdaq Leads Charge As Fed Decision, Warsh Comments Loom; AI Stock Surges (Live Coverage)",
+   "link": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-09T13:02:58Z",
-   "source": "Decrypt",
-   "title": "Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
-   "link": "https://decrypt.co/384863/morning-minute-labor-department-opens-the-401k-door-to-crypto"
-  },
-  {
-   "published": "2026-12-09T13:01:00Z",
+   "published": "2026-12-09T15:20:37Z",
    "source": "Yahoo Finance",
-   "title": "Speeding Quantum Computing Through Application of Reinforcement Learning-Enhanced AI",
-   "link": "https://finance.yahoo.com/technology/ai/articles/speeding-quantum-computing-application-reinforcement-130100419.html?.tsrc=rss"
+   "title": "Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next",
+   "link": "https://247wallst.com/investing/2026/12/09/bitcoin-btc-usd-today-whats-driving-the-cryptocurrencys-price-and-what-investors-should-watch-next/?.tsrc=rss"
   },
   {
-   "published": "2026-12-09T13:00:48Z",
+   "published": "2026-12-09T15:20:02Z",
    "source": "Yahoo Finance",
-   "title": "Nvidia stock poised to snap 5-day losing streak as investors await financial 10-Q report",
-   "link": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-5-day-losing-streak-as-investors-await-financial-10-q-report-130215904.html?.tsrc=rss"
+   "title": "AMD Is Down 32% From Its Record: Where Is the AI Chip Stock Headed in 2027?",
+   "link": "https://www.fool.com/investing/2026/12/09/amd-is-down-32-from-its-record-where-is-the-ai-chip-stock-headed-in-2027/?.tsrc=rss"
   },
   {
-   "published": "2026-12-09T13:00:00Z",
+   "published": "2026-12-09T15:20:02Z",
    "source": "Yahoo Finance",
-   "title": "CFOs Talk Up AI Agents but Stay Quiet on Job Cuts, Datarails Study Finds",
-   "link": "https://finance.yahoo.com/technology/ai/articles/cfos-talk-ai-agents-stay-130000394.html?.tsrc=rss"
+   "title": "SpaceX Just Named This Industrial Stock in Plans for a $24 Billion AI Data Center",
+   "link": "https://www.fool.com/investing/2026/12/09/spacex-just-named-this-industrial-stock-in-plans-for-a-usd24-billion-ai-data-center/?.tsrc=rss"
   },
   {
-   "published": "2026-12-09T12:59:48Z",
-   "source": "Cointelegraph",
-   "title": "AI anxiety and housing costs push young US adults toward speculation",
-   "link": "https://cointelegraph.com/news/ai-anxiety-prediction-markets-fueling-speculation-economy-delphi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-09T12:59:18Z",
+   "published": "2026-12-09T15:18:47Z",
    "source": "Yahoo Finance",
-   "title": "Analyst sees semiconductor ’juggling act’ as Broadcom earnings approach",
-   "link": "https://finance.yahoo.com/news/analyst-sees-semiconductor-juggling-act-125918264.html?.tsrc=rss"
+   "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+   "link": "https://247wallst.com/investing/2026/12/09/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-7/?.tsrc=rss"
   },
   {
-   "published": "2026-12-09T12:55:26Z",
+   "published": "2026-12-09T15:18:04Z",
    "source": "Yahoo Finance",
-   "title": "US Equity Futures Fall Pre-Bell as Traders Await Fed Rate Decision, Nvidia's Delayed Quarterly Report",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-fall-pre-125526306.html?.tsrc=rss"
+   "title": "Nvidia stock rises 2% amid speculation company will meet 10-Q deadline",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-rises-2-amid-151804073.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-09T12:52:46Z",
+   "published": "2026-12-09T15:17:20Z",
    "source": "CNBC",
-   "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
-   "link": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html"
+   "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
+   "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html"
   },
   {
-   "published": "2026-12-09T12:52:11Z",
+   "published": "2026-12-09T15:16:20Z",
    "source": "Yahoo Finance",
-   "title": "AI model picks 1 ETF and 3 stocks to hold for the next five years",
-   "link": "https://finance.yahoo.com/news/ai-model-picks-1-etf-125211353.html?.tsrc=rss"
+   "title": "S&P 500 Today: What Investors Need to Know as Stock Market Awaits NVIDIA Filing",
+   "link": "https://247wallst.com/investing/2026/12/09/sp-500-today-what-investors-need-to-know-as-stock-market-awaits-nvidia-filing/?.tsrc=rss"
   },
   {
-   "published": "2026-12-09T12:51:21Z",
+   "published": "2026-12-09T15:16:07Z",
    "source": "CNBC",
-   "title": "Lululemon says it will exit footwear category, reports declining sales",
-   "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html"
+   "title": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
+   "link": "https://www.cnbc.com/2026/12/09/southwest-airlines-denver-lounge.html"
   },
   {
-   "published": "2026-12-09T12:50:48Z",
+   "published": "2026-12-09T15:15:35Z",
    "source": "Yahoo Finance",
-   "title": "“If You Own Nvidia Today, You Truly Don’t Know What You Own.” Wednesday’s 10-Q Has to Fix That",
-   "link": "https://www.tikr.com/blog/if-you-own-nvidia-today-you-truly-dont-know-what-you-own-wednesdays-10-q-has-to-fix-that?ref=yahoofinance&tlnk=yf-261209-c3whm5qg&.tsrc=rss"
+   "title": "Apple Could Be Synopsys' Unnamed AI Customer, Says Citi: 'IP Issues Weighing On SNPS Are Behind Us'",
+   "link": "https://stocktwits.com/news-articles/markets/equity/apple-could-be-synopsys-unnamed-ai-customer-says-citi-ip-issues-weighing-on-snps-are-behind-us/cN5jCreR9wF?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-09T15:03:15Z",
+   "source": "Yahoo Finance",
+   "title": "Clorox Is One of the Highest-Yielding Dividend Aristocrats: Here’s How Much $5,000 Has Grown in 10 Years",
+   "link": "https://247wallst.com/investing/2026/12/09/clorox-is-one-of-the-highest-yielding-dividend-aristocrats-heres-how-much-5000-has-grown-in-10-years/?.tsrc=rss"
   }
  ]
 }
