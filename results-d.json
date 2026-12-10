@@ -1,12 +1,12 @@
 {
  "bot": "D (actualités acier et construction, simulation)",
- "generated_at": "2026-12-10T20:53:54+00:00",
+ "generated_at": "2026-12-10T21:54:01+00:00",
  "capital_depart": 100.0,
  "equity": 100.0,
  "cash": 100.0,
  "perf_pct": 0.0,
  "reference_cash_pct": 0.0,
- "reference_xme_pct": 0.00999,
+ "reference_xme_pct": -0.05076,
  "trades_clotures": 0,
  "gagnants": 0,
  "gain_brut_trades": 0,
@@ -14,8 +14,8 @@
  "impot_estime": 0.0,
  "net_apres_impot": 0.0,
  "directive_track_record": {
-  "n": 0,
-  "hit_rate": null,
+  "n": 1,
+  "hit_rate": 1.0,
   "seuil": 0.55
  },
  "critere": {
@@ -25,7 +25,7 @@
   "trades_requis": 40,
   "periode_ok": false,
   "net_positif": false,
-  "bat_xme": false,
+  "bat_xme": true,
   "baisse_max": 0.0,
   "baisse_ok": true,
   "fiabilite_ok": false,
@@ -66,20 +66,66 @@
   {
    "day": "2026-12-09",
    "equity": 100.0
+  },
+  {
+   "day": "2026-12-10",
+   "equity": 100.0
   }
  ],
  "headlines": [
+  {
+   "published": "2026-12-10T21:45:41Z",
+   "source": "Yahoo Finance",
+   "title": "[CAT] Stock Market Today: Dow Tanks 1,500 Points On Inflation, AI Woes; Nvidia, Caterpillar Drop",
+   "link": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-tanks.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-10T21:36:33Z",
+   "source": "CNBC",
+   "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
+   "link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
+  },
+  {
+   "published": "2026-12-10T21:15:52Z",
+   "source": "CNBC",
+   "title": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
+   "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
+  },
+  {
+   "published": "2026-12-10T21:14:53Z",
+   "source": "CNBC",
+   "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
+   "link": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html"
+  },
+  {
+   "published": "2026-12-10T21:12:47Z",
+   "source": "CNBC",
+   "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
+   "link": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html"
+  },
+  {
+   "published": "2026-12-10T21:00:01Z",
+   "source": "CNBC",
+   "title": "Michigan auto industry under pressure from China, Southern states",
+   "link": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html"
+  },
+  {
+   "published": "2026-12-10T20:59:16Z",
+   "source": "CNBC",
+   "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+   "link": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html"
+  },
+  {
+   "published": "2026-12-10T20:48:22Z",
+   "source": "CNBC",
+   "title": "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
+   "link": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html"
+  },
   {
    "published": "2026-12-10T20:46:56Z",
    "source": "Yahoo Finance",
    "title": "[MT] Vail Resorts earnings analysis: questions answered and next catalysts",
    "link": "https://finance.yahoo.com/markets/stocks/articles/vail-resorts-earnings-analysis-questions-204656185.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-10T20:42:26Z",
-   "source": "CNBC",
-   "title": "Defense act containing chip export controls fails to advance in House vote",
-   "link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
   },
   {
    "published": "2026-12-10T20:37:02Z",
@@ -88,22 +134,16 @@
    "link": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html"
   },
   {
-   "published": "2026-12-10T20:34:31Z",
-   "source": "CNBC",
-   "title": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
-   "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
-  },
-  {
-   "published": "2026-12-10T20:22:29Z",
-   "source": "CNBC",
-   "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-   "link": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html"
-  },
-  {
    "published": "2026-12-10T20:17:50Z",
    "source": "CNBC",
    "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
    "link": "https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html"
+  },
+  {
+   "published": "2026-12-10T20:00:01Z",
+   "source": "CNBC",
+   "title": "Art Basel Miami Beach sales signal a top-heavy art market",
+   "link": "https://www.cnbc.com/2026/12/10/art-basel-miami-beach-sales-signal-a-top-heavy-art-market.html"
   },
   {
    "published": "2026-12-10T19:51:51Z",
@@ -130,12 +170,6 @@
    "link": "https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html"
   },
   {
-   "published": "2026-12-10T19:40:39Z",
-   "source": "Yahoo Finance",
-   "title": "[CAT] Stock Market Today: Dow Drops 1,400 Points On Inflation, AI Woes; Caterpillar, Banks Slide (Live Coverage)",
-   "link": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-drops.html?.tsrc=rss"
-  },
-  {
    "published": "2026-12-10T19:35:59Z",
    "source": "CNBC",
    "title": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
@@ -158,12 +192,6 @@
    "source": "Yahoo Finance",
    "title": "[MT] Vail Resorts: 3 Key Takeaways for Long-Term Investors",
    "link": "https://www.fool.com/earnings/takeaways/2026/12/10/vail-resorts-3-key-takeaways-for-long-term-investors/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-10T19:09:39Z",
-   "source": "CNBC",
-   "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
-   "link": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html"
   },
   {
    "published": "2026-12-10T19:05:08Z",
@@ -214,40 +242,16 @@
    "link": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-midday-dec-10-markets-slide-on-inflation-data-and-caterpillar-falls-6/?.tsrc=rss"
   },
   {
+   "published": "2026-12-10T17:31:32Z",
+   "source": "CNBC",
+   "title": "Nvidia’s China problem: A map through the indictments",
+   "link": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html"
+  },
+  {
    "published": "2026-12-10T17:17:34Z",
    "source": "Yahoo Finance",
    "title": "[CAT] CAT Stock In Focus: Wells Fargo Flags Monarch Project Financing Risks, Barclays Sees Potential Backlog Impact",
    "link": "https://stocktwits.com/news-articles/markets/equity/cat-stock-in-focus-wells-fargo-flags-monarch-project-financing-risks-barclays-sees-potential-backlog-impact/cN5NBERR9UT?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-10T17:13:39Z",
-   "source": "Yahoo Finance",
-   "title": "[CAT] 3 ETFs For Caterpillar As The Construction Boom Takes Shape",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-caterpillar-construction-boom-171339540.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-10T17:09:00Z",
-   "source": "Yahoo Finance",
-   "title": "[CAT] Caterpillar shares slide nearly 6% as Nscale data center pause raises AI spending concerns",
-   "link": "https://www.proactiveinvestors.com/companies/news/1103343/caterpillar-shares-slide-nearly-6-as-nscale-data-center-pause-raises-ai-spending-concerns-1103343.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-10T17:06:47Z",
-   "source": "CNBC",
-   "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
-   "link": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html"
-  },
-  {
-   "published": "2026-12-10T16:59:42Z",
-   "source": "CNBC",
-   "title": "Wealthy New Yorkers could face a nearly 55% tax rate under Mamdani’s plan",
-   "link": "https://www.cnbc.com/2026/12/10/wealthy-new-yorkers-could-face-a-nearly-55percent-tax-rate.html"
-  },
-  {
-   "published": "2026-12-10T16:34:49Z",
-   "source": "CNBC",
-   "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-   "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
   }
  ]
 }
