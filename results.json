@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T00:00:34Z",
+ "generated_at": "2026-12-10T04:00:34Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.85,
   "cash": 96.85,
   "perf_pct": -0.0315,
-  "bench_pct": -0.2245,
+  "bench_pct": -0.2331,
   "drawdown": 0.0337,
   "halted": false,
   "trade_count": 12
@@ -16,12 +16,12 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 50417.47,
+   "price": 48838.77,
    "trend": "neutre",
-   "score": 0.121,
-   "news_score": 0.246,
-   "news_conf": 0.459,
-   "tech_score": 0.13,
+   "score": 0.088,
+   "news_score": 0.248,
+   "news_conf": 0.409,
+   "tech_score": 0.071,
    "in_position": false,
    "patterns": [
     "Étoile filante (essoufflement) · volume faible"
@@ -29,37 +29,35 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1510.52,
+   "price": 1479.3,
    "trend": "neutre",
-   "score": 0.123,
-   "news_score": 0.461,
-   "news_conf": 0.349,
-   "tech_score": 0.077,
+   "score": 0.092,
+   "news_score": 0.481,
+   "news_conf": 0.295,
+   "tech_score": 0.031,
    "in_position": false,
-   "patterns": [
-    "Avalement haussier · volume faible"
-   ]
+   "patterns": []
   },
   {
    "symbol": "SOL/USDT",
-   "price": 62.41,
+   "price": 60.76,
    "trend": "neutre",
-   "score": 0.012,
-   "news_score": 0.062,
-   "news_conf": 0.139,
-   "tech_score": 0.015,
+   "score": -0.116,
+   "news_score": 0.031,
+   "news_conf": 0.07,
+   "tech_score": -0.261,
    "in_position": false,
    "patterns": [
-    "Avalement haussier · volume faible"
+    "Avalement baissier"
    ]
   },
   {
    "symbol": "NVDA",
    "price": 132.9199981689453,
    "trend": "baissière",
-   "score": -0.328,
-   "news_score": -0.153,
-   "news_conf": 0.427,
+   "score": -0.342,
+   "news_score": -0.215,
+   "news_conf": 0.419,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": []
@@ -68,9 +66,9 @@
    "symbol": "AAPL",
    "price": 352.3999938964844,
    "trend": "haussière",
-   "score": 0.217,
-   "news_score": -0.045,
-   "news_conf": 0.205,
+   "score": 0.221,
+   "news_score": -0.022,
+   "news_conf": 0.102,
    "tech_score": 0.493,
    "in_position": false,
    "patterns": [
@@ -83,9 +81,9 @@
    "symbol": "SPY",
    "price": 724.6300048828125,
    "trend": "baissière",
-   "score": -0.212,
-   "news_score": -0.066,
-   "news_conf": 0.237,
+   "score": -0.217,
+   "news_score": -0.108,
+   "news_conf": 0.218,
    "tech_score": -0.452,
    "in_position": false,
    "patterns": [
@@ -192,11 +190,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1796083230,
-   98.22,
-   84.2
-  ],
   [
    1796097630,
    98.22,
@@ -641,6 +634,11 @@
    1796860830,
    96.85,
    77.55
+  ],
+  [
+   1796875230,
+   96.85,
+   76.69
   ]
  ],
  "last_directive": {
@@ -782,16 +780,106 @@
  },
  "headlines": [
   {
+   "published": "2026-12-10T03:44:05Z",
+   "source": "Yahoo Finance",
+   "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+   "link": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall%3B.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-10T03:36:01Z",
+   "source": "Yahoo Finance",
+   "title": "Here's What $5,000 Invested in Nvidia Could Be Worth by the End of 2027",
+   "link": "https://www.fool.com/investing/2026/12/09/here-s-what-usd5-000-invested-in-nvidia-could-be-worth-by-the-end-of-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-10T03:25:23Z",
+   "source": "CNBC",
+   "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
+   "link": "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html"
+  },
+  {
+   "published": "2026-12-10T03:13:46Z",
+   "source": "CNBC",
+   "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+   "link": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html"
+  },
+  {
+   "published": "2026-12-10T03:05:00Z",
+   "source": "Yahoo Finance",
+   "title": "Asian Stocks Climb While US Futures Slide After Fed Hike: Will Chip Rally Hold?",
+   "link": "https://beincrypto.com/asian-stocks-rise-us-futures-fall/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-10T03:03:46Z",
+   "source": "Cointelegraph",
+   "title": "Hong Kong passes crypto tax break, courting funds and family offices",
+   "link": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-10T02:33:04Z",
+   "source": "Yahoo Finance",
+   "title": "Asian stocks lifted by Fed rate optimism after latest hike",
+   "link": "https://finance.yahoo.com/economy/policy/articles/asian-stocks-lifted-fed-rate-023304729.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-10T01:03:24Z",
+   "source": "Cointelegraph",
+   "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
+   "link": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-10T01:02:02Z",
+   "source": "Yahoo Finance",
+   "title": "3 AI Stocks to Buy With $1,000 Right Now Before 2027 Arrives",
+   "link": "https://www.fool.com/investing/2026/12/09/3-ai-stocks-to-buy-with-usd1-000-right-now-before-2027-arrives/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-10T01:02:02Z",
+   "source": "Yahoo Finance",
+   "title": "Is Amazon Stock a Buy After AWS re:Invent?",
+   "link": "https://www.fool.com/investing/2026/12/09/is-amazon-stock-a-buy-after-aws-re-invent/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-10T01:02:02Z",
+   "source": "Yahoo Finance",
+   "title": "1 Reason Cloudflare Stock Could Outperform in 2027",
+   "link": "https://www.fool.com/investing/2026/12/09/1-reason-cloudflare-stock-could-outperform-in-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-10T00:55:00Z",
+   "source": "Yahoo Finance",
+   "title": "Review & Preview: Hawkish Hike",
+   "link": "https://finance.yahoo.com/m/650c0912-ef0e-3f66-b2be-d4066b29cd53/review-%26-preview%3A-hawkish-hike.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-10T00:44:13Z",
+   "source": "Yahoo Finance",
+   "title": "China Executive Charged by US Sold Underwear Before Nvidia Chips",
+   "link": "https://finance.yahoo.com/technology/ai/articles/china-executive-charged-us-sold-004413194.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-10T00:40:18Z",
+   "source": "Yahoo Finance",
+   "title": "U.S. stock futures turn sharply lower as Nscale delay sparks AI funding fears",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-nvidia-004018960.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-10T00:25:35Z",
+   "source": "CNBC",
+   "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+   "link": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html"
+  },
+  {
+   "published": "2026-12-10T00:08:43Z",
+   "source": "CNBC",
+   "title": "Senate stumbles on funding proposal, as shutdown looms",
+   "link": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html"
+  },
+  {
    "published": "2026-12-09T23:53:13Z",
    "source": "CNBC",
    "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
    "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
-  },
-  {
-   "published": "2026-12-09T23:50:22Z",
-   "source": "Yahoo Finance",
-   "title": "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
-   "link": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures%3A-nvidia.html?.tsrc=rss"
   },
   {
    "published": "2026-12-09T23:44:08Z",
@@ -800,28 +888,10 @@
    "link": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html"
   },
   {
-   "published": "2026-12-09T23:38:18Z",
+   "published": "2026-12-09T23:42:41Z",
    "source": "Yahoo Finance",
-   "title": "Jensen Huang to be paid $1 a year, Nvidia says in delayed filing",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-paid-1-nvidia-231414073.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-09T23:34:21Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia cuts Jensen Huang’s pay to $1 in wake of ‘spy’ sex scandal",
-   "link": "https://uk.finance.yahoo.com/news/nvidia-cuts-jensen-huang-pay-233421812.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-09T23:29:40Z",
-   "source": "Yahoo Finance",
-   "title": "Broadcom Inc. Q4 2026 Earnings Call: Recap of $AVGO Earnings, Stock Forecast",
-   "link": "https://www.thestreet.com/latest-news/broadcom-inc-avgo-q4-2026-earnings-call-stock-updates?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-09T23:28:02Z",
-   "source": "Yahoo Finance",
-   "title": "Meet My Top 5 AI Stocks for 2027",
-   "link": "https://www.fool.com/investing/2026/12/09/meet-my-top-5-ai-stocks-for-2027/?.tsrc=rss"
+   "title": "ETF League Tables: $6B in Outflows Hit SPDR ETFs",
+   "link": "http://www.etf.com/sections/etf-league-tables/etf-league-tables-6b-outflows-hit-spdr-etfs?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss&.tsrc=rss"
   },
   {
    "published": "2026-12-09T23:24:29Z",
@@ -836,10 +906,10 @@
    "link": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html"
   },
   {
-   "published": "2026-12-09T23:15:12Z",
-   "source": "Yahoo Finance",
-   "title": "Barnes & Noble Education Stock Jumped Today. Here's Why It's Still a Buy.",
-   "link": "https://www.fool.com/investing/2026/12/09/barnes-and-noble-education-stock-jumped-today-why-it-is-still-a-buy/?.tsrc=rss"
+   "published": "2026-12-09T23:17:22Z",
+   "source": "CNBC",
+   "title": "Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why",
+   "link": "https://www.cnbc.com/2026/12/09/cramer-the-feds-rate-hikes-are-worth-the-short-term-pain-heres-why.html"
   },
   {
    "published": "2026-12-09T23:12:12Z",
@@ -848,34 +918,16 @@
    "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
   },
   {
-   "published": "2026-12-09T23:11:27Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia Investors Scour Delayed 10-Q Report For Scandal Impact",
-   "link": "https://finance.yahoo.com/m/3d48863e-8202-35cb-af5f-c64ad1af4073/nvidia-investors-scour.html?.tsrc=rss"
-  },
-  {
    "published": "2026-12-09T23:10:25Z",
    "source": "Cointelegraph",
    "title": "Broadridge pilots stock tokenization for employee shareholders",
    "link": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "published": "2026-12-09T23:00:52Z",
-   "source": "Yahoo Finance",
-   "title": "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger?",
-   "link": "https://www.fool.com/investing/2026/12/09/michael-burry-s-model-says-nvidia-stock-is-worth-usd52-did-nvidia-s-delayed-quarterly-report-just-make-his-case-stronger/?.tsrc=rss"
-  },
-  {
    "published": "2026-12-09T22:59:12Z",
    "source": "CNBC",
    "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
    "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html"
-  },
-  {
-   "published": "2026-12-09T22:58:44Z",
-   "source": "Yahoo Finance",
-   "title": "Update: Nvidia Files Delayed 10-Q Quarterly Report",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-files-delayed-10-q-225844637.html?.tsrc=rss"
   },
   {
    "published": "2026-12-09T22:51:48Z",
@@ -902,64 +954,10 @@
    "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-inc-googl-one-best-224852642.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-09T22:48:19Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing",
-   "link": "https://finance.yahoo.com/technology/article/nvidia-lists-losing-jensen-huang-investigations-as-new-risk-factors-in-delayed-10-q-filing-224819578.html?.tsrc=rss"
-  },
-  {
    "published": "2026-12-09T22:48:09Z",
    "source": "Yahoo Finance",
    "title": "Why Is Billionaire Richard Chilton Betting Nearly $168 Million on Amphenol Corporation (APH)?",
    "link": "https://finance.yahoo.com/markets/stocks/articles/why-billionaire-richard-chilton-betting-224809852.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-09T22:47:00Z",
-   "source": "Yahoo Finance",
-   "title": "Strong Fundamentals, Shaky Sentiment: Navigating the Market-Earnings Divide",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/strong-fundamentals-shaky-sentiment-navigating-224700522.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-09T22:43:01Z",
-   "source": "Yahoo Finance",
-   "title": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen.",
-   "link": "https://www.fool.com/investing/2026/12/09/prediction-nvidia-stock-could-be-worth-as-much-as-usd475-in-2030-here-s-what-has-to-happen/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-09T22:43:01Z",
-   "source": "Yahoo Finance",
-   "title": "Prediction: Tesla Stock Will Do This in 2027 (Hint: It's Not About Cars)",
-   "link": "https://www.fool.com/investing/2026/12/09/prediction-tesla-stock-will-do-this-2027-hint-not-about-cars-spacex/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-09T22:35:23Z",
-   "source": "CNBC",
-   "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
-   "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html"
-  },
-  {
-   "published": "2026-12-09T22:31:06Z",
-   "source": "CNBC",
-   "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-   "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html"
-  },
-  {
-   "published": "2026-12-09T22:26:52Z",
-   "source": "Cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-09T22:23:37Z",
-   "source": "Cointelegraph",
-   "title": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
-   "link": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-09T22:10:57Z",
-   "source": "CNBC",
-   "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-   "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
   }
  ]
 }
