@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T20:55:45Z",
+ "generated_at": "2026-12-11T21:30:54Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.85,
   "cash": 96.85,
   "perf_pct": -0.0315,
-  "bench_pct": -0.2644,
+  "bench_pct": -0.2635,
   "drawdown": 0.0337,
   "halted": false,
   "trade_count": 12
@@ -16,11 +16,11 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 46560.15,
+   "price": 46713.1,
    "trend": "neutre",
-   "score": -0.111,
-   "news_score": -0.678,
-   "news_conf": 0.529,
+   "score": -0.112,
+   "news_score": -0.639,
+   "news_conf": 0.565,
    "tech_score": 0.193,
    "in_position": false,
    "patterns": [
@@ -31,11 +31,11 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1437.71,
+   "price": 1443.16,
    "trend": "baissière",
-   "score": -0.235,
-   "news_score": -0.197,
-   "news_conf": 0.222,
+   "score": -0.223,
+   "news_score": -0.098,
+   "news_conf": 0.231,
    "tech_score": -0.468,
    "in_position": false,
    "patterns": [
@@ -45,11 +45,11 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 56.16,
+   "price": 56.6,
    "trend": "baissière",
-   "score": -0.296,
-   "news_score": -0.201,
-   "news_conf": 0.22,
+   "score": -0.285,
+   "news_score": -0.101,
+   "news_conf": 0.23,
    "tech_score": -0.604,
    "in_position": false,
    "patterns": [
@@ -58,22 +58,22 @@
   },
   {
    "symbol": "NVDA",
-   "price": 127.75499725341797,
+   "price": 127.44000244140625,
    "trend": "baissière",
-   "score": -0.325,
-   "news_score": -0.138,
-   "news_conf": 0.423,
+   "score": -0.283,
+   "news_score": 0.039,
+   "news_conf": 0.465,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": []
   },
   {
    "symbol": "AAPL",
-   "price": 339.07000732421875,
+   "price": 338.45001220703125,
    "trend": "neutre",
-   "score": -0.193,
-   "news_score": -0.189,
-   "news_conf": 0.469,
+   "score": -0.143,
+   "news_score": 0.006,
+   "news_conf": 0.535,
    "tech_score": -0.321,
    "in_position": false,
    "patterns": [
@@ -84,11 +84,11 @@
   },
   {
    "symbol": "SPY",
-   "price": 705.7573852539062,
+   "price": 705.3699951171875,
    "trend": "baissière",
-   "score": -0.381,
-   "news_score": -0.41,
-   "news_conf": 0.566,
+   "score": -0.372,
+   "news_score": -0.372,
+   "news_conf": 0.583,
    "tech_score": -0.562,
    "in_position": false,
    "patterns": [
@@ -195,11 +195,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1796244640,
-   97.86,
-   84.53
-  ],
   [
    1796247049,
    97.71,
@@ -644,6 +639,11 @@
    1797022540,
    96.85,
    73.56
+  ],
+  [
+   1797024649,
+   96.85,
+   73.65
   ]
  ],
  "last_directive": {
@@ -657,7 +657,7 @@
    "value": 5,
    "label": "Extreme Fear"
   },
-  "vix": 23.75
+  "vix": 23.25
  },
  "indicator_stress": "",
  "directive_track_record": {
@@ -785,6 +785,30 @@
  },
  "headlines": [
   {
+   "published": "2026-12-11T21:12:00Z",
+   "source": "Yahoo Finance",
+   "title": "Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging",
+   "link": "https://finance.yahoo.com/technology/articles/qualcomm-qcom-facing-headwinds-bigger-211200054.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-11T21:10:38Z",
+   "source": "CNBC",
+   "title": "Daylight saving push jeopardizes government funding deal",
+   "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+  },
+  {
+   "published": "2026-12-11T20:58:24Z",
+   "source": "Yahoo Finance",
+   "title": "Weekly market drivers: Fed hikes and AI funding doubts drag indexes 3% lower",
+   "link": "https://finance.yahoo.com/markets/articles/weekly-market-drivers-fed-hikes-205824326.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-11T20:46:18Z",
+   "source": "Yahoo Finance",
+   "title": "56% Upside for NVIDIA? StoneX Thinks So, and Here’s How",
+   "link": "https://www.tikr.com/blog/56-upside-for-nvidia-stonex-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261211-c9q6xq55&.tsrc=rss"
+  },
+  {
    "published": "2026-12-11T20:39:25Z",
    "source": "Yahoo Finance",
    "title": "Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI",
@@ -845,6 +869,12 @@
    "link": "https://www.fool.com/investing/2026/12/11/why-johnson-outdoors-plunged-today/?.tsrc=rss"
   },
   {
+   "published": "2026-12-11T20:15:33Z",
+   "source": "CNBC",
+   "title": "On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX",
+   "link": "https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html"
+  },
+  {
    "published": "2026-12-11T20:09:04Z",
    "source": "Yahoo Finance",
    "title": "AMD Is Down 19% in a Month as NVIDIA’s Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500?",
@@ -879,12 +909,6 @@
    "source": "CNBC",
    "title": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
    "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
-  },
-  {
-   "published": "2026-12-11T19:53:01Z",
-   "source": "CNBC",
-   "title": "Daylight saving push jeopardizes government funding deal",
-   "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
   },
   {
    "published": "2026-12-11T19:52:02Z",
@@ -939,30 +963,6 @@
    "source": "CNBC",
    "title": "Meta soars in a tough week for the market. What's going right there",
    "link": "https://www.cnbc.com/investingclub/2026/12/11/meta-soars-in-a-tough-week-for-the-market-whats-going-right-there.html"
-  },
-  {
-   "published": "2026-12-11T19:21:19Z",
-   "source": "CNBC",
-   "title": "Value investing has a huge lead over growth stocks in 2026 market. Is there still time to make a shift?",
-   "link": "https://www.cnbc.com/2026/12/11/value-growth-stocks-investing.html"
-  },
-  {
-   "published": "2026-12-11T19:20:32Z",
-   "source": "Yahoo Finance",
-   "title": "Chip Earnings Estimates Are “Just Too High for 2027,” per a Closing Bell Guest. Nvidia and AMD Have More Downside",
-   "link": "https://www.tikr.com/blog/chip-earnings-estimates-are-just-too-high-for-2027-per-a-closing-bell-guest-nvidia-and-amd-have-more-downside?ref=yahoofinance&tlnk=yf-261211-43qg7f24&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-11T19:08:51Z",
-   "source": "Yahoo Finance",
-   "title": "Oklo Has Lost 26% in a Month Despite Teaming Up With NVIDIA and Los Alamos to Speed Up Nuclear Fuel Development. What Will It Take to Get OKLO Stock Back to $25?",
-   "link": "https://247wallst.com/investing/2026/12/11/oklo-has-lost-26-in-a-month-despite-teaming-up-with-nvidia-and-los-alamos-to-speed-up-nuclear-fuel-development-what-will-it-take-to-get-oklo-stock-back-to-25/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-11T19:08:16Z",
-   "source": "Yahoo Finance",
-   "title": "Skydance Stock Was the S&P 500’s Best on a Brutal Day, and an Insider Is Buying",
-   "link": "https://247wallst.com/investing/2026/12/11/skydance-stock-was-the-sp-500s-best-on-a-brutal-day-and-an-insider-is-buying/?.tsrc=rss"
   }
  ]
 }
