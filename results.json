@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T20:00:35Z",
+ "generated_at": "2026-12-11T20:55:45Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.85,
   "cash": 96.85,
   "perf_pct": -0.0315,
-  "bench_pct": -0.2624,
+  "bench_pct": -0.2644,
   "drawdown": 0.0337,
   "halted": false,
   "trade_count": 12
@@ -16,11 +16,11 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 46655.21,
+   "price": 46560.15,
    "trend": "neutre",
-   "score": -0.087,
-   "news_score": -0.69,
-   "news_conf": 0.458,
+   "score": -0.111,
+   "news_score": -0.678,
+   "news_conf": 0.529,
    "tech_score": 0.193,
    "in_position": false,
    "patterns": [
@@ -31,11 +31,11 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1441.87,
+   "price": 1437.71,
    "trend": "baissière",
-   "score": -0.217,
-   "news_score": -0.144,
-   "news_conf": 0.085,
+   "score": -0.235,
+   "news_score": -0.197,
+   "news_conf": 0.222,
    "tech_score": -0.468,
    "in_position": false,
    "patterns": [
@@ -45,11 +45,11 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 56.14,
+   "price": 56.16,
    "trend": "baissière",
-   "score": -0.279,
-   "news_score": -0.152,
-   "news_conf": 0.081,
+   "score": -0.296,
+   "news_score": -0.201,
+   "news_conf": 0.22,
    "tech_score": -0.604,
    "in_position": false,
    "patterns": [
@@ -58,22 +58,22 @@
   },
   {
    "symbol": "NVDA",
-   "price": 128.35499572753906,
+   "price": 127.75499725341797,
    "trend": "baissière",
-   "score": -0.344,
-   "news_score": -0.279,
-   "news_conf": 0.338,
+   "score": -0.325,
+   "news_score": -0.138,
+   "news_conf": 0.423,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": []
   },
   {
    "symbol": "AAPL",
-   "price": 340.510009765625,
+   "price": 339.07000732421875,
    "trend": "neutre",
-   "score": -0.215,
-   "news_score": -0.378,
-   "news_conf": 0.339,
+   "score": -0.193,
+   "news_score": -0.189,
+   "news_conf": 0.469,
    "tech_score": -0.321,
    "in_position": false,
    "patterns": [
@@ -84,11 +84,11 @@
   },
   {
    "symbol": "SPY",
-   "price": 707.1300048828125,
+   "price": 705.7573852539062,
    "trend": "baissière",
-   "score": -0.368,
-   "news_score": -0.392,
-   "news_conf": 0.531,
+   "score": -0.381,
+   "news_score": -0.41,
+   "news_conf": 0.566,
    "tech_score": -0.562,
    "in_position": false,
    "patterns": [
@@ -195,11 +195,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1796241630,
-   97.89,
-   84.6
-  ],
   [
    1796244640,
    97.86,
@@ -644,45 +639,50 @@
    1797019230,
    96.85,
    73.76
+  ],
+  [
+   1797022540,
+   96.85,
+   73.56
   ]
  ],
  "last_directive": {
   "regime": "neutral",
   "assets_annotated": 1,
-  "text": "2 sources : Yahoo Finance, CNBC. Sell-off de jeudi mais futures Dow en hausse ce matin et pétrole en baisse (espoir de détente Iran) : signaux mixtes, pas de risk_off net. — Signaux mixtes : pire sell-off depuis des semaines jeudi (Yahoo Finance) mais futures Dow en hausse et pétrole en repli de 4 %",
-  "received_at": "2026-12-11T13:55:44Z"
+  "text": "2 sources : CNBC, Yahoo Finance. Rebond tech vendredi et pétrole en baisse (espoir de détente Iran), mais craintes sur l'IA et Fed encore dure : signaux mixtes, pas de risk_off net. — Signaux mixtes : le Nasdaq rebondit vendredi (Yahoo Finance) et le pétrole chute de 6 % sur l'espoir de détente Iran",
+  "received_at": "2026-12-11T20:55:40Z"
  },
  "indicators": {
   "fear_greed": {
    "value": 5,
    "label": "Extreme Fear"
   },
-  "vix": 23.3
+  "vix": 23.75
  },
  "indicator_stress": "",
  "directive_track_record": {
-  "n": 90,
-  "pending": 6,
-  "hit_rate": 0.5444444444444444,
-  "mean_signed": 0.013509726955048401,
+  "n": 93,
+  "pending": 4,
+  "hit_rate": 0.5376344086021505,
+  "mean_signed": 0.013064418267602811,
   "enough": true,
   "min_sample": 20,
   "by_symbol": {
    "SPY": {
-    "n": 14,
-    "hit_rate": 0.5
+    "n": 15,
+    "hit_rate": 0.4666666666666667
    },
    "AAPL": {
     "n": 4,
     "hit_rate": 0.25
    },
    "BTC/USDT": {
-    "n": 29,
-    "hit_rate": 0.6896551724137931
+    "n": 30,
+    "hit_rate": 0.7
    },
    "NVDA": {
-    "n": 41,
-    "hit_rate": 0.4878048780487805
+    "n": 42,
+    "hit_rate": 0.47619047619047616
    },
    "ETH/USDT": {
     "n": 2,
@@ -785,6 +785,96 @@
  },
  "headlines": [
   {
+   "published": "2026-12-11T20:39:25Z",
+   "source": "Yahoo Finance",
+   "title": "Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI",
+   "link": "https://finance.yahoo.com/technology/article/soaring-prices-of-smartphones-laptops-and-game-consoles-hit-holiday-shoppers-wallets-thanks-to-ai-203925209.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-11T20:37:45Z",
+   "source": "CNBC",
+   "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+   "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html"
+  },
+  {
+   "published": "2026-12-11T20:37:01Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia Stock Is About 44% Below Its Record. Here's What a $1,000 Stake Could Be Worth in 10 Years.",
+   "link": "https://www.fool.com/investing/2026/12/11/nvidia-stock-is-about-44-below-its-record-here-s-what-a-usd1-000-stake-could-be-worth-in-10-years/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-11T20:37:00Z",
+   "source": "Yahoo Finance",
+   "title": "Amazon makes bold move that could change how you use Alexa",
+   "link": "https://www.thestreet.com/investing/amazon-makes-bold-move-that-could-change-how-you-use-alexa?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-11T20:33:43Z",
+   "source": "Yahoo Finance",
+   "title": "5 reasons investors are freaking out about AI and fleeing stocks",
+   "link": "https://www.cbsnews.com/news/ai-data-center-financing-fears-fed-rates-nscale/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-11T20:23:20Z",
+   "source": "CNBC",
+   "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+   "link": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html"
+  },
+  {
+   "published": "2026-12-11T20:20:00Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia Stock in 2027: The Best Case, Base Case, and Worst Case",
+   "link": "https://www.fool.com/investing/2026/12/11/nvidia-stock-in-2027-the-best-case-base-case-and-worst-case/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-11T20:20:00Z",
+   "source": "Yahoo Finance",
+   "title": "Why Broadcom Stock Is Jumping Again",
+   "link": "https://www.fool.com/investing/2026/12/11/why-broadcom-stock-is-jumping-again/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-11T20:20:00Z",
+   "source": "Yahoo Finance",
+   "title": "ServiceNow vs. Okta: Which Enterprise Software Stock Is a Better Buy for 2027?",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/11/servicenow-vs-okta-which-enterprise-software-stock-is-a-better-buy-for-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-11T20:15:46Z",
+   "source": "Yahoo Finance",
+   "title": "Why Johnson Outdoors Plunged Today",
+   "link": "https://www.fool.com/investing/2026/12/11/why-johnson-outdoors-plunged-today/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-11T20:09:04Z",
+   "source": "Yahoo Finance",
+   "title": "AMD Is Down 19% in a Month as NVIDIA’s Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500?",
+   "link": "https://247wallst.com/investing/2026/12/11/amd-is-down-19-in-a-month-as-nvidias-turmoil-hits-ai-chip-stocks-what-will-it-take-to-get-amd-stock-back-to-500/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-11T20:06:12Z",
+   "source": "Yahoo Finance",
+   "title": "IonQ Falls 4% and Is Down 17% in a Week Despite a New Buy Rating From Canaccord and IBM’s Push to Make Quantum Mainstream",
+   "link": "https://247wallst.com/investing/2026/12/11/ionq-falls-4-and-is-down-17-in-a-week-despite-a-new-buy-rating-from-canaccord-and-ibms-push-to-make-quantum-mainstream/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-11T20:02:47Z",
+   "source": "Yahoo Finance",
+   "title": "Applied Materials Rises 4% After Leading Thursday’s Rate-Hike Selloff, but the Chip Equipment Maker Is Still Down 17% in a Month",
+   "link": "https://247wallst.com/investing/2026/12/11/applied-materials-rises-4-after-leading-thursdays-rate-hike-selloff-but-the-chip-equipment-maker-is-still-down-17-in-a-month/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-11T20:02:01Z",
+   "source": "Yahoo Finance",
+   "title": "If You'd Put $10,000 Into Nvidia in January, Here's How Much You'd Have Now",
+   "link": "https://www.fool.com/investing/2026/12/11/if-you-d-put-usd10-000-into-nvidia-in-january-here-s-how-much-you-d-have-now/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-11T19:59:39Z",
+   "source": "Cointelegraph",
+   "title": "Ledger finds 7 more apps affected by private key vulnerability",
+   "link": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
    "published": "2026-12-11T19:58:33Z",
    "source": "CNBC",
    "title": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
@@ -801,6 +891,12 @@
    "source": "CNBC",
    "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
    "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
+  },
+  {
+   "published": "2026-12-11T19:50:52Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia Argues 1% of Sales Are at Risk, Gil Luria Says. He Says Up to “20% of Sales.” Who’s Right?",
+   "link": "https://www.tikr.com/blog/nvidia-argues-1-of-sales-are-at-risk-gil-luria-says-he-says-up-to-20-of-sales-whos-right?ref=yahoofinance&tlnk=yf-261211-hwxwvxwx&.tsrc=rss"
   },
   {
    "published": "2026-12-11T19:48:24Z",
@@ -831,12 +927,6 @@
    "source": "Yahoo Finance",
    "title": "Goldman Sachs Sells a Four-Factor Stock ETF for 0.09%, About What SPY Charges for the Plain S&P 500",
    "link": "https://247wallst.com/investing/etf/2026/12/11/goldman-sachs-sells-a-four-factor-stock-etf-for-0-09-about-what-spy-charges-for-the-plain-sp-500/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-11T19:28:44Z",
-   "source": "Yahoo Finance",
-   "title": "5 reasons investors are freaking out about AI and fleeing stocks",
-   "link": "https://www.cbsnews.com/news/ai-data-center-financing-fears-fed-rates-nscale/?.tsrc=rss"
   },
   {
    "published": "2026-12-11T19:25:30Z",
@@ -873,96 +963,6 @@
    "source": "Yahoo Finance",
    "title": "Skydance Stock Was the S&P 500’s Best on a Brutal Day, and an Insider Is Buying",
    "link": "https://247wallst.com/investing/2026/12/11/skydance-stock-was-the-sp-500s-best-on-a-brutal-day-and-an-insider-is-buying/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-11T19:07:04Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia Makes Changes To Block China's Access To Its AI Chips",
-   "link": "https://finance.yahoo.com/m/f06a4ddf-2c7a-3ad3-89b8-ab424fe29aa0/nvidia-makes-changes-to-block.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-11T19:03:00Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia faces $45 billion warning from AI boom",
-   "link": "https://www.thestreet.com/investing/nvidia-faces-45-billion-warning-from-ai-boom?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-11T19:00:01Z",
-   "source": "CNBC",
-   "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-   "link": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
-  },
-  {
-   "published": "2026-12-11T19:00:00Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia Stock Hits a 2026 Low as Nearly $2.8 Trillion Vanishes Since October",
-   "link": "https://beincrypto.com/nvidia-stock-2026-low-2-8-trillion/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-11T18:52:51Z",
-   "source": "CNBC",
-   "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-   "link": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html"
-  },
-  {
-   "published": "2026-12-11T18:50:47Z",
-   "source": "Yahoo Finance",
-   "title": "“We’ve Passed Peak Incremental Demand Acceleration” for AI, per an Investor on Bloomberg. Nvidia’s Best Growth Is Behind It",
-   "link": "https://www.tikr.com/blog/weve-passed-peak-incremental-demand-acceleration-for-ai-per-an-investor-on-bloomberg-nvidias-best-growth-is-behind-it?ref=yahoofinance&tlnk=yf-261211-cwxw8655&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-11T18:48:20Z",
-   "source": "Yahoo Finance",
-   "title": "Washington Is Learning From Brussels’ Mistake on Chinese EVs",
-   "link": "https://app.moby.co/home/news/news-washington-is-learning-from-brussels-mistake-regarding-chinese-evs?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-11T18:46:30Z",
-   "source": "Yahoo Finance",
-   "title": "AI leaders are failing, and the build-out is slow, Nvidia's role in the AI game",
-   "link": "https://finance.yahoo.com/video/ai-leaders-are-failing-and-the-build-out-is-slow-nvidias-role-in-the-ai-game-184630606.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-11T18:36:56Z",
-   "source": "Yahoo Finance",
-   "title": "AI leaders are running the 'worst PR campaign I have ever seen,' analyst says",
-   "link": "https://finance.yahoo.com/video/ai-leaders-are-running-the-worst-pr-campaign-i-have-ever-seen-analyst-says-183656227.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-11T18:35:26Z",
-   "source": "Yahoo Finance",
-   "title": "Sector Update: Tech Stocks Gain Friday Afternoon",
-   "link": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-gain-friday-183526096.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-11T18:33:10Z",
-   "source": "Yahoo Finance",
-   "title": "Jim Cramer Calls Intel His “Biggest Investing Mistake of 2026”",
-   "link": "https://247wallst.com/investing/2026/12/11/jim-cramer-calls-intel-his-biggest-investing-mistake-of-2026/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-11T18:32:47Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia Is Down 48% From Its Peak. 3% More Could Trigger Polymarket’s ‘AI Bubble Burst’ Bet",
-   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64089526/nvidia-polymarket-ai-bubble-burst?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-11T18:22:52Z",
-   "source": "Yahoo Finance",
-   "title": "Apple Market Cap Hits $5 Trillion, Could Hold Top Spot For Years",
-   "link": "https://247wallst.com/investing/2026/12/11/apple-market-cap-hits-5-trillion-could-hold-top-spot-for-years/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-11T18:22:13Z",
-   "source": "Yahoo Finance",
-   "title": "Should Nvidia (NVDA) Investors Worry About Control Weaknesses And Rising Competitive Pressure?",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-investors-worry-control-182213610.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-11T18:21:24Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia’s LPX Rack Carries “12 TB of DDR5,” per SemiAnalysis. Bernstein’s Conventional DRAM Worry Looks Overdone for Micron",
-   "link": "https://www.tikr.com/blog/nvidias-lpx-rack-carries-12-tb-of-ddr5-per-semianalysis-bernsteins-conventional-dram-worry-looks-overdone-for-micron?ref=yahoofinance&tlnk=yf-261211-mv76chwj&.tsrc=rss"
   }
  ]
 }
