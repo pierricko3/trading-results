@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T05:56:39Z",
+ "generated_at": "2026-12-11T08:02:16Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.85,
   "cash": 96.85,
   "perf_pct": -0.0315,
-  "bench_pct": -0.2621,
+  "bench_pct": -0.2651,
   "drawdown": 0.0337,
   "halted": false,
   "trade_count": 12
@@ -16,41 +16,39 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 46681.45,
+   "price": 46385.06,
    "trend": "baissière",
-   "score": -0.293,
-   "news_score": -0.066,
-   "news_conf": 0.271,
-   "tech_score": -0.63,
+   "score": -0.233,
+   "news_score": 0.217,
+   "news_conf": 0.256,
+   "tech_score": -0.585,
    "in_position": false,
    "patterns": [
-    "Marteau (rebond possible) · volume faible",
     "Avalement baissier · volume faible"
    ]
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1446.56,
+   "price": 1435.02,
    "trend": "baissière",
-   "score": -0.257,
-   "news_score": 0.144,
-   "news_conf": 0.19,
-   "tech_score": -0.604,
+   "score": -0.234,
+   "news_score": 0.197,
+   "news_conf": 0.155,
+   "tech_score": -0.558,
    "in_position": false,
    "patterns": [
-    "Marteau (rebond possible) · volume faible",
     "Avalement baissier · volume faible",
     "Doji (indécision) · volume faible"
    ]
   },
   {
    "symbol": "SOL/USDT",
-   "price": 57.59,
+   "price": 56.74,
    "trend": "baissière",
-   "score": -0.291,
-   "news_score": -0.122,
-   "news_conf": 0.063,
-   "tech_score": -0.638,
+   "score": -0.272,
+   "news_score": 0.064,
+   "news_conf": 0.091,
+   "tech_score": -0.612,
    "in_position": false,
    "patterns": [
     "Avalement baissier · volume faible",
@@ -61,9 +59,9 @@
    "symbol": "NVDA",
    "price": 125.51000213623047,
    "trend": "baissière",
-   "score": -0.445,
-   "news_score": -0.566,
-   "news_conf": 0.49,
+   "score": -0.397,
+   "news_score": -0.376,
+   "news_conf": 0.505,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": []
@@ -72,9 +70,9 @@
    "symbol": "AAPL",
    "price": 341.3900146484375,
    "trend": "neutre",
-   "score": -0.236,
-   "news_score": -0.58,
-   "news_conf": 0.287,
+   "score": -0.187,
+   "news_score": -0.29,
+   "news_conf": 0.263,
    "tech_score": -0.321,
    "in_position": false,
    "patterns": [
@@ -87,9 +85,9 @@
    "symbol": "SPY",
    "price": 703.4199829101562,
    "trend": "baissière",
-   "score": -0.278,
-   "news_score": -0.161,
-   "news_conf": 0.288,
+   "score": -0.263,
+   "news_score": -0.058,
+   "news_conf": 0.311,
    "tech_score": -0.562,
    "in_position": false,
    "patterns": [
@@ -196,11 +194,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1796190693,
-   97.74,
-   84.68
-  ],
   [
    1796198430,
    97.9,
@@ -645,6 +638,11 @@
    1796968543,
    96.85,
    73.79
+  ],
+  [
+   1796976030,
+   96.85,
+   73.49
   ]
  ],
  "last_directive": {
@@ -786,6 +784,84 @@
  },
  "headlines": [
   {
+   "published": "2026-12-11T07:31:01Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia Stock Is Down 47% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028.",
+   "link": "https://www.fool.com/investing/2026/12/11/nvidia-stock-is-down-40-from-its-high-history-suggests-a-5000-investment-now-will-be-worth-this-much-by-2028/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-11T07:26:54Z",
+   "source": "CNBC",
+   "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+   "link": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html"
+  },
+  {
+   "published": "2026-12-11T07:17:04Z",
+   "source": "Yahoo Finance",
+   "title": "Does Board Refresh Change The Bull Case For Insulet (PODD)?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/does-board-refresh-change-bull-071704768.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-11T07:09:02Z",
+   "source": "Yahoo Finance",
+   "title": "Is Micron Stock a Buy After Its 11% Jump?",
+   "link": "https://www.fool.com/investing/2026/12/11/is-micron-stock-a-buy-after-its-11-jump/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-11T07:02:01Z",
+   "source": "CNBC",
+   "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
+   "link": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html"
+  },
+  {
+   "published": "2026-12-11T06:56:26Z",
+   "source": "Yahoo Finance",
+   "title": "Anthropic CEO flags mounting AI risks, bashes tech CEOs for misunderstanding AI",
+   "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-flags-mounting-ai-065626320.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-11T06:50:02Z",
+   "source": "Yahoo Finance",
+   "title": "Your ETF Is Shutting Down -- What Happens to Your Shares and Your Money?",
+   "link": "https://www.fool.com/retirement/2026/12/11/your-etf-is-shutting-down-what-happens-to-your-shares-and-your-money/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-11T06:27:02Z",
+   "source": "Yahoo Finance",
+   "title": "Could Investing $10,000 in Nvidia Stock in December Make You $100,000 Over the Next Decade?",
+   "link": "https://www.fool.com/investing/2026/12/11/could-investing-10-000-in-nvidia-stock-in-december-make-you-100-000-over-the-next-decade/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-11T06:21:36Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia shares test post-Huang departure lows as AI fears mount",
+   "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-shares-test-post-huang-062136066.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-11T06:02:14Z",
+   "source": "CNBC",
+   "title": "Quantumania: How quantum computers work and why they could threaten digital security",
+   "link": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html"
+  },
+  {
+   "published": "2026-12-11T06:01:02Z",
+   "source": "Yahoo Finance",
+   "title": "If Silver Gets Back to Its January High, Here's What a $5,000 Investment Today Would Be Worth",
+   "link": "https://www.fool.com/investing/2026/12/11/if-silver-gets-back-to-its-january-high-here-s-what-a-usd5-000-investment-today-would-be-worth/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-11T06:01:02Z",
+   "source": "Yahoo Finance",
+   "title": "If the Stock Market Crashes Again, History Shows How Fast Investors Who Kept Buying Got Back to Even",
+   "link": "https://www.fool.com/investing/2026/12/11/if-the-stock-market-crashes-again-history-shows-how-fast-investors-who-kept-buying-got-back-to-even/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-11T06:00:00Z",
+   "source": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
    "published": "2026-12-11T05:50:42Z",
    "source": "Yahoo Finance",
    "title": "Asian chip stocks tumble as fresh AI fears deepen technology selloff",
@@ -814,18 +890,6 @@
    "source": "Yahoo Finance",
    "title": "Morgan Stanley’s Mike Wilson Says New ‘Cyclical Bull’ Began in November, Sees S&P 500 Hitting 8,700 as Early as June 2027",
    "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-mike-wilson-says-043005391.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-11T04:27:19Z",
-   "source": "CNBC",
-   "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
-   "link": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html"
-  },
-  {
-   "published": "2026-12-11T04:27:10Z",
-   "source": "CNBC",
-   "title": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-   "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
   },
   {
    "published": "2026-12-11T04:04:11Z",
@@ -882,36 +946,6 @@
    "link": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "published": "2026-12-11T02:07:10Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia-Linked Megaspeed Says Chinese Businessman's Activity Was 'Unrelated to the Company': Report Suggests Otherwise",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-linked-megaspeed-says-chinese-020710192.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-11T02:04:00Z",
-   "source": "Yahoo Finance",
-   "title": "Palantir's Karp Pitches Sovereign AI, Says Closed Models Learn From Customers",
-   "link": "https://beincrypto.com/alex-karp-sovereign-ai-closed-models/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-11T01:45:25Z",
-   "source": "Yahoo Finance",
-   "title": "Jim Cramer: Neoclouds Are “the Most Endangered” in AI. CoreWeave and Nebius Have Nowhere to Hide",
-   "link": "https://www.tikr.com/blog/jim-cramer-neoclouds-are-the-most-endangered-in-ai-coreweave-and-nebius-have-nowhere-to-hide?ref=yahoofinance&tlnk=yf-261210-g8498vv9&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-11T01:44:55Z",
-   "source": "Yahoo Finance",
-   "title": "99% Upside for NVIDIA? Cantor Fitzgerald Thinks So, and Here’s How",
-   "link": "https://www.tikr.com/blog/99-upside-for-nvidia-cantor-fitzgerald-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261210-pmqmmcfw&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-11T01:36:50Z",
-   "source": "Yahoo Finance",
-   "title": "U.S. stock futures dip as AI, rate jitters persist",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-dip-ai-013650054.html?.tsrc=rss"
-  },
-  {
    "published": "2026-12-11T01:35:49Z",
    "source": "CNBC",
    "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
@@ -928,42 +962,6 @@
    "source": "CNBC",
    "title": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
    "link": "https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html"
-  },
-  {
-   "published": "2026-12-11T00:56:16Z",
-   "source": "CNBC",
-   "title": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
-   "link": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html"
-  },
-  {
-   "published": "2026-12-11T00:55:47Z",
-   "source": "Cointelegraph",
-   "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
-   "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-11T00:22:24Z",
-   "source": "CNBC",
-   "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
-   "link": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html"
-  },
-  {
-   "published": "2026-12-11T00:20:02Z",
-   "source": "Yahoo Finance",
-   "title": "Warren Buffett's Favorite Tech Stock Was Apple. Here's What Berkshire's $76 Billion Stake Says Heading Into 2027.",
-   "link": "https://www.fool.com/investing/2026/12/10/warren-buffett-s-favorite-tech-stock-was-apple-here-s-what-berkshire-s-usd76-billion-stake-says-heading-into-2027/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-11T00:12:25Z",
-   "source": "Yahoo Finance",
-   "title": "S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes — NVDA, AFRM, HIMS, CAT In Focus",
-   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-dip-as-risks-around-ai-funding-emerge-amid-bets-for-more-rate-hikes-nvda-afrm-hims-cat-in-focus/cN5FqyUR9Ua?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-11T00:11:47Z",
-   "source": "Cointelegraph",
-   "title": "Ledger users urged to update devices over Bitcoin Taproot flaw",
-   "link": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   }
  ]
 }
