@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T12:00:34Z",
+ "generated_at": "2026-12-12T13:55:47Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.85,
   "cash": 96.85,
   "perf_pct": -0.0315,
-  "bench_pct": -0.2575,
+  "bench_pct": -0.2572,
   "drawdown": 0.0337,
   "halted": false,
   "trade_count": 12
@@ -16,11 +16,11 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 47648.84,
+   "price": 47775.23,
    "trend": "neutre",
-   "score": -0.147,
-   "news_score": -0.747,
-   "news_conf": 0.366,
+   "score": -0.142,
+   "news_score": -0.623,
+   "news_conf": 0.423,
    "tech_score": 0.007,
    "in_position": false,
    "patterns": [
@@ -31,11 +31,11 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1463.54,
+   "price": 1466.71,
    "trend": "neutre",
-   "score": 0.064,
-   "news_score": -0.003,
-   "news_conf": 0.007,
+   "score": 0.068,
+   "news_score": 0.123,
+   "news_conf": 0.064,
    "tech_score": 0.142,
    "in_position": false,
    "patterns": [
@@ -45,11 +45,11 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 58.02,
+   "price": 57.88,
    "trend": "baissière",
-   "score": -0.287,
-   "news_score": -0.003,
-   "news_conf": 0.007,
+   "score": -0.283,
+   "news_score": 0.123,
+   "news_conf": 0.064,
    "tech_score": -0.638,
    "in_position": false,
    "patterns": [
@@ -61,9 +61,9 @@
    "symbol": "NVDA",
    "price": 127.44000244140625,
    "trend": "baissière",
-   "score": -0.327,
-   "news_score": -0.185,
-   "news_conf": 0.338,
+   "score": -0.286,
+   "news_score": 0.032,
+   "news_conf": 0.349,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": []
@@ -72,9 +72,9 @@
    "symbol": "AAPL",
    "price": 338.45001220703125,
    "trend": "neutre",
-   "score": -0.109,
-   "news_score": 0.055,
-   "news_conf": 0.223,
+   "score": -0.062,
+   "news_score": 0.277,
+   "news_conf": 0.351,
    "tech_score": -0.258,
    "in_position": false,
    "patterns": [
@@ -87,9 +87,9 @@
    "symbol": "SPY",
    "price": 705.3699951171875,
    "trend": "baissière",
-   "score": -0.253,
-   "news_score": -0.371,
-   "news_conf": 0.423,
+   "score": -0.2,
+   "news_score": -0.185,
+   "news_conf": 0.332,
    "tech_score": -0.369,
    "in_position": false,
    "patterns": [
@@ -197,11 +197,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1796299230,
-   97.19,
-   80.15
-  ],
   [
    1796313630,
    96.85,
@@ -646,13 +641,18 @@
    1797076830,
    96.85,
    74.25
+  ],
+  [
+   1797083742,
+   96.85,
+   74.28
   ]
  ],
  "last_directive": {
   "regime": "neutral",
-  "assets_annotated": 1,
-  "text": "2 sources : CNBC, Yahoo Finance. Marché américain affaibli par les craintes sur l'IA et le financement des data centers, mais le Sénat évite le shutdown ; pas assez d'indicateurs concrets pour risk_off. — Wall Street sous pression vendredi (craintes sur l'IA et les data centers, Yahoo Finance) ; le ",
-  "received_at": "2026-12-12T05:55:43Z"
+  "assets_annotated": 0,
+  "text": "2 sources : CNBC, Yahoo Finance. Le Sénat évite le shutdown ; titres Yahoo surtout des opinions sur l'IA, sans indicateur concret de risk_off. Week-end, marchés actions fermés. — Samedi, marchés actions fermés : le Sénat adopte le budget et évite le shutdown (CNBC) ; titres Yahoo Finance surtout des",
+  "received_at": "2026-12-12T13:55:42Z"
  },
  "indicators": {
   "fear_greed": {
@@ -787,184 +787,184 @@
  },
  "headlines": [
   {
-   "published": "2026-12-12T11:43:01Z",
+   "published": "2026-12-12T13:44:20Z",
    "source": "Yahoo Finance",
-   "title": "History Says 2027 Could Be a Bumpy Ride for Stocks. Here Are 3 Moves I'd Make Before January.",
-   "link": "https://www.fool.com/investing/2026/12/12/history-says-2027-could-be-a-bumpy-ride-for-stocks-here-are-3-moves-i-d-make-before-january/?.tsrc=rss"
+   "title": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
+   "link": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-12T11:38:01Z",
+   "published": "2026-12-12T13:31:02Z",
    "source": "Yahoo Finance",
-   "title": "2 Vanguard Index Funds to Buy Now to Beat the S&P 500 in 2027",
-   "link": "https://www.fool.com/investing/2026/12/12/2-vanguard-index-funds-to-buy-now-to-beat-the-sp-500-in-2027/?.tsrc=rss"
+   "title": "OpenAI Could Be the Biggest IPO of 2027. Here's What the Anthropic and SpaceX IPOs Taught Me.",
+   "link": "https://www.fool.com/investing/2026/12/12/openai-could-be-the-biggest-ipo-of-2027-here-s-what-the-anthropic-and-spacex-ipos-taught-me/?.tsrc=rss"
   },
   {
-   "published": "2026-12-12T11:18:01Z",
+   "published": "2026-12-12T13:28:02Z",
    "source": "Yahoo Finance",
-   "title": "Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027.",
-   "link": "https://www.fool.com/investing/2026/12/12/not-bitcoin-not-ethereum-this-will-be-the-top-cryptocurrency-of-2027/?.tsrc=rss"
+   "title": "The Space Launch Deficit Is Getting Bad, and Satellite Customers Are Getting Desperate",
+   "link": "https://www.fool.com/investing/2026/12/12/the-space-launch-deficit-is-getting-bad-and-satellite-customers-are-getting-desperate/?.tsrc=rss"
   },
   {
-   "published": "2026-12-12T11:18:01Z",
+   "published": "2026-12-12T13:28:02Z",
    "source": "Yahoo Finance",
-   "title": "Should You Buy Mastercard Stock With $10,000 in December?",
-   "link": "https://www.fool.com/investing/2026/12/12/should-you-buy-mastercard-stock-with-usd10-000-in-december/?.tsrc=rss"
+   "title": "Best 5 Tech ETFs to Buy for 2027",
+   "link": "https://www.fool.com/investing/2026/12/12/best-5-tech-etfs-to-buy-for-2027/?.tsrc=rss"
   },
   {
-   "published": "2026-12-12T11:17:34Z",
-   "source": "CNBC",
-   "title": "A pro-business mayor is shaking up France’s presidential race",
-   "link": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html"
-  },
-  {
-   "published": "2026-12-12T11:11:01Z",
-   "source": "Yahoo Finance",
-   "title": "Why Netflix Could Be a Big Winner in 2027",
-   "link": "https://www.fool.com/investing/2026/12/12/why-netflix-could-be-a-big-winner-in-2027/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-12T11:05:01Z",
-   "source": "CNBC",
-   "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
-   "link": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html"
-  },
-  {
-   "published": "2026-12-12T10:54:11Z",
-   "source": "Yahoo Finance",
-   "title": "Alice Huang remained involved in Megaspeed after stepping down - Reuters",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/alice-huang-remained-involved-megaspeed-105411298.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-12T10:54:01Z",
-   "source": "Yahoo Finance",
-   "title": "Down 47% From Its High, Is Nvidia a Must-Buy Heading Into 2027?",
-   "link": "https://www.fool.com/investing/2026/12/12/down-47-from-its-high-is-nvidia-a-must-buy-heading-into-2027/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-12T10:45:02Z",
-   "source": "Yahoo Finance",
-   "title": "If You Had Invested $5,000 in Nvidia at the Beginning of the Year, Here’s How Much You’d Have Today -- and How Much You Could Have by 2028",
-   "link": "https://www.fool.com/investing/2026/12/12/if-you-had-invested-usd5-000-in-nvidia-at-the-beginning-of-the-year-here-s-how-much-you-d-have-today-and-how-much-you-could-have-by-2028/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-12T10:14:40Z",
-   "source": "Yahoo Finance",
-   "title": "There’s No Derailing the AI Revolution - Here’s Why",
-   "link": "https://finance.yahoo.com/technology/ai/articles/no-derailing-ai-revolution-why-101440486.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-12T10:05:39Z",
-   "source": "Yahoo Finance",
-   "title": "“Look Who’s Laughing Now,” Says Broadcom’s Chip Chief. Custom Chips Now Give Broadcom Pricing Power",
-   "link": "https://www.tikr.com/blog/look-whos-laughing-now-says-broadcoms-chip-chief-custom-chips-now-give-broadcom-pricing-power?ref=yahoofinance&tlnk=yf-261212-23qvcmhj&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-12T09:37:02Z",
-   "source": "Yahoo Finance",
-   "title": "Here's How Much You Need to Save to Max Out Your IRA and 401(k) in 2027",
-   "link": "https://www.fool.com/retirement/2026/12/12/here-s-how-much-you-need-to-save-to-max-out-your-ira-and-401-k-in-2027/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-12T09:35:02Z",
-   "source": "Yahoo Finance",
-   "title": "Apple Is Up 29% So Far This Year. Is It a Buy Heading Into 2027?",
-   "link": "https://www.fool.com/investing/2026/12/12/apple-is-up-29-this-year-is-it-a-buy-heading-into-2027/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-12T09:30:02Z",
-   "source": "Yahoo Finance",
-   "title": "Cathie Wood Goes Bargain Hunting: 3 AI Stocks She’s Buying Before the New Year.",
-   "link": "https://www.fool.com/investing/2026/12/12/cathie-wood-goes-bargain-hunting-3-ai-stocks-she-s-buying-before-the-new-year/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-12T09:28:02Z",
-   "source": "Yahoo Finance",
-   "title": "Is UiPath Stock a Buy for 2027?",
-   "link": "https://www.fool.com/investing/2026/12/12/is-uipath-stock-a-buy-for-2027/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-12T09:26:01Z",
-   "source": "Yahoo Finance",
-   "title": "Southwest Is About to Get Its First 737 MAX 7 After Years of Delays. Here's Why That 1 Delivery Matters So Much for Boeing Stock.",
-   "link": "https://www.fool.com/investing/2026/12/12/southwest-is-about-to-get-its-first-737-max-7-after-years-of-delays-heres-why-that-1-delivery-matters-so-much-for-boeing-stock/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-12T09:13:00Z",
+   "published": "2026-12-12T13:19:00Z",
    "source": "Cointelegraph",
-   "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-   "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "published": "2026-12-12T09:07:58Z",
+   "published": "2026-12-12T13:12:02Z",
    "source": "Yahoo Finance",
-   "title": "Hawley Wants a One-Year Data Center Moratorium. So Far, Local Bans Have Stalled Just 2.3 GW. Good News for Vertiv",
-   "link": "https://www.tikr.com/blog/hawley-wants-a-one-year-data-center-moratorium-so-far-local-bans-have-stalled-just-2-3-gw-good-news-for-vertiv?ref=yahoofinance&tlnk=yf-261212-hcf2r8fq&.tsrc=rss"
+   "title": "1 Brilliant Growth ETF to Buy Before It Soars 31%, According to Wall Street Analysts",
+   "link": "https://www.fool.com/investing/2026/12/12/1-brilliant-growth-etf-to-buy-before-soars-according-to-wall-street-analysts/?.tsrc=rss"
   },
   {
-   "published": "2026-12-12T09:01:02Z",
+   "published": "2026-12-12T13:09:07Z",
    "source": "Yahoo Finance",
-   "title": "Intel Stock Has Moved 7% or More in a Day 40 Times in 2026. Here's How Big a Position I Think Makes Sense.",
-   "link": "https://www.fool.com/investing/2026/12/12/intel-stock-has-moved-7-or-more-in-a-day-40-times-in-2026-here-s-how-big-a-position-i-think-makes-sense/?.tsrc=rss"
+   "title": "Nvidia Scandal Puts Cisco Stock And AI Security Shares In Focus",
+   "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-scandal-puts-cisco-stock-130907789.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-12T08:36:09Z",
+   "published": "2026-12-12T13:01:01Z",
+   "source": "CNBC",
+   "title": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
+   "link": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html"
+  },
+  {
+   "published": "2026-12-12T13:00:01Z",
+   "source": "CNBC",
+   "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
+   "link": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html"
+  },
+  {
+   "published": "2026-12-12T13:00:01Z",
+   "source": "CNBC",
+   "title": "16-year-old ‘stayed up all night’ to build an AI side hustle—it brought in $23,000 in one day",
+   "link": "https://www.cnbc.com/make-it/2026/12/12/evan-coxon-ride-fx-ai-side-hustle.html"
+  },
+  {
+   "published": "2026-12-12T13:00:01Z",
    "source": "Yahoo Finance",
-   "title": "Opinion: “The Best Days of the AI Trade Are Now in the Rearview Mirror.” Nvidia Holders, Brace Yourselves",
-   "link": "https://www.tikr.com/blog/opinion-the-best-days-of-the-ai-trade-are-now-in-the-rearview-mirror-nvidia-holders-brace-yourselves?ref=yahoofinance&tlnk=yf-261212-xxm2gm7g&.tsrc=rss"
+   "title": "Is the Bitcoin Crash a Buying Opportunity?",
+   "link": "https://www.fool.com/investing/2026/12/12/is-the-bitcoin-crash-a-buying-opportunity/?.tsrc=rss"
   },
   {
-   "published": "2026-12-12T07:24:02Z",
+   "published": "2026-12-12T13:00:00Z",
    "source": "Yahoo Finance",
-   "title": "4 Dividend Stocks You Can Buy and Hold Forever",
-   "link": "https://www.fool.com/investing/2026/12/12/4-dividend-stocks-you-can-buy-and-hold-forever/?.tsrc=rss"
+   "title": "The stock market is losing its most important asset. Investors should be worried.",
+   "link": "https://finance.yahoo.com/markets/article/the-stock-market-is-losing-its-most-important-asset-investors-should-be-worried-130000824.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-12T07:09:37Z",
+   "published": "2026-12-12T12:59:34Z",
    "source": "Yahoo Finance",
-   "title": "Nvidia Bull Says Huang’s Return Could Cement Company’s AI Lead Despite ‘Lapses In Judgment’ — ‘Jensen 2.0’",
-   "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-bull-jensen-huang-return-cemend-nvidia-ai-lead/cN5q77QR9z7?.tsrc=rss"
+   "title": "Nvidia's Business Model Faces Major Overhaul",
+   "link": "https://finance.yahoo.com/video/nvidias-business-model-faces-major-125934046.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-12T06:44:00Z",
+   "published": "2026-12-12T12:38:02Z",
+   "source": "Yahoo Finance",
+   "title": "If the Stock Market’s Correction Turns Into a Crash, History Says This Sector Is the Place to Be",
+   "link": "https://www.fool.com/investing/2026/12/12/if-the-stock-markets-correction-turns-into-a-crash-history-says-this-sector-is-the-place-to-be/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-12T12:36:37Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia’s 10-Q Warning Is “Very, Very Bearish” for Neoclouds, per a Market Analyst. CoreWeave Holders Should Worry",
+   "link": "https://www.tikr.com/blog/nvidias-10-q-warning-is-very-very-bearish-for-neoclouds-per-a-market-analyst-coreweave-holders-should-worry?ref=yahoofinance&tlnk=yf-261212-ww2j9fp6&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-12T12:32:24Z",
+   "source": "Yahoo Finance",
+   "title": "Is xAI Broadcom’s Mystery Fifth AI Customer? Two Analysts Think So",
+   "link": "https://247wallst.com/investing/2026/12/12/is-xai-broadcoms-mystery-fifth-ai-customer-two-analysts-think-so/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-12T12:30:00Z",
+   "source": "Yahoo Finance",
+   "title": "Jensen Huang Faces Congress, Elon Musk Mocks SPCX-TSLA Merger Collapse, Sundar Pichai Bets On Quantum: Mag 7 Voices This Week",
+   "link": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-faces-congress-elon-musk-mocks-spcx-tsla-merger-collapse-sundar-pichai-bets-on-quantum-mag-7-voices-this-week/cN5qiscR9zK?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-12T12:27:02Z",
+   "source": "Yahoo Finance",
+   "title": "Jensen Huang Says Nvidia's Vera Rubin Platform Will Generate $40 Billion in Revenue Per Gigawatt, Up From $25 Billion for Grace Blackwell. What That Means for Nvidia's Growth Runway.",
+   "link": "https://www.fool.com/investing/2026/12/12/jensen-huang-says-nvidia-s-next-gen-vera-rubin-platform-will-generate-usd40-billion-in-revenue-per-gigawatt-up-from-usd25-billion-for-grace-blackwell-what-that-means-for-nvidia-s-growth-runway/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-12T12:23:01Z",
+   "source": "Yahoo Finance",
+   "title": "Broadcom Just Proved Why It's a Better Buy Than Nvidia for 2027",
+   "link": "https://www.fool.com/investing/2026/12/12/broadcom-just-proved-why-it-s-a-better-buy-than-nvidia-for-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-12T12:23:01Z",
+   "source": "Yahoo Finance",
+   "title": "Social Security's Retirement Fund Could Run Short in 2032. Here's the Overlooked Reason Why.",
+   "link": "https://www.fool.com/investing/2026/12/12/social-security-s-retirement-fund-could-run-short-in-2032-here-s-the-overlooked-reason-why/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-12T12:20:45Z",
+   "source": "Yahoo Finance",
+   "title": "“It’s Crazy Important That Nvidia Works,” Says Palantir’s Alex Karp. Nvidia’s Open Models Are a Big Reason Why",
+   "link": "https://www.tikr.com/blog/its-crazy-important-that-nvidia-works-says-palantirs-alex-karp-nvidias-open-models-are-a-big-reason-why?ref=yahoofinance&tlnk=yf-261212-2j4h7pr7&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-12T12:15:02Z",
+   "source": "Yahoo Finance",
+   "title": "McDonald’s Became a Dividend King This Year. This Consumer Stock Could Join It in 2027.",
+   "link": "https://www.fool.com/investing/2026/12/12/mcdonalds-became-a-dividend-king-this-year-this-consumer-stock-could-join-it-in-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-12T12:13:34Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia Stock Faces a New Headache From Washington Over Jensen Huang",
+   "link": "https://247wallst.com/investing/2026/12/12/nvidia-stock-faces-a-new-headache-from-washington-over-jensen-huang/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-12T12:06:27Z",
+   "source": "CNBC",
+   "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+   "link": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html"
+  },
+  {
+   "published": "2026-12-12T12:05:53Z",
+   "source": "Yahoo Finance",
+   "title": "339% Upside for CoreWeave? Northland Thinks So, and Here’s How",
+   "link": "https://www.tikr.com/blog/339-upside-for-coreweave-northland-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261212-34945vh2&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-12T12:02:00Z",
    "source": "Cointelegraph",
-   "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
-   "link": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+   "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "published": "2026-12-12T06:00:01Z",
+   "published": "2026-12-12T12:00:01Z",
    "source": "CNBC",
-   "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
-   "link": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html"
+   "title": "Why the largest used car auction in the U.S. isn't worried about Carvana",
+   "link": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html"
   },
   {
-   "published": "2026-12-12T05:57:57Z",
+   "published": "2026-12-12T12:00:01Z",
+   "source": "CNBC",
+   "title": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
+   "link": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html"
+  },
+  {
+   "published": "2026-12-12T12:00:01Z",
+   "source": "CNBC",
+   "title": "Cyberattack onslaught has companies shuffling staff and racing to hire",
+   "link": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html"
+  },
+  {
+   "published": "2026-12-12T12:00:00Z",
    "source": "Yahoo Finance",
-   "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 — Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
-   "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-stock-picks-2027-amzn-msft-googl-aapl-nvidia-fears-ai-stocks/cN5qE9SR9zI?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-12T04:19:33Z",
-   "source": "Yahoo Finance",
-   "title": "Bad News: Memory Prices Are “Up About 350% in a Year,” per CNBC. Apple’s CFO Pins Most of Its Margin Pressure on It",
-   "link": "https://www.tikr.com/blog/bad-news-memory-prices-are-up-about-350-in-a-year-per-cnbc-apples-cfo-pins-most-of-its-margin-pressure-on-it?ref=yahoofinance&tlnk=yf-261212-r3cmxr5q&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-12T02:05:02Z",
-   "source": "CNBC",
-   "title": "Senate passes funding bill, averting government shutdown with hours to spare",
-   "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
-  },
-  {
-   "published": "2026-12-12T00:45:12Z",
-   "source": "CNBC",
-   "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
-   "link": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html"
-  },
-  {
-   "published": "2026-12-11T23:39:15Z",
-   "source": "CNBC",
-   "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
-   "link": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html"
+   "title": "MarketBeat Week in Review - 12/7 - 12/11",
+   "link": "https://www.marketbeat.com/articles/marketbeat-week-in-review-2026-12-7-12-11/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
   }
  ]
 }
