@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T05:55:48Z",
+ "generated_at": "2026-12-12T08:00:35Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.85,
   "cash": 96.85,
   "perf_pct": -0.0315,
-  "bench_pct": -0.2586,
+  "bench_pct": -0.2583,
   "drawdown": 0.0337,
   "halted": false,
   "trade_count": 12
@@ -16,53 +16,54 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 47504.69,
+   "price": 47487.45,
    "trend": "neutre",
-   "score": -0.115,
-   "news_score": -0.736,
-   "news_conf": 0.386,
-   "tech_score": 0.091,
+   "score": -0.128,
+   "news_score": -0.743,
+   "news_conf": 0.373,
+   "tech_score": 0.054,
    "in_position": false,
    "patterns": [
-    "Avalement haussier · volume faible",
     "Marteau (rebond possible) · volume fort",
-    "Doji (indécision) · volume faible"
+    "Doji (indécision) · volume faible",
+    "Avalement haussier · volume faible"
    ]
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1458.53,
+   "price": 1459.71,
    "trend": "neutre",
-   "score": 0.055,
-   "news_score": -0.012,
-   "news_conf": 0.029,
-   "tech_score": 0.122,
+   "score": 0.11,
+   "news_score": -0.006,
+   "news_conf": 0.014,
+   "tech_score": 0.244,
    "in_position": false,
    "patterns": [
-    "Avalement haussier · volume faible",
-    "Étoile du matin (retournement haussier) · volume faible"
+    "Étoile du matin (retournement haussier) · volume faible",
+    "Marteau inversé (rebond possible) · volume faible"
    ]
   },
   {
    "symbol": "SOL/USDT",
-   "price": 57.77,
+   "price": 57.89,
    "trend": "baissière",
-   "score": -0.169,
-   "news_score": -0.013,
-   "news_conf": 0.029,
-   "tech_score": -0.376,
+   "score": -0.279,
+   "news_score": -0.006,
+   "news_conf": 0.014,
+   "tech_score": -0.619,
    "in_position": false,
    "patterns": [
-    "Avalement haussier · volume fort"
+    "Avalement haussier · volume fort",
+    "Étoile filante (essoufflement) · volume faible"
    ]
   },
   {
    "symbol": "NVDA",
    "price": 127.44000244140625,
    "trend": "baissière",
-   "score": -0.337,
-   "news_score": -0.236,
-   "news_conf": 0.343,
+   "score": -0.344,
+   "news_score": -0.274,
+   "news_conf": 0.341,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": []
@@ -71,9 +72,9 @@
    "symbol": "AAPL",
    "price": 338.45001220703125,
    "trend": "neutre",
-   "score": -0.095,
-   "news_score": 0.219,
-   "news_conf": 0.172,
+   "score": -0.103,
+   "news_score": 0.11,
+   "news_conf": 0.206,
    "tech_score": -0.258,
    "in_position": false,
    "patterns": [
@@ -86,9 +87,9 @@
    "symbol": "SPY",
    "price": 705.3699951171875,
    "trend": "baissière",
-   "score": -0.297,
-   "news_score": -0.484,
-   "news_conf": 0.493,
+   "score": -0.298,
+   "news_score": -0.492,
+   "news_conf": 0.486,
    "tech_score": -0.369,
    "in_position": false,
    "patterns": [
@@ -196,11 +197,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1796277043,
-   97.19,
-   82.42
-  ],
   [
    1796284830,
    97.19,
@@ -645,6 +641,11 @@
    1797054943,
    96.85,
    74.14
+  ],
+  [
+   1797062430,
+   96.85,
+   74.17
   ]
  ],
  "last_directive": {
@@ -786,6 +787,48 @@
  },
  "headlines": [
   {
+   "published": "2026-12-12T07:24:02Z",
+   "source": "Yahoo Finance",
+   "title": "4 Dividend Stocks You Can Buy and Hold Forever",
+   "link": "https://www.fool.com/investing/2026/12/12/4-dividend-stocks-you-can-buy-and-hold-forever/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-12T07:09:37Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia Bull Says Huang’s Return Could Cement Company’s AI Lead Despite ‘Lapses In Judgment’ — ‘Jensen 2.0’",
+   "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-bull-jensen-huang-return-cemend-nvidia-ai-lead/cN5q77QR9z7?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-12T06:44:00Z",
+   "source": "Cointelegraph",
+   "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+   "link": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-12T06:20:02Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia Is Still Down 42% From Its High After Jensen Huang's Testimony in Congress. Here's What I'm Doing Before 2027.",
+   "link": "https://www.fool.com/investing/2026/12/12/nvidia-is-still-down-42-from-its-high-after-jensen-huang-s-testimony-in-congress-here-s-what-i-m-doing-before-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-12T06:00:01Z",
+   "source": "CNBC",
+   "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+   "link": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html"
+  },
+  {
+   "published": "2026-12-12T06:00:01Z",
+   "source": "CNBC",
+   "title": "A pro-business mayor is shaking up France’s presidential race",
+   "link": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html"
+  },
+  {
+   "published": "2026-12-12T05:57:57Z",
+   "source": "Yahoo Finance",
+   "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 — Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
+   "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-stock-picks-2027-amzn-msft-googl-aapl-nvidia-fears-ai-stocks/cN5qE9SR9zI?.tsrc=rss"
+  },
+  {
    "published": "2026-12-12T04:33:00Z",
    "source": "Yahoo Finance",
    "title": "Palantir CEO names two strongest AI stocks as Nvidia stock tumbles",
@@ -864,34 +907,10 @@
    "link": "https://finance.yahoo.com/video/why-hair-dryers-were-key-230000830.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-11T22:50:02Z",
-   "source": "Yahoo Finance",
-   "title": "Will Nvidia and OpenAI Pop the AI Bubble? Here's What History Suggests.",
-   "link": "https://www.fool.com/investing/2026/12/11/will-nvidia-and-openai-pop-the-ai-bubble-here-s-what-history-suggests/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-11T22:50:02Z",
-   "source": "Yahoo Finance",
-   "title": "Stock Market Today, Dec. 11: Broadcom Jumps on Better-Than-Expected Fiscal Q4 Results and Raised AI Guidance",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-on-better-than-expected-fiscal-q4-results-and-raised-ai-guidance/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-11T22:30:05Z",
-   "source": "Yahoo Finance",
-   "title": "Jim Cramer Sounds Alarm on Data Center Stocks as AI Boom Hits Power and Financing Wall: ‘Can’t Live With Em and Can’t Live Without Them’",
-   "link": "https://finance.yahoo.com/technology/ai/articles/jim-cramer-sounds-alarm-data-223005913.html?.tsrc=rss"
-  },
-  {
    "published": "2026-12-11T22:29:18Z",
    "source": "CNBC",
    "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
    "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
-  },
-  {
-   "published": "2026-12-11T22:26:00Z",
-   "source": "Yahoo Finance",
-   "title": "Dell, Nvidia, Chevron, United, GameStop, and More Stocks That Explain Today’s Market",
-   "link": "https://finance.yahoo.com/m/8d78dbcf-4694-33be-bd9c-01f415374d93/dell%2C-nvidia%2C-chevron%2C.html?.tsrc=rss"
   },
   {
    "published": "2026-12-11T22:17:00Z",
@@ -946,24 +965,6 @@
    "source": "Yahoo Finance",
    "title": "Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging",
    "link": "https://finance.yahoo.com/technology/articles/qualcomm-qcom-facing-headwinds-bigger-211200054.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-11T20:39:25Z",
-   "source": "Yahoo Finance",
-   "title": "Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI",
-   "link": "https://finance.yahoo.com/technology/article/soaring-prices-of-smartphones-laptops-and-game-consoles-hit-holiday-shoppers-wallets-thanks-to-ai-203925209.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-11T20:37:45Z",
-   "source": "CNBC",
-   "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
-   "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html"
-  },
-  {
-   "published": "2026-12-11T20:37:00Z",
-   "source": "Yahoo Finance",
-   "title": "Amazon makes bold move that could change how you use Alexa",
-   "link": "https://www.thestreet.com/investing/amazon-makes-bold-move-that-could-change-how-you-use-alexa?.tsrc=rss"
   }
  ]
 }
