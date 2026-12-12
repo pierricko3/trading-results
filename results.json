@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T04:00:34Z",
+ "generated_at": "2026-12-12T05:55:48Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.85,
   "cash": 96.85,
   "perf_pct": -0.0315,
-  "bench_pct": -0.2588,
+  "bench_pct": -0.2586,
   "drawdown": 0.0337,
   "halted": false,
   "trade_count": 12
@@ -16,11 +16,11 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 47464.57,
+   "price": 47504.69,
    "trend": "neutre",
-   "score": -0.122,
-   "news_score": -0.722,
-   "news_conf": 0.411,
+   "score": -0.115,
+   "news_score": -0.736,
+   "news_conf": 0.386,
    "tech_score": 0.091,
    "in_position": false,
    "patterns": [
@@ -31,11 +31,11 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1457.77,
+   "price": 1458.53,
    "trend": "neutre",
-   "score": 0.054,
-   "news_score": -0.025,
-   "news_conf": 0.058,
+   "score": 0.055,
+   "news_score": -0.012,
+   "news_conf": 0.029,
    "tech_score": 0.122,
    "in_position": false,
    "patterns": [
@@ -45,11 +45,11 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 57.74,
+   "price": 57.77,
    "trend": "baissière",
-   "score": -0.17,
-   "news_score": -0.025,
-   "news_conf": 0.058,
+   "score": -0.169,
+   "news_score": -0.013,
+   "news_conf": 0.029,
    "tech_score": -0.376,
    "in_position": false,
    "patterns": [
@@ -60,9 +60,9 @@
    "symbol": "NVDA",
    "price": 127.44000244140625,
    "trend": "baissière",
-   "score": -0.323,
-   "news_score": -0.159,
-   "news_conf": 0.345,
+   "score": -0.337,
+   "news_score": -0.236,
+   "news_conf": 0.343,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": []
@@ -71,9 +71,9 @@
    "symbol": "AAPL",
    "price": 338.45001220703125,
    "trend": "neutre",
-   "score": -0.093,
-   "news_score": 0.189,
-   "news_conf": 0.224,
+   "score": -0.095,
+   "news_score": 0.219,
+   "news_conf": 0.172,
    "tech_score": -0.258,
    "in_position": false,
    "patterns": [
@@ -86,9 +86,9 @@
    "symbol": "SPY",
    "price": 705.3699951171875,
    "trend": "baissière",
-   "score": -0.296,
-   "news_score": -0.468,
-   "news_conf": 0.506,
+   "score": -0.297,
+   "news_score": -0.484,
+   "news_conf": 0.493,
    "tech_score": -0.369,
    "in_position": false,
    "patterns": [
@@ -196,11 +196,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1796270430,
-   97.19,
-   83.96
-  ],
   [
    1796277043,
    97.19,
@@ -645,13 +640,18 @@
    1797048030,
    96.85,
    74.12
+  ],
+  [
+   1797054943,
+   96.85,
+   74.14
   ]
  ],
  "last_directive": {
   "regime": "neutral",
   "assets_annotated": 1,
-  "text": "2 sources : CNBC, Yahoo Finance. Rebond tech vendredi et pétrole en baisse (espoir de détente Iran), mais craintes sur l'IA et Fed encore dure : signaux mixtes, pas de risk_off net. — Signaux mixtes : le Nasdaq rebondit vendredi (Yahoo Finance) et le pétrole chute de 6 % sur l'espoir de détente Iran",
-  "received_at": "2026-12-11T20:55:40Z"
+  "text": "2 sources : CNBC, Yahoo Finance. Marché américain affaibli par les craintes sur l'IA et le financement des data centers, mais le Sénat évite le shutdown ; pas assez d'indicateurs concrets pour risk_off. — Wall Street sous pression vendredi (craintes sur l'IA et les data centers, Yahoo Finance) ; le ",
+  "received_at": "2026-12-12T05:55:43Z"
  },
  "indicators": {
   "fear_greed": {
@@ -662,16 +662,16 @@
  },
  "indicator_stress": "",
  "directive_track_record": {
-  "n": 93,
-  "pending": 4,
-  "hit_rate": 0.5376344086021505,
-  "mean_signed": 0.013064418267602811,
+  "n": 95,
+  "pending": 3,
+  "hit_rate": 0.5263157894736842,
+  "mean_signed": 0.012598331034380897,
   "enough": true,
   "min_sample": 20,
   "by_symbol": {
    "SPY": {
-    "n": 15,
-    "hit_rate": 0.4666666666666667
+    "n": 16,
+    "hit_rate": 0.4375
    },
    "AAPL": {
     "n": 4,
@@ -682,8 +682,8 @@
     "hit_rate": 0.7
    },
    "NVDA": {
-    "n": 42,
-    "hit_rate": 0.47619047619047616
+    "n": 43,
+    "hit_rate": 0.46511627906976744
    },
    "ETH/USDT": {
     "n": 2,
@@ -786,6 +786,12 @@
  },
  "headlines": [
   {
+   "published": "2026-12-12T04:33:00Z",
+   "source": "Yahoo Finance",
+   "title": "Palantir CEO names two strongest AI stocks as Nvidia stock tumbles",
+   "link": "https://www.thestreet.com/investing/stocks/karp-two-strongest-ai-stocks-palantir-anthropic-nvidia-tumbles?.tsrc=rss"
+  },
+  {
    "published": "2026-12-12T03:35:02Z",
    "source": "Yahoo Finance",
    "title": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
@@ -886,12 +892,6 @@
    "source": "Yahoo Finance",
    "title": "Dell, Nvidia, Chevron, United, GameStop, and More Stocks That Explain Today’s Market",
    "link": "https://finance.yahoo.com/m/8d78dbcf-4694-33be-bd9c-01f415374d93/dell%2C-nvidia%2C-chevron%2C.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-11T22:20:02Z",
-   "source": "Yahoo Finance",
-   "title": "Could Nvidia Stock Fall Below $100 Before the End of 2026?",
-   "link": "https://www.fool.com/investing/2026/12/11/could-nvidia-stock-fall-below-usd100-before-the-end-of-2026/?.tsrc=rss"
   },
   {
    "published": "2026-12-11T22:17:00Z",
