@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T20:55:48Z",
+ "generated_at": "2026-12-12T21:30:56Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.85,
   "cash": 96.85,
   "perf_pct": -0.0315,
-  "bench_pct": -0.2579,
+  "bench_pct": -0.2573,
   "drawdown": 0.0337,
   "halted": false,
   "trade_count": 12
@@ -16,11 +16,11 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 47827.78,
+   "price": 47958.85,
    "trend": "neutre",
-   "score": -0.172,
-   "news_score": -0.765,
-   "news_conf": 0.383,
+   "score": -0.166,
+   "news_score": -0.758,
+   "news_conf": 0.371,
    "tech_score": -0.025,
    "in_position": false,
    "patterns": [
@@ -29,11 +29,11 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1463.58,
+   "price": 1466.15,
    "trend": "neutre",
    "score": 0.01,
-   "news_score": -0.016,
-   "news_conf": 0.023,
+   "news_score": -0.008,
+   "news_conf": 0.011,
    "tech_score": 0.022,
    "in_position": false,
    "patterns": [
@@ -42,11 +42,11 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 57.56,
+   "price": 57.61,
    "trend": "baissière",
    "score": -0.259,
-   "news_score": -0.016,
-   "news_conf": 0.023,
+   "news_score": -0.008,
+   "news_conf": 0.011,
    "tech_score": -0.576,
    "in_position": false,
    "patterns": [
@@ -58,8 +58,8 @@
    "symbol": "NVDA",
    "price": 127.44000244140625,
    "trend": "baissière",
-   "score": -0.302,
-   "news_score": -0.152,
+   "score": -0.306,
+   "news_score": -0.201,
    "news_conf": 0.119,
    "tech_score": -0.65,
    "in_position": false,
@@ -69,9 +69,9 @@
    "symbol": "AAPL",
    "price": 338.45001220703125,
    "trend": "neutre",
-   "score": -0.115,
-   "news_score": 0.003,
-   "news_conf": 0.269,
+   "score": -0.116,
+   "news_score": 0.002,
+   "news_conf": 0.254,
    "tech_score": -0.258,
    "in_position": false,
    "patterns": [
@@ -84,9 +84,9 @@
    "symbol": "SPY",
    "price": 705.3699951171875,
    "trend": "baissière",
-   "score": -0.19,
-   "news_score": -0.273,
-   "news_conf": 0.161,
+   "score": -0.186,
+   "news_score": -0.262,
+   "news_conf": 0.141,
    "tech_score": -0.369,
    "in_position": false,
    "patterns": [
@@ -194,11 +194,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1796333449,
-   96.85,
-   82.06
-  ],
   [
    1796342430,
    96.85,
@@ -643,6 +638,11 @@
    1797108943,
    96.85,
    74.21
+  ],
+  [
+   1797111051,
+   96.85,
+   74.27
   ]
  ],
  "last_directive": {
