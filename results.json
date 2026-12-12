@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T00:00:34Z",
+ "generated_at": "2026-12-12T04:00:34Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.85,
   "cash": 96.85,
   "perf_pct": -0.0315,
-  "bench_pct": -0.2612,
+  "bench_pct": -0.2588,
   "drawdown": 0.0337,
   "halted": false,
   "trade_count": 12
@@ -16,12 +16,12 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 46964.56,
+   "price": 47464.57,
    "trend": "neutre",
-   "score": -0.054,
-   "news_score": -0.695,
-   "news_conf": 0.462,
-   "tech_score": 0.273,
+   "score": -0.122,
+   "news_score": -0.722,
+   "news_conf": 0.411,
+   "tech_score": 0.091,
    "in_position": false,
    "patterns": [
     "Avalement haussier · volume faible",
@@ -31,12 +31,12 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1449.79,
+   "price": 1457.77,
    "trend": "neutre",
-   "score": 0.088,
-   "news_score": -0.049,
-   "news_conf": 0.116,
-   "tech_score": 0.203,
+   "score": 0.054,
+   "news_score": -0.025,
+   "news_conf": 0.058,
+   "tech_score": 0.122,
    "in_position": false,
    "patterns": [
     "Avalement haussier · volume faible",
@@ -45,12 +45,12 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 57.31,
+   "price": 57.74,
    "trend": "baissière",
-   "score": -0.108,
-   "news_score": -0.05,
-   "news_conf": 0.115,
-   "tech_score": -0.233,
+   "score": -0.17,
+   "news_score": -0.025,
+   "news_conf": 0.058,
+   "tech_score": -0.376,
    "in_position": false,
    "patterns": [
     "Avalement haussier · volume fort"
@@ -60,9 +60,9 @@
    "symbol": "NVDA",
    "price": 127.44000244140625,
    "trend": "baissière",
-   "score": -0.298,
-   "news_score": -0.025,
-   "news_conf": 0.385,
+   "score": -0.323,
+   "news_score": -0.159,
+   "news_conf": 0.345,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": []
@@ -72,8 +72,8 @@
    "price": 338.45001220703125,
    "trend": "neutre",
    "score": -0.093,
-   "news_score": 0.128,
-   "news_conf": 0.327,
+   "news_score": 0.189,
+   "news_conf": 0.224,
    "tech_score": -0.258,
    "in_position": false,
    "patterns": [
@@ -86,9 +86,9 @@
    "symbol": "SPY",
    "price": 705.3699951171875,
    "trend": "baissière",
-   "score": -0.294,
-   "news_score": -0.436,
-   "news_conf": 0.531,
+   "score": -0.296,
+   "news_score": -0.468,
+   "news_conf": 0.506,
    "tech_score": -0.369,
    "in_position": false,
    "patterns": [
@@ -196,11 +196,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1796256030,
-   97.19,
-   83.62
-  ],
   [
    1796270430,
    97.19,
@@ -645,6 +640,11 @@
    1797033630,
    96.85,
    73.88
+  ],
+  [
+   1797048030,
+   96.85,
+   74.12
   ]
  ],
  "last_directive": {
@@ -786,10 +786,52 @@
  },
  "headlines": [
   {
+   "published": "2026-12-12T03:35:02Z",
+   "source": "Yahoo Finance",
+   "title": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
+   "link": "https://www.fool.com/investing/2026/12/11/elon-musk-broke-his-silence-on-the-failed-tesla-spacex-merger-with-a-9-word-joke-shareholders-of-both-stocks-shouldn-t-laugh-it-off/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-12T02:05:02Z",
+   "source": "CNBC",
+   "title": "Senate passes funding bill, averting government shutdown with hours to spare",
+   "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+  },
+  {
+   "published": "2026-12-12T00:55:00Z",
+   "source": "Yahoo Finance",
+   "title": "Review & Preview: Baby Bounce",
+   "link": "https://finance.yahoo.com/m/4ece2b20-e605-3106-be9d-2ddda54a8dc9/review-%26-preview%3A-baby-bounce.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-12T00:45:12Z",
+   "source": "CNBC",
+   "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
+   "link": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html"
+  },
+  {
+   "published": "2026-12-12T00:07:59Z",
+   "source": "Yahoo Finance",
+   "title": "Brad Gerstner Says Nvidia Is Trading at Under 10 Times Earnings After Its Latest Selloff",
+   "link": "https://247wallst.com/investing/2026/12/11/brad-gerstner-says-nvidia-is-trading-at-under-10-times-earnings-after-its-latest-selloff/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-12T00:00:00Z",
+   "source": "Yahoo Finance",
+   "title": "A Nvidia-backed firm's stalled $1.65B deal to save a data center site",
+   "link": "https://www.thestreet.com/investing/nvidia-backed-nscale-anthropic-site-stalls?.tsrc=rss"
+  },
+  {
    "published": "2026-12-11T23:52:32Z",
    "source": "Yahoo Finance",
    "title": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
    "link": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-11T23:50:02Z",
+   "source": "Yahoo Finance",
+   "title": "Stock Market Ups and Downs — Plus 10 Black Friday Stock Picks",
+   "link": "https://www.fool.com/investing/2026/12/11/stock-market-ups-and-downs-plus-10-black-friday-stock-picks/?.tsrc=rss"
   },
   {
    "published": "2026-12-11T23:39:15Z",
@@ -804,16 +846,16 @@
    "link": "https://www.thestreet.com/crypto/markets/elon-musk-says-u-s-debt-crisis-is-already-here-bitcoin-miners-feel-the-heat?.tsrc=rss"
   },
   {
+   "published": "2026-12-11T23:30:07Z",
+   "source": "Yahoo Finance",
+   "title": "Elon Musk Warns AI Debt Crisis Is ‘Already Here’ as Neoclouds Struggle to Fund Data Center Buildout: ‘If Even Meta, Who Has Niagara Falls…’",
+   "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-warns-ai-debt-233007481.html?.tsrc=rss"
+  },
+  {
    "published": "2026-12-11T23:00:00Z",
    "source": "Yahoo Finance",
    "title": "Why Hair Dryers Were Key to a $2.5B Nvidia Chip-Smuggling Ring",
    "link": "https://finance.yahoo.com/video/why-hair-dryers-were-key-230000830.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-11T22:52:25Z",
-   "source": "CNBC",
-   "title": "Sen. Scott relents on daylight saving push for now, paving way for government funding deal",
-   "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
   },
   {
    "published": "2026-12-11T22:50:02Z",
@@ -846,12 +888,6 @@
    "link": "https://finance.yahoo.com/m/8d78dbcf-4694-33be-bd9c-01f415374d93/dell%2C-nvidia%2C-chevron%2C.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-11T22:25:40Z",
-   "source": "CNBC",
-   "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
-   "link": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html"
-  },
-  {
    "published": "2026-12-11T22:20:02Z",
    "source": "Yahoo Finance",
    "title": "Could Nvidia Stock Fall Below $100 Before the End of 2026?",
@@ -864,28 +900,10 @@
    "link": "https://www.cryptoprowl.com/releases/weekly-wrap-bitcoins-struggles-continue-as-stock-market-sinks-8359?.tsrc=rss"
   },
   {
-   "published": "2026-12-11T22:15:54Z",
-   "source": "Yahoo Finance",
-   "title": "CoreWeave Sinks 7% as Wells Fargo Warns Neocloud Credit Risk Is Causing “Project Delays”",
-   "link": "https://www.tikr.com/blog/coreweave-sinks-7-as-wells-fargo-warns-neocloud-credit-risk-is-causing-project-delays?ref=yahoofinance&tlnk=yf-261211-qq357575&.tsrc=rss"
-  },
-  {
    "published": "2026-12-11T22:13:10Z",
    "source": "Yahoo Finance",
    "title": "Anthropic is winning as cracks emerge in the AI boom",
    "link": "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-11T21:58:01Z",
-   "source": "Yahoo Finance",
-   "title": "2 Outstanding Dividend Stocks to Load Up On",
-   "link": "https://www.fool.com/investing/2026/12/11/2-outstanding-dividend-stocks-to-load-up-on/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-11T21:58:01Z",
-   "source": "Yahoo Finance",
-   "title": "Nike Is the Dow's Biggest Loser of 2026. Is It a Buy Before 2027?",
-   "link": "https://www.fool.com/investing/2026/12/11/nike-is-the-dow-s-biggest-loser-of-2026-is-it-a-buy-before-2027/?.tsrc=rss"
   },
   {
    "published": "2026-12-11T21:57:21Z",
@@ -898,12 +916,6 @@
    "source": "Cointelegraph",
    "title": "US lawmaker moves to block CFTC’s prediction market framework",
    "link": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-11T21:45:05Z",
-   "source": "Yahoo Finance",
-   "title": "Johnson Outdoors Inc. Q4 2026 Earnings Call Summary",
-   "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-johnson-outdoors-inc-q4-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss"
   },
   {
    "published": "2026-12-11T21:43:24Z",
@@ -924,22 +936,10 @@
    "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html"
   },
   {
-   "published": "2026-12-11T21:38:20Z",
-   "source": "Yahoo Finance",
-   "title": "Wall Street stocks stage partial rebound after AI-led rout",
-   "link": "https://finance.yahoo.com/markets/world-indices/articles/tech-leads-fresh-rout-across-024052927.html?.tsrc=rss"
-  },
-  {
    "published": "2026-12-11T21:32:38Z",
    "source": "Cointelegraph",
    "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
    "link": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-11T21:30:42Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia Makes Changes To Block China's Access To Its AI Chips",
-   "link": "https://finance.yahoo.com/m/f06a4ddf-2c7a-3ad3-89b8-ab424fe29aa0/nvidia-makes-changes-to-block.html?.tsrc=rss"
   },
   {
    "published": "2026-12-11T21:12:00Z",
