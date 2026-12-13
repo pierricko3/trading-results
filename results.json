@@ -1,28 +1,36 @@
 {
- "generated_at": "2026-12-13T04:00:35Z",
+ "generated_at": "2026-12-13T05:56:03Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 96.85,
-  "cash": 96.85,
-  "perf_pct": -0.0315,
-  "bench_pct": -0.257,
-  "drawdown": 0.0337,
+  "equity": 96.77,
+  "cash": 79.49,
+  "perf_pct": -0.0323,
+  "bench_pct": -0.2535,
+  "drawdown": 0.0345,
   "halted": false,
-  "trade_count": 12
+  "trade_count": 13
  },
- "positions": [],
+ "positions": [
+  {
+   "symbol": "BTC/USDT",
+   "value": 17.28,
+   "pnl_pct": -0.0045,
+   "entry_price": 48508.322,
+   "stop": 46567.9892
+  }
+ ],
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 47970.4,
+   "price": 48484.08,
    "trend": "haussière",
-   "score": 0.294,
-   "news_score": -0.439,
-   "news_conf": 0.213,
+   "score": 0.314,
+   "news_score": -0.345,
+   "news_conf": 0.166,
    "tech_score": 0.768,
-   "in_position": false,
+   "in_position": true,
    "patterns": [
     "Avalement haussier · volume faible",
     "Étoile du matin (retournement haussier) · volume faible"
@@ -30,11 +38,11 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1471.15,
+   "price": 1489.28,
    "trend": "haussière",
    "score": 0.288,
-   "news_score": -0.002,
-   "news_conf": 0.003,
+   "news_score": -0.001,
+   "news_conf": 0.001,
    "tech_score": 0.641,
    "in_position": false,
    "patterns": [
@@ -43,11 +51,11 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 57.57,
+   "price": 58.17,
    "trend": "baissière",
    "score": -0.27,
-   "news_score": -0.002,
-   "news_conf": 0.003,
+   "news_score": -0.001,
+   "news_conf": 0.001,
    "tech_score": -0.599,
    "in_position": false,
    "patterns": [
@@ -58,9 +66,9 @@
    "symbol": "NVDA",
    "price": 127.44000244140625,
    "trend": "baissière",
-   "score": -0.279,
-   "news_score": 0.137,
-   "news_conf": 0.18,
+   "score": -0.256,
+   "news_score": 0.319,
+   "news_conf": 0.21,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": []
@@ -69,9 +77,9 @@
    "symbol": "AAPL",
    "price": 338.45001220703125,
    "trend": "neutre",
-   "score": -0.129,
-   "news_score": -0.125,
-   "news_conf": 0.184,
+   "score": -0.132,
+   "news_score": -0.187,
+   "news_conf": 0.152,
    "tech_score": -0.258,
    "in_position": false,
    "patterns": [
@@ -84,9 +92,9 @@
    "symbol": "SPY",
    "price": 705.3699951171875,
    "trend": "baissière",
-   "score": -0.184,
-   "news_score": -0.253,
-   "news_conf": 0.125,
+   "score": -0.171,
+   "news_score": -0.126,
+   "news_conf": 0.063,
    "tech_score": -0.369,
    "in_position": false,
    "patterns": [
@@ -96,6 +104,14 @@
   }
  ],
  "recent_trades": [
+  {
+   "time": "2026-12-13T05:55:43Z",
+   "symbol": "BTC/USDT",
+   "side": "buy",
+   "price": 48508.322,
+   "pnl_pct": 0.0,
+   "reason": "Score +0.31 (actus -0.06, technique +0.77), tendance haussière, chandeliers : Avalement haussier · volume faible, Étoile du matin (retournement haussier) · volume faible. IA : Mode sans IA : 0 mots positifs, 1 négatifs s"
+  },
   {
    "time": "2026-12-03T16:00:30Z",
    "symbol": "AAPL",
@@ -194,11 +210,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1796363442,
-   96.85,
-   80.59
-  ],
   [
    1796371230,
    96.85,
@@ -643,13 +654,18 @@
    1797134430,
    96.85,
    74.3
+  ],
+  [
+   1797141343,
+   96.77,
+   74.65
   ]
  ],
  "last_directive": {
   "regime": "neutral",
   "assets_annotated": 0,
-  "text": "Week-end, actions fermées. 2 sources : CNBC, Yahoo Finance ; titres surtout des opinions (IA, Nvidia), un papier sur la dette de l'IA, sans indicateur concret de risk_off. — Samedi soir, marchés actions fermés : les titres datés (CNBC, Yahoo Finance) sont surtout des opinions sur Nvidia et l'IA ; au",
-  "received_at": "2026-12-12T20:55:43Z"
+  "text": "Week-end, actions fermées. 2 sources : CNBC, Yahoo Finance ; titres surtout des opinions (IA, Nvidia) et un accord budgétaire évitant le shutdown, sans indicateur concret de risk_off. — Dimanche matin, marchés actions fermés : les titres datés des dernières 36 h (CNBC, Yahoo Finance) sont surtout de",
+  "received_at": "2026-12-13T05:55:43Z"
  },
  "indicators": {
   "fear_greed": {
@@ -660,10 +676,10 @@
  },
  "indicator_stress": "",
  "directive_track_record": {
-  "n": 97,
-  "pending": 1,
-  "hit_rate": 0.5257731958762887,
-  "mean_signed": 0.01220546187305119,
+  "n": 98,
+  "pending": 0,
+  "hit_rate": 0.5204081632653061,
+  "mean_signed": 0.01208091634373434,
   "enough": true,
   "min_sample": 20,
   "by_symbol": {
@@ -680,8 +696,8 @@
     "hit_rate": 0.7
    },
    "NVDA": {
-    "n": 45,
-    "hit_rate": 0.4666666666666667
+    "n": 46,
+    "hit_rate": 0.45652173913043476
    },
    "ETH/USDT": {
     "n": 2,
@@ -692,61 +708,61 @@
  "costs": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 96.85189408587055,
+  "equity": 96.77409721898191,
   "profiles": {
    "crypto": "Kraken, ordres au marché",
    "stock": "Alpaca, actions et ETF américains"
   },
-  "fees": 0.4360154087511006,
-  "slippage": 0.11109094486606606,
-  "fees_pct_capital": 0.004360154087511006,
-  "gross_pl": -2.600999560512278,
-  "before_fees": -2.7120905053783444,
-  "net_pl": -3.148105914129445,
+  "fees": 0.5051720194326588,
+  "slippage": 0.11973120107315634,
+  "fees_pct_capital": 0.005051720194326588,
+  "gross_pl": -2.6009995605122773,
+  "before_fees": -2.7207307615854335,
+  "net_pl": -3.2259027810180925,
   "tax_rate": 0.314,
   "tax_est": 0.0,
-  "net_after_tax": -3.148105914129445,
-  "trade_count": 12,
+  "net_after_tax": -3.2259027810180925,
+  "trade_count": 13,
   "platforms": {
    "crypto": [
     {
      "key": "kraken",
      "label": "Kraken, ordres au marché",
      "note": "0,40 % taker sous 50 000 $/mois ; accessible depuis la France (agrément irlandais, passeport UE)",
-     "fees": 0.4360154087511006,
-     "net": -3.148105914129445,
+     "fees": 0.5051720194326588,
+     "net": -3.2259027810180925,
      "active": true
     },
     {
      "key": "kraken_limit",
      "label": "Kraken, ordres à cours limité",
      "note": "0,25 % maker, mais un ordre limite peut ne pas être exécuté",
-     "fees": 0.2725096304694379,
-     "net": -2.9846001358477823,
+     "fees": 0.3157325121454117,
+     "net": -3.036463273730845,
      "active": false
     },
     {
      "key": "coinbase",
      "label": "Coinbase Advanced",
      "note": "0,50 % taker au palier de base",
-     "fees": 0.5450192609388758,
-     "net": -3.25710976631722,
+     "fees": 0.6314650242908234,
+     "net": -3.352195785876257,
      "active": false
     },
     {
      "key": "binance",
      "label": "Binance",
      "note": "0,10 % : mais n'accepte plus de nouveaux clients en France d'après plusieurs sources",
-     "fees": 0.10900385218777515,
-     "net": -2.8210943575661194,
+     "fees": 0.1262930048581647,
+     "net": -2.847023766443598,
      "active": false
     },
     {
      "key": "etoro_crypto",
      "label": "eToro, crypto réelle",
      "note": "1 % par position, soit 2 % l'aller-retour, spread en plus",
-     "fees": 1.0900385218777515,
-     "net": -3.802129027256096,
+     "fees": 1.2629300485816468,
+     "net": -3.9836608101670805,
      "active": false
     }
    ],
@@ -756,7 +772,7 @@
      "label": "Alpaca, actions et ETF américains",
      "note": "0 commission ; compte à déclarer (3916-bis), pas de marge",
      "fees": 0.0,
-     "net": -3.148105914129445,
+     "net": -3.2259027810180925,
      "active": true
     },
     {
@@ -764,7 +780,7 @@
      "label": "Interactive Brokers, tarif fixe",
      "note": "0,005 $/action, minimum 1 $, plafonné à 1 % du montant",
      "fees": 1.1317933804416298,
-     "net": -4.279899294571075,
+     "net": -4.357696161459723,
      "active": false
     },
     {
@@ -772,7 +788,7 @@
      "label": "eToro, actions réelles",
      "note": "1 $ (parfois 2 $) par ordre, achat et vente",
      "fees": 6.0,
-     "net": -9.148105914129445,
+     "net": -9.225902781018092,
      "active": false
     }
    ]
@@ -783,6 +799,12 @@
   }
  },
  "headlines": [
+  {
+   "published": "2026-12-13T05:20:02Z",
+   "source": "Yahoo Finance",
+   "title": "An NSA Warning Just Rattled Crypto. 2 Cybersecurity Stocks Poised to Profit From the Fear Heading Into 2027",
+   "link": "https://www.fool.com/investing/2026/12/13/an-nsa-warning-just-rattled-crypto-2-cybersecurity-stocks-poised-to-profit-from-the-fear-heading-into-2027/?.tsrc=rss"
+  },
   {
    "published": "2026-12-13T03:12:02Z",
    "source": "Yahoo Finance",
@@ -908,12 +930,6 @@
    "source": "CNBC",
    "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
    "link": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html"
-  },
-  {
-   "published": "2026-12-12T20:13:00Z",
-   "source": "Yahoo Finance",
-   "title": "Wedbush sends a blunt signal to Nvidia stock investors",
-   "link": "https://www.thestreet.com/investing/stocks/wedbush-sends-a-blunt-signal-to-nvidia-stock-investors?.tsrc=rss"
   },
   {
    "published": "2026-12-12T19:49:13Z",
