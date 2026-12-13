@@ -1,35 +1,35 @@
 {
- "generated_at": "2026-12-13T05:56:03Z",
+ "generated_at": "2026-12-13T08:00:35Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 96.77,
+  "equity": 96.83,
   "cash": 79.49,
-  "perf_pct": -0.0323,
-  "bench_pct": -0.2535,
-  "drawdown": 0.0345,
+  "perf_pct": -0.0317,
+  "bench_pct": -0.2527,
+  "drawdown": 0.034,
   "halted": false,
   "trade_count": 13
  },
  "positions": [
   {
    "symbol": "BTC/USDT",
-   "value": 17.28,
-   "pnl_pct": -0.0045,
+   "value": 17.34,
+   "pnl_pct": -0.0012,
    "entry_price": 48508.322,
-   "stop": 46567.9892
+   "stop": 46699.2
   }
  ],
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 48484.08,
+   "price": 48645.0,
    "trend": "haussière",
-   "score": 0.314,
-   "news_score": -0.345,
-   "news_conf": 0.166,
-   "tech_score": 0.768,
+   "score": 0.242,
+   "news_score": -0.422,
+   "news_conf": 0.203,
+   "tech_score": 0.643,
    "in_position": true,
    "patterns": [
     "Avalement haussier · volume faible",
@@ -38,12 +38,12 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1489.28,
+   "price": 1493.4,
    "trend": "haussière",
-   "score": 0.288,
-   "news_score": -0.001,
-   "news_conf": 0.001,
-   "tech_score": 0.641,
+   "score": 0.257,
+   "news_score": -0.125,
+   "news_conf": 0.061,
+   "tech_score": 0.581,
    "in_position": false,
    "patterns": [
     "Avalement haussier · volume faible"
@@ -51,12 +51,12 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 58.17,
-   "trend": "baissière",
-   "score": -0.27,
-   "news_score": -0.001,
-   "news_conf": 0.001,
-   "tech_score": -0.599,
+   "price": 58.24,
+   "trend": "neutre",
+   "score": -0.049,
+   "news_score": -0.125,
+   "news_conf": 0.061,
+   "tech_score": -0.1,
    "in_position": false,
    "patterns": [
     "Doji (indécision) · volume faible"
@@ -66,9 +66,9 @@
    "symbol": "NVDA",
    "price": 127.44000244140625,
    "trend": "baissière",
-   "score": -0.256,
-   "news_score": 0.319,
-   "news_conf": 0.21,
+   "score": -0.248,
+   "news_score": 0.284,
+   "news_conf": 0.285,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": []
@@ -77,9 +77,9 @@
    "symbol": "AAPL",
    "price": 338.45001220703125,
    "trend": "neutre",
-   "score": -0.132,
-   "news_score": -0.187,
-   "news_conf": 0.152,
+   "score": -0.153,
+   "news_score": -0.344,
+   "news_conf": 0.196,
    "tech_score": -0.258,
    "in_position": false,
    "patterns": [
@@ -92,9 +92,9 @@
    "symbol": "SPY",
    "price": 705.3699951171875,
    "trend": "baissière",
-   "score": -0.171,
-   "news_score": -0.126,
-   "news_conf": 0.063,
+   "score": -0.176,
+   "news_score": -0.188,
+   "news_conf": 0.091,
    "tech_score": -0.369,
    "in_position": false,
    "patterns": [
@@ -210,11 +210,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1796371230,
-   96.85,
-   80.13
-  ],
   [
    1796385630,
    96.85,
@@ -659,6 +654,11 @@
    1797141343,
    96.77,
    74.65
+  ],
+  [
+   1797148830,
+   96.83,
+   74.73
   ]
  ],
  "last_directive": {
@@ -708,7 +708,7 @@
  "costs": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 96.77409721898191,
+  "equity": 96.83145171674056,
   "profiles": {
    "crypto": "Kraken, ordres au marché",
    "stock": "Alpaca, actions et ETF américains"
@@ -716,12 +716,12 @@
   "fees": 0.5051720194326588,
   "slippage": 0.11973120107315634,
   "fees_pct_capital": 0.005051720194326588,
-  "gross_pl": -2.6009995605122773,
-  "before_fees": -2.7207307615854335,
-  "net_pl": -3.2259027810180925,
+  "gross_pl": -2.543645062753625,
+  "before_fees": -2.6633762638267813,
+  "net_pl": -3.1685482832594403,
   "tax_rate": 0.314,
   "tax_est": 0.0,
-  "net_after_tax": -3.2259027810180925,
+  "net_after_tax": -3.1685482832594403,
   "trade_count": 13,
   "platforms": {
    "crypto": [
@@ -730,7 +730,7 @@
      "label": "Kraken, ordres au marché",
      "note": "0,40 % taker sous 50 000 $/mois ; accessible depuis la France (agrément irlandais, passeport UE)",
      "fees": 0.5051720194326588,
-     "net": -3.2259027810180925,
+     "net": -3.1685482832594403,
      "active": true
     },
     {
@@ -738,7 +738,7 @@
      "label": "Kraken, ordres à cours limité",
      "note": "0,25 % maker, mais un ordre limite peut ne pas être exécuté",
      "fees": 0.3157325121454117,
-     "net": -3.036463273730845,
+     "net": -2.979108775972193,
      "active": false
     },
     {
@@ -746,7 +746,7 @@
      "label": "Coinbase Advanced",
      "note": "0,50 % taker au palier de base",
      "fees": 0.6314650242908234,
-     "net": -3.352195785876257,
+     "net": -3.294841288117605,
      "active": false
     },
     {
@@ -754,7 +754,7 @@
      "label": "Binance",
      "note": "0,10 % : mais n'accepte plus de nouveaux clients en France d'après plusieurs sources",
      "fees": 0.1262930048581647,
-     "net": -2.847023766443598,
+     "net": -2.789669268684946,
      "active": false
     },
     {
@@ -762,7 +762,7 @@
      "label": "eToro, crypto réelle",
      "note": "1 % par position, soit 2 % l'aller-retour, spread en plus",
      "fees": 1.2629300485816468,
-     "net": -3.9836608101670805,
+     "net": -3.9263063124084283,
      "active": false
     }
    ],
@@ -772,7 +772,7 @@
      "label": "Alpaca, actions et ETF américains",
      "note": "0 commission ; compte à déclarer (3916-bis), pas de marge",
      "fees": 0.0,
-     "net": -3.2259027810180925,
+     "net": -3.1685482832594403,
      "active": true
     },
     {
@@ -780,7 +780,7 @@
      "label": "Interactive Brokers, tarif fixe",
      "note": "0,005 $/action, minimum 1 $, plafonné à 1 % du montant",
      "fees": 1.1317933804416298,
-     "net": -4.357696161459723,
+     "net": -4.3003416637010705,
      "active": false
     },
     {
@@ -788,7 +788,7 @@
      "label": "eToro, actions réelles",
      "note": "1 $ (parfois 2 $) par ordre, achat et vente",
      "fees": 6.0,
-     "net": -9.225902781018092,
+     "net": -9.16854828325944,
      "active": false
     }
    ]
@@ -799,6 +799,30 @@
   }
  },
  "headlines": [
+  {
+   "published": "2026-12-13T07:47:01Z",
+   "source": "Yahoo Finance",
+   "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027?",
+   "link": "https://www.fool.com/investing/2026/12/13/spacex-anthropic-or-nvidia-which-is-the-best-artificial-intelligence-ai-stock-to-buy-for-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-13T07:07:00Z",
+   "source": "Cointelegraph",
+   "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+   "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-13T06:00:01Z",
+   "source": "CNBC",
+   "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+   "link": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html"
+  },
+  {
+   "published": "2026-12-13T06:00:01Z",
+   "source": "CNBC",
+   "title": "Auto industry slump gives booming defense sector a hiring boost",
+   "link": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html"
+  },
   {
    "published": "2026-12-13T05:20:02Z",
    "source": "Yahoo Finance",
@@ -914,12 +938,6 @@
    "link": "https://www.fool.com/investing/2026/12/12/is-archer-aviation-stock-a-buy-now/?.tsrc=rss"
   },
   {
-   "published": "2026-12-12T20:36:19Z",
-   "source": "Yahoo Finance",
-   "title": "“No More Jensen Put” for AI. Put Differently: Neoclouds Just Lost Their Safety Net",
-   "link": "https://www.tikr.com/blog/no-more-jensen-put-for-ai-put-differently-neoclouds-just-lost-their-safety-net?ref=yahoofinance&tlnk=yf-261212-7qxq6733&.tsrc=rss"
-  },
-  {
    "published": "2026-12-12T20:30:03Z",
    "source": "Yahoo Finance",
    "title": "Warren Buffett Called Apple ‘a Better Business Than Any We Own,’ Then Sold 75% of It. Here’s What That Sale Cost Berkshire as AAPL Stock Hits $5 Trillion.",
@@ -960,24 +978,6 @@
    "source": "Yahoo Finance",
    "title": "Gemini “Has Reached More Retail Consumers” Than Any Other Model, per Sebastian Mallaby. OpenAI Can’t Match Alphabet’s Reach",
    "link": "https://www.tikr.com/blog/sebastian-mallaby-gemini-consumer-reach-alphabet-openai?ref=yahoofinance&tlnk=yf-261212-pxw4f5hv&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-12T16:31:03Z",
-   "source": "Yahoo Finance",
-   "title": "Bill Gates Says AI Can Break Bitcoin’s Encryption. Is He Right?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/12/bill-gates-says-ai-can-break-bitcoins-encryption-is-he-right/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-12T16:28:45Z",
-   "source": "CNBC",
-   "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
-   "link": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html"
-  },
-  {
-   "published": "2026-12-12T16:00:01Z",
-   "source": "CNBC",
-   "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
-   "link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html"
   }
  ]
 }
