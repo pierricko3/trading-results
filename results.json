@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T00:00:34Z",
+ "generated_at": "2026-12-13T04:00:35Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.85,
   "cash": 96.85,
   "perf_pct": -0.0315,
-  "bench_pct": -0.2595,
+  "bench_pct": -0.257,
   "drawdown": 0.0337,
   "halted": false,
   "trade_count": 12
@@ -16,41 +16,41 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 47641.49,
-   "trend": "neutre",
-   "score": -0.145,
-   "news_score": -0.629,
-   "news_conf": 0.306,
-   "tech_score": -0.088,
+   "price": 47970.4,
+   "trend": "haussière",
+   "score": 0.294,
+   "news_score": -0.439,
+   "news_conf": 0.213,
+   "tech_score": 0.768,
    "in_position": false,
    "patterns": [
-    "Doji (indécision) · volume faible"
+    "Avalement haussier · volume faible",
+    "Étoile du matin (retournement haussier) · volume faible"
    ]
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1458.8,
-   "trend": "neutre",
-   "score": -0.03,
-   "news_score": -0.004,
-   "news_conf": 0.006,
-   "tech_score": -0.067,
+   "price": 1471.15,
+   "trend": "haussière",
+   "score": 0.288,
+   "news_score": -0.002,
+   "news_conf": 0.003,
+   "tech_score": 0.641,
    "in_position": false,
    "patterns": [
-    "Marteau inversé (rebond possible) · volume faible"
+    "Avalement haussier · volume faible"
    ]
   },
   {
    "symbol": "SOL/USDT",
-   "price": 57.11,
+   "price": 57.57,
    "trend": "baissière",
-   "score": -0.286,
-   "news_score": -0.004,
-   "news_conf": 0.006,
-   "tech_score": -0.636,
+   "score": -0.27,
+   "news_score": -0.002,
+   "news_conf": 0.003,
+   "tech_score": -0.599,
    "in_position": false,
    "patterns": [
-    "Étoile filante (essoufflement) · volume faible",
     "Doji (indécision) · volume faible"
    ]
   },
@@ -58,9 +58,9 @@
    "symbol": "NVDA",
    "price": 127.44000244140625,
    "trend": "baissière",
-   "score": -0.307,
-   "news_score": -0.226,
-   "news_conf": 0.12,
+   "score": -0.279,
+   "news_score": 0.137,
+   "news_conf": 0.18,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": []
@@ -69,9 +69,9 @@
    "symbol": "AAPL",
    "price": 338.45001220703125,
    "trend": "neutre",
-   "score": -0.116,
-   "news_score": 0.001,
-   "news_conf": 0.247,
+   "score": -0.129,
+   "news_score": -0.125,
+   "news_conf": 0.184,
    "tech_score": -0.258,
    "in_position": false,
    "patterns": [
@@ -84,9 +84,9 @@
    "symbol": "SPY",
    "price": 705.3699951171875,
    "trend": "baissière",
-   "score": -0.185,
-   "news_score": -0.256,
-   "news_conf": 0.13,
+   "score": -0.184,
+   "news_score": -0.253,
+   "news_conf": 0.125,
    "tech_score": -0.369,
    "in_position": false,
    "patterns": [
@@ -194,11 +194,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1796356830,
-   96.85,
-   80.92
-  ],
   [
    1796363442,
    96.85,
@@ -643,6 +638,11 @@
    1797120030,
    96.85,
    74.05
+  ],
+  [
+   1797134430,
+   96.85,
+   74.3
   ]
  ],
  "last_directive": {
@@ -784,6 +784,60 @@
  },
  "headlines": [
   {
+   "published": "2026-12-13T03:12:02Z",
+   "source": "Yahoo Finance",
+   "title": "These 4 Stocks Have Risen Since the Sell-Off Began. Here's What They Have in Common.",
+   "link": "https://www.fool.com/investing/2026/12/12/these-4-stocks-have-risen-since-the-sell-off-began-here-s-what-they-have-in-common/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-13T02:03:00Z",
+   "source": "Yahoo Finance",
+   "title": "Dan Ives says Jensen Huang's time at Nvidia may be running out",
+   "link": "https://www.thestreet.com/investing/dan-ives-says-jensen-huangs-time-at-nvidia-may-be-running-out?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-13T01:05:43Z",
+   "source": "Yahoo Finance",
+   "title": "Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats",
+   "link": "https://www.fool.com/investing/2026/12/12/bitcoin-bear-market-could-bottom-between-usd18-930-and-usd31-550-if-history-repeats/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-13T00:50:30Z",
+   "source": "Yahoo Finance",
+   "title": "Musk: AI Has Been in “Recursive Self-Improvement for a While.” That Keeps Nvidia’s Biggest Customers Spending",
+   "link": "https://www.tikr.com/blog/musk-ai-has-been-in-recursive-self-improvement-for-a-while-that-keeps-nvidias-biggest-customers-spending?ref=yahoofinance&tlnk=yf-261212-jm4cwcvj&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-13T00:50:01Z",
+   "source": "Yahoo Finance",
+   "title": "How Much Enterprise Products Stock Would It Take to Become a Millionaire?",
+   "link": "https://www.fool.com/investing/2026/12/12/how-much-enterprise-products-stock-would-it-take-to-become-a-millionaire/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-13T00:37:00Z",
+   "source": "Yahoo Finance",
+   "title": "Anthropic raises a red flag weeks before training its next model",
+   "link": "https://www.thestreet.com/technology/anthropic-ai-risk-uncertain-amodei-huang-zuckerberg?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-13T00:35:24Z",
+   "source": "Yahoo Finance",
+   "title": "Opinion: Nvidia “Might Only Earn $1.25 a Share,” per George Noble. Wall Street Disagrees. Who’s Right?",
+   "link": "https://www.tikr.com/blog/opinion-nvidia-might-only-earn-1-25-a-share-per-george-noble-wall-street-disagrees-whos-right?ref=yahoofinance&tlnk=yf-261212-2vhr8jpr&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-13T00:28:02Z",
+   "source": "Yahoo Finance",
+   "title": "Is Self-Improving AI an Investment Risk or Opportunity?",
+   "link": "https://www.fool.com/investing/2026/12/12/is-self-improving-ai-an-investment-risk-or-opportunity/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-13T00:28:02Z",
+   "source": "Yahoo Finance",
+   "title": "Will Micron Be the Next Memory Stock to Split Its Shares?",
+   "link": "https://www.fool.com/investing/2026/12/12/will-micron-be-the-next-memory-stock-to-split-its-shares/?.tsrc=rss"
+  },
+  {
    "published": "2026-12-12T23:34:07Z",
    "source": "Yahoo Finance",
    "title": "He Went From $20K to $70M Using a Strategy Anyone Can Learn",
@@ -844,6 +898,12 @@
    "link": "https://www.tikr.com/blog/no-more-jensen-put-for-ai-put-differently-neoclouds-just-lost-their-safety-net?ref=yahoofinance&tlnk=yf-261212-7qxq6733&.tsrc=rss"
   },
   {
+   "published": "2026-12-12T20:30:03Z",
+   "source": "Yahoo Finance",
+   "title": "Warren Buffett Called Apple ‘a Better Business Than Any We Own,’ Then Sold 75% of It. Here’s What That Sale Cost Berkshire as AAPL Stock Hits $5 Trillion.",
+   "link": "https://www.barchart.com/story/news/9258716/warren-buffett-called-apple-a-better-business-than-any-we-own-then-sold-75-of-it-heres-what-that-sale-cost-berkshire-as-aapl-stock-hits-5-trillion?.tsrc=rss"
+  },
+  {
    "published": "2026-12-12T20:28:14Z",
    "source": "CNBC",
    "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
@@ -856,70 +916,10 @@
    "link": "https://www.thestreet.com/investing/stocks/wedbush-sends-a-blunt-signal-to-nvidia-stock-investors?.tsrc=rss"
   },
   {
-   "published": "2026-12-12T20:05:43Z",
-   "source": "Yahoo Finance",
-   "title": "MATCH Act's inclusion in defense bill disquiets foreign governments worried about US oversteps",
-   "link": "https://finance.yahoo.com/markets/article/match-acts-inclusion-in-defense-bill-disquiets-foreign-governments-worried-about-us-oversteps-200543729.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-12T19:50:02Z",
-   "source": "Yahoo Finance",
-   "title": "Is SpaceX Stock a Buy Now That a Merger With Tesla Is Off the Table?",
-   "link": "https://www.fool.com/investing/2026/12/12/is-spacex-stock-buy-now-that-merger-tesla-is-off-the-table/?.tsrc=rss"
-  },
-  {
    "published": "2026-12-12T19:49:13Z",
    "source": "Yahoo Finance",
    "title": "Warren Buffett First Bought Chevron When Oil Fell Below Zero – Here’s what $5,000 Invested Then is Worth",
    "link": "https://247wallst.com/investing/2026/12/12/warren-buffett-first-bought-chevron-when-oil-fell-below-zero-heres-what-5000-invested-then-is-worth/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-12T19:44:18Z",
-   "source": "Yahoo Finance",
-   "title": "“Almost 80% or More of the Cuts” Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade",
-   "link": "https://www.tikr.com/blog/almost-80-or-more-of-the-cuts-came-from-gpu-volumes-per-bloomberg-intelligence-nvidia-absorbs-most-of-the-downgrade?ref=yahoofinance&tlnk=yf-261212-79cww82w&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-12T19:36:36Z",
-   "source": "Yahoo Finance",
-   "title": "Opinion: Demand Goes to Oversupply “When One More GPU Is Built Than We Need,” per IBM’s Gary Cohn",
-   "link": "https://www.tikr.com/blog/opinion-demand-goes-to-oversupply-when-one-more-gpu-is-built-than-we-need-per-ibms-gary-cohn?ref=yahoofinance&tlnk=yf-261212-9mmfmxqq&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-12T19:35:02Z",
-   "source": "Yahoo Finance",
-   "title": "You Can Now Trade Stocks at 3 a.m. Please Don't.",
-   "link": "https://www.fool.com/investing/2026/12/12/you-can-now-trade-stocks-at-3-a-m-please-dont/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-12T19:35:02Z",
-   "source": "Yahoo Finance",
-   "title": "Why Roblox Stock Could Be a Big Winner in 2027",
-   "link": "https://www.fool.com/investing/2026/12/12/why-roblox-stock-could-be-a-big-winner-in-2027/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-12T19:25:02Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia's Cautionary Tale, or Why You Should Sometimes Sell Great Stocks",
-   "link": "https://www.fool.com/investing/2026/12/12/nvidia-s-cautionary-tale-or-why-you-should-sometimes-sell-great-stocks/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-12T19:05:33Z",
-   "source": "Yahoo Finance",
-   "title": "Opinion: “$120 Was Probably the Floor” for Nvidia, per a Fund Manager. Time to Buy?",
-   "link": "https://www.tikr.com/blog/opinion-120-was-probably-the-floor-for-nvidia-per-a-fund-manager-time-to-buy?ref=yahoofinance&tlnk=yf-261212-hqcmpvvg&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-12T18:59:02Z",
-   "source": "Yahoo Finance",
-   "title": "Not Nvidia. Not Micron. The AI Chip Stock I'm Buying on the Dip Heading Into 2027.",
-   "link": "https://www.fool.com/investing/2026/12/12/not-nvidia-not-micron-the-ai-chip-stock-i-m-buying-on-the-dip-heading-into-2027/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-12T18:51:26Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia at $130 Is “Still Wildly Overpriced,” per George Noble. Its Forward P/E Disagrees. Who’s Right?",
-   "link": "https://www.tikr.com/blog/nvidia-at-130-is-still-wildly-overpriced-per-george-noble-its-forward-p-e-disagrees-whos-right?ref=yahoofinance&tlnk=yf-261212-v2jfwrwp&.tsrc=rss"
   },
   {
    "published": "2026-12-12T18:20:23Z",
