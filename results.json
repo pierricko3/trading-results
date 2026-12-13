@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-13T20:00:34Z",
+ "generated_at": "2026-12-13T20:55:45Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 96.59,
+  "equity": 96.6,
   "cash": 79.49,
-  "perf_pct": -0.0341,
-  "bench_pct": -0.2561,
-  "drawdown": 0.0364,
+  "perf_pct": -0.034,
+  "bench_pct": -0.2556,
+  "drawdown": 0.0362,
   "halted": false,
   "trade_count": 13
  },
  "positions": [
   {
    "symbol": "BTC/USDT",
-   "value": 17.1,
-   "pnl_pct": -0.0151,
+   "value": 17.11,
+   "pnl_pct": -0.0144,
    "entry_price": 48508.322,
    "stop": 46699.2
   }
@@ -24,11 +24,11 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 47967.81,
+   "price": 48002.85,
    "trend": "haussière",
-   "score": 0.179,
-   "news_score": -0.276,
-   "news_conf": 0.133,
+   "score": 0.181,
+   "news_score": -0.263,
+   "news_conf": 0.126,
    "tech_score": 0.443,
    "in_position": true,
    "patterns": [
@@ -39,11 +39,11 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1476.86,
+   "price": 1479.17,
    "trend": "haussière",
    "score": 0.122,
-   "news_score": -0.023,
-   "news_conf": 0.011,
+   "news_score": -0.012,
+   "news_conf": 0.006,
    "tech_score": 0.271,
    "in_position": false,
    "patterns": [
@@ -53,11 +53,11 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 57.86,
+   "price": 58.0,
    "trend": "neutre",
    "score": -0.046,
-   "news_score": -0.023,
-   "news_conf": 0.011,
+   "news_score": -0.012,
+   "news_conf": 0.006,
    "tech_score": -0.102,
    "in_position": false,
    "patterns": [
@@ -70,9 +70,9 @@
    "symbol": "NVDA",
    "price": 127.44000244140625,
    "trend": "baissière",
-   "score": -0.281,
-   "news_score": 0.112,
-   "news_conf": 0.183,
+   "score": -0.298,
+   "news_score": -0.069,
+   "news_conf": 0.151,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": []
@@ -81,9 +81,9 @@
    "symbol": "AAPL",
    "price": 338.45001220703125,
    "trend": "neutre",
-   "score": -0.118,
-   "news_score": -0.084,
-   "news_conf": 0.042,
+   "score": -0.116,
+   "news_score": -0.042,
+   "news_conf": 0.021,
    "tech_score": -0.258,
    "in_position": false,
    "patterns": [
@@ -97,8 +97,8 @@
    "price": 705.3699951171875,
    "trend": "baissière",
    "score": -0.166,
-   "news_score": -0.027,
-   "news_conf": 0.013,
+   "news_score": -0.014,
+   "news_conf": 0.007,
    "tech_score": -0.369,
    "in_position": false,
    "patterns": [
@@ -214,11 +214,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1796417440,
-   96.85,
-   77.38
-  ],
   [
    1796419850,
    96.85,
@@ -663,13 +658,18 @@
    1797192030,
    96.59,
    74.39
+  ],
+  [
+   1797195339,
+   96.6,
+   74.44
   ]
  ],
  "last_directive": {
   "regime": "neutral",
   "assets_annotated": 0,
-  "text": "Week-end, actions fermées. 2 sources : CNBC, Yahoo Finance ; titres surtout des opinions (IA, Nvidia) et un budget signé évitant un shutdown, sans indicateur concret de risk_off. — Dimanche, marchés actions fermés : les titres datés des dernières 36 h (CNBC, Yahoo Finance, Cointelegraph) sont surtou",
-  "received_at": "2026-12-13T13:55:42Z"
+  "text": "Dimanche soir, actions fermées. 2 sources : CNBC, Yahoo Finance ; titres surtout d'opinion (IA, Nvidia, Fed/Warsh), aucun indicateur concret de risk_off. — Dimanche soir, marchés actions fermés : les titres datés des dernières 36 h (CNBC, Yahoo Finance, Decrypt, Cointelegraph) sont surtout des opini",
+  "received_at": "2026-12-13T20:55:39Z"
  },
  "indicators": {
   "fear_greed": {
@@ -712,7 +712,7 @@
  "costs": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 96.5900902182495,
+  "equity": 96.6025790425191,
   "profiles": {
    "crypto": "Kraken, ordres au marché",
    "stock": "Alpaca, actions et ETF américains"
@@ -720,12 +720,12 @@
   "fees": 0.5051720194326588,
   "slippage": 0.11973120107315634,
   "fees_pct_capital": 0.005051720194326588,
-  "gross_pl": -2.7850065612446846,
-  "before_fees": -2.9047377623178408,
-  "net_pl": -3.4099097817504997,
+  "gross_pl": -2.7725177369750886,
+  "before_fees": -2.892248938048245,
+  "net_pl": -3.397420957480904,
   "tax_rate": 0.314,
   "tax_est": 0.0,
-  "net_after_tax": -3.4099097817504997,
+  "net_after_tax": -3.397420957480904,
   "trade_count": 13,
   "platforms": {
    "crypto": [
@@ -734,7 +734,7 @@
      "label": "Kraken, ordres au marché",
      "note": "0,40 % taker sous 50 000 $/mois ; accessible depuis la France (agrément irlandais, passeport UE)",
      "fees": 0.5051720194326588,
-     "net": -3.4099097817504997,
+     "net": -3.397420957480904,
      "active": true
     },
     {
@@ -742,7 +742,7 @@
      "label": "Kraken, ordres à cours limité",
      "note": "0,25 % maker, mais un ordre limite peut ne pas être exécuté",
      "fees": 0.3157325121454117,
-     "net": -3.2204702744632523,
+     "net": -3.2079814501936563,
      "active": false
     },
     {
@@ -750,7 +750,7 @@
      "label": "Coinbase Advanced",
      "note": "0,50 % taker au palier de base",
      "fees": 0.6314650242908234,
-     "net": -3.5362027866086643,
+     "net": -3.5237139623390683,
      "active": false
     },
     {
@@ -758,7 +758,7 @@
      "label": "Binance",
      "note": "0,10 % : mais n'accepte plus de nouveaux clients en France d'après plusieurs sources",
      "fees": 0.1262930048581647,
-     "net": -3.0310307671760053,
+     "net": -3.0185419429064093,
      "active": false
     },
     {
@@ -766,7 +766,7 @@
      "label": "eToro, crypto réelle",
      "note": "1 % par position, soit 2 % l'aller-retour, spread en plus",
      "fees": 1.2629300485816468,
-     "net": -4.167667810899488,
+     "net": -4.155178986629892,
      "active": false
     }
    ],
@@ -776,7 +776,7 @@
      "label": "Alpaca, actions et ETF américains",
      "note": "0 commission ; compte à déclarer (3916-bis), pas de marge",
      "fees": 0.0,
-     "net": -3.4099097817504997,
+     "net": -3.397420957480904,
      "active": true
     },
     {
@@ -784,7 +784,7 @@
      "label": "Interactive Brokers, tarif fixe",
      "note": "0,005 $/action, minimum 1 $, plafonné à 1 % du montant",
      "fees": 1.1317933804416298,
-     "net": -4.54170316219213,
+     "net": -4.529214337922534,
      "active": false
     },
     {
@@ -792,7 +792,7 @@
      "label": "eToro, actions réelles",
      "note": "1 $ (parfois 2 $) par ordre, achat et vente",
      "fees": 6.0,
-     "net": -9.4099097817505,
+     "net": -9.397420957480904,
      "active": false
     }
    ]
@@ -803,6 +803,36 @@
   }
  },
  "headlines": [
+  {
+   "published": "2026-12-13T20:36:44Z",
+   "source": "Yahoo Finance",
+   "title": "Hyperscalers “Are Going to Spend $1.2 Trillion” Next Year, per a CNBC Guest. JPMorgan Says $1.7 Trillion. Who’s Right?",
+   "link": "https://www.tikr.com/blog/hyperscalers-are-going-to-spend-1-2-trillion-next-year-per-a-cnbc-guest-jpmorgan-says-1-7-trillion-whos-right?ref=yahoofinance&tlnk=yf-261213-6q973vf3&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-13T20:23:02Z",
+   "source": "Yahoo Finance",
+   "title": "Why Main Street Capital's 5.8% Headline Yield Is Misleading -- and What Income Investors Could Actually Collect in 2027",
+   "link": "https://www.fool.com/investing/2026/12/13/why-main-street-capital-s-5-8-headline-yield-is-misleading-and-what-income-investors-could-actually-collect-in-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-13T20:23:02Z",
+   "source": "Yahoo Finance",
+   "title": "If a Crash Hits in 2027, These 2 AI Stocks Are the First I'd Buy",
+   "link": "https://www.fool.com/investing/2026/12/13/if-a-crash-hits-in-2027-these-2-ai-stocks-are-the-first-i-d-buy/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-13T20:21:22Z",
+   "source": "Yahoo Finance",
+   "title": "AI Has “a Lot of Warning Signs” of Circular Debt, Says Sen. Adam Schiff. Nvidia’s Financing Is Exhibit A",
+   "link": "https://www.tikr.com/blog/ai-has-a-lot-of-warning-signs-of-circular-debt-says-sen-adam-schiff-nvidias-financing-is-exhibit-a?ref=yahoofinance&tlnk=yf-261213-cx599fmc&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-13T19:00:10Z",
+   "source": "Yahoo Finance",
+   "title": "‘Incredibly Strong Leader’: Palantir CEO Alex Karp Breaks Silence on Jensen Huang Scandal, Says ‘There Is No Replacing Nvidia’",
+   "link": "https://finance.yahoo.com/technology/ai/articles/incredibly-strong-leader-palantir-ceo-190010046.html?.tsrc=rss"
+  },
   {
    "published": "2026-12-13T18:50:53Z",
    "source": "Yahoo Finance",
@@ -844,6 +874,12 @@
    "source": "Yahoo Finance",
    "title": "Anthropic's Dario Amodei says $348B titans Jensen Huang and Mark Zuckerberg don't truly understand AI",
    "link": "https://finance.yahoo.com/technology/ai/articles/anthropics-dario-amodei-says-348b-180000878.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-13T17:50:00Z",
+   "source": "Yahoo Finance",
+   "title": "Jesus, Taylor Swift Have a Message for Tesla, SpaceX Investors",
+   "link": "https://finance.yahoo.com/m/856bb234-7056-338c-8ebb-c90999db0f29/jesus%2C-taylor-swift-have-a.html?.tsrc=rss"
   },
   {
    "published": "2026-12-13T17:47:00Z",
@@ -906,34 +942,10 @@
    "link": "https://247wallst.com/investing/2026/12/13/jensen-huang-got-his-nvidia-job-back-a-dec-17-senate-grilling-could-blow-up-his-comeback/?.tsrc=rss"
   },
   {
-   "published": "2026-12-13T16:33:00Z",
-   "source": "Yahoo Finance",
-   "title": "Happy Holidays! Fuel prices are diving — for now",
-   "link": "https://www.thestreet.com/markets/happy-holidays-fuel-prices-are-diving-for-now?.tsrc=rss"
-  },
-  {
    "published": "2026-12-13T16:05:01Z",
    "source": "CNBC",
    "title": "The No. 1 deathbed regret—and what people often don't understand about success until the end, according to a hospice nurse",
    "link": "https://www.cnbc.com/make-it/2026/12/13/deathbed-regrets-success-advice-from-a-hospice-nurse.html"
-  },
-  {
-   "published": "2026-12-13T15:50:02Z",
-   "source": "Yahoo Finance",
-   "title": "This S&P 500 Stock Is Down More Than 10% From Its High. Here's Why It's Worth Buying Before 2027.",
-   "link": "https://www.fool.com/investing/2026/12/13/this-s-and-p-500-stock-is-down-more-than-10-from-its-high-here-s-why-it-s-worth-buying-before-2027/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-13T15:50:02Z",
-   "source": "Yahoo Finance",
-   "title": "Should You Buy Tesla Stock After the Failed Merger With SpaceX?",
-   "link": "https://www.fool.com/investing/2026/12/13/should-you-buy-tesla-stock-after-failed-merger-spacex/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-13T15:49:23Z",
-   "source": "Yahoo Finance",
-   "title": "No Nvidia Chip Renter Should “Trade at Valuations Higher Than Nvidia,” Says Jim Chanos. A Warning for AMD and Broadcom",
-   "link": "https://www.tikr.com/blog/no-nvidia-chip-renter-should-trade-at-valuations-higher-than-nvidia-says-jim-chanos-a-warning-for-amd-and-broadcom?ref=yahoofinance&tlnk=yf-261213-qhqf6h98&.tsrc=rss"
   },
   {
    "published": "2026-12-13T15:46:31Z",
@@ -946,12 +958,6 @@
    "source": "Yahoo Finance",
    "title": "3 Consumer-Related Stocks I'd Buy Now and Hold Through 2027",
    "link": "https://www.fool.com/investing/2026/12/13/3-consumer-related-stocks-i-d-buy-now-and-hold-through-2027/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-13T15:21:17Z",
-   "source": "Yahoo Finance",
-   "title": "AI Demand Comes From “a Handful of Entities Operating on Unshakable Conviction,” per François Chollet. That’s Good News for Nvidia",
-   "link": "https://www.tikr.com/blog/ai-demand-comes-from-a-handful-of-entities-operating-on-unshakable-conviction-per-francois-chollet-thats-good-news-for-nvidia?ref=yahoofinance&tlnk=yf-261213-jh7j2952&.tsrc=rss"
   },
   {
    "published": "2026-12-13T15:01:03Z",
@@ -976,12 +982,6 @@
    "source": "Yahoo Finance",
    "title": "Prediction: Alphabet Will Pass Apple as the World's Most Valuable Company by This Date",
    "link": "https://www.fool.com/investing/2026/12/13/prediction-alphabet-will-pass-apple-as-the-worlds-most-valuable-company-by-this-date/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-13T14:25:00Z",
-   "source": "Cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   }
  ]
 }
