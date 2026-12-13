@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-13T20:55:45Z",
+ "generated_at": "2026-12-13T21:30:53Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 96.6,
+  "equity": 96.58,
   "cash": 79.49,
-  "perf_pct": -0.034,
-  "bench_pct": -0.2556,
-  "drawdown": 0.0362,
+  "perf_pct": -0.0342,
+  "bench_pct": -0.2562,
+  "drawdown": 0.0364,
   "halted": false,
   "trade_count": 13
  },
  "positions": [
   {
    "symbol": "BTC/USDT",
-   "value": 17.11,
-   "pnl_pct": -0.0144,
+   "value": 17.09,
+   "pnl_pct": -0.0156,
    "entry_price": 48508.322,
    "stop": 46699.2
   }
@@ -24,11 +24,11 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 48002.85,
+   "price": 47943.26,
    "trend": "haussière",
-   "score": 0.181,
-   "news_score": -0.263,
-   "news_conf": 0.126,
+   "score": 0.195,
+   "news_score": -0.132,
+   "news_conf": 0.063,
    "tech_score": 0.443,
    "in_position": true,
    "patterns": [
@@ -39,11 +39,11 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1479.17,
+   "price": 1477.87,
    "trend": "haussière",
    "score": 0.122,
-   "news_score": -0.012,
-   "news_conf": 0.006,
+   "news_score": -0.006,
+   "news_conf": 0.003,
    "tech_score": 0.271,
    "in_position": false,
    "patterns": [
@@ -53,11 +53,11 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 58.0,
+   "price": 57.81,
    "trend": "neutre",
    "score": -0.046,
-   "news_score": -0.012,
-   "news_conf": 0.006,
+   "news_score": -0.006,
+   "news_conf": 0.003,
    "tech_score": -0.102,
    "in_position": false,
    "patterns": [
@@ -70,9 +70,9 @@
    "symbol": "NVDA",
    "price": 127.44000244140625,
    "trend": "baissière",
-   "score": -0.298,
-   "news_score": -0.069,
-   "news_conf": 0.151,
+   "score": -0.304,
+   "news_score": -0.16,
+   "news_conf": 0.136,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": []
@@ -82,8 +82,8 @@
    "price": 338.45001220703125,
    "trend": "neutre",
    "score": -0.116,
-   "news_score": -0.042,
-   "news_conf": 0.021,
+   "news_score": -0.021,
+   "news_conf": 0.011,
    "tech_score": -0.258,
    "in_position": false,
    "patterns": [
@@ -97,8 +97,8 @@
    "price": 705.3699951171875,
    "trend": "baissière",
    "score": -0.166,
-   "news_score": -0.014,
-   "news_conf": 0.007,
+   "news_score": -0.007,
+   "news_conf": 0.003,
    "tech_score": -0.369,
    "in_position": false,
    "patterns": [
@@ -214,11 +214,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1796419850,
-   96.85,
-   76.96
-  ],
   [
    1796428830,
    96.85,
@@ -663,6 +658,11 @@
    1797195339,
    96.6,
    74.44
+  ],
+  [
+   1797197448,
+   96.58,
+   74.38
   ]
  ],
  "last_directive": {
@@ -712,7 +712,7 @@
  "costs": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 96.6025790425191,
+  "equity": 96.581340200104,
   "profiles": {
    "crypto": "Kraken, ordres au marché",
    "stock": "Alpaca, actions et ETF américains"
@@ -720,12 +720,12 @@
   "fees": 0.5051720194326588,
   "slippage": 0.11973120107315634,
   "fees_pct_capital": 0.005051720194326588,
-  "gross_pl": -2.7725177369750886,
-  "before_fees": -2.892248938048245,
-  "net_pl": -3.397420957480904,
+  "gross_pl": -2.79375657939019,
+  "before_fees": -2.9134877804633463,
+  "net_pl": -3.4186597998960053,
   "tax_rate": 0.314,
   "tax_est": 0.0,
-  "net_after_tax": -3.397420957480904,
+  "net_after_tax": -3.4186597998960053,
   "trade_count": 13,
   "platforms": {
    "crypto": [
@@ -734,7 +734,7 @@
      "label": "Kraken, ordres au marché",
      "note": "0,40 % taker sous 50 000 $/mois ; accessible depuis la France (agrément irlandais, passeport UE)",
      "fees": 0.5051720194326588,
-     "net": -3.397420957480904,
+     "net": -3.4186597998960053,
      "active": true
     },
     {
@@ -742,7 +742,7 @@
      "label": "Kraken, ordres à cours limité",
      "note": "0,25 % maker, mais un ordre limite peut ne pas être exécuté",
      "fees": 0.3157325121454117,
-     "net": -3.2079814501936563,
+     "net": -3.229220292608758,
      "active": false
     },
     {
@@ -750,7 +750,7 @@
      "label": "Coinbase Advanced",
      "note": "0,50 % taker au palier de base",
      "fees": 0.6314650242908234,
-     "net": -3.5237139623390683,
+     "net": -3.54495280475417,
      "active": false
     },
     {
@@ -758,7 +758,7 @@
      "label": "Binance",
      "note": "0,10 % : mais n'accepte plus de nouveaux clients en France d'après plusieurs sources",
      "fees": 0.1262930048581647,
-     "net": -3.0185419429064093,
+     "net": -3.039780785321511,
      "active": false
     },
     {
@@ -766,7 +766,7 @@
      "label": "eToro, crypto réelle",
      "note": "1 % par position, soit 2 % l'aller-retour, spread en plus",
      "fees": 1.2629300485816468,
-     "net": -4.155178986629892,
+     "net": -4.176417829044993,
      "active": false
     }
    ],
@@ -776,7 +776,7 @@
      "label": "Alpaca, actions et ETF américains",
      "note": "0 commission ; compte à déclarer (3916-bis), pas de marge",
      "fees": 0.0,
-     "net": -3.397420957480904,
+     "net": -3.4186597998960053,
      "active": true
     },
     {
@@ -784,7 +784,7 @@
      "label": "Interactive Brokers, tarif fixe",
      "note": "0,005 $/action, minimum 1 $, plafonné à 1 % du montant",
      "fees": 1.1317933804416298,
-     "net": -4.529214337922534,
+     "net": -4.550453180337636,
      "active": false
     },
     {
@@ -792,7 +792,7 @@
      "label": "eToro, actions réelles",
      "note": "1 $ (parfois 2 $) par ordre, achat et vente",
      "fees": 6.0,
-     "net": -9.397420957480904,
+     "net": -9.418659799896005,
      "active": false
     }
    ]
@@ -803,6 +803,12 @@
   }
  },
  "headlines": [
+  {
+   "published": "2026-12-13T21:13:06Z",
+   "source": "CNBC",
+   "title": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
+   "link": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html"
+  },
   {
    "published": "2026-12-13T20:36:44Z",
    "source": "Yahoo Finance",
@@ -976,12 +982,6 @@
    "source": "CNBC",
    "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
    "link": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html"
-  },
-  {
-   "published": "2026-12-13T14:26:02Z",
-   "source": "Yahoo Finance",
-   "title": "Prediction: Alphabet Will Pass Apple as the World's Most Valuable Company by This Date",
-   "link": "https://www.fool.com/investing/2026/12/13/prediction-alphabet-will-pass-apple-as-the-worlds-most-valuable-company-by-this-date/?.tsrc=rss"
   }
  ]
 }
