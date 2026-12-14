@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T20:00:34Z",
+ "generated_at": "2026-12-14T20:55:45Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.29,
   "cash": 96.29,
   "perf_pct": -0.0371,
-  "bench_pct": -0.2663,
+  "bench_pct": -0.2711,
   "drawdown": 0.0394,
   "halted": false,
   "trade_count": 14
@@ -16,11 +16,11 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 46846.57,
+   "price": 46551.89,
    "trend": "baissière",
-   "score": -0.328,
-   "news_score": 0.035,
-   "news_conf": 0.227,
+   "score": -0.329,
+   "news_score": 0.017,
+   "news_conf": 0.354,
    "tech_score": -0.738,
    "in_position": false,
    "patterns": [
@@ -30,11 +30,11 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1449.17,
+   "price": 1433.37,
    "trend": "neutre",
    "score": -0.142,
-   "news_score": 0.006,
-   "news_conf": 0.003,
+   "news_score": 0.003,
+   "news_conf": 0.121,
    "tech_score": -0.316,
    "in_position": false,
    "patterns": [
@@ -45,11 +45,11 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 57.18,
+   "price": 56.45,
    "trend": "baissière",
    "score": -0.261,
-   "news_score": 0.006,
-   "news_conf": 0.003,
+   "news_score": 0.003,
+   "news_conf": 0.121,
    "tech_score": -0.58,
    "in_position": false,
    "patterns": [
@@ -59,22 +59,22 @@
   },
   {
    "symbol": "NVDA",
-   "price": 126.41000366210938,
+   "price": 124.57990264892578,
    "trend": "baissière",
-   "score": -0.241,
-   "news_score": 0.254,
-   "news_conf": 0.371,
+   "score": -0.303,
+   "news_score": -0.039,
+   "news_conf": 0.486,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": []
   },
   {
    "symbol": "AAPL",
-   "price": 332.3034973144531,
+   "price": 333.4599914550781,
    "trend": "neutre",
-   "score": -0.112,
-   "news_score": 0.042,
-   "news_conf": 0.17,
+   "score": -0.131,
+   "news_score": -0.104,
+   "news_conf": 0.265,
    "tech_score": -0.258,
    "in_position": false,
    "patterns": [
@@ -85,11 +85,11 @@
   },
   {
    "symbol": "SPY",
-   "price": 702.4400024414062,
+   "price": 699.0150146484375,
    "trend": "baissière",
-   "score": -0.16,
-   "news_score": 0.1,
-   "news_conf": 0.106,
+   "score": -0.161,
+   "news_score": 0.05,
+   "news_conf": 0.173,
    "tech_score": -0.369,
    "in_position": false,
    "patterns": [
@@ -213,11 +213,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1796503839,
-   96.85,
-   73.73
-  ],
   [
    1796506247,
    96.85,
@@ -662,20 +657,25 @@
    1797278430,
    96.29,
    73.37
+  ],
+  [
+   1797281739,
+   96.29,
+   72.89
   ]
  ],
  "last_directive": {
   "regime": "neutral",
   "assets_annotated": 0,
-  "text": "Sources : CNBC, Yahoo Finance, Decrypt, Cointelegraph (titres datés du 14 déc.) ; thèmes IA/taux/Fed, mais aucun indicateur concret et confirmé de risk_off. — Lundi 14 déc. : titres dominés par les craintes de ralentissement des dépenses IA (Evercore abaisse sa cible Nvidia, avertissement Slok sur l",
-  "received_at": "2026-12-14T13:55:43Z"
+  "text": "Sources : CNBC, Yahoo Finance, Decrypt (titres datés du 14 déc.) ; tech en recul et craintes autour de l'IA, mais aucun indicateur concret et confirmé de risk_off. — Lundi 14 déc. : séance de repli des valeurs technologiques (Yahoo Finance), thèmes IA/data centers, tensions Iran évoquées par CNBC ; ",
+  "received_at": "2026-12-14T20:55:39Z"
  },
  "indicators": {
   "fear_greed": {
    "value": 6,
    "label": "Extreme Fear"
   },
-  "vix": 23.54
+  "vix": 24.2
  },
  "indicator_stress": "",
  "directive_track_record": {
@@ -803,10 +803,70 @@
  },
  "headlines": [
   {
-   "published": "2026-12-14T19:53:23Z",
+   "published": "2026-12-14T20:50:54Z",
+   "source": "CNBC",
+   "title": "Judge dismisses criminal leak case against James Comey",
+   "link": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html"
+  },
+  {
+   "published": "2026-12-14T20:41:52Z",
+   "source": "Yahoo Finance",
+   "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+   "link": "https://finance.yahoo.com/technology/ai/articles/perplexity-raises-35-billion-valuation-204152322.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-14T20:36:02Z",
+   "source": "Decrypt",
+   "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
+   "link": "https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time"
+  },
+  {
+   "published": "2026-12-14T20:13:44Z",
    "source": "CNBC",
    "title": "Principal says customers can view accounts after outage, but full functionality not yet restored",
    "link": "https://www.cnbc.com/2026/12/14/principal-financial-401k-outage.html"
+  },
+  {
+   "published": "2026-12-14T20:12:53Z",
+   "source": "CNBC",
+   "title": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
+   "link": "https://www.cnbc.com/investingclub/2026/12/14/google-dives-deeper-into-ai-agents-while-disney-welcomes-tiktok-videos.html"
+  },
+  {
+   "published": "2026-12-14T20:12:47Z",
+   "source": "CNBC",
+   "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
+   "link": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html"
+  },
+  {
+   "published": "2026-12-14T20:08:57Z",
+   "source": "Cointelegraph",
+   "title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
+   "link": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-14T19:58:55Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia Stock Just Took a 36% Price Target Cut, but Bank of America Still Sees 40% Upside. Is It a Buy?",
+   "link": "https://www.fool.com/investing/2026/12/14/nvidia-stock-just-took-a-36-price-target-cut-but-bank-of-america-still-sees-40-upside-is-it-a-buy/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-14T19:57:06Z",
+   "source": "Yahoo Finance",
+   "title": "Cathie Wood’s ARK Bought $11 Million of AMD Last Week While Selling NVIDIA. AMD Stock Has Sunk 25% in a Month Despite a 94% Gain This Year",
+   "link": "https://247wallst.com/investing/2026/12/14/cathie-woods-ark-bought-11-million-of-amd-last-week-while-selling-nvidia-amd-stock-has-sunk-25-in-a-month-despite-a-94-gain-this-year/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-14T19:56:17Z",
+   "source": "Yahoo Finance",
+   "title": "Broadcom Is Up 11% in a Week, and Nomura Sees Custom AI Chip Shipments Roughly Doubling. What Will It Take to Get AVGO Stock Back to $400?",
+   "link": "https://247wallst.com/investing/2026/12/14/broadcom-is-up-11-in-a-week-and-nomura-sees-custom-ai-chip-shipments-roughly-doubling-what-will-it-take-to-get-avgo-stock-back-to-400/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-14T19:52:22Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia Stock Hits New Lows Amid 30% Drop In 2026; Is Nvidia A Buy Now?",
+   "link": "https://finance.yahoo.com/m/4fe27f24-4d22-367a-bfe3-731de8b055c6/nvidia-stock-hits-new-lows.html?.tsrc=rss"
   },
   {
    "published": "2026-12-14T19:47:54Z",
@@ -819,12 +879,6 @@
    "source": "Yahoo Finance",
    "title": "Here's What $10,000 Invested in Nvidia Today Could Be Worth by 2030",
    "link": "https://www.fool.com/investing/2026/12/14/here-s-what-10-000-invested-in-nvidia-today-could-be-worth-by-2030/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-14T19:46:20Z",
-   "source": "CNBC",
-   "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
-   "link": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html"
   },
   {
    "published": "2026-12-14T19:46:06Z",
@@ -875,12 +929,6 @@
    "link": "https://www.cnbc.com/2026/12/14/options-traders-see-big-moves-for-oracles-earnings-here-are-the-trades.html"
   },
   {
-   "published": "2026-12-14T19:32:04Z",
-   "source": "CNBC",
-   "title": "Apple stock is not cheap. Why it's still worth it in a market looking for value",
-   "link": "https://www.cnbc.com/investingclub/2026/12/14/apple-stock-is-not-cheap-why-its-still-worth-it-in-a-market-looking-for-value.html"
-  },
-  {
    "published": "2026-12-14T19:27:45Z",
    "source": "Yahoo Finance",
    "title": "AI chip loans hit $232 billion",
@@ -917,70 +965,22 @@
    "link": "https://www.fool.com/investing/2026/12/14/nasdaq-sell-off-history-says-this-is-the-best-investing-move-to-make-going-into-2027/?.tsrc=rss"
   },
   {
+   "published": "2026-12-14T19:00:05Z",
+   "source": "Yahoo Finance",
+   "title": "Bill Ackman Sounds Recession Alarm, Says Fed’s Latest Rate Hike Could Push US Economy Over the Edge",
+   "link": "https://finance.yahoo.com/economy/policy/articles/bill-ackman-sounds-recession-alarm-190005802.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-14T19:00:00Z",
+   "source": "Yahoo Finance",
+   "title": "NVIDIA, IBM Advance in AI-Quantum Convergence: 2 Stocks to Buy in 2027",
+   "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-ibm-advance-ai-quantum-190000367.html?.tsrc=rss"
+  },
+  {
    "published": "2026-12-14T18:56:09Z",
    "source": "Yahoo Finance",
    "title": "Apple Delays Controversial Watch AI Listening Features Indefinitely",
    "link": "https://finance.yahoo.com/technology/ai/articles/apple-delays-controversial-watch-ai-185609251.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-14T18:53:02Z",
-   "source": "Yahoo Finance",
-   "title": "Why Anthropic Stock Is Up Again",
-   "link": "https://www.fool.com/investing/2026/12/14/why-anthropic-stock-is-up-again/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-14T18:50:02Z",
-   "source": "Yahoo Finance",
-   "title": "Could Investing $100 a Month in Anthropic Help You Retire a Millionaire?",
-   "link": "https://www.fool.com/investing/2026/12/14/could-investing-usd100-a-month-in-anthropic-help-you-retire-a-millionaire/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-14T18:50:02Z",
-   "source": "Yahoo Finance",
-   "title": "Why Oracle Stock Is Up Today",
-   "link": "https://www.fool.com/investing/2026/12/14/why-oracle-stock-is-up-today/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-14T18:48:42Z",
-   "source": "CNBC",
-   "title": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
-   "link": "https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html"
-  },
-  {
-   "published": "2026-12-14T18:46:15Z",
-   "source": "Yahoo Finance",
-   "title": "Apple Signs Deal With German Offshore Wind Power Firm Windkraft",
-   "link": "https://finance.yahoo.com/m/cc424f68-8f6f-3c9b-a77c-63f1a7322243/apple-signs-deal-with-german.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-14T18:46:10Z",
-   "source": "CNBC",
-   "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
-   "link": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html"
-  },
-  {
-   "published": "2026-12-14T18:43:50Z",
-   "source": "Yahoo Finance",
-   "title": "Sector Update: Tech Stocks Fall Monday Afternoon",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-monday-184350073.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-14T18:41:53Z",
-   "source": "Yahoo Finance",
-   "title": "Market Chatter: Musk, Altman, Pichai to Attend Trump Dinner on Sidelines of G20",
-   "link": "https://finance.yahoo.com/technology/articles/market-chatter-musk-altman-pichai-184153642.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-14T18:38:28Z",
-   "source": "Yahoo Finance",
-   "title": "Grab Just Dropped 13% in a Month. Is It Time to Sell, or Load Up?",
-   "link": "https://www.tikr.com/blog/grab-just-dropped-13-in-a-month-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261214-cvhjrvgm&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-14T18:27:13Z",
-   "source": "Yahoo Finance",
-   "title": "After Dario Amodei's 60 Minutes interview, who can really measure AI risk?",
-   "link": "https://finance.yahoo.com/video/after-dario-amodeis-60-minutes-interview-who-can-really-measure-ai-risk-182713835.html?.tsrc=rss"
   }
  ]
 }
