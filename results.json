@@ -1,48 +1,40 @@
 {
- "generated_at": "2026-12-14T05:55:48Z",
+ "generated_at": "2026-12-14T08:00:34Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 96.37,
-  "cash": 79.49,
-  "perf_pct": -0.0363,
-  "bench_pct": -0.2578,
-  "drawdown": 0.0386,
+  "equity": 96.29,
+  "cash": 96.29,
+  "perf_pct": -0.0371,
+  "bench_pct": -0.2569,
+  "drawdown": 0.0394,
   "halted": false,
-  "trade_count": 13
+  "trade_count": 14
  },
- "positions": [
-  {
-   "symbol": "BTC/USDT",
-   "value": 16.88,
-   "pnl_pct": -0.0278,
-   "entry_price": 48508.322,
-   "stop": 46699.2
-  }
- ],
+ "positions": [],
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 47349.2,
-   "trend": "neutre",
-   "score": 0.035,
-   "news_score": 0.359,
-   "news_conf": 0.188,
-   "tech_score": -0.004,
-   "in_position": true,
+   "price": 47329.53,
+   "trend": "baissière",
+   "score": -0.193,
+   "news_score": 0.304,
+   "news_conf": 0.154,
+   "tech_score": -0.487,
+   "in_position": false,
    "patterns": [
-    "Avalement baissier · volume faible"
+    "Doji (indécision) · volume faible"
    ]
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1474.15,
+   "price": 1485.83,
    "trend": "haussière",
-   "score": 0.203,
-   "news_score": 0.187,
-   "news_conf": 0.09,
-   "tech_score": 0.43,
+   "score": 0.245,
+   "news_score": 0.093,
+   "news_conf": 0.045,
+   "tech_score": 0.538,
    "in_position": false,
    "patterns": [
     "Pendu (retournement possible)",
@@ -51,26 +43,26 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 57.77,
+   "price": 57.81,
    "trend": "neutre",
-   "score": -0.009,
-   "news_score": 0.187,
-   "news_conf": 0.09,
-   "tech_score": -0.041,
+   "score": -0.073,
+   "news_score": 0.093,
+   "news_conf": 0.045,
+   "tech_score": -0.167,
    "in_position": false,
    "patterns": [
-    "Avalement baissier · volume faible",
     "Pendu (retournement possible) · volume faible",
-    "Étoile du matin (retournement haussier) · volume faible"
+    "Étoile du matin (retournement haussier) · volume faible",
+    "Étoile filante (essoufflement) · volume faible"
    ]
   },
   {
    "symbol": "NVDA",
    "price": 127.44000244140625,
    "trend": "baissière",
-   "score": -0.264,
-   "news_score": 0.143,
-   "news_conf": 0.362,
+   "score": -0.276,
+   "news_score": 0.071,
+   "news_conf": 0.421,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": []
@@ -79,9 +71,9 @@
    "symbol": "AAPL",
    "price": 338.45001220703125,
    "trend": "neutre",
-   "score": -0.023,
-   "news_score": 0.591,
-   "news_conf": 0.286,
+   "score": 0.003,
+   "news_score": 0.671,
+   "news_conf": 0.323,
    "tech_score": -0.258,
    "in_position": false,
    "patterns": [
@@ -94,9 +86,9 @@
    "symbol": "SPY",
    "price": 705.3699951171875,
    "trend": "baissière",
-   "score": -0.138,
-   "news_score": 0.187,
-   "news_conf": 0.27,
+   "score": -0.153,
+   "news_score": 0.093,
+   "news_conf": 0.255,
    "tech_score": -0.369,
    "in_position": false,
    "patterns": [
@@ -106,6 +98,14 @@
   }
  ],
  "recent_trades": [
+  {
+   "time": "2026-12-14T08:00:30Z",
+   "symbol": "BTC/USDT",
+   "side": "sell",
+   "price": 47305.8652,
+   "pnl_pct": -0.0326,
+   "reason": "Signal retombé. Score -0.19 (actus +0.05, technique -0.49), tendance baissière, chandeliers : Doji (indécision) · volume faible. IA : Mode sans IA : 1 mots positifs, 0 négatifs sur 9 titres."
+  },
   {
    "time": "2026-12-13T05:55:43Z",
    "symbol": "BTC/USDT",
@@ -212,11 +212,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1796457630,
-   96.85,
-   74.94
-  ],
   [
    1796472030,
    96.85,
@@ -661,6 +656,11 @@
    1797227743,
    96.37,
    74.22
+  ],
+  [
+   1797235230,
+   96.29,
+   74.31
   ]
  ],
  "last_directive": {
@@ -710,61 +710,61 @@
  "costs": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 96.36960758179363,
+  "equity": 96.28672005849987,
   "profiles": {
    "crypto": "Kraken, ordres au marché",
    "stock": "Alpaca, actions et ETF américains"
   },
-  "fees": 0.5051720194326588,
-  "slippage": 0.11973120107315634,
-  "fees_pct_capital": 0.005051720194326588,
-  "gross_pl": -3.0054891977005544,
-  "before_fees": -3.1252203987737106,
-  "net_pl": -3.6303924182063696,
+  "fees": 0.5726143296884837,
+  "slippage": 0.12816570710814984,
+  "fees_pct_capital": 0.0057261432968848365,
+  "gross_pl": -3.0124999047034993,
+  "before_fees": -3.140665611811649,
+  "net_pl": -3.713279941500133,
   "tax_rate": 0.314,
   "tax_est": 0.0,
-  "net_after_tax": -3.6303924182063696,
-  "trade_count": 13,
+  "net_after_tax": -3.713279941500133,
+  "trade_count": 14,
   "platforms": {
    "crypto": [
     {
      "key": "kraken",
      "label": "Kraken, ordres au marché",
      "note": "0,40 % taker sous 50 000 $/mois ; accessible depuis la France (agrément irlandais, passeport UE)",
-     "fees": 0.5051720194326588,
-     "net": -3.6303924182063696,
+     "fees": 0.5726143296884837,
+     "net": -3.713279941500133,
      "active": true
     },
     {
      "key": "kraken_limit",
      "label": "Kraken, ordres à cours limité",
      "note": "0,25 % maker, mais un ordre limite peut ne pas être exécuté",
-     "fees": 0.3157325121454117,
-     "net": -3.440952910919122,
+     "fees": 0.35788395605530227,
+     "net": -3.4985495678669514,
      "active": false
     },
     {
      "key": "coinbase",
      "label": "Coinbase Advanced",
      "note": "0,50 % taker au palier de base",
-     "fees": 0.6314650242908234,
-     "net": -3.756685423064534,
+     "fees": 0.7157679121106045,
+     "net": -3.8564335239222536,
      "active": false
     },
     {
      "key": "binance",
      "label": "Binance",
      "note": "0,10 % : mais n'accepte plus de nouveaux clients en France d'après plusieurs sources",
-     "fees": 0.1262930048581647,
-     "net": -3.251513403631875,
+     "fees": 0.14315358242212092,
+     "net": -3.2838191942337702,
      "active": false
     },
     {
      "key": "etoro_crypto",
      "label": "eToro, crypto réelle",
      "note": "1 % par position, soit 2 % l'aller-retour, spread en plus",
-     "fees": 1.2629300485816468,
-     "net": -4.388150447355358,
+     "fees": 1.431535824221209,
+     "net": -4.5722014360328584,
      "active": false
     }
    ],
@@ -774,7 +774,7 @@
      "label": "Alpaca, actions et ETF américains",
      "note": "0 commission ; compte à déclarer (3916-bis), pas de marge",
      "fees": 0.0,
-     "net": -3.6303924182063696,
+     "net": -3.713279941500133,
      "active": true
     },
     {
@@ -782,7 +782,7 @@
      "label": "Interactive Brokers, tarif fixe",
      "note": "0,005 $/action, minimum 1 $, plafonné à 1 % du montant",
      "fees": 1.1317933804416298,
-     "net": -4.762185798648,
+     "net": -4.845073321941763,
      "active": false
     },
     {
@@ -790,7 +790,7 @@
      "label": "eToro, actions réelles",
      "note": "1 $ (parfois 2 $) par ordre, achat et vente",
      "fees": 6.0,
-     "net": -9.63039241820637,
+     "net": -9.713279941500133,
      "active": false
     }
    ]
@@ -802,16 +802,94 @@
  },
  "headlines": [
   {
+   "published": "2026-12-14T07:36:31Z",
+   "source": "CNBC",
+   "title": "Microsoft president warns lack of public trust could hold back AI innovation",
+   "link": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html"
+  },
+  {
+   "published": "2026-12-14T07:36:02Z",
+   "source": "Cointelegraph",
+   "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+   "link": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-14T07:06:57Z",
+   "source": "Yahoo Finance",
+   "title": "Anthropic PBC (ANT) Publicly Clashes Over China Chip Rules With A Key Supplier",
+   "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-pbc-ant-publicly-clashes-070657178.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-14T06:52:58Z",
+   "source": "Yahoo Finance",
+   "title": "Trump and Xi to meet in Florida on Tuesday as U.S.-China trade tensions persist",
+   "link": "https://finance.yahoo.com/economy/policy/articles/trump-xi-meet-florida-tuesday-065258704.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-14T06:51:01Z",
+   "source": "Yahoo Finance",
+   "title": "If I Were Starting From Scratch at 25, Here's the 3-ETF Portfolio I'd Build",
+   "link": "https://www.fool.com/investing/2026/12/14/if-starting-from-scratch-at-25-3-etf-portfolio-id-build/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-14T06:49:05Z",
+   "source": "CNBC",
+   "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+   "link": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html"
+  },
+  {
+   "published": "2026-12-14T06:45:07Z",
+   "source": "CNBC",
+   "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+   "link": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html"
+  },
+  {
+   "published": "2026-12-14T06:41:02Z",
+   "source": "CNBC",
+   "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+   "link": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"
+  },
+  {
+   "published": "2026-12-14T06:39:35Z",
+   "source": "Yahoo Finance",
+   "title": "Arthur Hayes Says ‘Bank Of Jensen Is Finished’ — Warns Bitcoin Must Endure More Pain Before Next Rally",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/arthur-hayes-bank-of-jensen-is-finished-warns-bitcoin-more-pain-rally/cN5vZYKR9Cj?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-14T06:27:40Z",
+   "source": "CNBC",
+   "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
+   "link": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html"
+  },
+  {
+   "published": "2026-12-14T06:26:40Z",
+   "source": "Yahoo Finance",
+   "title": "Beth Kindig Flags A ‘Buying Spree’ At NVDA’s 13-Year Valuation Low — Nomura Sees 52% AI Chip Supply Surge In 2027",
+   "link": "https://stocktwits.com/news-articles/markets/equity/beth-kindig-buying-spree-nvda-13-year-valuation-low-nomura-ai-chip-supply-surge-2027/cN5vZXZR9C0?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-14T06:06:33Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia: Evercore cuts price target on rising neocloud financing risks",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-evercore-cuts-price-target-060633174.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-14T05:54:37Z",
+   "source": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
    "published": "2026-12-14T05:46:44Z",
    "source": "Yahoo Finance",
    "title": "“About a 70% Increase in Hyperscaler CapEx” Means $1.6 Trillion, per Morgan Stanley. That’s Still Great News for Nvidia",
    "link": "https://www.tikr.com/blog/about-a-70-increase-in-hyperscaler-capex-means-1-6-trillion-per-morgan-stanley-thats-still-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-261214-fc99qxjm&.tsrc=rss"
   },
   {
-   "published": "2026-12-14T05:46:19Z",
-   "source": "CNBC",
-   "title": "Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says",
-   "link": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html"
+   "published": "2026-12-14T05:27:33Z",
+   "source": "Yahoo Finance",
+   "title": "Apple Isn’t Taking a ‘Passive Role’ in AI, Says John Ternus, but Is Siri Really ‘Uniquely’ Capable?",
+   "link": "https://finance.yahoo.com/technology/ai/articles/apple-isn-t-taking-passive-052733055.html?.tsrc=rss"
   },
   {
    "published": "2026-12-14T05:25:01Z",
@@ -880,52 +958,10 @@
    "link": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-rise-in.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-14T03:39:23Z",
-   "source": "CNBC",
-   "title": "Microsoft president warns lack of public trust could hold back AI innovation",
-   "link": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html"
-  },
-  {
-   "published": "2026-12-14T03:24:56Z",
-   "source": "Yahoo Finance",
-   "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Weekly Loss, Markets Await Key Inflation Data — VKTX, PFG, CCMP, ARM, FLUT Stocks In Focus",
-   "link": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-climb-overnight-after-weekly-loss-markets-await-key-inflation-data-vktx-pfg-ccmp-arm-flut-stocks-in-focus/cN5v0SAR9C4?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-14T03:17:35Z",
-   "source": "CNBC",
-   "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
-   "link": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html"
-  },
-  {
    "published": "2026-12-14T03:13:05Z",
    "source": "CNBC",
    "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
    "link": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html"
-  },
-  {
-   "published": "2026-12-14T03:10:32Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia Stock Watchlist for AI Infrastructure Beyond the Sell Off",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-watchlist-ai-infrastructure-031032592.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-14T02:57:39Z",
-   "source": "Yahoo Finance",
-   "title": "Oracle, Micron earnings put AI spending and memory chip demand in focus",
-   "link": "https://finance.yahoo.com/markets/article/oracle-micron-earnings-put-ai-spending-and-chip-demand-in-focus-025739272.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-14T02:50:02Z",
-   "source": "Yahoo Finance",
-   "title": "History Says Investors Who Make This 1 Simple Decision During Market Downturns Are the Most Likely to Come Out Ahead",
-   "link": "https://www.fool.com/investing/2026/12/13/history-says-investors-who-make-1-simple-decision-during-market-downturns-most-likely-come-out-ahead/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-14T02:47:00Z",
-   "source": "Yahoo Finance",
-   "title": "Jensen Huang's Nvidia gets a doubling call despite open probes",
-   "link": "https://www.thestreet.com/investing/stocks/jensen-huangs-nvidia-gets-a-doubling-call-despite-open-probes?.tsrc=rss"
   },
   {
    "published": "2026-12-14T02:25:13Z",
@@ -944,42 +980,6 @@
    "source": "Yahoo Finance",
    "title": "Nvidia Is “More Important to the Market Now Than Apple.” That’s a Big Problem as Investigations Ramp Up",
    "link": "https://www.tikr.com/blog/nvidia-is-more-important-to-the-market-now-than-apple-thats-a-big-problem-as-investigations-ramp-up?ref=yahoofinance&tlnk=yf-261213-j8gjwhxq&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-14T01:39:02Z",
-   "source": "Yahoo Finance",
-   "title": "If Another Stock Market Crash Comes, History Says What Happens to Index Fund Dividends",
-   "link": "https://www.fool.com/investing/2026/12/13/if-another-stock-market-crash-comes-history-says-what-happens-to-index-fund-dividends/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-14T00:07:28Z",
-   "source": "Yahoo Finance",
-   "title": "Jim Cramer Says Investors Should Fear Losing Their Gains More Than Paying Taxes",
-   "link": "https://247wallst.com/investing/2026/12/13/jim-cramer-says-investors-should-fear-losing-their-gains-more-than-paying-taxes/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-14T00:02:43Z",
-   "source": "Cointelegraph",
-   "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
-   "link": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-13T23:16:27Z",
-   "source": "Cointelegraph",
-   "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
-   "link": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-13T23:00:01Z",
-   "source": "CNBC",
-   "title": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
-   "link": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html"
-  },
-  {
-   "published": "2026-12-13T23:00:01Z",
-   "source": "CNBC",
-   "title": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
-   "link": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html"
   }
  ]
 }
