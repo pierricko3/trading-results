@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T13:55:49Z",
+ "generated_at": "2026-12-14T16:00:36Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.29,
   "cash": 96.29,
   "perf_pct": -0.0371,
-  "bench_pct": -0.2603,
+  "bench_pct": -0.2601,
   "drawdown": 0.0394,
   "halted": false,
   "trade_count": 14
@@ -16,12 +16,12 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 46956.69,
+   "price": 46984.01,
    "trend": "baissière",
    "score": -0.207,
-   "news_score": 0.139,
-   "news_conf": 0.188,
-   "tech_score": -0.492,
+   "news_score": 0.069,
+   "news_conf": 0.214,
+   "tech_score": -0.477,
    "in_position": false,
    "patterns": [
     "Doji (indécision) · volume faible"
@@ -29,52 +29,50 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1454.83,
+   "price": 1457.76,
    "trend": "neutre",
-   "score": -0.103,
-   "news_score": 0.023,
-   "news_conf": 0.011,
-   "tech_score": -0.229,
+   "score": -0.051,
+   "news_score": 0.012,
+   "news_conf": 0.006,
+   "tech_score": -0.114,
    "in_position": false,
    "patterns": [
-    "Pendu (retournement possible)",
     "Doji (indécision)",
     "Avalement baissier"
    ]
   },
   {
    "symbol": "SOL/USDT",
-   "price": 57.61,
-   "trend": "baissière",
-   "score": -0.383,
-   "news_score": 0.023,
-   "news_conf": 0.011,
-   "tech_score": -0.852,
+   "price": 57.56,
+   "trend": "neutre",
+   "score": -0.074,
+   "news_score": 0.012,
+   "news_conf": 0.006,
+   "tech_score": -0.164,
    "in_position": false,
    "patterns": [
-    "Pendu (retournement possible) · volume faible",
-    "Étoile du matin (retournement haussier) · volume faible",
-    "Étoile filante (essoufflement) · volume faible"
+    "Étoile filante (essoufflement) · volume faible",
+    "Avalement baissier"
    ]
   },
   {
    "symbol": "NVDA",
-   "price": 127.44000244140625,
+   "price": 127.78009796142578,
    "trend": "baissière",
-   "score": -0.29,
-   "news_score": 0.018,
-   "news_conf": 0.285,
+   "score": -0.238,
+   "news_score": 0.259,
+   "news_conf": 0.383,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": []
   },
   {
    "symbol": "AAPL",
-   "price": 338.45001220703125,
+   "price": 336.8362121582031,
    "trend": "neutre",
-   "score": -0.042,
-   "news_score": 0.418,
-   "news_conf": 0.321,
+   "score": -0.075,
+   "news_score": 0.334,
+   "news_conf": 0.22,
    "tech_score": -0.258,
    "in_position": false,
    "patterns": [
@@ -85,11 +83,11 @@
   },
   {
    "symbol": "SPY",
-   "price": 705.3699951171875,
+   "price": 707.8300170898438,
    "trend": "baissière",
-   "score": -0.141,
-   "news_score": 0.148,
-   "news_conf": 0.304,
+   "score": -0.143,
+   "news_score": 0.199,
+   "news_conf": 0.212,
    "tech_score": -0.369,
    "in_position": false,
    "patterns": [
@@ -213,11 +211,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1796486430,
-   96.85,
-   72.86
-  ],
   [
    1796500830,
    96.85,
@@ -662,6 +655,11 @@
    1797256543,
    96.29,
    73.97
+  ],
+  [
+   1797264030,
+   96.29,
+   73.99
   ]
  ],
  "last_directive": {
@@ -675,7 +673,7 @@
    "value": 6,
    "label": "Extreme Fear"
   },
-  "vix": 23.6
+  "vix": 22.24
  },
  "indicator_stress": "",
  "directive_track_record": {
@@ -803,184 +801,184 @@
  },
  "headlines": [
   {
-   "published": "2026-12-14T13:43:44Z",
+   "published": "2026-12-14T15:54:20Z",
    "source": "CNBC",
-   "title": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
-   "link": "https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html"
+   "title": "Surging demand for office space gives new life to the Chrysler Building",
+   "link": "https://www.cnbc.com/2026/12/14/surging-demand-for-office-space-gives-new-life-to-chrysler-building.html"
   },
   {
-   "published": "2026-12-14T13:41:04Z",
+   "published": "2026-12-14T15:53:36Z",
+   "source": "Yahoo Finance",
+   "title": "‘That Elon Guy Is Really Difficult to Deal With,’ Says Elon Musk. Tesla Just Gained 5% a Week After SpaceX Merger Talks Collapsed",
+   "link": "https://247wallst.com/investing/2026/12/14/that-elon-guy-is-really-difficult-to-deal-with-says-elon-musk-tesla-just-gained-5-a-week-after-spacex-merger-talks-collapsed/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-14T15:45:55Z",
+   "source": "Yahoo Finance",
+   "title": "SK Hynix Beats TSMC on Valuation—Why Memory Cyclicality Still Scares Wall Street",
+   "link": "https://247wallst.com/investing/2026/12/14/sk-hynix-beats-tsmc-on-valuation-why-memory-cyclicality-still-scares-wall-street/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-14T15:45:32Z",
    "source": "CNBC",
-   "title": "We're selling more shares of a big 2026 winner to protect profits",
-   "link": "https://www.cnbc.com/investingclub/2026/12/14/were-selling-more-shares-of-a-big-2026-winner-to-protect-profits-.html"
+   "title": "Invest in gold?: The pricing outlook for 2027 as the market, U.S. dollar and rates weigh on metals",
+   "link": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html"
   },
   {
-   "published": "2026-12-14T13:41:02Z",
+   "published": "2026-12-14T15:45:02Z",
    "source": "Yahoo Finance",
-   "title": "Fed Chair Kevin Warsh Just Uttered 11 Words That Terrified The Stock Market. Here's Why Investors Should Be Buying Anyway.",
-   "link": "https://www.fool.com/investing/2026/12/14/fed-chair-kevin-warsh-just-uttered-11-words-that-terrified-the-stock-market-here-s-why-investors-should-be-buying-anyway/?.tsrc=rss"
+   "title": "Marvell Technology’s 40% Downturn Over 6 Months is an Opportunity for 120% Gains Predicts One of Wall Street’s Best Known Ratings Agencies",
+   "link": "https://247wallst.com/investing/2026/12/14/marvell-technologys-40-downturn-over-6-months-is-an-opportunity-for-120-gains-predicts-one-of-wall-streets-best-known-ratings-agencies/?.tsrc=rss"
   },
   {
-   "published": "2026-12-14T13:41:02Z",
+   "published": "2026-12-14T15:42:00Z",
    "source": "Yahoo Finance",
-   "title": "If the Stock Market Crashes in 2027, History Says These Investors Will Be the Biggest Winners",
-   "link": "https://www.fool.com/investing/2026/12/14/if-the-stock-market-crashes-in-2027-history-says-these-investors-will-be-the-biggest-winners/?.tsrc=rss"
+   "title": "AI Inference GPU Market Forecast to Grow from $14.87 Billion (2026) to $57.29 Billion by 2031, Profiling NVIDIA, AMD, Intel & 12 Other Key Players",
+   "link": "https://finance.yahoo.com/technology/ai/articles/ai-inference-gpu-market-forecast-154200804.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-14T13:41:02Z",
+   "published": "2026-12-14T15:41:53Z",
    "source": "Yahoo Finance",
-   "title": "SpaceX Just Helped a Starlink Rival Get Stronger. Is That Good for SpaceX Stock?",
-   "link": "https://www.fool.com/investing/2026/12/14/spacex-just-helped-a-starlink-rival-get-stronger-is-that-good-for-spacex-stock/?.tsrc=rss"
+   "title": "CoreWeave Rises 4% on Investment-Grade $4.3 Billion Loan: “A Clear Sign of the Confidence Lenders Have”",
+   "link": "https://www.tikr.com/blog/coreweave-rises-4-on-investment-grade-4-3-billion-loan-a-clear-sign-of-the-confidence-lenders-have?ref=yahoofinance&tlnk=yf-261214-rxf8jc23&.tsrc=rss"
   },
   {
-   "published": "2026-12-14T13:30:33Z",
+   "published": "2026-12-14T15:33:16Z",
    "source": "Yahoo Finance",
-   "title": "Exchange-Traded Funds Higher, Equity Futures Mixed Pre-Bell Monday Amid Recovery in Global Stocks",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-equity-133033447.html?.tsrc=rss"
+   "title": "IREN Faces $6 Billion Funding Gap Despite $20 Billion Backlog",
+   "link": "https://finance.yahoo.com/technology/ai/articles/iren-faces-6-billion-funding-153316506.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-14T13:28:36Z",
-   "source": "Decrypt",
-   "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
-   "link": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings"
-  },
-  {
-   "published": "2026-12-14T13:27:02Z",
+   "published": "2026-12-14T15:32:20Z",
    "source": "Yahoo Finance",
-   "title": "Micron Can Finally Buy Back Its Stock. Should You?",
-   "link": "https://www.fool.com/investing/2026/12/14/micron-can-finally-buy-back-its-stock-should-you/?.tsrc=rss"
+   "title": "Key tech stocks investors should add to their watchlist for 2027",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/key-tech-stocks-investors-add-153220431.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-14T13:24:48Z",
+   "published": "2026-12-14T15:30:36Z",
+   "source": "CNBC",
+   "title": "Stellantis plans to idle nine North American plants to cut inventories, costs",
+   "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html"
+  },
+  {
+   "published": "2026-12-14T15:30:16Z",
    "source": "Yahoo Finance",
-   "title": "“I’m Expecting Nvidia To Go To $30,” Says Former Fidelity Fund Manager George Noble, Who Predicts “A Total Meltdown In AI”",
-   "link": "https://247wallst.com/investing/2026/12/14/im-expecting-nvidia-to-go-to-30-says-former-fidelity-fund-manager-george-noble-who-predicts-a-total-meltdown-in-ai/?.tsrc=rss"
+   "title": "BC-Most Active Stocks",
+   "link": "https://finance.yahoo.com/news/bc-most-active-stocks-153016883.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-14T13:22:54Z",
-   "source": "Cointelegraph",
-   "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
-   "link": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "published": "2026-12-14T15:28:58Z",
+   "source": "Yahoo Finance",
+   "title": "Can I still get money from Apple class action? How, when to claim",
+   "link": "https://www.usatoday.com/story/money/2026/12/14/can-i-still-claim-apple-class-action-settlement-check-how-much-money/93228635007/?.tsrc=rss"
   },
   {
-   "published": "2026-12-14T13:21:00Z",
+   "published": "2026-12-14T15:27:46Z",
+   "source": "CNBC",
+   "title": "Hedge funds are all in on AI, allowing them to cut back-office staff, Goldman finds",
+   "link": "https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html"
+  },
+  {
+   "published": "2026-12-14T15:24:48Z",
+   "source": "Yahoo Finance",
+   "title": "Own Astera Labs? Broadcom's Quarter Doesn't Settle Your Risk",
+   "link": "https://www.trefis.com/stock/alab/articles/634583/own-astera-labs-broadcom-s-quarter-doesn-t-settle-your-risk/2026-12-14?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-14T15:20:58Z",
+   "source": "Yahoo Finance",
+   "title": "Apple Used to “Squeeze Component Suppliers.” AI Buyers “Cannot Secure Enough Memory,” per SemiAnalysis. Micron Holds the Leverage Now",
+   "link": "https://www.tikr.com/blog/apple-used-to-squeeze-component-suppliers-ai-buyers-cannot-secure-enough-memory-per-semianalysis-micron-holds-the-leverage-now?ref=yahoofinance&tlnk=yf-261214-g66cxpw4&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-14T15:20:02Z",
+   "source": "Yahoo Finance",
+   "title": "If This Correction Turns Into a Stock Market Crash, Warren Buffett Said This Is the 1 Move Every Investor Should Make First",
+   "link": "https://www.fool.com/investing/2026/12/14/if-this-correction-turns-into-a-stock-market-crash-warren-buffett-said-this-is-the-1-move-every-investor-should-make-first/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-14T15:18:35Z",
+   "source": "Yahoo Finance",
+   "title": "Apple Prepares Its Biggest Product Push in Years as iPhone's 20th Anniversary Nears",
+   "link": "https://finance.yahoo.com/technology/articles/apple-prepares-biggest-product-push-151835817.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-14T15:14:00Z",
+   "source": "Yahoo Finance",
+   "title": "Oracle, Micron, Anthropic, Bristol Myers, Boeing, and More Stocks That Explain Today’s Market",
+   "link": "https://finance.yahoo.com/m/4f18590b-0020-3c3e-aabf-26722aee419a/oracle%2C-micron%2C-anthropic%2C.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-14T15:09:00Z",
    "source": "Yahoo Finance",
    "title": "Nvidia Stock’s Next Big Catalyst Is in Washington, Not Wall Street",
    "link": "https://finance.yahoo.com/m/1684efef-b78b-3c3f-b75c-b67dce5690c1/nvidia-stock%E2%80%99s-next-big.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-14T13:20:02Z",
+   "published": "2026-12-14T15:07:54Z",
    "source": "Yahoo Finance",
-   "title": "The Fed Just Hiked Rates Again. How Many More Hikes Are in Store?",
-   "link": "https://www.fool.com/investing/2026/12/14/the-fed-just-hiked-rates-again-how-many-more-hikes-are-in-store/?.tsrc=rss"
+   "title": "AI’s “Biggest Bottleneck” Is Now Plumbers and Electricians, Not Chips. That’s a Warning for Nvidia",
+   "link": "https://www.tikr.com/blog/ais-biggest-bottleneck-is-now-plumbers-and-electricians-not-chips-thats-a-warning-for-nvidia?ref=yahoofinance&tlnk=yf-261214-p7w73q76&.tsrc=rss"
   },
   {
-   "published": "2026-12-14T13:20:02Z",
+   "published": "2026-12-14T15:07:43Z",
    "source": "Yahoo Finance",
-   "title": "Tesla Stock Lost $273 Billion After SpaceX Merger Talks Collapsed. Is It a Buy Now?",
-   "link": "https://www.fool.com/investing/2026/12/14/tesla-stock-lost-273-billion-spacex-merger-talks-collapsed-buy-now/?.tsrc=rss"
+   "title": "AI-Written Chip Code Threatens “Nvidia’s Software Moat.” That’s Great News for AMD",
+   "link": "https://www.tikr.com/blog/ai-written-chip-code-threatens-nvidias-software-moat-thats-great-news-for-amd?ref=yahoofinance&tlnk=yf-261214-55gxfjjj&.tsrc=rss"
   },
   {
-   "published": "2026-12-14T13:17:11Z",
-   "source": "Yahoo Finance",
-   "title": "AMD Is Down 16% This Week but Still Up Nearly 88% This Year. Is the Pullback a Buying Opportunity?",
-   "link": "https://247wallst.com/investing/2026/12/14/amd-is-down-16-this-week-but-still-up-nearly-88-this-year-is-the-pullback-a-buying-opportunity/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-14T13:16:19Z",
-   "source": "Yahoo Finance",
-   "title": "Apple Stock Could Outperform Again In 2027 Despite Smartphone Market Pressure, Citi Says — Raises AAPL Price Target",
-   "link": "https://stocktwits.com/news-articles/markets/equity/apple-stock-could-outperform-again-in-2027-despite-smartphone-market-pressure-citi-says-raises-target-to-400/cN5vwO3R96e?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-14T13:16:00Z",
-   "source": "Yahoo Finance",
-   "title": "A ‘Wave’ of Costly AI Data-Center Financing Needs Could Test the Market in 2027",
-   "link": "https://finance.yahoo.com/m/343e21fe-666e-3400-b375-8ceb1bf1b1f8/a-%E2%80%98wave%E2%80%99-of-costly-ai.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-14T13:14:07Z",
+   "published": "2026-12-14T15:00:11Z",
    "source": "CNBC",
-   "title": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
-   "link": "https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html"
+   "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+   "link": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html"
   },
   {
-   "published": "2026-12-14T13:13:18Z",
+   "published": "2026-12-14T14:57:33Z",
    "source": "Yahoo Finance",
-   "title": "Goldman Sachs Sees the S&P 500 Rising 23% by the End of 2027",
-   "link": "https://247wallst.com/investing/2026/12/14/goldman-sachs-sees-the-sp-500-rising-23-by-the-end-of-2027/?.tsrc=rss"
+   "title": "Susquehanna’s Mehdi Hosseini Cut His Micron Target to $1,750. Today the Stock Is Rising 6% Anyway as JPMorgan Reportedly Sees 40%-Plus Memory Returns",
+   "link": "https://247wallst.com/investing/2026/12/14/susquehannas-mehdi-hosseini-cut-his-micron-target-to-1750-today-the-stock-is-rising-6-anyway-as-jpmorgan-reportedly-sees-40-plus-memory-returns/?.tsrc=rss"
   },
   {
-   "published": "2026-12-14T13:11:22Z",
+   "published": "2026-12-14T14:51:00Z",
    "source": "Yahoo Finance",
-   "title": "Target vs. Walmart: Which Stock Is Better Positioned for 2027?",
-   "link": "https://www.fool.com/coverage/better-buy/2026/12/14/target-vs-walmart-which-stock-is-better-positioned-for-2027/?.tsrc=rss"
+   "title": "Buy 3 Momentum Anomaly Stocks as Inflation, Rate Hike Rattle Markets",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/buy-3-momentum-anomaly-stocks-145100236.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-14T13:10:49Z",
+   "published": "2026-12-14T14:51:00Z",
+   "source": "Yahoo Finance",
+   "title": "IREN Expands Microsoft Capacity: Will Deliveries Stay on Track?",
+   "link": "https://finance.yahoo.com/technology/ai/articles/iren-expands-microsoft-capacity-deliveries-145100223.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-14T14:47:48Z",
+   "source": "Yahoo Finance",
+   "title": "Suze Orman Says the S&P 500 Needs to Reclaim 7,400 Before the Market Can Turn Around",
+   "link": "https://247wallst.com/investing/2026/12/14/suze-orman-says-the-sp-500-needs-to-reclaim-7400-before-the-market-can-turn-around/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-14T14:46:00Z",
+   "source": "Yahoo Finance",
+   "title": "Artificial Intelligence Biocomputing Big Model Market Forecast to Grow from $5.29 Billion (2026) to $11.27 Billion by 2030, Profiling Microsoft, Nvidia, IBM & 17 Other Key Players",
+   "link": "https://finance.yahoo.com/technology/ai/articles/artificial-intelligence-biocomputing-big-model-144600711.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-14T14:41:00Z",
+   "source": "Yahoo Finance",
+   "title": "Global AR/VR/MR Market Report 2027-2037: Industry Shifts from VR Headsets to AI Smart Glasses and AR Display Glasses as Meta, Google/Samsung, Apple and Chinese Brands Compete",
+   "link": "https://finance.yahoo.com/technology/articles/global-ar-vr-mr-market-144100666.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-14T14:40:55Z",
    "source": "CNBC",
-   "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
-   "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html"
+   "title": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
+   "link": "https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html"
   },
   {
-   "published": "2026-12-14T13:08:19Z",
+   "published": "2026-12-14T14:35:08Z",
    "source": "CNBC",
-   "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
-   "link": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"
-  },
-  {
-   "published": "2026-12-14T13:05:02Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia vs. AMD: Which Is the Better AI Chip Stock to Own for 2027?",
-   "link": "https://www.fool.com/investing/2026/12/14/nvidia-vs-amd-which-is-the-better-ai-chip-stock-to-own-for-2027/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-14T13:04:09Z",
-   "source": "Yahoo Finance",
-   "title": "NVDA Stock Price Targets Cut By Evercore, BofA Amid Neocloud Funding Concerns, Rising Scrutiny",
-   "link": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-price-targets-cut-by-evercore-bof-a-amid-neocloud-funding-concerns-rising-scrutiny/cN5vv6nR96I?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-14T13:03:28Z",
-   "source": "Decrypt",
-   "title": "Morning Minute: Washington Turns AI on the Hackers",
-   "link": "https://decrypt.co/385046/morning-minute-washington-turns-ai-on-the-hackers"
-  },
-  {
-   "published": "2026-12-14T13:00:50Z",
-   "source": "Yahoo Finance",
-   "title": "Citi lifts Apple stock target, says it is \"poised to outperform again\"",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/citi-lifts-apple-stock-target-130050617.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-14T13:00:03Z",
-   "source": "Cointelegraph",
-   "title": "UK launches inquiry into stablecoins, digital pound and tokenization",
-   "link": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-14T12:57:20Z",
-   "source": "Yahoo Finance",
-   "title": "Equity Futures Mostly Higher as Investors Assess AI Trade, Await Commerce Secretary's Nvidia Testimony",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/equity-futures-mostly-higher-investors-125720000.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-14T12:52:30Z",
-   "source": "Yahoo Finance",
-   "title": "Investors may be underestimating the risk of an economic slowdown, Goldman Sachs strategist warns",
-   "link": "https://finance.yahoo.com/markets/article/investors-may-be-underestimating-the-risk-of-an-economic-slowdown-goldman-sachs-strategist-warns-125230961.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-14T12:45:00Z",
-   "source": "Yahoo Finance",
-   "title": "Oracle, Micron, and the Key Hurdles Threatening a Santa Rally",
-   "link": "https://finance.yahoo.com/m/38ce4209-4495-3427-8645-8e3a57912c01/oracle%2C-micron%2C-and-the-key.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-14T12:45:00Z",
-   "source": "Yahoo Finance",
-   "title": "5 Sector ETFs That Beat the S&P 500 in 2026",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/5-sector-etfs-beat-p-124500901.html?.tsrc=rss"
+   "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+   "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html"
   }
  ]
 }
