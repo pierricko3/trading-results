@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T04:00:35Z",
+ "generated_at": "2026-12-15T05:55:49Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.29,
   "cash": 96.29,
   "perf_pct": -0.0371,
-  "bench_pct": -0.2816,
+  "bench_pct": -0.2839,
   "drawdown": 0.0394,
   "halted": false,
   "trade_count": 14
@@ -16,11 +16,11 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 45184.82,
+   "price": 44446.46,
    "trend": "baissière",
-   "score": -0.236,
-   "news_score": 0.194,
-   "news_conf": 0.389,
+   "score": -0.232,
+   "news_score": 0.222,
+   "news_conf": 0.375,
    "tech_score": -0.617,
    "in_position": false,
    "patterns": [
@@ -29,11 +29,11 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1380.8,
+   "price": 1375.65,
    "trend": "neutre",
-   "score": -0.037,
-   "news_score": 0.25,
-   "news_conf": 0.165,
+   "score": -0.046,
+   "news_score": 0.125,
+   "news_conf": 0.203,
    "tech_score": -0.134,
    "in_position": false,
    "patterns": [
@@ -43,11 +43,11 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 55.25,
+   "price": 55.07,
    "trend": "baissière",
-   "score": -0.213,
+   "score": -0.216,
    "news_score": 0.25,
-   "news_conf": 0.165,
+   "news_conf": 0.143,
    "tech_score": -0.524,
    "in_position": false,
    "patterns": [
@@ -58,9 +58,9 @@
    "symbol": "NVDA",
    "price": 123.55000305175781,
    "trend": "baissière",
-   "score": -0.214,
-   "news_score": 0.245,
-   "news_conf": 0.586,
+   "score": -0.229,
+   "news_score": 0.194,
+   "news_conf": 0.593,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": []
@@ -69,9 +69,9 @@
    "symbol": "AAPL",
    "price": 332.6000061035156,
    "trend": "neutre",
-   "score": -0.121,
-   "news_score": -0.213,
-   "news_conf": 0.378,
+   "score": -0.123,
+   "news_score": -0.232,
+   "news_conf": 0.369,
    "tech_score": -0.169,
    "in_position": false,
    "patterns": [
@@ -84,9 +84,9 @@
    "symbol": "SPY",
    "price": 697.3900146484375,
    "trend": "baissière",
-   "score": -0.294,
-   "news_score": 0.256,
-   "news_conf": 0.172,
+   "score": -0.298,
+   "news_score": 0.253,
+   "news_conf": 0.146,
    "tech_score": -0.707,
    "in_position": false,
    "patterns": [
@@ -211,11 +211,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1796536242,
-   96.85,
-   74.81
-  ],
   [
    1796544030,
    96.85,
@@ -660,13 +655,18 @@
    1797307230,
    96.29,
    71.84
+  ],
+  [
+   1797314144,
+   96.29,
+   71.61
   ]
  ],
  "last_directive": {
   "regime": "neutral",
   "assets_annotated": 0,
-  "text": "Sources : CNBC, Yahoo Finance, Decrypt (titres datés du 14 déc.) ; tech en recul et craintes autour de l'IA, mais aucun indicateur concret et confirmé de risk_off. — Lundi 14 déc. : séance de repli des valeurs technologiques (Yahoo Finance), thèmes IA/data centers, tensions Iran évoquées par CNBC ; ",
-  "received_at": "2026-12-14T20:55:39Z"
+  "text": "3 sources : Yahoo Finance, CNBC, Cointelegraph (titres datés du 14-15 déc.) ; repli tech/IA en Asie, Oracle au-dessus des attentes ; aucun indicateur concret de risk_off confirmé. — Mardi 15 déc. : Asie en baisse, valeurs de puces sous pression, craintes IA plus fortes que les résultats d'Oracle (Ya",
+  "received_at": "2026-12-15T05:55:44Z"
  },
  "indicators": {
   "fear_greed": {
@@ -801,6 +801,60 @@
  },
  "headlines": [
   {
+   "published": "2026-12-15T05:43:28Z",
+   "source": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-15T05:38:11Z",
+   "source": "Cointelegraph",
+   "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
+   "link": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-15T05:37:05Z",
+   "source": "CNBC",
+   "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+   "link": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
+  },
+  {
+   "published": "2026-12-15T05:34:32Z",
+   "source": "CNBC",
+   "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
+   "link": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html"
+  },
+  {
+   "published": "2026-12-15T05:07:02Z",
+   "source": "Yahoo Finance",
+   "title": "Microsoft Stock Just Fell 20% From Its Record High for the 15th Time Since 1986. History Says What Came Next.",
+   "link": "https://www.fool.com/investing/2026/12/14/microsoft-stock-just-fell-20-from-its-record-high-for-the-15th-time-since-1986-history-says-what-came-next/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-15T05:03:54Z",
+   "source": "CNBC",
+   "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
+   "link": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html"
+  },
+  {
+   "published": "2026-12-15T04:43:03Z",
+   "source": "CNBC",
+   "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
+   "link": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html"
+  },
+  {
+   "published": "2026-12-15T04:23:00Z",
+   "source": "Yahoo Finance",
+   "title": "A 64-Year-Old Retiree Went Into 2008 With 15% of Her $500,000 in Gold. Stocks Fell 37%, Her Gold Rose, and She Finished $31,298 Ahead of an All-Stock Portfolio",
+   "link": "https://247wallst.com/personal-finance/2026/12/14/a-64-year-old-retiree-went-into-2008-with-15-of-her-500000-in-gold-stocks-fell-37-her-gold-rose-and-she-finished-31298-ahead-of-an-all-stock-portfolio/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-15T04:20:02Z",
+   "source": "Yahoo Finance",
+   "title": "Prediction: Nvidia Stock Could Go Parabolic in 2027, but It Has Nothing to Do With Artificial Intelligence (AI). (Hint: Watch This Other Metric Instead)",
+   "link": "https://www.fool.com/investing/2026/12/14/prediction-nvidia-stock-could-go-parabolic-in-2027-but-it-has-nothing-to-do-with-artificial-intelligence-ai-hint-watch-this-other-metric-instead/?.tsrc=rss"
+  },
+  {
    "published": "2026-12-15T03:33:01Z",
    "source": "Yahoo Finance",
    "title": "Coca-Cola Has Raised Its Dividend 64 Years in a Row. Here's Where I Think the Payout Will Be in 5 Years.",
@@ -925,60 +979,6 @@
    "source": "CNBC",
    "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
    "link": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html"
-  },
-  {
-   "published": "2026-12-15T00:24:02Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia Trades at Just 12 Times Its Run Rate Earnings. Here's What the Market Is Afraid Of.",
-   "link": "https://www.fool.com/investing/2026/12/14/nvidia-trades-at-just-12-times-its-run-rate-earnings-here-s-what-the-market-is-afraid-of/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-15T00:07:28Z",
-   "source": "Yahoo Finance",
-   "title": "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall",
-   "link": "https://247wallst.com/investing/2026/12/14/chamath-palihapitiya-warns-the-ai-data-center-boom-is-hitting-a-funding-wall/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-15T00:01:02Z",
-   "source": "Yahoo Finance",
-   "title": "Got $1,000? 3 Magnificent Artificial Intelligence (AI) Stocks to Buy and Hold Through 2030.",
-   "link": "https://www.fool.com/investing/2026/12/14/got-usd1-000-3-magnificent-artificial-intelligence-ai-stocks-to-buy-and-hold-through-2030/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-14T23:51:05Z",
-   "source": "CNBC",
-   "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-   "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
-  },
-  {
-   "published": "2026-12-14T23:41:35Z",
-   "source": "CNBC",
-   "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
-   "link": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html"
-  },
-  {
-   "published": "2026-12-14T23:39:02Z",
-   "source": "Cointelegraph",
-   "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
-   "link": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-14T23:29:10Z",
-   "source": "CNBC",
-   "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
-   "link": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
-  },
-  {
-   "published": "2026-12-14T22:52:54Z",
-   "source": "Cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-14T22:44:53Z",
-   "source": "Yahoo Finance",
-   "title": "Michael Burry Says US Firms ‘Very Much In Bed’ With China But Pay No Valuation Penalty; Shorts CRBG On AI Data Center Exposure",
-   "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-says-us-firms-very-much-in-bed-with-china-but-pay-no-valuation-penalty-shorts-crbg-on-ai-data-center-exposure/cN5wB0KR966?.tsrc=rss"
   }
  ]
 }
