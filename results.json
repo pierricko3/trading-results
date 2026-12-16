@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T13:55:47Z",
+ "generated_at": "2026-12-16T16:00:35Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.29,
   "cash": 96.29,
   "perf_pct": -0.0371,
-  "bench_pct": -0.2937,
+  "bench_pct": -0.3034,
   "drawdown": 0.0394,
   "halted": false,
   "trade_count": 14
@@ -16,65 +16,61 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 43797.34,
+   "price": 42870.8,
    "trend": "baissière",
-   "score": -0.392,
-   "news_score": -0.44,
-   "news_conf": 0.457,
-   "tech_score": -0.625,
+   "score": -0.386,
+   "news_score": -0.32,
+   "news_conf": 0.528,
+   "tech_score": -0.65,
    "in_position": false,
-   "patterns": [
-    "Avalement haussier"
-   ]
+   "patterns": []
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1369.94,
+   "price": 1314.8,
    "trend": "baissière",
-   "score": -0.414,
-   "news_score": -0.381,
-   "news_conf": 0.191,
-   "tech_score": -0.831,
+   "score": -0.403,
+   "news_score": -0.316,
+   "news_conf": 0.275,
+   "tech_score": -0.79,
    "in_position": false,
    "patterns": [
-    "Avalement haussier",
     "Avalement baissier",
     "Étoile du soir (retournement baissier)"
    ]
   },
   {
    "symbol": "SOL/USDT",
-   "price": 55.1,
+   "price": 53.67,
    "trend": "baissière",
-   "score": -0.33,
-   "news_score": -0.131,
-   "news_conf": 0.071,
-   "tech_score": -0.721,
+   "score": -0.327,
+   "news_score": -0.066,
+   "news_conf": 0.155,
+   "tech_score": -0.715,
    "in_position": false,
    "patterns": [
-    "Avalement haussier",
     "Doji (indécision) · volume faible",
     "Étoile du soir (retournement baissier) · volume faible"
    ]
   },
   {
    "symbol": "NVDA",
-   "price": 119.12999725341797,
+   "price": 119.63500213623047,
    "trend": "baissière",
-   "score": -0.285,
-   "news_score": 0.032,
-   "news_conf": 0.431,
+   "score": -0.268,
+   "news_score": 0.087,
+   "news_conf": 0.516,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": []
   },
   {
    "symbol": "AAPL",
-   "price": 327.6300048828125,
+   "price": 323.8949890136719,
    "trend": "neutre",
-   "score": -0.058,
-   "news_score": -0.081,
-   "news_conf": 0.218,
+   "score": -0.041,
+   "news_score": 0.031,
+   "news_conf": 0.409,
    "tech_score": -0.107,
    "in_position": false,
    "patterns": [
@@ -84,11 +80,11 @@
   },
   {
    "symbol": "SPY",
-   "price": 688.530029296875,
+   "price": 690.010009765625,
    "trend": "baissière",
-   "score": -0.41,
-   "news_score": -0.338,
-   "news_conf": 0.572,
+   "score": -0.358,
+   "news_score": -0.169,
+   "news_conf": 0.586,
    "tech_score": -0.674,
    "in_position": false,
    "patterns": [
@@ -212,11 +208,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1796659230,
-   96.85,
-   76.09
-  ],
   [
    1796673630,
    96.85,
@@ -661,6 +652,11 @@
    1797429341,
    96.29,
    70.63
+  ],
+  [
+   1797436830,
+   96.29,
+   69.66
   ]
  ],
  "last_directive": {
@@ -674,7 +670,7 @@
    "value": 6,
    "label": "Extreme Fear"
   },
-  "vix": 24.42
+  "vix": 25.0
  },
  "indicator_stress": "",
  "directive_track_record": {
@@ -802,184 +798,184 @@
  },
  "headlines": [
   {
-   "published": "2026-12-16T13:52:40Z",
-   "source": "Yahoo Finance",
-   "title": "Jensen Huang admits to more affairs: Where the cracks are forming for Nvidia",
-   "link": "https://finance.yahoo.com/video/jensen-huang-admits-to-more-affairs-where-the-cracks-are-forming-for-nvidia-135240720.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-16T13:52:39Z",
+   "published": "2026-12-16T15:57:09Z",
    "source": "CNBC",
-   "title": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
-   "link": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html"
+   "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+   "link": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
   },
   {
-   "published": "2026-12-16T13:49:06Z",
+   "published": "2026-12-16T15:55:10Z",
    "source": "CNBC",
-   "title": "What the Uncle Nearest case teaches founders about telling investors the truth",
-   "link": "https://www.cnbc.com/make-it/2026/12/15/what-the-uncle-nearest-case-teaches-founders-about-telling-investors-the-truth.html"
+   "title": "WNBA MVP A'ja Wilson says the league needs a ‘player-first’ commissioner",
+   "link": "https://www.cnbc.com/2026/12/16/wnba-mvp-aja-wilson-says-league-needs-a-player-first-commissioner.html"
   },
   {
-   "published": "2026-12-16T13:45:38Z",
+   "published": "2026-12-16T15:53:00Z",
    "source": "Yahoo Finance",
-   "title": "Stock Market Today: Dow Wavers After Retail Report; Anthropic, Nvidia Rally (Live Coverage)",
+   "title": "Coinbase Adds 11 BlackRock ETFs to Its Tokenized Stock Offering",
+   "link": "https://www.cryptoprowl.com/releases/coinbase-adds-11-blackrock-etfs-to-its-tokenized-stock-offering-8415?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-16T15:35:02Z",
+   "source": "Yahoo Finance",
+   "title": "Berkshire Hathaway Stock Hit Record Highs During the AI Sell-Off. Is It a Buy for 2027?",
+   "link": "https://www.fool.com/investing/2026/12/16/berkshire-hathaway-stock-hit-record-highs-during-the-ai-selloff-is-it-a-buy-for-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-16T15:35:02Z",
+   "source": "Yahoo Finance",
+   "title": "Did Oracle Just Save the AI Trade?",
+   "link": "https://www.fool.com/investing/2026/12/16/did-oracle-just-save-the-ai-trade/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-16T15:34:54Z",
+   "source": "Yahoo Finance",
+   "title": "Stock Market Today: Dow Falls, Salesforce Slides; Micron, Anthropic, Nvidia Rally (Live Coverage)",
    "link": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-16T13:45:37Z",
+   "published": "2026-12-16T15:30:51Z",
    "source": "Yahoo Finance",
-   "title": "Semiconductor stocks rise after China says Trump vowed to 'cooperate' in chip sector",
-   "link": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html?.tsrc=rss"
+   "title": "Barron’s just gave up on Nvidia. Is this the ultimate contrarian buy signal?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/barron-just-gave-nvidia-ultimate-153051481.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-16T13:44:09Z",
-   "source": "Cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-16T13:40:35Z",
+   "published": "2026-12-16T15:30:23Z",
    "source": "Yahoo Finance",
-   "title": "How much does Oracle actually depend on Nvidia?",
-   "link": "https://finance.yahoo.com/technology/articles/much-does-oracle-actually-depend-134035549.html?.tsrc=rss"
+   "title": "BC-Most Active Stocks",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153023081.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-16T13:36:00Z",
-   "source": "Yahoo Finance",
-   "title": "Latest BitRaser Mobile Eraser & Diagnostics Identifies Non-Genuine Parts, Hidden Locks & Blacklisted Devices",
-   "link": "https://finance.yahoo.com/technology/articles/latest-bitraser-mobile-eraser-diagnostics-133600040.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-16T13:33:05Z",
-   "source": "Yahoo Finance",
-   "title": "Uber Stock Is Down 42% From Its Record. Is It Time to Buy the Dip?",
-   "link": "https://247wallst.com/investing/2026/12/16/uber-stock-is-down-42-from-its-record-is-it-time-to-buy-the-dip/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-16T13:31:09Z",
-   "source": "Yahoo Finance",
-   "title": "Exclusive: SoftBank-backed Provable adds private trading of tokenized U.S. stocks",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/exclusive-softbank-backed-provable-adds-133109281.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-16T13:29:55Z",
-   "source": "Yahoo Finance",
-   "title": "iPhone users may qualify for part of $250m Siri settlement — but the deadline is days away",
-   "link": "https://www.independent.co.uk/tech/iphone-16-lawsuit-settlement-siri-apple-b3103853.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-16T13:29:37Z",
-   "source": "Yahoo Finance",
-   "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Wednesday Amid Retail Data Release",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-132937368.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-16T13:28:10Z",
+   "published": "2026-12-16T15:28:03Z",
    "source": "CNBC",
-   "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-   "link": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+   "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
+   "link": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html"
   },
   {
-   "published": "2026-12-16T13:20:02Z",
+   "published": "2026-12-16T15:27:07Z",
+   "source": "CNBC",
+   "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
+   "link": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html"
+  },
+  {
+   "published": "2026-12-16T15:25:29Z",
    "source": "Yahoo Finance",
-   "title": "How to Rebalance a Portfolio Before 2027 Without Timing the Market",
-   "link": "https://www.fool.com/investing/2026/12/16/how-to-rebalance-a-portfolio-before-2027-without-timing-the-market/?.tsrc=rss"
+   "title": "Could the next stage of the AI boom see new leadership step up to the plate?",
+   "link": "https://finance.yahoo.com/video/could-the-next-stage-of-the-ai-boom-see-new-leadership-step-up-to-the-plate-152529523.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-16T13:16:30Z",
+   "published": "2026-12-16T15:18:58Z",
+   "source": "CNBC",
+   "title": "Apple announces $8.5 billion deal with Micron for memory",
+   "link": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html"
+  },
+  {
+   "published": "2026-12-16T15:15:00Z",
    "source": "Yahoo Finance",
-   "title": "Dow Jones Futures: Techs Signal Strong Open Again. Anthropic, Nvidia, Cloudflare Are Early Movers.",
-   "link": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures%3A-techs.html?.tsrc=rss"
+   "title": "Off-peak power: British firm trains giant AI model on off peak GPU capacity",
+   "link": "https://finance.yahoo.com/technology/ai/articles/off-peak-power-british-firm-151500118.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-16T13:15:00Z",
-   "source": "Cointelegraph",
-   "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
-   "link": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-16T13:15:00Z",
+   "published": "2026-12-16T15:14:43Z",
    "source": "Yahoo Finance",
-   "title": "Lumana Brings Real-Time AI Video Intelligence to Physical Retail with NVIDIA Technologies",
-   "link": "https://finance.yahoo.com/technology/ai/articles/lumana-brings-real-time-ai-131500727.html?.tsrc=rss"
+   "title": "Apple Announced a Memory Deal With Micron. The Chipmaker's Stock is Soaring.",
+   "link": "https://www.ibtimes.com/micron-apple-memory-deal-us-production-3810950?.tsrc=rss"
   },
   {
-   "published": "2026-12-16T13:12:02Z",
+   "published": "2026-12-16T15:14:09Z",
+   "source": "CNBC",
+   "title": "Property Play: Major technology partnership announced to make buildings healthier",
+   "link": "https://www.cnbc.com/2026/12/16/major-technology-partnership-announced-to-make-buildings-healthier.html"
+  },
+  {
+   "published": "2026-12-16T15:13:58Z",
    "source": "Yahoo Finance",
-   "title": "If Wall Street Is Right, Nvidia Stock Will Be Worth This Much in 2027",
-   "link": "https://www.fool.com/investing/2026/12/16/if-wall-street-is-right-nvidia-stock-will-be-worth-this-much-in-2027/?.tsrc=rss"
+   "title": "Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble",
+   "link": "https://finance.yahoo.com/markets/article/apples-lead-over-no-2-alphabet-hits-a-record-17-trillion-as-ai-giants-stumble-151358995.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-16T13:07:45Z",
+   "published": "2026-12-16T15:13:44Z",
    "source": "Yahoo Finance",
-   "title": "Oracle’s Mystery $15.7 Billion Lender Might Be Nvidia",
-   "link": "https://247wallst.com/investing/2026/12/16/oracles-mystery-15-7-billion-lender-might-be-nvidia/?.tsrc=rss"
+   "title": "Micon, Apple, Enter $8.5B Memory Product Partnership",
+   "link": "https://finance.yahoo.com/video/micon-apple-enter-8-5b-151344147.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-16T13:05:34Z",
-   "source": "Cointelegraph",
-   "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-   "link": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "published": "2026-12-16T15:09:38Z",
+   "source": "CNBC",
+   "title": "Principal’s 401(k) accounts are back online after outage. What to check when you log in",
+   "link": "https://www.cnbc.com/2026/12/15/principal-401k-outage-what-to-check.html"
   },
   {
-   "published": "2026-12-16T13:02:25Z",
+   "published": "2026-12-16T15:07:52Z",
    "source": "Yahoo Finance",
-   "title": "Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day",
-   "link": "https://finance.yahoo.com/markets/article/nvidia-micron-lead-stocks-bid-to-claw-back-4-trillion-december-wipeout-chart-of-the-day-130225048.html?.tsrc=rss"
+   "title": "Nvidia sheds 51% of market cap, Anthropic's massive cash burn estimates",
+   "link": "https://finance.yahoo.com/video/nvidia-sheds-51-of-market-cap-anthropics-massive-cash-burn-estimates-150752147.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-16T13:01:02Z",
-   "source": "Decrypt",
-   "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-   "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup"
-  },
-  {
-   "published": "2026-12-16T13:01:02Z",
+   "published": "2026-12-16T15:07:15Z",
    "source": "Yahoo Finance",
-   "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-   "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup?.tsrc=rss"
+   "title": "TSMC to build $22.6 billion chip-making campus in Texas",
+   "link": "https://finance.yahoo.com/video/tsmc-to-build-226-billion-chip-making-campus-in-texas-150715381.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-16T13:00:34Z",
+   "published": "2026-12-16T15:07:08Z",
    "source": "Yahoo Finance",
-   "title": "Update: Nvidia Gets Favorable Backing From EU Court Against EC's Decision to Review its Acquisition of Run:ai",
-   "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-gets-favorable-backing-eu-130034848.html?.tsrc=rss"
+   "title": "Nvidia has shed 51% of its market cap in just 49 trading sessions. What now?",
+   "link": "https://finance.yahoo.com/video/nvidia-has-shed-51-of-its-market-cap-in-just-49-trading-sessions-what-now-150708879.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-16T13:00:01Z",
+   "published": "2026-12-16T15:05:45Z",
+   "source": "Yahoo Finance",
+   "title": "Seagate Technology (STX): Initiating Position on Thesis as Lowest-Cost Solution for AI Data",
+   "link": "https://finance.yahoo.com/technology/articles/seagate-technology-stx-initiating-position-150545861.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-16T15:02:25Z",
+   "source": "Yahoo Finance",
+   "title": "Broadcom (AVGO): Position Trimmed for Sizing as Core AI Thesis Remains Intact",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-position-trimmed-sizing-150225060.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-16T15:02:00Z",
+   "source": "Yahoo Finance",
+   "title": "Speech-to-Speech (S2S) Translation - Global Strategic Business Report 2026: Secure Share of the $874.9M Market by 2032 Against Google, Microsoft, NVIDIA, iFLYTEK and KUDO",
+   "link": "https://finance.yahoo.com/technology/ai/articles/speech-speech-s2s-translation-global-150200589.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-16T15:01:43Z",
+   "source": "Yahoo Finance",
+   "title": "Checking the pulse of semiconductor ETF performances",
+   "link": "https://finance.yahoo.com/video/checking-the-pulse-of-semiconductor-etf-performances-150143999.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-16T14:59:40Z",
+   "source": "Yahoo Finance",
+   "title": "Intel Corporation (INTC) Positioned to Meet Demand for Non-Taiwanese Advanced Chip Capacity",
+   "link": "https://finance.yahoo.com/technology/articles/intel-corporation-intc-positioned-meet-145940618.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-16T14:58:27Z",
    "source": "CNBC",
    "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
    "link": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html"
   },
   {
-   "published": "2026-12-16T12:59:33Z",
+   "published": "2026-12-16T14:57:47Z",
    "source": "Yahoo Finance",
-   "title": "Beyond GPUs: Amazon's multibillion-dollar bet on laser chips",
-   "link": "https://finance.yahoo.com/technology/article/beyond-gpus-amazons-multibillion-dollar-bet-on-laser-chips-125933561.html?.tsrc=rss"
+   "title": "‘Immense Market Demand for Advanced Silicon,’ Says TSMC CEO C.C. Wei. Taiwan Semiconductor Just Rose 3% as Goldman Sachs Lifts Its Target to $700",
+   "link": "https://247wallst.com/investing/2026/12/16/immense-market-demand-for-advanced-silicon-says-tsmc-ceo-c-c-wei-taiwan-semiconductor-just-rose-3-as-goldman-sachs-lifts-its-target-to-700/?.tsrc=rss"
   },
   {
-   "published": "2026-12-16T12:55:28Z",
-   "source": "CNBC",
-   "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-   "link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html"
-  },
-  {
-   "published": "2026-12-16T12:53:55Z",
-   "source": "CNBC",
-   "title": "Rory McIlroy to design 2031 Ryder Cup golf course in Spain",
-   "link": "https://www.cnbc.com/2026/12/16/rory-mcilroy-to-design-2031-ryder-cup-golf-course-in-spain-.html"
-  },
-  {
-   "published": "2026-12-16T12:52:15Z",
+   "published": "2026-12-16T14:57:04Z",
    "source": "Yahoo Finance",
-   "title": "Is Qualcomm Stock As Undervalued As It Looks?",
-   "link": "https://www.trefis.com/stock/qcom/articles/635344/is-qualcomm-stock-as-undervalued-as-it-looks/2026-12-16?.tsrc=rss"
+   "title": "Micron Lands $8.5 Billion Deal With Apple a Day Before Earnings. Is the Stock a Buy?",
+   "link": "https://www.fool.com/investing/2026/12/16/micron-lands-usd8-5-billion-deal-with-apple-a-day-before-earnings-is-the-stock-a-buy/?.tsrc=rss"
   },
   {
-   "published": "2026-12-16T12:50:15Z",
+   "published": "2026-12-16T14:56:31Z",
    "source": "Yahoo Finance",
-   "title": "Nvidia CEO Jensen Huang admitted to additional affairs during House Intelligence hearing: Report",
-   "link": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-admitted-to-additional-affairs-during-house-intelligence-hearing-report-125015105.html?.tsrc=rss"
+   "title": "Micron shares climb as Apple signs on for U.S.-made modem memory",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/micron-shares-climb-apple-signs-145631357.html?.tsrc=rss"
   }
  ]
 }
