@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T21:30:53Z",
+ "generated_at": "2026-12-16T00:00:34Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.29,
   "cash": 96.29,
   "perf_pct": -0.0371,
-  "bench_pct": -0.2867,
+  "bench_pct": -0.2923,
   "drawdown": 0.0394,
   "halted": false,
   "trade_count": 14
@@ -16,12 +16,12 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 45245.95,
+   "price": 44282.66,
    "trend": "baissière",
-   "score": -0.386,
-   "news_score": -0.909,
-   "news_conf": 0.552,
-   "tech_score": -0.245,
+   "score": -0.454,
+   "news_score": -0.755,
+   "news_conf": 0.576,
+   "tech_score": -0.478,
    "in_position": false,
    "patterns": [
     "Avalement haussier · volume fort",
@@ -30,12 +30,12 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1406.49,
+   "price": 1379.68,
    "trend": "baissière",
-   "score": -0.161,
-   "news_score": -0.409,
-   "news_conf": 0.208,
-   "tech_score": -0.254,
+   "score": -0.365,
+   "news_score": -0.455,
+   "news_conf": 0.224,
+   "tech_score": -0.686,
    "in_position": false,
    "patterns": [
     "Avalement haussier",
@@ -45,12 +45,12 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 55.77,
+   "price": 54.88,
    "trend": "baissière",
-   "score": -0.097,
-   "news_score": -0.16,
-   "news_conf": 0.088,
-   "tech_score": -0.198,
+   "score": -0.21,
+   "news_score": -0.205,
+   "news_conf": 0.104,
+   "tech_score": -0.44,
    "in_position": false,
    "patterns": [
     "Avalement haussier · volume fort",
@@ -62,9 +62,9 @@
    "symbol": "NVDA",
    "price": 119.12999725341797,
    "trend": "baissière",
-   "score": -0.367,
-   "news_score": -0.28,
-   "news_conf": 0.482,
+   "score": -0.329,
+   "news_score": -0.14,
+   "news_conf": 0.481,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": []
@@ -73,13 +73,12 @@
    "symbol": "AAPL",
    "price": 327.6300048828125,
    "trend": "neutre",
-   "score": -0.109,
-   "news_score": -0.197,
-   "news_conf": 0.301,
-   "tech_score": -0.169,
+   "score": -0.063,
+   "news_score": -0.099,
+   "news_conf": 0.271,
+   "tech_score": -0.107,
    "in_position": false,
    "patterns": [
-    "Étoile du matin (retournement haussier)",
     "Pendu (retournement possible) · volume faible",
     "Étoile du soir (retournement baissier)"
    ]
@@ -88,13 +87,12 @@
    "symbol": "SPY",
    "price": 688.530029296875,
    "trend": "baissière",
-   "score": -0.429,
-   "news_score": -0.476,
-   "news_conf": 0.422,
-   "tech_score": -0.707,
+   "score": -0.444,
+   "news_score": -0.559,
+   "news_conf": 0.456,
+   "tech_score": -0.674,
    "in_position": false,
    "patterns": [
-    "Marteau (rebond possible) · volume faible",
     "Marteau inversé (rebond possible)",
     "Avalement baissier"
    ]
@@ -215,11 +213,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1796601630,
-   96.85,
-   76.08
-  ],
   [
    1796616030,
    96.85,
@@ -664,6 +657,11 @@
    1797370248,
    96.29,
    71.33
+  ],
+  [
+   1797379230,
+   96.29,
+   70.77
   ]
  ],
  "last_directive": {
@@ -674,7 +672,7 @@
  },
  "indicators": {
   "fear_greed": {
-   "value": 5,
+   "value": 6,
    "label": "Extreme Fear"
   },
   "vix": 25.4
@@ -805,184 +803,184 @@
  },
  "headlines": [
   {
-   "published": "2026-12-15T21:23:39Z",
+   "published": "2026-12-15T23:54:53Z",
+   "source": "Yahoo Finance",
+   "title": "Dow Jones Futures: Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
+   "link": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures%3A-dow%2C.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-15T23:48:02Z",
+   "source": "Yahoo Finance",
+   "title": "Alice Huang and Megaspeed Were a Central Pipeline of Nvidia Chips for China Despite Denials: Report",
+   "link": "https://www.ibtimes.com/alice-huang-megaspeed-china-ai-chip-controls-3810911?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-15T23:41:39Z",
    "source": "CNBC",
-   "title": "UnitedHealth issues mixed 2027 outlook as it cuts costs",
+   "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+   "link": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html"
+  },
+  {
+   "published": "2026-12-15T23:33:00Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia investors may be mistaking a warning for an opportunity",
+   "link": "https://www.thestreet.com/investing/nvidia-record-low-valuation-trap?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-15T23:23:43Z",
+   "source": "Yahoo Finance",
+   "title": "Brazil, Canada and Mexico Are Starting Their Own Trade Club",
+   "link": "https://app.moby.co/home/news/news-2-brazil-canada-and-mexico-are-starting-their-own-trade-club?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-15T23:16:17Z",
+   "source": "CNBC",
+   "title": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
    "link": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html"
   },
   {
-   "published": "2026-12-15T21:23:01Z",
+   "published": "2026-12-15T23:13:57Z",
    "source": "Yahoo Finance",
-   "title": "OpenAI's Skydive wows users: Watch the YF demo",
-   "link": "https://finance.yahoo.com/video/openais-skydive-wows-users-watch-the-yf-demo-212301839.html?.tsrc=rss"
+   "title": "Congress looks unlikely to pass annual defense bill this year, leaving chip restrictions and other business provisions in limbo",
+   "link": "https://finance.yahoo.com/markets/article/congress-looks-unlikely-to-pass-annual-defense-bill-this-year-leaving-chip-restrictions-and-other-business-provisions-in-limbo-231357923.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-15T21:16:23Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia Stock Hits New Low On Relaxed Chip Financing",
-   "link": "https://finance.yahoo.com/m/9d106664-7d42-3dc8-8098-f3a237988a8e/nvidia-stock-hits-new-low-on.html?.tsrc=rss"
+   "published": "2026-12-15T23:05:19Z",
+   "source": "CNBC",
+   "title": "What the Uncle Nearest case teaches founders about telling investors the truth",
+   "link": "https://www.cnbc.com/make-it/2026/12/15/what-the-uncle-nearest-case-teaches-founders-about-telling-investors-the-truth.html"
   },
   {
-   "published": "2026-12-15T21:16:21Z",
+   "published": "2026-12-15T23:00:00Z",
    "source": "Yahoo Finance",
-   "title": "How major US stock indexes fared Tuesday 12/15/2026",
-   "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html?.tsrc=rss"
+   "title": "World Brand Lab Releases '2026 World's 500 Most Influential Brands'",
+   "link": "https://finance.yahoo.com/media-advertising/articles/world-brand-lab-releases-2026-230000405.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-15T21:16:12Z",
+   "published": "2026-12-15T22:58:02Z",
    "source": "Yahoo Finance",
-   "title": "Five Resilient Dow Jones Stocks Flash A Warning As Nvidia Hits New Low",
-   "link": "https://finance.yahoo.com/m/99ec9b08-e9e8-3c8b-a37d-90f2082aebf8/five-resilient-dow-jones.html?.tsrc=rss"
+   "title": "Vanguard Split 5 of Its ETFs in April. Will Its S&P 500 Fund Be Next?",
+   "link": "https://www.fool.com/investing/2026/12/15/vanguard-split-5-of-its-etfs-in-april-will-its-s-and-p-500-fund-be-next/?.tsrc=rss"
   },
   {
-   "published": "2026-12-15T21:15:01Z",
+   "published": "2026-12-15T22:58:02Z",
    "source": "Yahoo Finance",
-   "title": "Cloudflare Makes Strategic Pivot In $8.6 Billion AI Compute Deal. Here's What Investors Should Know.",
-   "link": "https://finance.yahoo.com/m/689952d9-3096-3205-afff-279107ecb68e/cloudflare-makes-strategic.html?.tsrc=rss"
+   "title": "The Buffett Indicator Is Near Its Highest Level in History. Does That Mean a Stock Market Crash Is Coming in 2027?",
+   "link": "https://www.fool.com/investing/2026/12/15/the-buffett-indicator-is-near-its-highest-level-in-history-does-that-mean-a-stock-market-crash-is-coming-in-2027/?.tsrc=rss"
   },
   {
-   "published": "2026-12-15T21:10:26Z",
+   "published": "2026-12-15T22:46:00Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia Suspends China Shipments of Four Chips Still Cleared for Export",
+   "link": "https://www.cryptoprowl.com/releases/nvidia-suspends-china-shipments-of-four-chips-still-cleared-for-export-8403?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-15T22:38:17Z",
+   "source": "Yahoo Finance",
+   "title": "Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-oracle-s-surge-isn-t-enough-to-overcome-sticky-inflation-data/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-15T22:32:00Z",
+   "source": "Decrypt",
+   "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
+   "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead"
+  },
+  {
+   "published": "2026-12-15T22:31:49Z",
    "source": "Cointelegraph",
-   "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
-   "link": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "published": "2026-12-15T21:10:00Z",
+   "published": "2026-12-15T22:25:17Z",
    "source": "Yahoo Finance",
-   "title": "Marvell’s (MRVL) Growth Has More Room to Run",
-   "link": "https://finance.yahoo.com/technology/articles/marvell-mrvl-growth-more-room-211000245.html?.tsrc=rss"
+   "title": "BofA Sees Another “10 to 15 Percent Decline” in Chip Stocks. Nvidia Dip Buyers Are Early",
+   "link": "https://www.tikr.com/blog/bofa-sees-another-10-to-15-percent-decline-in-chip-stocks-nvidia-dip-buyers-are-early?ref=yahoofinance&tlnk=yf-261215-9c6xcw2g&.tsrc=rss"
   },
   {
-   "published": "2026-12-15T21:03:40Z",
+   "published": "2026-12-15T22:25:03Z",
+   "source": "CNBC",
+   "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
+   "link": "https://www.cnbc.com/2026/12/15/kalshi-asks-supreme-court-to-send-rulings-on-sports-contracts-back-to-appeals-courts.html"
+  },
+  {
+   "published": "2026-12-15T22:12:47Z",
+   "source": "CNBC",
+   "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+   "link": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html"
+  },
+  {
+   "published": "2026-12-15T22:12:01Z",
    "source": "Yahoo Finance",
-   "title": "Fear Keeps Gripping Markets. Stocks Fell Again and The Dow Wiped Its 2026 Gains.",
-   "link": "https://www.ibtimes.com/stocks-fall-nvidia-target-cuts-fed-rate-hikes-3810930?.tsrc=rss"
+   "title": "3 AI Chip Stocks Investors May Watch Outside China",
+   "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-investors-221201301.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-15T21:00:09Z",
+   "published": "2026-12-15T22:11:35Z",
    "source": "Yahoo Finance",
-   "title": "The S&P 500 Has Fallen Below 7,000. But Even As Wall Street Cuts Its Forecasts, Banks Still See Double-Digit Gains.",
-   "link": "https://www.ibtimes.com/sp-500-falls-below-7000-wall-street-2027-forecasts-3810921?.tsrc=rss"
+   "title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/?.tsrc=rss"
   },
   {
-   "published": "2026-12-15T20:57:41Z",
+   "published": "2026-12-15T22:11:33Z",
    "source": "Yahoo Finance",
-   "title": "Update: US Equity Indexes Drop Amid Sector-Wide Declines as Core Producer Prices Turn Hot, Nvidia Dives",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-drop-amid-205741294.html?.tsrc=rss"
+   "title": "Update: US Equity Indexes Drop Amid Sector-Wide Decline as Core Producer Prices Turn Hot, Nvidia Hits 52-Week Low",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-drop-amid-221133616.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-15T20:53:50Z",
+   "published": "2026-12-15T22:06:28Z",
    "source": "Yahoo Finance",
-   "title": "Franklin Templeton Grew Its 13F Portfolio 2.5% to $474 Billion, With Microsoft, Apple and Nvidia on Top",
-   "link": "https://247wallst.com/investing/2026/12/15/franklin-templeton-grew-its-13f-portfolio-2-5-to-474-billion-with-microsoft-apple-and-nvidia-on-top/?.tsrc=rss"
+   "title": "Another ugly day on Wall Street as rally fizzles out",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-023725299.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-15T20:53:01Z",
+   "published": "2026-12-15T22:04:19Z",
    "source": "Yahoo Finance",
-   "title": "History Suggests This Is What Happens to Nvidia Stock After a 47% Plunge",
-   "link": "https://www.fool.com/investing/2026/12/15/history-suggests-what-happens-nvidia-stock-after-47-plunge/?.tsrc=rss"
+   "title": "Update: Dow, Nasdaq Erase 2026 Gains as Nvidia Hits Fresh Low For The Year",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/dow-nasdaq-erase-2026-gains-220419949.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-15T20:50:00Z",
+   "published": "2026-12-15T22:02:20Z",
+   "source": "Cointelegraph",
+   "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
+   "link": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-15T21:58:40Z",
    "source": "Yahoo Finance",
-   "title": "Strategy’s (MSTR) Bitcoin Flywheel Could Start Working Against Shareholders",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-bitcoin-flywheel-could-205000069.html?.tsrc=rss"
+   "title": "Nvidia stock hits lowest level since May 2025",
+   "link": "https://finance.yahoo.com/video/nvidia-stock-hits-lowest-level-since-may-2025-215840343.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-15T20:49:39Z",
+   "published": "2026-12-15T21:55:43Z",
    "source": "CNBC",
    "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
    "link": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html"
   },
   {
-   "published": "2026-12-15T20:46:03Z",
-   "source": "Decrypt",
-   "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
-   "link": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet"
-  },
-  {
-   "published": "2026-12-15T20:44:48Z",
-   "source": "Cointelegraph",
-   "title": "Bank of England lays out final terms for sterling stablecoins",
-   "link": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-15T20:34:26Z",
-   "source": "CNBC",
-   "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-   "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
-  },
-  {
-   "published": "2026-12-15T20:30:00Z",
-   "source": "Yahoo Finance",
-   "title": "TerraFlow pitches new blueprint for power-hungry AI data centers",
-   "link": "https://finance.yahoo.com/technology/ai/articles/terraflow-pitches-blueprint-power-hungry-203000035.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-15T20:28:45Z",
-   "source": "CNBC",
-   "title": "IRS staffing shortages limit in-person help for taxpayers, federal watchdog says",
-   "link": "https://www.cnbc.com/2026/12/15/irs-taxpayer-assistance-centers-staffing-shortages.html"
-  },
-  {
-   "published": "2026-12-15T20:26:28Z",
-   "source": "Decrypt",
-   "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
-   "link": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips"
-  },
-  {
-   "published": "2026-12-15T20:26:28Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
-   "link": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-15T20:25:57Z",
-   "source": "CNBC",
-   "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
-   "link": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html"
-  },
-  {
-   "published": "2026-12-15T20:10:10Z",
-   "source": "CNBC",
-   "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
-   "link": "https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html"
-  },
-  {
-   "published": "2026-12-15T20:09:42Z",
-   "source": "Yahoo Finance",
-   "title": "iPhone owners have until 21 December to claim share of $250m Siri settlement",
-   "link": "https://www.independent.co.uk/tech/iphone-16-lawsuit-settlement-siri-apple-b3103378.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-15T20:07:50Z",
-   "source": "Yahoo Finance",
-   "title": "US, China AI Regulation Should be Done for 'Global Good,' Says Stephanie Murphy",
-   "link": "https://finance.yahoo.com/video/us-china-ai-regulation-done-200750106.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-15T19:59:07Z",
-   "source": "Yahoo Finance",
-   "title": "Stock Market Today: Dow Drops 600 Points On Hawkish Fed Talk; Pfizer Hit By Patent Cliff (Live Coverage)",
-   "link": "https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow-drops.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-15T19:55:58Z",
-   "source": "CNBC",
-   "title": "How falling oil prices can take pressure off the Fed and help stocks",
-   "link": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html"
-  },
-  {
-   "published": "2026-12-15T19:52:00Z",
-   "source": "Yahoo Finance",
-   "title": "Beyond Big Tech: Investment Opportunities for 2027",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/beyond-big-tech-investment-opportunities-195200786.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-15T19:37:12Z",
+   "published": "2026-12-15T21:48:51Z",
    "source": "CNBC",
    "title": "People from all walks of life are using AI more than ever before, CNBC survey finds",
    "link": "https://www.cnbc.com/2026/12/15/ai-usage-survey.html"
+  },
+  {
+   "published": "2026-12-15T21:47:40Z",
+   "source": "Cointelegraph",
+   "title": "WisdomTree secures SEC relief for tokenized ETF shares",
+   "link": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-15T21:46:32Z",
+   "source": "CNBC",
+   "title": "H&R Block to pay $5 million in refunds in free tax filing settlement",
+   "link": "https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html"
+  },
+  {
+   "published": "2026-12-15T21:45:04Z",
+   "source": "Yahoo Finance",
+   "title": "Here's Why Apple (AAPL) Fell More Than Broader Market",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-apple-aapl-fell-214504432.html?.tsrc=rss"
   }
  ]
 }
