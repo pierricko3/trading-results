@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T13:55:48Z",
+ "generated_at": "2026-12-17T16:00:35Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.29,
   "cash": 96.29,
   "perf_pct": -0.0371,
-  "bench_pct": -0.2767,
+  "bench_pct": -0.2623,
   "drawdown": 0.0394,
   "halted": false,
   "trade_count": 14
@@ -16,55 +16,57 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 45555.02,
+   "price": 45539.41,
    "trend": "neutre",
-   "score": 0.048,
-   "news_score": 0.36,
-   "news_conf": 0.356,
-   "tech_score": -0.051,
+   "score": 0.004,
+   "news_score": 0.18,
+   "news_conf": 0.298,
+   "tech_score": -0.057,
    "in_position": false,
    "patterns": []
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1444.57,
+   "price": 1467.74,
    "trend": "neutre",
-   "score": 0.008,
-   "news_score": 0.169,
-   "news_conf": 0.264,
-   "tech_score": -0.038,
+   "score": -0.013,
+   "news_score": -0.04,
+   "news_conf": 0.192,
+   "tech_score": -0.02,
    "in_position": false,
    "patterns": []
   },
   {
    "symbol": "SOL/USDT",
-   "price": 57.02,
+   "price": 57.17,
    "trend": "neutre",
-   "score": 0.017,
-   "news_score": 0.17,
-   "news_conf": 0.264,
-   "tech_score": -0.016,
+   "score": -0.012,
+   "news_score": -0.04,
+   "news_conf": 0.192,
+   "tech_score": -0.018,
    "in_position": false,
-   "patterns": []
+   "patterns": [
+    "Doji (indécision)"
+   ]
   },
   {
    "symbol": "NVDA",
-   "price": 123.05999755859375,
+   "price": 133.9199981689453,
    "trend": "baissière",
-   "score": -0.196,
-   "news_score": 0.373,
-   "news_conf": 0.472,
+   "score": -0.178,
+   "news_score": 0.437,
+   "news_conf": 0.476,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": []
   },
   {
    "symbol": "AAPL",
-   "price": 326.489990234375,
+   "price": 326.8299865722656,
    "trend": "neutre",
-   "score": 0.086,
-   "news_score": 0.453,
-   "news_conf": 0.538,
+   "score": 0.075,
+   "news_score": 0.393,
+   "news_conf": 0.569,
    "tech_score": -0.108,
    "in_position": false,
    "patterns": [
@@ -74,11 +76,11 @@
   },
   {
    "symbol": "SPY",
-   "price": 696.0900268554688,
+   "price": 712.0800170898438,
    "trend": "baissière",
-   "score": -0.153,
-   "news_score": 0.452,
-   "news_conf": 0.549,
+   "score": -0.367,
+   "news_score": -0.274,
+   "news_conf": 0.514,
    "tech_score": -0.644,
    "in_position": false,
    "patterns": [
@@ -202,11 +204,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1796745630,
-   96.85,
-   74.79
-  ],
   [
    1796760030,
    96.85,
@@ -651,6 +648,11 @@
    1797515743,
    96.29,
    72.33
+  ],
+  [
+   1797523230,
+   96.29,
+   73.77
   ]
  ],
  "last_directive": {
@@ -664,7 +666,7 @@
    "value": 8,
    "label": "Extreme Fear"
   },
-  "vix": 22.2
+  "vix": 21.18
  },
  "indicator_stress": "",
  "directive_track_record": {
@@ -792,184 +794,184 @@
  },
  "headlines": [
   {
-   "published": "2026-12-17T13:53:21Z",
+   "published": "2026-12-17T15:55:22Z",
    "source": "CNBC",
-   "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
-   "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html"
-  },
-  {
-   "published": "2026-12-17T13:51:23Z",
-   "source": "CNBC",
-   "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-   "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html"
-  },
-  {
-   "published": "2026-12-17T13:49:17Z",
-   "source": "CNBC",
-   "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
-   "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
-  },
-  {
-   "published": "2026-12-17T13:38:43Z",
-   "source": "Yahoo Finance",
-   "title": "NVDA Rallies Ahead Of Lutnick Testimony — Yardeni Research Flags Unresolved Risks Around China, Chip Rentals",
-   "link": "https://stocktwits.com/news-articles/markets/equity/nvda-rallies-ahead-of-lutnick-testimony-yardeni-research-flags-unresolved-risks-around-china-chip-rentals/cNdcKf5Ra2h?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T13:36:46Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia and other chipmaker stocks gain as investors eye Lutnick hearing, Micron earnings",
-   "link": "https://finance.yahoo.com/markets/article/nvidia-and-other-chipmaker-stocks-gain-as-investors-eye-lutnick-hearing-micron-earnings-133646597.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T13:35:02Z",
-   "source": "Yahoo Finance",
-   "title": "This Utility Is Raising Its Dividend 7% in 2027, Nearly Double the Pace of Others. The Reason Is Oracle and Google.",
-   "link": "https://www.fool.com/investing/2026/12/17/this-utility-is-raising-its-dividend-7-in-2027-nearly-double-the-pace-of-others-the-reason-is-oracle-and-google/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T13:29:38Z",
-   "source": "Yahoo Finance",
-   "title": "Could A Strong Dollar Cost Apple $16 Billion?",
-   "link": "https://www.trefis.com/stock/aapl/articles/635648/could-a-strong-dollar-cost-apple-16-billion/2026-12-17?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T13:29:12Z",
-   "source": "Yahoo Finance",
-   "title": "NVIDIA and Broadcom: two AI growth stocks compared",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-broadcom-two-ai-growth-132912051.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T13:27:23Z",
-   "source": "CNBC",
-   "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
+   "title": "House votes to override Trump veto of Epstein files bill",
    "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
   },
   {
-   "published": "2026-12-17T13:22:18Z",
+   "published": "2026-12-17T15:52:39Z",
+   "source": "Yahoo Finance",
+   "title": "Rigetti Soars 6% as Quantum Stocks Ride Chip Rally",
+   "link": "https://www.tikr.com/blog/rigetti-soars-6-as-quantum-stocks-ride-chip-rally?ref=yahoofinance&tlnk=yf-261217-hqr648h2&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T15:52:00Z",
+   "source": "Yahoo Finance",
+   "title": "Lutnick on Jensen Huang Relationship: ‘I Wanted to Make Him Feel Good’",
+   "link": "https://finance.yahoo.com/video/lutnick-jensen-huang-relationship-wanted-155200266.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T15:50:28Z",
+   "source": "Yahoo Finance",
+   "title": "Why I'm Still Short Oracle After the Rally",
+   "link": "https://www.fool.com/investing/2026/12/17/why-im-still-short-oracle-after-the-rally/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T15:50:01Z",
+   "source": "Yahoo Finance",
+   "title": "Battered Broadcom Stock Looks Like a Buy on Custom Chip Boom",
+   "link": "https://www.fool.com/investing/2026/12/17/battered-broadcom-stock-looks-like-a-buy-on-custom-chip-boom/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T15:48:54Z",
+   "source": "Yahoo Finance",
+   "title": "Sen. Kennedy presses Lutnick on China's reliance on Nvidia chips",
+   "link": "https://finance.yahoo.com/video/sen-kennedy-presses-lutnick-on-chinas-reliance-on-nvidia-chips-154854063.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T15:47:00Z",
+   "source": "Yahoo Finance",
+   "title": "PQShield extends early access to PQInsight, due to unprecedented demand for enterprise post-quantum cryptographic resilience",
+   "link": "https://finance.yahoo.com/technology/ai/articles/pqshield-extends-early-access-pqinsight-154700542.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T15:41:50Z",
+   "source": "Yahoo Finance",
+   "title": "XLK, QQQ And VOO: Count The Stocks, Not Funds",
+   "link": "https://www.trefis.com/stock/xlk/articles/635536/voo-qqq-and-xlk-do-you-own-816-000-of-the-same-three-stocks/2026-12-17?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T15:40:36Z",
    "source": "CNBC",
-   "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
-   "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html"
+   "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+   "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html"
   },
   {
-   "published": "2026-12-17T13:21:01Z",
+   "published": "2026-12-17T15:37:43Z",
    "source": "Yahoo Finance",
-   "title": "Here's the Biggest Supply Shortage SpaceX Needs to Worry About in 2027 (Hint: It's Not Chips or Power)",
-   "link": "https://www.fool.com/investing/2026/12/17/biggest-supply-shortage-spacex-needs-worry-about-2027-hint-not-chips-power/?.tsrc=rss"
+   "title": "What the Pentagon's Reported Waiver Plan Means for MP Materials and USA Rare Earth",
+   "link": "https://www.fool.com/investing/2026/12/17/what-the-pentagon-s-reported-waiver-plan-means-for-mp-materials-and-usa-rare-earth/?.tsrc=rss"
   },
   {
-   "published": "2026-12-17T13:20:38Z",
-   "source": "Cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-17T13:18:56Z",
+   "published": "2026-12-17T15:37:02Z",
    "source": "Yahoo Finance",
-   "title": "IREN Deploys First Managed Kubernetes Cluster at Mackenzie Data Centre in Canada",
-   "link": "https://investorshub.advfn.com/market-news/article/42081/iren-deploys-first-managed-kubernetes-cluster-at-mackenzie-data-centre-in-canada?.tsrc=rss"
+   "title": "Cathie Wood Hasn't Bought Nvidia Stock Since Nov. 9; When Will She Stop Selling?",
+   "link": "https://www.fool.com/investing/2026/12/17/cathie-wood-hasn-t-bought-nvidia-stock-since-nov-9-when-will-she-stop-selling/?.tsrc=rss"
   },
   {
-   "published": "2026-12-17T13:15:01Z",
+   "published": "2026-12-17T15:37:02Z",
    "source": "Yahoo Finance",
-   "title": "Prediction: Apple Stock Will Be Worth This Much by the End of 2027",
-   "link": "https://www.fool.com/investing/2026/12/17/prediction-apple-stock-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss"
+   "title": "GM Joins the Nasdaq-100 on Monday. Here’s Why I’m Still Buying in 2027.",
+   "link": "https://www.fool.com/investing/2026/12/17/gm-joins-the-nasdaq-100-on-monday-here-s-why-i-m-still-buying-in-2027/?.tsrc=rss"
   },
   {
-   "published": "2026-12-17T13:15:00Z",
+   "published": "2026-12-17T15:36:48Z",
    "source": "Yahoo Finance",
-   "title": "Inuvo Expands Commercial Reach Through Agreement with Alchemy Network",
-   "link": "https://finance.yahoo.com/media-advertising/articles/inuvo-expands-commercial-reach-agreement-131500226.html?.tsrc=rss"
+   "title": "If the AI Boom Holds, 2028 Capex Gets “Revised to 2 Trillion,” per Sonu Varghese. Nvidia Needs That Case",
+   "link": "https://www.tikr.com/blog/if-the-ai-boom-holds-2028-capex-gets-revised-to-2-trillion-per-sonu-varghese-nvidia-needs-that-case?ref=yahoofinance&tlnk=yf-261217-68hqxvpv&.tsrc=rss"
   },
   {
-   "published": "2026-12-17T13:13:17Z",
-   "source": "Cointelegraph",
-   "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-   "link": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-17T13:13:11Z",
+   "published": "2026-12-17T15:35:41Z",
    "source": "Yahoo Finance",
-   "title": "Premarket movers: CarMax jumps; Lennar, MillerKnoll fall",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-carmax-jumps-lennar-131311768.html?.tsrc=rss"
+   "title": "CoreWeave Soars 9%, Nebius Up 10% on Anthropic’s $17 Billion Nvidia Chip Hunt",
+   "link": "https://www.tikr.com/blog/coreweave-soars-9-nebius-up-10-on-anthropics-17-billion-nvidia-chip-hunt?ref=yahoofinance&tlnk=yf-261217-wcpqphq2&.tsrc=rss"
   },
   {
-   "published": "2026-12-17T13:12:28Z",
+   "published": "2026-12-17T15:35:00Z",
    "source": "Yahoo Finance",
-   "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
-   "link": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures-rise-with.html?.tsrc=rss"
+   "title": "Sen. Kennedy: ‘So President Biden Ate Your Homework?’",
+   "link": "https://finance.yahoo.com/video/sen-kennedy-president-biden-ate-153500925.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-17T13:11:58Z",
+   "published": "2026-12-17T15:32:04Z",
+   "source": "Yahoo Finance",
+   "title": "Marvell Soars 7% as Chip Rally Extends Into Second Day Before Micron Earnings",
+   "link": "https://www.tikr.com/blog/marvell-soars-7-as-chip-rally-extends-into-second-day-before-micron-earnings?ref=yahoofinance&tlnk=yf-261217-j4h64jph&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T15:31:25Z",
+   "source": "Yahoo Finance",
+   "title": "Super Micro Soars 7%, Dell Up 7% as Anthropic Eyes $17 Billion for Nvidia Chips",
+   "link": "https://www.tikr.com/blog/super-micro-soars-7-dell-up-7-as-anthropic-eyes-17-billion-for-nvidia-chips?ref=yahoofinance&tlnk=yf-261217-hprmfmxf&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T15:30:43Z",
    "source": "CNBC",
    "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
    "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html"
   },
   {
-   "published": "2026-12-17T13:09:57Z",
+   "published": "2026-12-17T15:29:00Z",
    "source": "Yahoo Finance",
-   "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Thursday as Technology Shares Rebound",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-130957753.html?.tsrc=rss"
+   "title": "Personal Health Records Software Market Forecast to Grow from $10.56 Billion (2026) to $16.47 Billion by 2031, Profiling Epic Systems, Oracle Health, Apple & 15 Other Key Players",
+   "link": "https://finance.yahoo.com/healthcare/articles/personal-health-records-software-market-152900205.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-17T13:06:02Z",
+   "published": "2026-12-17T15:27:34Z",
+   "source": "Decrypt",
+   "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+   "link": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography"
+  },
+  {
+   "published": "2026-12-17T15:19:19Z",
+   "source": "Yahoo Finance",
+   "title": "Micron stock gains after unveiling $25 billion investment in New York manufacturing",
+   "link": "https://finance.yahoo.com/markets/stocks/article/micron-stock-gains-after-unveiling-25-billion-investment-in-new-york-manufacturing-151919320.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T15:17:30Z",
+   "source": "Yahoo Finance",
+   "title": "Apple’s Lead Over Alphabet Just Hit a Record $1.7 Trillion. Is It the Safest Big Tech Stock for 2027?",
+   "link": "https://247wallst.com/investing/2026/12/17/apples-lead-over-alphabet-just-hit-a-record-1-7-trillion-is-it-the-safest-big-tech-stock-for-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T15:16:37Z",
+   "source": "Yahoo Finance",
+   "title": "Retirees Who Thought Three Index Funds Made Them Bulletproof Just Triple-Dipped Into Two Stocks in Free Fall",
+   "link": "https://247wallst.com/investing/2026/12/17/retirees-who-thought-three-index-funds-made-them-bulletproof-just-triple-dipped-into-two-stocks-in-free-fall/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T15:11:08Z",
    "source": "CNBC",
-   "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
-   "link": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html"
+   "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+   "link": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html"
   },
   {
-   "published": "2026-12-17T13:04:09Z",
+   "published": "2026-12-17T15:09:51Z",
+   "source": "CNBC",
+   "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+   "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+  },
+  {
+   "published": "2026-12-17T15:08:21Z",
+   "source": "CNBC",
+   "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
+   "link": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html"
+  },
+  {
+   "published": "2026-12-17T15:08:01Z",
    "source": "Yahoo Finance",
-   "title": "Qualcomm Is Caught Between Patent Cash and a Smartphone Slump. Buy, Sell, or Hold the Stock?",
-   "link": "https://247wallst.com/investing/2026/12/17/qualcomm-is-caught-between-patent-cash-and-a-smartphone-slump-buy-sell-or-hold-the-stock/?.tsrc=rss"
+   "title": "OpenAI’s Skydive Is “the Biggest New Feature” in AI Since ChatGPT, per Mark Gurman. That’s a Big Risk for Apple",
+   "link": "https://www.tikr.com/blog/openais-skydive-is-the-biggest-new-feature-in-ai-since-chatgpt-per-mark-gurman-thats-a-big-risk-for-apple?ref=yahoofinance&tlnk=yf-261217-2qrmqq3c&.tsrc=rss"
   },
   {
-   "published": "2026-12-17T13:03:45Z",
+   "published": "2026-12-17T15:04:28Z",
+   "source": "CNBC",
+   "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
+   "link": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html"
+  },
+  {
+   "published": "2026-12-17T15:03:00Z",
    "source": "Yahoo Finance",
-   "title": "Amazon Picks STMicro to Supply Laser Chips for Its AI Data Centers",
-   "link": "https://247wallst.com/investing/2026/12/17/amazon-picks-stmicro-to-supply-laser-chips-for-its-ai-data-centers/?.tsrc=rss"
+   "title": "Mobile Speech Recognition Software - Global Strategic Business Report 2026: Capitalize on 4X Growth to $23.6M by 2032 as Amazon, Apple, Google, Microsoft and Baidu Battle for AI Voice Dominance",
+   "link": "https://finance.yahoo.com/technology/ai/articles/mobile-speech-recognition-software-global-150300652.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-17T13:02:01Z",
+   "published": "2026-12-17T15:00:58Z",
    "source": "Yahoo Finance",
-   "title": "Prediction: $10,000 in MercadoLibre Stock Will Be Worth This Much in 2031",
-   "link": "https://www.fool.com/investing/2026/12/17/prediction-usd10-000-in-mercadolibre-stock-will-be-worth-this-much-in-2031/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T13:00:26Z",
-   "source": "Yahoo Finance",
-   "title": "Tokens Will Drive AI Stocks Forward Or Derail Them. What Investors Should Know.",
-   "link": "https://finance.yahoo.com/m/5ae1c472-e7c2-3e7e-a5ad-82db683d7ab8/tokens-will-drive-ai-stocks.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T13:00:00Z",
-   "source": "Cointelegraph",
-   "title": "Tokenized stocks find an unlikely growth engine in memecoins",
-   "link": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-17T13:00:00Z",
-   "source": "Yahoo Finance",
-   "title": "Cerence AI Advances In-Vehicle Voice and Vision Experiences with an AI Box Built on NVIDIA",
-   "link": "https://finance.yahoo.com/technology/ai/articles/cerence-ai-advances-vehicle-voice-130000789.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T13:00:00Z",
-   "source": "Yahoo Finance",
-   "title": "QTREX Among Eight Companies Forming Israel’s Cryogenics Consortium for Quantum Computing",
-   "link": "https://finance.yahoo.com/technology/ai/articles/qtrex-among-eight-companies-forming-130000414.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T13:00:00Z",
-   "source": "Yahoo Finance",
-   "title": "What Is Driving Everpure Stock Higher?",
-   "link": "https://www.trefis.com/stock/p/articles/635891/what-is-driving-everpure-stock-higher/2026-12-17?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T12:59:37Z",
-   "source": "Yahoo Finance",
-   "title": "US Equity Futures Rise Pre-Bell as Tech Stocks Continue Rally",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-125937152.html?.tsrc=rss"
+   "title": "2022 Broke the Rule That Bonds Protect You When Stocks Fall. Here’s What Gold Did That Year.",
+   "link": "https://247wallst.com/personal-finance/2026/12/17/2022-broke-the-rule-that-bonds-protect-you-when-stocks-fall-heres-what-gold-did-that-year/?.tsrc=rss"
   }
  ]
 }
