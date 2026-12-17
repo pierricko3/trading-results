@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T04:00:34Z",
+ "generated_at": "2026-12-17T05:55:47Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.29,
   "cash": 96.29,
   "perf_pct": -0.0371,
-  "bench_pct": -0.2838,
+  "bench_pct": -0.2833,
   "drawdown": 0.0394,
   "halted": false,
   "trade_count": 14
@@ -16,22 +16,22 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 45117.52,
+   "price": 45083.06,
    "trend": "baissière",
-   "score": -0.345,
-   "news_score": -0.487,
-   "news_conf": 0.298,
+   "score": -0.332,
+   "news_score": -0.368,
+   "news_conf": 0.329,
    "tech_score": -0.59,
    "in_position": false,
    "patterns": []
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1398.02,
+   "price": 1402.96,
    "trend": "baissière",
-   "score": -0.34,
-   "news_score": -0.541,
-   "news_conf": 0.264,
+   "score": -0.329,
+   "news_score": -0.396,
+   "news_conf": 0.312,
    "tech_score": -0.581,
    "in_position": false,
    "patterns": [
@@ -40,11 +40,11 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 55.52,
+   "price": 55.63,
    "trend": "baissière",
-   "score": -0.329,
-   "news_score": -0.533,
-   "news_conf": 0.26,
+   "score": -0.32,
+   "news_score": -0.392,
+   "news_conf": 0.31,
    "tech_score": -0.562,
    "in_position": false,
    "patterns": [
@@ -55,9 +55,9 @@
    "symbol": "NVDA",
    "price": 123.05999755859375,
    "trend": "baissière",
-   "score": -0.346,
-   "news_score": -0.209,
-   "news_conf": 0.466,
+   "score": -0.287,
+   "news_score": 0.02,
+   "news_conf": 0.533,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": []
@@ -66,9 +66,9 @@
    "symbol": "AAPL",
    "price": 326.489990234375,
    "trend": "neutre",
-   "score": -0.006,
-   "news_score": 0.137,
-   "news_conf": 0.572,
+   "score": 0.014,
+   "news_score": 0.193,
+   "news_conf": 0.586,
    "tech_score": -0.108,
    "in_position": false,
    "patterns": [
@@ -80,9 +80,9 @@
    "symbol": "SPY",
    "price": 696.0900268554688,
    "trend": "baissière",
-   "score": -0.445,
-   "news_score": -0.563,
-   "news_conf": 0.502,
+   "score": -0.375,
+   "news_score": -0.282,
+   "news_conf": 0.551,
    "tech_score": -0.644,
    "in_position": false,
    "patterns": [
@@ -206,11 +206,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1796709044,
-   96.85,
-   75.71
-  ],
   [
    1796716830,
    96.85,
@@ -655,13 +650,18 @@
    1797480030,
    96.29,
    71.62
+  ],
+  [
+   1797486943,
+   96.29,
+   71.67
   ]
  ],
  "last_directive": {
   "regime": "neutral",
   "assets_annotated": 0,
-  "text": "Titres datés du bot (CNBC, Yahoo Finance, Decrypt, Cointelegraph) sans fait concret recoupé par deux domaines ; recherche web sans dates vérifiables. Pas de lecture solide, neutre par prudence. — Aucun fait récent confirmé par deux sources indépendantes datées des dernières 36 h : fichier neutre, au",
-  "received_at": "2026-12-16T20:55:40Z"
+  "text": "Titres datés du bot (CNBC, Yahoo Finance) du 17 déc., chacun de source unique ; recherche web sans dates vérifiables. Pas de lecture solide, neutre par prudence. — Aucun fait récent confirmé par deux sources indépendantes : fichier neutre, aucune annotation d'actif. · Titres datés du 17 déc. (source",
+  "received_at": "2026-12-17T05:55:43Z"
  },
  "indicators": {
   "fear_greed": {
@@ -796,6 +796,78 @@
  },
  "headlines": [
   {
+   "published": "2026-12-17T05:45:20Z",
+   "source": "Yahoo Finance",
+   "title": "Anthropic in talks to buy $17 bln Nvidia chips- Bloomberg",
+   "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-talks-buy-17-bln-054520701.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T05:20:02Z",
+   "source": "Yahoo Finance",
+   "title": "The Big Short's Michael Burry Just Went Long Nvidia. Should You Buy the AI Stock Now?",
+   "link": "https://www.fool.com/investing/2026/12/17/the-big-short-s-michael-burry-just-went-long-nvidia-should-you-buy-the-ai-stock-now/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T05:14:29Z",
+   "source": "Cointelegraph",
+   "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
+   "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-17T05:07:40Z",
+   "source": "CNBC",
+   "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+   "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html"
+  },
+  {
+   "published": "2026-12-17T04:50:02Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia Stock Has Dropped 48%. Is it Time to Buy?",
+   "link": "https://www.fool.com/investing/2026/12/16/nvidia-stock-has-dropped-48-is-it-time-to-buy/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T04:41:06Z",
+   "source": "Yahoo Finance",
+   "title": "SanDisk (SNDK) Is Turning Heads Again. Here’s Why",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-turning-heads-again-044106420.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T04:30:04Z",
+   "source": "Yahoo Finance",
+   "title": "EXCLUSIVE: China's AI Chips Are 2 Years Behind Nvidia, but Its Models Trail the US by Just 2-4 Months: Counterpoint",
+   "link": "https://finance.yahoo.com/technology/ai/articles/exclusive-chinas-ai-chips-2-043004294.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T04:25:29Z",
+   "source": "Yahoo Finance",
+   "title": "Cerebras (CBRS) Shares Take Off 17% as Analyst Goes Bullish",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cerebras-cbrs-shares-off-17-042529789.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T04:19:00Z",
+   "source": "Yahoo Finance",
+   "title": "A 44-Year-Old Put $50,000 Into Gold in January 2000, When It Cost $281.50 an Ounce. Now 71, She Has More Than $600,000 and Beat the S&P 500",
+   "link": "https://247wallst.com/personal-finance/2026/12/16/a-44-year-old-put-50000-into-gold-in-january-2000-when-it-cost-281-50-an-ounce-now-71-she-has-more-than-600000-and-beat-the-sp-500/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T04:08:31Z",
+   "source": "Yahoo Finance",
+   "title": "NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations Emerge",
+   "link": "https://stocktwits.com/news-articles/markets/equity/nvda-china-chip-sales-bessent-export-approvals/cNdc25URach?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T04:07:43Z",
+   "source": "Yahoo Finance",
+   "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
+   "link": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures-rise-with.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T04:00:00Z",
+   "source": "Yahoo Finance",
+   "title": "Coinbase takes on Wall Street with stock perpetuals",
+   "link": "https://finance.yahoo.com/video/coinbase-takes-wall-street-stock-040000340.html?.tsrc=rss"
+  },
+  {
    "published": "2026-12-17T03:52:12Z",
    "source": "CNBC",
    "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
@@ -824,12 +896,6 @@
    "source": "Yahoo Finance",
    "title": "Michael Burry Calls PLTR A ‘Bubble Stock With A Cult Following’ — Eyes The ‘Other Side’ Of Cathie Wood’s NVDA Sale",
    "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-pltr-bubble-stock-cult-following-other-side-cathie-wood-nvda-sale/cNdcT4ORacX?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T03:30:09Z",
-   "source": "Yahoo Finance",
-   "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
-   "link": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures-rise-with.html?.tsrc=rss"
   },
   {
    "published": "2026-12-17T03:24:18Z",
@@ -880,40 +946,10 @@
    "link": "https://beincrypto.com/micron-earnings-rally-or-sink-stock/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
   },
   {
-   "published": "2026-12-17T02:10:02Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia Finally Filed Its 10-Q. Could It Kickstart a Rally to End 2026?",
-   "link": "https://www.fool.com/investing/2026/12/16/nvidia-finally-filed-its-10-q-could-it-could-kickstart-a-rally-to-end-2026/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T01:57:46Z",
-   "source": "Yahoo Finance",
-   "title": "Jim Cramer Says ‘Get Out Of Nvidia, Get Out Of Micron’ — Picks Elon Musk’s SpaceX As Stock To Own For The Next 10 Years",
-   "link": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-get-out-nvidia-micron-picks-elon-musk-spacex-own-next-10-years/cNdTCNfRace?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T01:49:00Z",
-   "source": "Yahoo Finance",
-   "title": "Elon Musk Went All In on Nvidia, But Now SpaceX Is Reportedly Developing an AI Chip With Broadcom",
-   "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-went-nvidia-now-014900571.html?.tsrc=rss"
-  },
-  {
    "published": "2026-12-17T01:39:29Z",
    "source": "CNBC",
    "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
    "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html"
-  },
-  {
-   "published": "2026-12-17T01:38:01Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia Is Down Nearly 50% From Its High. History Says a $10,000 Investment Made Now Could Be Worth This Much by 2027.",
-   "link": "https://www.fool.com/investing/2026/12/16/nvidia-is-down-nearly-50-from-its-high-history-says-a-usd10-000-investment-made-now-could-be-worth-this-much-by-2027/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T01:35:32Z",
-   "source": "Yahoo Finance",
-   "title": "‘I have Agreed to Allow’: Amazon, Microsoft Get Trump’s Nod to Sign ‘Historic’ White House Super Intelligence Accord",
-   "link": "https://finance.yahoo.com/technology/ai/articles/agreed-allow-amazon-microsoft-trump-013532974.html?.tsrc=rss"
   },
   {
    "published": "2026-12-17T01:34:16Z",
@@ -934,46 +970,10 @@
    "link": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
   },
   {
-   "published": "2026-12-17T01:20:02Z",
-   "source": "Yahoo Finance",
-   "title": "Democrats Will Officially Retake the House and Senate in Less Than 3 Weeks. Here's What History Says the Stock Market Will Do in 2027.",
-   "link": "https://www.fool.com/investing/2026/12/16/democrats-will-officially-retake-the-house-and-senate-in-less-than-3-weeks-here-s-what-history-says-the-stock-market-will-do-in-2027/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T01:20:02Z",
-   "source": "Yahoo Finance",
-   "title": "4 Financial Stocks to Buy That Are Up More Than 10% Since the Stock Market Peaked in October",
-   "link": "https://www.fool.com/investing/2026/12/16/4-financial-stocks-to-buy-that-are-up-more-than-10-since-the-stock-market-peaked-in-october/?.tsrc=rss"
-  },
-  {
    "published": "2026-12-17T01:16:01Z",
    "source": "CNBC",
    "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
    "link": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html"
-  },
-  {
-   "published": "2026-12-17T01:14:18Z",
-   "source": "CNBC",
-   "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
-   "link": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html"
-  },
-  {
-   "published": "2026-12-17T01:12:35Z",
-   "source": "Yahoo Finance",
-   "title": "Why Commerce Secretary Howard Lutnick is central to the Nvidia scandal",
-   "link": "https://www.cnn.com/business/video/commerce-secretary-howard-lutnick-nvidia-scandal?cid=external-feeds_iluminar_yahoo&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T01:05:00Z",
-   "source": "Yahoo Finance",
-   "title": "BTIG's Krinsky Says No S&P 500 Bottom Yet, Eyes 6,600",
-   "link": "https://beincrypto.com/sp-500-bottom-krinsky-6600-target/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T01:03:00Z",
-   "source": "Yahoo Finance",
-   "title": "iPhone 18 shoppers have a Jan. 8 problem with Apple",
-   "link": "https://www.thestreet.com/retail/iphone-18-shoppers-have-a-jan-8-problem-with-apple?.tsrc=rss"
   }
  ]
 }
