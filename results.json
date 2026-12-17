@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T05:55:47Z",
+ "generated_at": "2026-12-17T08:00:34Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.29,
   "cash": 96.29,
   "perf_pct": -0.0371,
-  "bench_pct": -0.2833,
+  "bench_pct": -0.282,
   "drawdown": 0.0394,
   "halted": false,
   "trade_count": 14
@@ -16,48 +16,44 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 45083.06,
+   "price": 45156.11,
    "trend": "baissière",
-   "score": -0.332,
-   "news_score": -0.368,
-   "news_conf": 0.329,
-   "tech_score": -0.59,
+   "score": -0.266,
+   "news_score": -0.059,
+   "news_conf": 0.224,
+   "tech_score": -0.575,
    "in_position": false,
    "patterns": []
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1402.96,
-   "trend": "baissière",
-   "score": -0.329,
-   "news_score": -0.396,
-   "news_conf": 0.312,
-   "tech_score": -0.581,
+   "price": 1406.3,
+   "trend": "neutre",
+   "score": -0.037,
+   "news_score": -0.073,
+   "news_conf": 0.216,
+   "tech_score": -0.064,
    "in_position": false,
-   "patterns": [
-    "Étoile du soir (retournement baissier)"
-   ]
+   "patterns": []
   },
   {
    "symbol": "SOL/USDT",
-   "price": 55.63,
-   "trend": "baissière",
-   "score": -0.32,
-   "news_score": -0.392,
-   "news_conf": 0.31,
-   "tech_score": -0.562,
+   "price": 56.12,
+   "trend": "neutre",
+   "score": -0.024,
+   "news_score": -0.071,
+   "news_conf": 0.215,
+   "tech_score": -0.035,
    "in_position": false,
-   "patterns": [
-    "Étoile du soir (retournement baissier) · volume faible"
-   ]
+   "patterns": []
   },
   {
    "symbol": "NVDA",
    "price": 123.05999755859375,
    "trend": "baissière",
-   "score": -0.287,
-   "news_score": 0.02,
-   "news_conf": 0.533,
+   "score": -0.259,
+   "news_score": 0.135,
+   "news_conf": 0.447,
    "tech_score": -0.65,
    "in_position": false,
    "patterns": []
@@ -66,9 +62,9 @@
    "symbol": "AAPL",
    "price": 326.489990234375,
    "trend": "neutre",
-   "score": 0.014,
-   "news_score": 0.193,
-   "news_conf": 0.586,
+   "score": 0.081,
+   "news_score": 0.397,
+   "news_conf": 0.593,
    "tech_score": -0.108,
    "in_position": false,
    "patterns": [
@@ -80,9 +76,9 @@
    "symbol": "SPY",
    "price": 696.0900268554688,
    "trend": "baissière",
-   "score": -0.375,
-   "news_score": -0.282,
-   "news_conf": 0.551,
+   "score": -0.259,
+   "news_score": 0.109,
+   "news_conf": 0.516,
    "tech_score": -0.644,
    "in_position": false,
    "patterns": [
@@ -206,11 +202,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1796716830,
-   96.85,
-   75.5
-  ],
   [
    1796731230,
    96.85,
@@ -655,6 +646,11 @@
    1797486943,
    96.29,
    71.67
+  ],
+  [
+   1797494430,
+   96.29,
+   71.8
   ]
  ],
  "last_directive": {
@@ -796,6 +792,72 @@
  },
  "headlines": [
   {
+   "published": "2026-12-17T07:29:23Z",
+   "source": "CNBC",
+   "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
+   "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
+  },
+  {
+   "published": "2026-12-17T07:20:02Z",
+   "source": "Yahoo Finance",
+   "title": "Nscale Just Paused a $45 Billion Anthropic Data Center While It Looks for Financing. Here's What That Means for Nvidia.",
+   "link": "https://www.fool.com/investing/2026/12/17/nscale-just-paused-an-anthropic-data-center-while-it-looks-for-financing-here-s-what-that-means-for-nvidia/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T06:42:02Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027.",
+   "link": "https://www.fool.com/investing/2026/12/17/nvidia-stock-is-down-49-from-its-high-history-suggests-a-usd5-000-investment-made-now-could-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T06:32:02Z",
+   "source": "Yahoo Finance",
+   "title": "Tech firms resume market gains on fresh AI-linked investor optimism",
+   "link": "https://www.euronews.com/2026/12/17/tech-firms-resume-market-gains-on-fresh-ai-linked-investor-optimism?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T06:28:02Z",
+   "source": "Yahoo Finance",
+   "title": "Should You Buy Rocket Lab Stock Now That Its Iridium Deal Has Cleared Its Last Regulatory Hurdle?",
+   "link": "https://www.fool.com/investing/2026/12/17/should-you-buy-rocket-lab-stock-now-that-its-iridium-deal-has-cleared-its-last-regulatory-hurdle/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T06:15:13Z",
+   "source": "Yahoo Finance",
+   "title": "Micron (MU) Stock Could Trade At A Discount On Cash Flow",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-stock-could-trade-061513430.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T06:00:01Z",
+   "source": "CNBC",
+   "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+   "link": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html"
+  },
+  {
+   "published": "2026-12-17T06:00:00Z",
+   "source": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-17T05:51:58Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia chip deal beneficiaries: TSMC, SK Hynix and memory suppliers",
+   "link": "https://finance.yahoo.com/technology/articles/nvidia-chip-deal-beneficiaries-tsmc-055158994.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T05:50:02Z",
+   "source": "Yahoo Finance",
+   "title": "Prediction: This Will Be the Worst-Performing Magnificent Seven Stock in 2027",
+   "link": "https://www.fool.com/investing/2026/12/17/prediction-this-will-be-the-worst-performing-magnificent-seven-stock-in-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T05:48:00Z",
+   "source": "Yahoo Finance",
+   "title": "$200 Million Nvidia Chip Heist: California Police Recover Two Stolen Trailers, FBI Probes National Security Risks",
+   "link": "https://finance.yahoo.com/technology/articles/200-million-nvidia-chip-heist-054800537.html?.tsrc=rss"
+  },
+  {
    "published": "2026-12-17T05:45:20Z",
    "source": "Yahoo Finance",
    "title": "Anthropic in talks to buy $17 bln Nvidia chips- Bloomberg",
@@ -892,24 +954,6 @@
    "link": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html"
   },
   {
-   "published": "2026-12-17T03:33:53Z",
-   "source": "Yahoo Finance",
-   "title": "Michael Burry Calls PLTR A ‘Bubble Stock With A Cult Following’ — Eyes The ‘Other Side’ Of Cathie Wood’s NVDA Sale",
-   "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-pltr-bubble-stock-cult-following-other-side-cathie-wood-nvda-sale/cNdcT4ORacX?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T03:24:18Z",
-   "source": "Yahoo Finance",
-   "title": "Tesla Shareholders Allege Musk Diverted $500 Million of Nvidia Chips to X and xAI. Now SpaceX Has an AI Unit That Brought In $7.56 Billion in the Third Quarter",
-   "link": "https://247wallst.com/investing/2026/12/16/tesla-shareholders-allege-musk-diverted-500-million-of-nvidia-chips-to-x-and-xai-now-spacex-has-an-ai-unit-that-brought-in-7-56-billion-in-the-third-quarter/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T03:08:27Z",
-   "source": "Yahoo Finance",
-   "title": "Cathie Wood’s ARK Invest Loads Up On ABSI Stock For A Second Day, Offloads NVDA, AMZN, META, PLTR, SHOP",
-   "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-absi-stock-for-a-second-day-offloads-nvda-amzn-meta-pltr-shop/cNdcRjmRacO?.tsrc=rss"
-  },
-  {
    "published": "2026-12-17T03:03:02Z",
    "source": "Yahoo Finance",
    "title": "Apple Just Picked Micron to Make Memory Chips in Virginia. Here's What the Deal Is Actually Worth to Micron Stock.",
@@ -922,58 +966,10 @@
    "link": "https://247wallst.com/investing/2026/12/16/tim-cook-promised-to-put-apples-tariff-refunds-into-american-manufacturing-now-apple-is-committing-8-5-billion-to-micron-for-memory-made-in-virginia/?.tsrc=rss"
   },
   {
-   "published": "2026-12-17T02:22:03Z",
-   "source": "Yahoo Finance",
-   "title": "Amazon, Microsoft Join Google, Meta In Trump’s AI Safety Pact: What It Means For Big Tech",
-   "link": "https://stocktwits.com/news-articles/markets/equity/amazon-microsoft-join-google-meta-in-trump-s-ai-safety-pact-what-it-means-for-big-tech/cNdcG9KRacB?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T02:21:52Z",
-   "source": "Yahoo Finance",
-   "title": "Can The Santa Claus Rally Survive AI Spending Fears? Dan Niles Points To Micron As The Next Test",
-   "link": "https://stocktwits.com/news-articles/markets/equity/dan-niles-santa-claus-rally-micron-earnings-orcl-jabil-ai-spending-2027-outlook/cNdcGBFRacJ?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T02:17:00Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia's secret weapon, ASML, is suddenly in trouble",
-   "link": "https://www.thestreet.com/investing/stocks/nvidias-secret-weapon-asml-is-suddenly-in-trouble?.tsrc=rss"
-  },
-  {
    "published": "2026-12-17T02:11:00Z",
    "source": "Yahoo Finance",
    "title": "Micron Stock Jumps 8% on Apple Deal, but Will Earnings Extend Rally or Sink It?",
    "link": "https://beincrypto.com/micron-earnings-rally-or-sink-stock/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T01:39:29Z",
-   "source": "CNBC",
-   "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-   "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html"
-  },
-  {
-   "published": "2026-12-17T01:34:16Z",
-   "source": "CNBC",
-   "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
-   "link": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html"
-  },
-  {
-   "published": "2026-12-17T01:30:05Z",
-   "source": "Yahoo Finance",
-   "title": "Apple, Not Nvidia, Could Trigger Nasdaq 100's 6% Drop Before Christmas, Strategist Warns: 'Eventually the Market Comes for Everyone'",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/apple-not-nvidia-could-trigger-013005855.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T01:22:57Z",
-   "source": "CNBC",
-   "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-   "link": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
-  },
-  {
-   "published": "2026-12-17T01:16:01Z",
-   "source": "CNBC",
-   "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
-   "link": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html"
   }
  ]
 }
