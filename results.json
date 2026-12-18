@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T12:00:34Z",
+ "generated_at": "2026-12-18T13:55:48Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.29,
   "cash": 96.29,
   "perf_pct": -0.0371,
-  "bench_pct": -0.264,
+  "bench_pct": -0.2673,
   "drawdown": 0.0394,
   "halted": false,
   "trade_count": 14
@@ -16,11 +16,11 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 44547.86,
+   "price": 43986.46,
    "trend": "baissière",
-   "score": -0.203,
-   "news_score": 0.118,
-   "news_conf": 0.492,
+   "score": -0.187,
+   "news_score": 0.159,
+   "news_conf": 0.546,
    "tech_score": -0.522,
    "in_position": false,
    "patterns": [
@@ -30,11 +30,11 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1440.59,
+   "price": 1425.61,
    "trend": "neutre",
-   "score": 0.025,
-   "news_score": -0.023,
-   "news_conf": 0.303,
+   "score": 0.05,
+   "news_score": 0.114,
+   "news_conf": 0.332,
    "tech_score": 0.064,
    "in_position": false,
    "patterns": [
@@ -43,11 +43,11 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 55.35,
+   "price": 54.79,
    "trend": "baissière",
-   "score": -0.224,
-   "news_score": 0.007,
-   "news_conf": 0.079,
+   "score": -0.218,
+   "news_score": 0.128,
+   "news_conf": 0.1,
    "tech_score": -0.499,
    "in_position": false,
    "patterns": [
@@ -58,9 +58,9 @@
    "symbol": "NVDA",
    "price": 137.97000122070312,
    "trend": "baissière",
-   "score": -0.166,
-   "news_score": 0.4,
-   "news_conf": 0.537,
+   "score": -0.155,
+   "news_score": 0.414,
+   "news_conf": 0.568,
    "tech_score": -0.631,
    "in_position": false,
    "patterns": []
@@ -69,9 +69,9 @@
    "symbol": "AAPL",
    "price": 328.70001220703125,
    "trend": "baissière",
-   "score": -0.056,
-   "news_score": 0.457,
-   "news_conf": 0.435,
+   "score": -0.006,
+   "news_score": 0.562,
+   "news_conf": 0.517,
    "tech_score": -0.368,
    "in_position": false,
    "patterns": [
@@ -83,9 +83,9 @@
    "symbol": "SPY",
    "price": 719.0900268554688,
    "trend": "neutre",
-   "score": -0.017,
-   "news_score": -0.023,
-   "news_conf": 0.54,
+   "score": 0.018,
+   "news_score": 0.113,
+   "news_conf": 0.45,
    "tech_score": -0.023,
    "in_position": false,
    "patterns": [
@@ -209,11 +209,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1796824245,
-   96.85,
-   76.97
-  ],
   [
    1796832030,
    96.85,
@@ -658,20 +653,25 @@
    1797595230,
    96.29,
    73.6
+  ],
+  [
+   1797602143,
+   96.29,
+   73.27
   ]
  ],
  "last_directive": {
   "regime": "neutral",
   "assets_annotated": 0,
-  "text": "Titres datés du bot (CNBC, Yahoo Finance) du 17-18 déc. : rebond tech/puces mais Micron chute malgré ses résultats, hausse de taux au Japon ; aucun indicateur concret de risk_off. Neutre par prudence. — Aucune annotation d'actif : signaux mixtes et pas de fait directionnel confirmé par deux sources ",
-  "received_at": "2026-12-18T05:55:43Z"
+  "text": "Titres datés du bot (Yahoo Finance, CNBC) du 18 déc. : rebond des puces, Micron en baisse, pétrole Brent près de 90 $ ; aucun indicateur concret de risk_off. Neutre par prudence. — Aucune annotation d'actif : signaux mixtes, pas de fait directionnel confirmé par deux sources indépendantes (NVDA +12 ",
+  "received_at": "2026-12-18T13:55:43Z"
  },
  "indicators": {
   "fear_greed": {
    "value": 10,
    "label": "Extreme Fear"
   },
-  "vix": 20.84
+  "vix": 20.73
  },
  "indicator_stress": "",
  "directive_track_record": {
@@ -799,184 +799,184 @@
  },
  "headlines": [
   {
-   "published": "2026-12-18T11:56:45Z",
+   "published": "2026-12-18T13:49:13Z",
+   "source": "CNBC",
+   "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+   "link": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+  },
+  {
+   "published": "2026-12-18T13:41:33Z",
+   "source": "CNBC",
+   "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+   "link": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html"
+  },
+  {
+   "published": "2026-12-18T13:39:23Z",
+   "source": "CNBC",
+   "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
+   "link": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html"
+  },
+  {
+   "published": "2026-12-18T13:38:46Z",
    "source": "Yahoo Finance",
-   "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia Leads Nasdaq Surge",
+   "title": "Recession Followed 5 Times: S&P 500 After Global Hikes",
+   "link": "https://www.trefis.com/stock/spy/articles/635659/all-four-big-central-banks-raised-rates-within-six-months-a-recession-followed-all-5-times/2026-12-18?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-18T13:36:37Z",
+   "source": "Yahoo Finance",
+   "title": "Democrats Take Congress: The S&P 500's Midterm Record",
+   "link": "https://www.trefis.com/stock/spy/articles/635456/sell-the-s-p-500-before-democrats-take-congress/2026-12-18?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-18T13:33:32Z",
+   "source": "Yahoo Finance",
+   "title": "AMD Stock Jumped 22% Right After Lisa Su’s Planned Sale",
+   "link": "https://247wallst.com/investing/2026/12/18/amd-stock-jumped-22-right-after-lisa-sus-planned-sale/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-18T13:32:14Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia Gains Let A Couple Spend $100,000 Federal Tax-Free",
+   "link": "https://www.trefis.com/stock/vti/articles/635577/how-can-a-couple-spend-100-000-and-pay-no-federal-tax/2026-12-18?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-18T13:32:14Z",
+   "source": "Yahoo Finance",
+   "title": "BND Is Still Below Its August 2020 High",
+   "link": "https://www.trefis.com/stock/bnd/articles/635553/bnd-came-back-from-12-dips-within-16-months-the-13th-is-in-year-seven/2026-12-18?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-18T13:27:50Z",
+   "source": "Yahoo Finance",
+   "title": "What $1 Million In JEPI Paid Over Five Years",
+   "link": "https://www.trefis.com/stock/jepi/articles/635510/1-million-in-jepi-five-years-ago-what-did-it-pay-you/2026-12-18?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-18T13:27:23Z",
+   "source": "Yahoo Finance",
+   "title": "Qualcomm's Latest Layoffs Expose a Bigger AI Challenge",
+   "link": "https://finance.yahoo.com/technology/ai/articles/qualcomms-latest-layoffs-expose-bigger-132723689.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-18T13:26:40Z",
+   "source": "Yahoo Finance",
+   "title": "Why Is Advanced Micro Devices Stock Falling Today?",
+   "link": "https://investorshub.advfn.com/market-news/article/42188/why-is-advanced-micro-devices-stock-falling-today?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-18T13:25:44Z",
+   "source": "Yahoo Finance",
+   "title": "SPY Vs. VOO: The $645 Fee Gap And Taxes",
+   "link": "https://www.trefis.com/stock/spy/articles/635534/1-million-in-spy-should-you-switch-to-voo-and-save-645-a-year/2026-12-18?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-18T13:24:32Z",
+   "source": "CNBC",
+   "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
+   "link": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html"
+  },
+  {
+   "published": "2026-12-18T13:21:49Z",
+   "source": "Yahoo Finance",
+   "title": "Micron's Record Quarter Wasn't Enough",
+   "link": "https://www.fool.com/investing/2026/12/18/microns-record-quarter-wasn-t-enough/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-18T13:20:02Z",
+   "source": "Yahoo Finance",
+   "title": "Prediction: Broadcom Will Become a $5 Trillion Company by 2029. Here’s the Math.",
+   "link": "https://www.fool.com/investing/2026/12/18/prediction-broadcom-will-become-a-usd5-trillion-company-by-2029-here-s-the-math/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-18T13:20:02Z",
+   "source": "Yahoo Finance",
+   "title": "3 Simple Portfolio Moves All Investors Should Make Before 2027",
+   "link": "https://www.fool.com/investing/2026/12/18/3-simple-portfolio-moves-all-investors-should-make-before-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-18T13:18:36Z",
+   "source": "Decrypt",
+   "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
+   "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi"
+  },
+  {
+   "published": "2026-12-18T13:16:55Z",
+   "source": "Yahoo Finance",
+   "title": "VT Gained A Year After 6 Of 9 Dips",
+   "link": "https://www.trefis.com/stock/vt/articles/636194/should-you-buy-vt-s-dip-a-year-later-it-lost-money-3-times-in-9/2026-12-18?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-18T13:15:53Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia and AMD Shares Fall on Micron Warning On Data Center Limits",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-amd-shares-fall-micron-131553244.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-18T13:15:02Z",
+   "source": "CNBC",
+   "title": "Private equity has eyed 401(k)s for years. A new Labor Department rule may help ease access",
+   "link": "https://www.cnbc.com/2026/12/18/private-equity-401k-labor-department-alts-rule.html"
+  },
+  {
+   "published": "2026-12-18T13:15:00Z",
+   "source": "Yahoo Finance",
+   "title": "U.S. Stock Futures Mixed as Micron Earnings Pull Nasdaq Lower",
+   "link": "https://www.wsj.com/finance/stocks/u-s-stock-futures-slip-as-micron-earnings-pull-nasdaq-lower-de3ac9f1?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-18T13:10:17Z",
+   "source": "Yahoo Finance",
+   "title": "SPY Rose 3% Thursday. Most Second Rallies Have Failed",
+   "link": "https://www.trefis.com/stock/spy/articles/636170/stocks-jumped-3-thursday-after-one-failed-rally-the-next-failed-8-of-11-times/2026-12-18?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-18T13:08:11Z",
+   "source": "Yahoo Finance",
+   "title": "Micron's $27 Billion In Deposits Isn't A Stock Floor",
+   "link": "https://www.trefis.com/stock/mu/articles/636178/micron-is-holding-27-billion-of-its-customers-deposits-a-supplier-with-deposits-like-that/2026-12-18?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-18T13:07:43Z",
+   "source": "Decrypt",
+   "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
+   "link": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas"
+  },
+  {
+   "published": "2026-12-18T13:06:05Z",
+   "source": "Yahoo Finance",
+   "title": "Jobless Claims At 1969 Low: The Risk For ITB",
+   "link": "https://www.trefis.com/stock/itb/articles/636208/jobless-claims-at-a-1969-low-home-sales-down-15-in-a-year-which-breaks-first-not-jobs-in-6/2026-12-18?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-18T13:04:25Z",
+   "source": "Yahoo Finance",
+   "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys",
    "link": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-techs-fall.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-18T11:51:24Z",
-   "source": "CNBC",
-   "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
-   "link": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html"
-  },
-  {
-   "published": "2026-12-18T11:50:01Z",
+   "published": "2026-12-18T13:03:57Z",
    "source": "Yahoo Finance",
-   "title": "Could Your Nvidia Investment Double by the End of 2027? Here's What Wall Street Thinks.",
-   "link": "https://www.fool.com/investing/2026/12/18/could-your-nvidia-investment-double-by-the-end-of-2027-here-s-what-wall-street-thinks/?.tsrc=rss"
+   "title": "Trump Vs. Warsh: SPY Owners' Real Risk Is Inflation",
+   "link": "https://www.trefis.com/stock/spy/articles/636206/trump-vs-warsh-stocks-rose-in-3-of-4-past-fights-the-risk-was-inflation/2026-12-18?.tsrc=rss"
   },
   {
-   "published": "2026-12-18T11:44:38Z",
+   "published": "2026-12-18T13:03:12Z",
    "source": "Yahoo Finance",
-   "title": "Social Buzz: Wallstreetbets Stocks Mostly Declining Premarket Friday; Micron Technology, Sandisk to Open Lower",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mostly-114438493.html?.tsrc=rss"
+   "title": "Wells Fargo Sees AMD Stock at $650, Names It a Top 2027 Pick",
+   "link": "https://247wallst.com/investing/2026/12/18/wells-fargo-sees-amd-stock-at-650-names-it-a-top-2027-pick/?.tsrc=rss"
   },
   {
-   "published": "2026-12-18T11:42:38Z",
+   "published": "2026-12-18T12:57:55Z",
    "source": "Yahoo Finance",
-   "title": "Forget Sandisk. Micron Has Apple in Its Corner.",
-   "link": "https://247wallst.com/investing/2026/12/18/forget-sandisk-micron-has-apple-in-its-corner/?.tsrc=rss"
+   "title": "US Equity Futures Mostly Lower Pre-Bell as Tech Stock Rally Halts",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mostly-lower-125755097.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-18T11:40:30Z",
-   "source": "Decrypt",
-   "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-   "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone"
-  },
-  {
-   "published": "2026-12-18T11:40:26Z",
+   "published": "2026-12-18T12:57:33Z",
    "source": "Yahoo Finance",
-   "title": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang should not face charges",
-   "link": "https://www.euronews.com/2026/12/18/nvidia-shares-jump-nearly-12-as-lutnick-says-ceo-jensen-huang-shouldnt-face-charges?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-18T11:40:02Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia vs. Broadcom vs. Micron: Which Is the Best Chip Stock to Buy for 2027?",
-   "link": "https://www.fool.com/investing/2026/12/18/nvidia-vs-broadcom-vs-micron-which-is-the-best-chip-stock-to-buy-for-2027/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-18T11:37:33Z",
-   "source": "Yahoo Finance",
-   "title": "Latest News In AI Chips - Boosting Vehicle AI Performance With Cerence And NVIDIA Technology",
-   "link": "https://finance.yahoo.com/technology/ai/articles/latest-news-ai-chips-boosting-113733129.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-18T11:37:16Z",
-   "source": "Yahoo Finance",
-   "title": "SocGen Warns Fed Could Derail AI Stock Rally in 2027",
-   "link": "https://finance.yahoo.com/technology/ai/articles/socgen-warns-fed-could-derail-113716279.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-18T11:36:18Z",
-   "source": "CNBC",
-   "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-   "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
-  },
-  {
-   "published": "2026-12-18T11:20:01Z",
-   "source": "Yahoo Finance",
-   "title": "What Could Send Broadcom Stock Higher?",
-   "link": "https://www.trefis.com/stock/avgo/articles/636275/what-could-send-broadcom-stock-higher/2026-12-18?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-18T11:18:11Z",
-   "source": "Yahoo Finance",
-   "title": "Oracle Has Disappointed for a Year: Why DBS Still Sees 50% Upside After a Target Cut",
-   "link": "https://www.tikr.com/blog/oracle-has-disappointed-for-a-year-why-dbs-still-sees-50-upside-after-a-target-cut?ref=yahoofinance&tlnk=yf-261218-hjh7c79v&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-18T11:04:35Z",
-   "source": "Yahoo Finance",
-   "title": "“Not That I Know Of”: Trump’s Commerce Chief Clears Jensen Huang, and Nvidia Adds $300 Billion. Is Washington’s Discount Gone?",
-   "link": "https://www.tikr.com/blog/not-that-i-know-of-trumps-commerce-chief-clears-jensen-huang-and-nvidia-adds-300-billion-is-washingtons-discount-gone?ref=yahoofinance&tlnk=yf-261218-368g7m8x&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-18T11:03:17Z",
-   "source": "Cointelegraph",
-   "title": "OKX credits regulated derivatives for its European volume surge",
-   "link": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-18T11:03:01Z",
-   "source": "Yahoo Finance",
-   "title": "Billionaire Bill Ackman Says He’s Still Not Interested in Nvidia After Its Massive Sell-Off. Here’s Why.",
-   "link": "https://www.fool.com/investing/2026/12/18/billionaire-bill-ackman-says-hes-still-not-interested-in-nvidia-after-its-massive-sell-off-heres-why/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-18T11:03:01Z",
-   "source": "Yahoo Finance",
-   "title": "Prediction: This Will Be SoFi’s Stock Price at the End of 2027",
-   "link": "https://www.fool.com/investing/2026/12/18/prediction-this-will-be-sofi-s-stock-price-at-the-end-of-2027/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-18T11:02:59Z",
-   "source": "Yahoo Finance",
-   "title": "MSFT Stock In 2027: Is A Rebound To $625 Realistic?",
-   "link": "https://www.trefis.com/stock/msft/articles/636217/msft-stock-in-2027-is-a-rebound-to-625-realistic/2026-12-18?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-18T11:00:52Z",
-   "source": "Yahoo Finance",
-   "title": "The Real Reason Micron (MU) Stock Is Falling",
-   "link": "https://www.trefis.com/stock/mu/articles/636214/the-real-reason-micron-mu-stock-is-falling/2026-12-18?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-18T11:00:00Z",
-   "source": "Yahoo Finance",
-   "title": "Chip stocks' blistering $1.6 trillion rally has a dot-com echo — here's what history says comes next: Chart of the Day",
-   "link": "https://finance.yahoo.com/technology/article/chip-stocks-blistering-16-trillion-rally-has-a-dot-com-echo--heres-what-history-says-comes-next-chart-of-the-day-110000159.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-18T10:50:02Z",
-   "source": "Yahoo Finance",
-   "title": "The Most Overlooked Risk in the Nasdaq-100 Has Nothing to Do With Technology Stocks",
-   "link": "https://www.fool.com/investing/2026/12/18/most-overlooked-risk-nasdaq-100-nothing-to-do-technology-stocks-qqq/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-18T10:49:26Z",
-   "source": "Yahoo Finance",
-   "title": "The stock market just staged a monster rally. Don't believe the hype",
-   "link": "https://finance.yahoo.com/markets/article/the-stock-market-just-staged-a-monster-rally-dont-believe-the-hype-104926888.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-18T10:48:54Z",
-   "source": "Yahoo Finance",
-   "title": "AI Rebound Lifts Asian Stock Markets",
-   "link": "https://finance.yahoo.com/markets/world-indices/articles/ai-rebound-lifts-asian-stock-104854526.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-18T10:40:56Z",
-   "source": "Yahoo Finance",
-   "title": "Qualcomm Is the Real Loser in Apple’s $8.5 Billion Micron Deal “For Its Own 5G Modems”",
-   "link": "https://www.tikr.com/blog/qualcomm-is-the-real-loser-in-apples-8-5-billion-micron-deal-for-its-own-5g-modems?ref=yahoofinance&tlnk=yf-261218-94p9v585&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-18T10:34:01Z",
-   "source": "CNBC",
-   "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
-   "link": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html"
-  },
-  {
-   "published": "2026-12-18T10:31:02Z",
-   "source": "Decrypt",
-   "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
-   "link": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal"
-  },
-  {
-   "published": "2026-12-18T10:30:00Z",
-   "source": "Yahoo Finance",
-   "title": "UTM vs Parallels on Apple Silicon (2026): Comparing x86 App Compatibility, Windows Setup and File Sharing by Software Experts",
-   "link": "https://finance.yahoo.com/technology/articles/utm-vs-parallels-apple-silicon-103000782.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-18T10:24:01Z",
-   "source": "Yahoo Finance",
-   "title": "Warren Buffett's Successor, Greg Abel, Is Set to Enter 2027 With 47% of Berkshire Hathaway's $338 Billion Portfolio Invested in Just 3 Stocks",
-   "link": "https://www.fool.com/investing/2026/12/18/warren-buffett-successor-greg-abel-set-to-enter-2027-with-47-berkshire-hathaway-portfolio-in-3-stocks/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-18T09:54:19Z",
-   "source": "Cointelegraph",
-   "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-   "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-18T09:25:00Z",
-   "source": "Yahoo Finance",
-   "title": "Bank-led coalition backs CMA plan to challenge Apple Pay dominance",
-   "link": "https://uk.finance.yahoo.com/news/bank-led-coalition-backs-cma-092500943.html?.tsrc=rss"
+   "title": "How Much Nvidia Is Too Much On $3 Million?",
+   "link": "https://www.trefis.com/stock/nvda/articles/635508/how-much-nvidia-is-too-much-if-you-retire-with-3-million/2026-12-18?.tsrc=rss"
   }
  ]
 }
