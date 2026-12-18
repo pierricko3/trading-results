@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T21:30:54Z",
+ "generated_at": "2026-12-18T00:00:34Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 96.29,
   "cash": 96.29,
   "perf_pct": -0.0371,
-  "bench_pct": -0.2525,
+  "bench_pct": -0.2621,
   "drawdown": 0.0394,
   "halted": false,
   "trade_count": 14
@@ -16,72 +16,77 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 46001.04,
-   "trend": "neutre",
-   "score": 0.052,
-   "news_score": 0.241,
-   "news_conf": 0.502,
-   "tech_score": -0.032,
+   "price": 44831.11,
+   "trend": "baissière",
+   "score": -0.242,
+   "news_score": 0.287,
+   "news_conf": 0.551,
+   "tech_score": -0.732,
    "in_position": false,
-   "patterns": []
+   "patterns": [
+    "Avalement baissier · volume faible"
+   ]
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1490.89,
+   "price": 1438.36,
    "trend": "neutre",
-   "score": -0.025,
-   "news_score": -0.224,
-   "news_conf": 0.339,
-   "tech_score": 0.037,
+   "score": -0.14,
+   "news_score": -0.112,
+   "news_conf": 0.409,
+   "tech_score": -0.255,
    "in_position": false,
-   "patterns": []
+   "patterns": [
+    "Avalement baissier"
+   ]
   },
   {
    "symbol": "SOL/USDT",
-   "price": 57.96,
+   "price": 56.12,
    "trend": "neutre",
-   "score": 0.001,
-   "news_score": -0.036,
-   "news_conf": 0.249,
-   "tech_score": 0.014,
+   "score": -0.105,
+   "news_score": 0.107,
+   "news_conf": 0.304,
+   "tech_score": -0.273,
    "in_position": false,
    "patterns": [
-    "Doji (indécision)"
+    "Doji (indécision)",
+    "Avalement baissier"
    ]
   },
   {
    "symbol": "NVDA",
    "price": 137.97000122070312,
    "trend": "baissière",
-   "score": -0.208,
-   "news_score": 0.311,
-   "news_conf": 0.494,
-   "tech_score": -0.65,
+   "score": -0.216,
+   "news_score": 0.227,
+   "news_conf": 0.547,
+   "tech_score": -0.631,
    "in_position": false,
    "patterns": []
   },
   {
    "symbol": "AAPL",
    "price": 328.70001220703125,
-   "trend": "neutre",
-   "score": 0.014,
-   "news_score": 0.192,
-   "news_conf": 0.596,
-   "tech_score": -0.108,
+   "trend": "baissière",
+   "score": -0.063,
+   "news_score": 0.31,
+   "news_conf": 0.598,
+   "tech_score": -0.368,
    "in_position": false,
    "patterns": [
-    "Étoile du soir (retournement baissier)",
-    "Doji (indécision)"
+    "Doji (indécision)",
+    "Avalement haussier"
    ]
   },
   {
    "symbol": "SPY",
    "price": 719.0900268554688,
-   "trend": "baissière",
-   "score": -0.49,
-   "news_score": -0.616,
-   "news_conf": 0.589,
-   "tech_score": -0.644,
+   "trend": "neutre",
+   "score": -0.111,
+   "news_score": -0.308,
+   "news_conf": 0.595,
+   "tech_score": -0.023,
    "in_position": false,
    "patterns": [
     "Marteau inversé (rebond possible)",
@@ -204,11 +209,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1796774430,
-   96.85,
-   75.68
-  ],
   [
    1796788830,
    96.85,
@@ -653,6 +653,11 @@
    1797543049,
    96.29,
    74.75
+  ],
+  [
+   1797552030,
+   96.29,
+   73.79
   ]
  ],
  "last_directive": {
@@ -794,184 +799,184 @@
  },
  "headlines": [
   {
-   "published": "2026-12-17T21:29:23Z",
+   "published": "2026-12-18T00:00:10Z",
    "source": "CNBC",
-   "title": "Micron beats on earnings as revenue more than quadruples",
+   "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+   "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+  },
+  {
+   "published": "2026-12-17T23:50:30Z",
+   "source": "Yahoo Finance",
+   "title": "Dow Jones Futures: Nasdaq, Nvidia Fly As Palantir Leads New Buys; Micron Falls Late On Earnings",
+   "link": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-nasdaq%2C.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T23:33:36Z",
+   "source": "CNBC",
+   "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+   "link": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html"
+  },
+  {
+   "published": "2026-12-17T23:21:06Z",
+   "source": "CNBC",
+   "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
    "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
   },
   {
-   "published": "2026-12-17T21:23:56Z",
+   "published": "2026-12-17T23:20:02Z",
+   "source": "Yahoo Finance",
+   "title": "Is Nvidia Stock a Bargain or a Falling Knife?",
+   "link": "https://www.fool.com/investing/2026/12/17/is-nvidia-stock-a-bargain-or-a-falling-knife/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T23:19:28Z",
+   "source": "Yahoo Finance",
+   "title": "Apollo Stock And The AI Financing Wave What Comes Next",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/apollo-stock-ai-financing-wave-231928391.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T23:19:25Z",
+   "source": "Yahoo Finance",
+   "title": "How Investors Are Reacting To Apple (AAPL) $8.5 Billion Chip Partnership",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-apple-aapl-8-231925046.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T23:17:23Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia Stock Rally Puts These 3 AI Chip Shares Back On The Radar",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-rally-puts-3-231723333.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T23:17:11Z",
+   "source": "Yahoo Finance",
+   "title": "Raydium executive says pairing meme coins with tokenized stocks brought Wall Street to traders without brokerage accounts",
+   "link": "https://www.thestreet.com/crypto/markets/raydium-executive-says-pairing-meme-coins-with-tokenized-stocks-brought-wall-street-to-traders-without-brokerage-accounts?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T23:15:50Z",
+   "source": "CNBC",
+   "title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
+   "link": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html"
+  },
+  {
+   "published": "2026-12-17T23:15:12Z",
+   "source": "CNBC",
+   "title": "FDA approves Novo's next-generation obesity injection, Glemway",
+   "link": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html"
+  },
+  {
+   "published": "2026-12-17T23:14:18Z",
+   "source": "Yahoo Finance",
+   "title": "NVIDIA Executive Sees Robotics Training Budgets Rising as Much as 10-Fold in a Year",
+   "link": "https://www.marketbeat.com/instant-alerts/event-nvidia-executive-sees-robotics-training-budgets-rising-as-much-as-10-fold-in-a-year-2026-12-17/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T23:08:06Z",
+   "source": "Yahoo Finance",
+   "title": "Opinion: Nvidia Has “the Best Chip in the World” at 9.6x Forward Earnings, per David Katz. Time to Buy?",
+   "link": "https://www.tikr.com/blog/opinion-nvidia-has-the-best-chip-in-the-world-at-9-6x-forward-earnings-per-david-katz-time-to-buy?ref=yahoofinance&tlnk=yf-261217-hwf5m5h2&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T23:07:28Z",
+   "source": "Yahoo Finance",
+   "title": "Stock Market Today, Dec. 17: Apple Rises Amid Micron Deal as Tech Stocks Rebound",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-apple-rises-amid-micron-deal-as-tech-stocks-rebound/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T23:05:01Z",
+   "source": "Yahoo Finance",
+   "title": "Soup Is Back; Snacks Are Broken. Is Campbell's Stock a Buy?",
+   "link": "https://www.fool.com/investing/2026/12/17/soup-is-back-snacks-are-broken-is-campbells-stock-a-buy/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T22:59:41Z",
+   "source": "Decrypt",
+   "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+   "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach"
+  },
+  {
+   "published": "2026-12-17T22:57:00Z",
+   "source": "Yahoo Finance",
+   "title": "Buffett’s Death Brings Change to Berkshire’s Board. Tim Cook Would Be Good Addition.",
+   "link": "https://finance.yahoo.com/m/fc695bb3-e466-34d9-9280-8a45197801cf/buffett%E2%80%99s-death-brings-change.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T22:55:07Z",
+   "source": "CNBC",
+   "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
+   "link": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html"
+  },
+  {
+   "published": "2026-12-17T22:54:15Z",
+   "source": "Yahoo Finance",
+   "title": "Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over?",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T22:44:01Z",
+   "source": "Yahoo Finance",
+   "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2027",
+   "link": "https://www.fool.com/investing/2026/12/17/prediction-nvidia-stock-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T22:41:13Z",
+   "source": "Decrypt",
+   "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+   "link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures"
+  },
+  {
+   "published": "2026-12-17T22:36:29Z",
+   "source": "Yahoo Finance",
+   "title": "Dow soars 1,000 points as investors rush back to AI, tech trade following Lutnick’s defense of Jensen Huang",
+   "link": "https://nypost.com/2026/12/17/business/dow-soars-1000-points-as-investors-rush-back-to-ai-tech-trade-following-lutnicks-defense-of-jensen-huang/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T22:35:02Z",
+   "source": "Yahoo Finance",
+   "title": "Market Volatility Is Accelerating as the Year Nears a Close. 3 Consumer Stocks That Have What It Takes to Weather the Storm.",
+   "link": "https://www.fool.com/investing/2026/12/17/market-volatility-is-accelerating-as-the-year-nears-a-close-3-consumer-stocks-that-have-what-it-takes-to-weather-the-storm/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T22:35:02Z",
+   "source": "Yahoo Finance",
+   "title": "Cathie Wood Spent Nearly $7 Million on 2 Gene-Editing Stocks in a Single Day. Here's the One I'd Buy",
+   "link": "https://www.fool.com/investing/2026/12/17/cathie-wood-spent-nearly-7-million-on-2-gene-editing-stocks-in-a-single-day-heres-the-one-id-buy/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T22:33:07Z",
+   "source": "Yahoo Finance",
+   "title": "The Dow’s ETF Pays Monthly. Its Checks Range From $0.11 to $1.41 a Share, and That Matters for Retirees",
+   "link": "https://247wallst.com/investing/etf/2026/12/17/the-dows-etf-pays-monthly-its-checks-range-from-0-11-to-1-41-a-share-and-that-matters-for-retirees/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T22:16:00Z",
+   "source": "Yahoo Finance",
+   "title": "Growth Stocks? Value Stocks? Why Long-Term Investors Shouldn’t Care.",
+   "link": "https://finance.yahoo.com/m/7262dd0f-c245-3a8d-b110-7f5f916965d3/growth-stocks%3F-value-stocks%3F.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-17T22:15:31Z",
    "source": "CNBC",
    "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
    "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html"
   },
   {
-   "published": "2026-12-17T21:23:28Z",
-   "source": "CNBC",
-   "title": "NYC Council passes delivery bill that targets Amazon’s package network",
-   "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html"
-  },
-  {
-   "published": "2026-12-17T21:23:05Z",
+   "published": "2026-12-17T22:15:07Z",
    "source": "Yahoo Finance",
-   "title": "Meta's Alexandr Wang 'spices' things up with Dune-inspired Muse Video 2 launch",
-   "link": "https://finance.yahoo.com/video/metas-alexandr-wang-spices-things-up-with-dune-inspired-muse-video-2-launch-212305415.html?.tsrc=rss"
+   "title": "There’s Only 1 Way Nvidia Gets Back to $5 Trillion. It Has Little to Do With AI.",
+   "link": "https://www.fool.com/investing/2026/12/17/there-s-only-1-way-nvidia-gets-back-to-usd5-trillion-it-has-little-to-do-with-ai/?.tsrc=rss"
   },
   {
-   "published": "2026-12-17T21:21:03Z",
+   "published": "2026-12-17T22:09:24Z",
    "source": "Yahoo Finance",
-   "title": "Micron stock falls despite handily topping estimates amid high expectations",
-   "link": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html?.tsrc=rss"
+   "title": "Tech Stocks Gain Footing, Micron Earnings, Howard Lutnick's Senate Hearing",
+   "link": "https://finance.yahoo.com/video/tech-stocks-gain-footing-micron-earnings-howard-lutnicks-senate-hearing-220924631.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-17T21:20:02Z",
+   "published": "2026-12-17T22:07:56Z",
    "source": "Yahoo Finance",
-   "title": "Stock Market Sell-Off: 3 Space, EV, and Air Taxi Stocks Down 60% or More That I'd Buy Right Now",
-   "link": "https://www.fool.com/investing/2026/12/17/stock-market-sell-off-3-space-ev-and-air-taxi-stocks-down-60-or-more-that-i-d-buy-right-now/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T21:20:02Z",
-   "source": "Yahoo Finance",
-   "title": "If You Buy Broadcom (AVGO) Stock Below $400 Per Share, Could It Make You a Millionaire?",
-   "link": "https://www.fool.com/investing/2026/12/17/if-buy-broadcom-avgo-stock-below-usd400-per-share-make-you-millionaire/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T21:15:30Z",
-   "source": "CNBC",
-   "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
-   "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
-  },
-  {
-   "published": "2026-12-17T21:14:42Z",
-   "source": "CNBC",
-   "title": "Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays",
-   "link": "https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html"
-  },
-  {
-   "published": "2026-12-17T21:13:33Z",
-   "source": "Yahoo Finance",
-   "title": "Micron Stock Falls 5% Despite Record Quarter and $36 Billion Buyback",
-   "link": "https://beincrypto.com/micron-earnings-record-36-billion-buyback/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T21:13:23Z",
-   "source": "CNBC",
-   "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
-   "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html"
-  },
-  {
-   "published": "2026-12-17T21:10:37Z",
-   "source": "CNBC",
-   "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-   "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html"
-  },
-  {
-   "published": "2026-12-17T21:07:00Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia's dependence on Jensen Huang is becoming a liability",
-   "link": "https://www.thestreet.com/investing/nvidia-jensen-huang-succession-risk?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T21:05:34Z",
-   "source": "Yahoo Finance",
-   "title": "The AI Trade is Gaining Steam Again as Lutnick Stands by Nvidia. Stocks Soared.",
-   "link": "https://www.ibtimes.com/stocks-surge-nvidia-ai-trade-moderna-merck-oil-prices-3811032?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T21:05:02Z",
-   "source": "Yahoo Finance",
-   "title": "This Artificial Intelligence (AI) Stock Just Surged 20% in a Day. Buy It Before It Doubles in 3 Years",
-   "link": "https://www.fool.com/investing/2026/12/17/this-artificial-intelligence-ai-stock-just-surged-20-in-a-day-buy-it-before-it-doubles-in-3-years/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T21:05:00Z",
-   "source": "Yahoo Finance",
-   "title": "Berkshire (BRK.B) Could Be 2027’s Biggest Rate Hike Winner",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/berkshire-brk-b-could-2027-210500092.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T21:01:33Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia Stock Rises As Commerce Secretary Decries 'Fake News'",
-   "link": "https://finance.yahoo.com/m/477829d5-def7-3ed2-9657-17b1c438662d/nvidia-stock-rises-as.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T20:56:22Z",
-   "source": "CNBC",
-   "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
-   "link": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html"
-  },
-  {
-   "published": "2026-12-17T20:55:43Z",
-   "source": "Cointelegraph",
-   "title": "Japan’s megabanks near stablecoin trading approval: Report",
-   "link": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-17T20:54:19Z",
-   "source": "CNBC",
-   "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
-   "link": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html"
-  },
-  {
-   "published": "2026-12-17T20:48:01Z",
-   "source": "Yahoo Finance",
-   "title": "Worried About a Stock Market Crash in 2027? Here's the Battle-Tested Stock I Just Bought More Of.",
-   "link": "https://www.fool.com/investing/2026/12/17/worried-about-a-stock-market-crash-in-2027-here-s-the-battle-tested-stock-i-just-bought-more-of/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T20:46:45Z",
-   "source": "Yahoo Finance",
-   "title": "12-17-2026: AI Rebound, Central Bank Hikes + 2026 Year-End Reflections",
-   "link": "https://finance.yahoo.com/video/12-17-2026-ai-rebound-204645336.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T20:44:44Z",
-   "source": "Yahoo Finance",
-   "title": "Sector Update: Tech Stocks Sharply Higher Late Afternoon",
-   "link": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-sharply-higher-204444676.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T20:37:04Z",
-   "source": "CNBC",
-   "title": "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
-   "link": "https://www.cnbc.com/investingclub/2026/12/17/cramers-kimberly-clark-buy-level-plus-amazons-trillion-dollar-ambitions.html"
-  },
-  {
-   "published": "2026-12-17T20:36:01Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia or Anthropic? Here's Which Stock Analysts Expect to Perform Better by the End of 2027.",
-   "link": "https://www.fool.com/investing/2026/12/17/nvidia-or-anthropic-here-s-which-stock-analysts-expect-to-perform-better-by-the-end-of-2027/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T20:30:00Z",
-   "source": "Yahoo Finance",
-   "title": "Why Michael Burry Flipped From Nvidia (NVDA) Puts to Calls",
-   "link": "https://finance.yahoo.com/markets/options/articles/why-michael-burry-flipped-nvidia-203000555.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T20:20:02Z",
-   "source": "Yahoo Finance",
-   "title": "Warren Buffett Said to Be Greedy When Others Are Fearful. Is Nvidia the Ultimate Test?",
-   "link": "https://www.fool.com/investing/2026/12/17/warren-buffett-says-to-be-greedy-when-others-are-fearful-is-nvidia-the-ultimate-test/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T20:19:24Z",
-   "source": "Yahoo Finance",
-   "title": "Opinion: There’s No “Mega Bear Case for 27 Semi Earnings,” per Warren Pies. Micron Has to Prove It Today",
-   "link": "https://www.tikr.com/blog/opinion-theres-no-mega-bear-case-for-27-semi-earnings-per-warren-pies-micron-has-to-prove-it-today?ref=yahoofinance&tlnk=yf-261217-w7qchw88&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T20:15:28Z",
-   "source": "Yahoo Finance",
-   "title": "NVDA vs AMD: valuation comparison after NVDA’s 37% pullback",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nvda-vs-amd-valuation-comparison-201528625.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-17T20:15:14Z",
-   "source": "Yahoo Finance",
-   "title": "Stock Market Today: Dow Soars 900 Points; Micron, Moderna Lead Strong Gainers (Live Coverage)",
-   "link": "https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow-soars.html?.tsrc=rss"
+   "title": "CNBC’s Joe Terranova Says the Best Investors Can Hope for Right Now Is Market Stabilization",
+   "link": "https://247wallst.com/investing/2026/12/17/cnbcs-joe-terranova-says-the-best-investors-can-hope-for-right-now-is-market-stabilization/?.tsrc=rss"
   }
  ]
 }
