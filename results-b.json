@@ -1,33 +1,59 @@
 {
  "bot": "B (day trading, simulation)",
- "generated_at": "2026-12-18T15:40:21+00:00",
+ "generated_at": "2026-12-18T16:15:21+00:00",
  "capital_depart": 100.0,
- "equity": 99.2917,
- "cash": 99.2917,
- "perf_pct": -0.00708,
+ "equity": 99.3492,
+ "cash": 99.3492,
+ "perf_pct": -0.00651,
  "reference_cash_pct": 0.0,
- "trades_clotures": 10,
- "gagnants": 1,
- "taux_reussite": 0.1,
- "pnl_moyen": -0.0708,
- "gain_brut_trades": -0.7083,
- "cout_glissement": 0.2988,
+ "trades_clotures": 11,
+ "gagnants": 2,
+ "taux_reussite": 0.182,
+ "pnl_moyen": -0.0592,
+ "gain_brut_trades": -0.6508,
+ "cout_glissement": 0.3287,
  "impot_estime": 0.0,
- "net_apres_impot": -0.7083,
+ "net_apres_impot": -0.6508,
  "positions": {},
  "critere": {
   "jours": 18,
   "jours_requis": 28,
-  "trades_clotures": 10,
+  "trades_clotures": 11,
   "trades_requis": 50,
   "net_positif": false,
-  "baisse_max": 0.0071,
+  "baisse_max": 0.0072,
   "baisse_max_limite": 0.1,
   "baisse_ok": true,
   "periode_ok": false,
   "a_comparer_au_bot_A": true
  },
  "derniers_trades": [
+  {
+   "id": 22,
+   "ts": 1797609600,
+   "day": "2026-12-18",
+   "symbol": "SPY",
+   "side": "SELL",
+   "units": 0.041228976225086186,
+   "price": 724.2437194148472,
+   "slip_cost": 0.014937382235579711,
+   "pnl": 0.057410697371810926,
+   "pnl_pct": 0.001926377264767264,
+   "reason": "objectif atteint"
+  },
+  {
+   "id": 21,
+   "ts": 1797608700,
+   "day": "2026-12-18",
+   "symbol": "SPY",
+   "side": "BUY",
+   "units": 0.041228976225086186,
+   "price": 722.8512352294922,
+   "slip_cost": 0.014893761315117899,
+   "pnl": 0.0,
+   "pnl_pct": 0.0,
+   "reason": "cassure 719.65, VWAP 718.56, volume x1.7, ATR 1.41"
+  },
   {
    "id": 20,
    "ts": 1797017100,
@@ -290,34 +316,6 @@
   }
  ],
  "capital_serie": [
-  {
-   "ts": 1796759120,
-   "equity": 99.3579
-  },
-  {
-   "ts": 1796759420,
-   "equity": 99.3579
-  },
-  {
-   "ts": 1796759720,
-   "equity": 99.3579
-  },
-  {
-   "ts": 1796760020,
-   "equity": 99.3579
-  },
-  {
-   "ts": 1796760320,
-   "equity": 99.3579
-  },
-  {
-   "ts": 1796760620,
-   "equity": 99.3579
-  },
-  {
-   "ts": 1796760920,
-   "equity": 99.3579
-  },
   {
    "ts": 1796761220,
    "equity": 99.3579
@@ -2689,6 +2687,34 @@
   {
    "ts": 1797608420,
    "equity": 99.2917
+  },
+  {
+   "ts": 1797608720,
+   "equity": 99.2768
+  },
+  {
+   "ts": 1797609020,
+   "equity": 99.3224
+  },
+  {
+   "ts": 1797609320,
+   "equity": 99.3364
+  },
+  {
+   "ts": 1797609620,
+   "equity": 99.3492
+  },
+  {
+   "ts": 1797609920,
+   "equity": 99.3492
+  },
+  {
+   "ts": 1797610220,
+   "equity": 99.3492
+  },
+  {
+   "ts": 1797610520,
+   "equity": 99.3492
   }
  ]
 }
