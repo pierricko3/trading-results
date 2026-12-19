@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-19T20:55:44Z",
+ "generated_at": "2026-12-19T21:30:52Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 96.08,
+  "equity": 96.16,
   "cash": 79.34,
-  "perf_pct": -0.0392,
-  "bench_pct": -0.2333,
-  "drawdown": 0.0415,
+  "perf_pct": -0.0384,
+  "bench_pct": -0.2319,
+  "drawdown": 0.0407,
   "halted": false,
   "trade_count": 15
  },
  "positions": [
   {
    "symbol": "ETH/USDT",
-   "value": 16.74,
-   "pnl_pct": -0.0124,
+   "value": 16.82,
+   "pnl_pct": -0.0078,
    "entry_price": 1562.781,
    "stop": 1455.9327
   }
@@ -24,11 +24,11 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 47023.14,
+   "price": 47205.36,
    "trend": "neutre",
-   "score": 0.188,
-   "news_score": 0.419,
-   "news_conf": 0.429,
+   "score": 0.204,
+   "news_score": 0.459,
+   "news_conf": 0.455,
    "tech_score": 0.199,
    "in_position": false,
    "patterns": [
@@ -39,11 +39,11 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1549.6,
+   "price": 1556.84,
    "trend": "haussière",
    "score": 0.309,
-   "news_score": 0.224,
-   "news_conf": 0.133,
+   "news_score": 0.237,
+   "news_conf": 0.127,
    "tech_score": 0.65,
    "in_position": true,
    "patterns": [
@@ -52,11 +52,11 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 59.95,
+   "price": 60.2,
    "trend": "haussière",
-   "score": 0.289,
-   "news_score": 0.169,
-   "news_conf": 0.099,
+   "score": 0.293,
+   "news_score": 0.209,
+   "news_conf": 0.11,
    "tech_score": 0.623,
    "in_position": false,
    "patterns": []
@@ -65,9 +65,9 @@
    "symbol": "NVDA",
    "price": 141.22999572753906,
    "trend": "neutre",
-   "score": 0.081,
-   "news_score": 0.445,
-   "news_conf": 0.419,
+   "score": 0.124,
+   "news_score": 0.523,
+   "news_conf": 0.51,
    "tech_score": -0.049,
    "in_position": false,
    "patterns": []
@@ -76,9 +76,9 @@
    "symbol": "AAPL",
    "price": 338.0299987792969,
    "trend": "baissière",
-   "score": -0.127,
-   "news_score": 0.447,
-   "news_conf": 0.234,
+   "score": -0.122,
+   "news_score": 0.474,
+   "news_conf": 0.237,
    "tech_score": -0.409,
    "in_position": false,
    "patterns": [
@@ -90,9 +90,9 @@
    "symbol": "SPY",
    "price": 727.3099975585938,
    "trend": "neutre",
-   "score": 0.026,
-   "news_score": 0.169,
-   "news_conf": 0.159,
+   "score": 0.027,
+   "news_score": 0.209,
+   "news_conf": 0.14,
    "tech_score": 0.024,
    "in_position": false,
    "patterns": [
@@ -223,11 +223,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1796938249,
-   96.85,
-   74.26
-  ],
   [
    1796947230,
    96.85,
@@ -672,6 +667,11 @@
    1797713739,
    96.08,
    76.67
+  ],
+  [
+   1797715847,
+   96.16,
+   76.81
   ]
  ],
  "last_directive": {
@@ -721,7 +721,7 @@
  "costs": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 96.07679314038052,
+  "equity": 96.15500748726221,
   "profiles": {
    "crypto": "Kraken, ordres au marché",
    "stock": "Alpaca, actions et ETF américains"
@@ -729,12 +729,12 @@
   "fees": 0.6401457635194882,
   "slippage": 0.13660291773171307,
   "fees_pct_capital": 0.006401457635194881,
-  "gross_pl": -3.1464581783682823,
-  "before_fees": -3.2830610960999955,
-  "net_pl": -3.9232068596194836,
+  "gross_pl": -3.0682438314865883,
+  "before_fees": -3.2048467492183015,
+  "net_pl": -3.8449925127377895,
   "tax_rate": 0.314,
   "tax_est": 0.0,
-  "net_after_tax": -3.9232068596194836,
+  "net_after_tax": -3.8449925127377895,
   "trade_count": 15,
   "platforms": {
    "crypto": [
@@ -743,7 +743,7 @@
      "label": "Kraken, ordres au marché",
      "note": "0,40 % taker sous 50 000 $/mois ; accessible depuis la France (agrément irlandais, passeport UE)",
      "fees": 0.6401457635194882,
-     "net": -3.9232068596194836,
+     "net": -3.8449925127377895,
      "active": true
     },
     {
@@ -751,7 +751,7 @@
      "label": "Kraken, ordres à cours limité",
      "note": "0,25 % maker, mais un ordre limite peut ne pas être exécuté",
      "fees": 0.4000911021996801,
-     "net": -3.6831521982996756,
+     "net": -3.6049378514179815,
      "active": false
     },
     {
@@ -759,7 +759,7 @@
      "label": "Coinbase Advanced",
      "note": "0,50 % taker au palier de base",
      "fees": 0.8001822043993602,
-     "net": -4.083243300499356,
+     "net": -4.0050289536176615,
      "active": false
     },
     {
@@ -767,7 +767,7 @@
      "label": "Binance",
      "note": "0,10 % : mais n'accepte plus de nouveaux clients en France d'après plusieurs sources",
      "fees": 0.16003644087987204,
-     "net": -3.4430975369798675,
+     "net": -3.3648831900981735,
      "active": false
     },
     {
@@ -775,7 +775,7 @@
      "label": "eToro, crypto réelle",
      "note": "1 % par position, soit 2 % l'aller-retour, spread en plus",
      "fees": 1.6003644087987203,
-     "net": -4.883425504898716,
+     "net": -4.805211158017022,
      "active": false
     }
    ],
@@ -785,7 +785,7 @@
      "label": "Alpaca, actions et ETF américains",
      "note": "0 commission ; compte à déclarer (3916-bis), pas de marge",
      "fees": 0.0,
-     "net": -3.9232068596194836,
+     "net": -3.8449925127377895,
      "active": true
     },
     {
@@ -793,7 +793,7 @@
      "label": "Interactive Brokers, tarif fixe",
      "note": "0,005 $/action, minimum 1 $, plafonné à 1 % du montant",
      "fees": 1.1317933804416298,
-     "net": -5.055000240061114,
+     "net": -4.97678589317942,
      "active": false
     },
     {
@@ -801,7 +801,7 @@
      "label": "eToro, actions réelles",
      "note": "1 $ (parfois 2 $) par ordre, achat et vente",
      "fees": 6.0,
-     "net": -9.923206859619484,
+     "net": -9.84499251273779,
      "active": false
     }
    ]
@@ -812,6 +812,24 @@
   }
  },
  "headlines": [
+  {
+   "published": "2026-12-19T21:12:01Z",
+   "source": "Yahoo Finance",
+   "title": "Here's What Nvidia's Stock Price Could Be by the End of 2027",
+   "link": "https://www.fool.com/investing/2026/12/19/here-s-what-nvidia-s-stock-price-could-be-by-the-end-of-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-19T21:08:12Z",
+   "source": "Yahoo Finance",
+   "title": "Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure",
+   "link": "https://finance.yahoo.com/technology/ai/articles/qualcomm-stock-leads-search-us-210812004.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-19T20:50:02Z",
+   "source": "Yahoo Finance",
+   "title": "Cathie Wood’s Ark Invest Predicts Tesla Stock Will Soar 1,031% by 2031. Time to Buy?",
+   "link": "https://www.fool.com/investing/2026/12/19/cathie-wood-s-ark-invest-predicts-tesla-stock-will-soar-1-031-by-2031-time-to-buy/?.tsrc=rss"
+  },
   {
    "published": "2026-12-19T20:33:02Z",
    "source": "Yahoo Finance",
@@ -957,28 +975,10 @@
    "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
   },
   {
-   "published": "2026-12-19T14:52:40Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia’s Biggest China Rival Plans to Double Its AI Chip Shipments",
-   "link": "https://247wallst.com/investing/2026/12/19/nvidias-biggest-china-rival-plans-to-double-its-ai-chip-shipments/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-19T14:50:02Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia Is Having Its Worst Year Since 2022. History Says This Is What Happens Next.",
-   "link": "https://www.fool.com/investing/2026/12/19/nvidia-is-having-its-worst-year-since-2022-history-says-this-is-what-happens-next/?.tsrc=rss"
-  },
-  {
    "published": "2026-12-19T14:30:01Z",
    "source": "CNBC",
    "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
    "link": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html"
-  },
-  {
-   "published": "2026-12-19T14:00:00Z",
-   "source": "Yahoo Finance",
-   "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
-   "link": "https://finance.yahoo.com/technology/ai/articles/ai-breather-bust-4-5-140000221.html?.tsrc=rss"
   },
   {
    "published": "2026-12-19T13:10:02Z",
