@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-19T16:02:15Z",
+ "generated_at": "2026-12-19T20:00:34Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 96.21,
+  "equity": 96.02,
   "cash": 79.34,
-  "perf_pct": -0.0379,
-  "bench_pct": -0.2315,
-  "drawdown": 0.0401,
+  "perf_pct": -0.0398,
+  "bench_pct": -0.234,
+  "drawdown": 0.042,
   "halted": false,
   "trade_count": 15
  },
  "positions": [
   {
    "symbol": "ETH/USDT",
-   "value": 16.88,
-   "pnl_pct": -0.0044,
+   "value": 16.69,
+   "pnl_pct": -0.0155,
    "entry_price": 1562.781,
    "stop": 1455.9327
   }
@@ -24,26 +24,26 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 47179.63,
+   "price": 46931.03,
    "trend": "neutre",
-   "score": 0.141,
-   "news_score": 0.174,
-   "news_conf": 0.277,
-   "tech_score": 0.253,
+   "score": 0.16,
+   "news_score": 0.337,
+   "news_conf": 0.379,
+   "tech_score": 0.199,
    "in_position": false,
    "patterns": [
-    "Doji (indécision) · volume faible",
     "Avalement haussier",
+    "Doji (indécision) · volume faible",
     "Doji (indécision) · volume faible"
    ]
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1562.11,
+   "price": 1544.65,
    "trend": "haussière",
-   "score": 0.306,
-   "news_score": 0.144,
-   "news_conf": 0.172,
+   "score": 0.308,
+   "news_score": 0.197,
+   "news_conf": 0.146,
    "tech_score": 0.65,
    "in_position": true,
    "patterns": [
@@ -52,24 +52,22 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 60.25,
-   "trend": "neutre",
-   "score": 0.054,
-   "news_score": -0.075,
-   "news_conf": 0.037,
-   "tech_score": 0.123,
+   "price": 59.88,
+   "trend": "haussière",
+   "score": 0.284,
+   "news_score": 0.088,
+   "news_conf": 0.079,
+   "tech_score": 0.623,
    "in_position": false,
-   "patterns": [
-    "Doji (indécision) · volume fort"
-   ]
+   "patterns": []
   },
   {
    "symbol": "NVDA",
    "price": 141.22999572753906,
    "trend": "neutre",
-   "score": -0.033,
-   "news_score": -0.169,
-   "news_conf": 0.117,
+   "score": 0.016,
+   "news_score": 0.291,
+   "news_conf": 0.238,
    "tech_score": -0.049,
    "in_position": false,
    "patterns": []
@@ -78,9 +76,9 @@
    "symbol": "AAPL",
    "price": 338.0299987792969,
    "trend": "baissière",
-   "score": -0.15,
-   "news_score": 0.289,
-   "news_conf": 0.216,
+   "score": -0.135,
+   "news_score": 0.395,
+   "news_conf": 0.228,
    "tech_score": -0.409,
    "in_position": false,
    "patterns": [
@@ -92,9 +90,9 @@
    "symbol": "SPY",
    "price": 727.3099975585938,
    "trend": "neutre",
-   "score": -0.0,
-   "news_score": -0.074,
-   "news_conf": 0.277,
+   "score": 0.02,
+   "news_score": 0.088,
+   "news_conf": 0.199,
    "tech_score": 0.024,
    "in_position": false,
    "patterns": [
@@ -225,11 +223,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1796932830,
-   96.85,
-   74.67
-  ],
   [
    1796936139,
    96.85,
@@ -674,6 +667,11 @@
    1797696030,
    96.21,
    76.85
+  ],
+  [
+   1797710430,
+   96.02,
+   76.6
   ]
  ],
  "last_directive": {
@@ -723,7 +721,7 @@
  "costs": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 96.21193975356974,
+  "equity": 96.02331786178047,
   "profiles": {
    "crypto": "Kraken, ordres au marché",
    "stock": "Alpaca, actions et ETF américains"
@@ -731,12 +729,12 @@
   "fees": 0.6401457635194882,
   "slippage": 0.13660291773171307,
   "fees_pct_capital": 0.006401457635194881,
-  "gross_pl": -3.0113115651790614,
-  "before_fees": -3.1479144829107746,
-  "net_pl": -3.7880602464302626,
+  "gross_pl": -3.199933456968329,
+  "before_fees": -3.3365363747000423,
+  "net_pl": -3.9766821382195303,
   "tax_rate": 0.314,
   "tax_est": 0.0,
-  "net_after_tax": -3.7880602464302626,
+  "net_after_tax": -3.9766821382195303,
   "trade_count": 15,
   "platforms": {
    "crypto": [
@@ -745,7 +743,7 @@
      "label": "Kraken, ordres au marché",
      "note": "0,40 % taker sous 50 000 $/mois ; accessible depuis la France (agrément irlandais, passeport UE)",
      "fees": 0.6401457635194882,
-     "net": -3.7880602464302626,
+     "net": -3.9766821382195303,
      "active": true
     },
     {
@@ -753,7 +751,7 @@
      "label": "Kraken, ordres à cours limité",
      "note": "0,25 % maker, mais un ordre limite peut ne pas être exécuté",
      "fees": 0.4000911021996801,
-     "net": -3.5480055851104546,
+     "net": -3.7366274768997223,
      "active": false
     },
     {
@@ -761,7 +759,7 @@
      "label": "Coinbase Advanced",
      "note": "0,50 % taker au palier de base",
      "fees": 0.8001822043993602,
-     "net": -3.9480966873101346,
+     "net": -4.136718579099402,
      "active": false
     },
     {
@@ -769,7 +767,7 @@
      "label": "Binance",
      "note": "0,10 % : mais n'accepte plus de nouveaux clients en France d'après plusieurs sources",
      "fees": 0.16003644087987204,
-     "net": -3.3079509237906466,
+     "net": -3.4965728155799143,
      "active": false
     },
     {
@@ -777,7 +775,7 @@
      "label": "eToro, crypto réelle",
      "note": "1 % par position, soit 2 % l'aller-retour, spread en plus",
      "fees": 1.6003644087987203,
-     "net": -4.748278891709495,
+     "net": -4.936900783498762,
      "active": false
     }
    ],
@@ -787,7 +785,7 @@
      "label": "Alpaca, actions et ETF américains",
      "note": "0 commission ; compte à déclarer (3916-bis), pas de marge",
      "fees": 0.0,
-     "net": -3.7880602464302626,
+     "net": -3.9766821382195303,
      "active": true
     },
     {
@@ -795,7 +793,7 @@
      "label": "Interactive Brokers, tarif fixe",
      "note": "0,005 $/action, minimum 1 $, plafonné à 1 % du montant",
      "fees": 1.1317933804416298,
-     "net": -4.919853626871893,
+     "net": -5.108475518661161,
      "active": false
     },
     {
@@ -803,7 +801,7 @@
      "label": "eToro, actions réelles",
      "note": "1 $ (parfois 2 $) par ordre, achat et vente",
      "fees": 6.0,
-     "net": -9.788060246430263,
+     "net": -9.97668213821953,
      "active": false
     }
    ]
@@ -814,6 +812,66 @@
   }
  },
  "headlines": [
+  {
+   "published": "2026-12-19T19:06:36Z",
+   "source": "Yahoo Finance",
+   "title": "BlackRock (BLK) Has A New AI Lending Risk Investors May Not Ignore",
+   "link": "https://finance.yahoo.com/technology/ai/articles/blackrock-blk-ai-lending-risk-190636445.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-19T18:40:01Z",
+   "source": "Yahoo Finance",
+   "title": "The S&P 500 and Dow Just Had a Surprise Holiday Correction. Here Are 3 Blue Chip Stocks Built for Times Like These.",
+   "link": "https://www.fool.com/investing/2026/12/19/the-s-and-p-500-and-dow-just-had-a-surprise-holiday-correction-here-are-3-blue-chip-stocks-built-for-times-like-these/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-19T18:25:02Z",
+   "source": "Yahoo Finance",
+   "title": "Prediction: Now Is the Time to Buy Nvidia Stock on the Dip",
+   "link": "https://www.fool.com/investing/2026/12/19/prediction-now-is-the-time-to-buy-nvidia-stock-on-the-dip/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-19T18:19:58Z",
+   "source": "CNBC",
+   "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+   "link": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html"
+  },
+  {
+   "published": "2026-12-19T18:08:14Z",
+   "source": "Yahoo Finance",
+   "title": "Cerebras Just Gained 51% in a Month. Can It Really “Triple Revenue in 2027”?",
+   "link": "https://www.tikr.com/blog/cerebras-just-gained-51-in-a-month-can-it-really-triple-revenue-in-2027?ref=yahoofinance&tlnk=yf-261219-mppqc779&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-19T17:53:01Z",
+   "source": "Yahoo Finance",
+   "title": "Is Nvidia Stock a Steal at $137 Before 2027? Here's What the Valuation Says.",
+   "link": "https://www.fool.com/investing/2026/12/19/is-nvidia-stock-a-steal-at-usd137-before-2027-here-s-what-the-valuation-says/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-19T16:57:30Z",
+   "source": "Yahoo Finance",
+   "title": "Trump Says He’d “Like To” Fire Lisa Cook, the Fed’s Rate-Hike Hawk",
+   "link": "https://247wallst.com/investing/2026/12/19/trump-says-hed-like-to-fire-lisa-cook-the-feds-rate-hike-hawk/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-19T16:20:02Z",
+   "source": "Yahoo Finance",
+   "title": "This Alternative S&P 500 Index Fund Is Outperforming SPY This Year and Is Worth a Look",
+   "link": "https://www.fool.com/investing/2026/12/19/his-alternative-s-and-p-500-index-is-outperforming-spy-this-year-and-is-worth-a-look/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-19T16:00:02Z",
+   "source": "Yahoo Finance",
+   "title": "Oracle Is Down by 50% This Year, but Now Might Be the Best Time to Buy",
+   "link": "https://www.fool.com/investing/2026/12/19/oracle-is-down-by-50-this-year-but-now-might-be-the-best-time-to-buy/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-19T15:52:08Z",
+   "source": "Yahoo Finance",
+   "title": "AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index",
+   "link": "https://www.tikr.com/blog/ai-capex-is-about-half-of-sp-earnings-growth-in-2026-per-goldman-any-capex-cut-hits-the-whole-index?ref=yahoofinance&tlnk=yf-261219-mrh65fh9&.tsrc=rss"
+  },
   {
    "published": "2026-12-19T15:33:02Z",
    "source": "Yahoo Finance",
@@ -855,6 +913,12 @@
    "source": "Yahoo Finance",
    "title": "AI Is “Driving a Third of the Growth of the Economy,” per Rick Rieder. A Capex Pause Hits Everyone",
    "link": "https://www.tikr.com/blog/ai-is-driving-a-third-of-the-growth-of-the-economy-per-rick-rieder-a-capex-pause-hits-everyone?ref=yahoofinance&tlnk=yf-261219-m9cfjwf2&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-19T15:01:03Z",
+   "source": "Decrypt",
+   "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+   "link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027"
   },
   {
    "published": "2026-12-19T14:59:19Z",
@@ -907,44 +971,14 @@
   {
    "published": "2026-12-19T13:20:02Z",
    "source": "Yahoo Finance",
-   "title": "The Trading Day Doesn’t End at the Closing Bell Anymore. What's That Mean for You?",
-   "link": "https://www.fool.com/investing/2026/12/19/trading-day-doesn-t-end-closing-bell-anymore-what-that-mean-for-you/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-19T13:20:02Z",
-   "source": "Yahoo Finance",
    "title": "3 Dividend Stocks to Buy in 2027 and Hold Until 2032 (or Later)",
    "link": "https://www.fool.com/investing/2026/12/19/3-dividend-stocks-to-buy-in-2027-and-hold-until-2032-or-later/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-19T13:20:02Z",
-   "source": "Yahoo Finance",
-   "title": "Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You.",
-   "link": "https://www.fool.com/investing/2026/12/19/should-buy-bitcoin-while-under-usd50-000-answer-might-shock-you/?.tsrc=rss"
   },
   {
    "published": "2026-12-19T13:10:02Z",
    "source": "CNBC",
    "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
    "link": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html"
-  },
-  {
-   "published": "2026-12-19T13:06:37Z",
-   "source": "Yahoo Finance",
-   "title": "Meta’s 2027 Plan Is to Train a Model “in the Same Class as Today’s Leaders.” Meta’s Capex Isn’t Done",
-   "link": "https://www.tikr.com/blog/metas-2027-plan-is-to-train-a-model-in-the-same-class-as-todays-leaders-metas-capex-isnt-done?ref=yahoofinance&tlnk=yf-261219-r6mj7749&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-19T13:03:42Z",
-   "source": "Yahoo Finance",
-   "title": "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-   "link": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures%3A-market-has.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-19T13:03:39Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia Stock: A Cloud Firm It Invested In Just Landed on the Entity List",
-   "link": "https://247wallst.com/investing/2026/12/19/nvidia-stock-a-cloud-firm-it-invested-in-just-landed-on-the-entity-list/?.tsrc=rss"
   },
   {
    "published": "2026-12-19T13:00:01Z",
@@ -957,42 +991,6 @@
    "source": "CNBC",
    "title": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'",
    "link": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html"
-  },
-  {
-   "published": "2026-12-19T13:00:00Z",
-   "source": "Yahoo Finance",
-   "title": "The average investor has forgotten how to invest",
-   "link": "https://finance.yahoo.com/markets/article/the-average-investor-has-forgotten-how-to-invest-130000554.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-19T12:51:01Z",
-   "source": "Yahoo Finance",
-   "title": "I Just Bought More SCHD. Here's Where I Think It Will Be by 2035.",
-   "link": "https://www.fool.com/investing/2026/12/19/i-just-bought-more-schd-here-s-where-i-think-it-will-be-by-2035/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-19T12:50:02Z",
-   "source": "Yahoo Finance",
-   "title": "Why Berkshire Still Doesn't Own Nvidia, and What CEO Greg Abel Said Instead",
-   "link": "https://www.fool.com/investing/2026/12/19/why-berkshire-still-doesn-t-own-nvidia-and-what-ceo-greg-abel-said-instead/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-19T12:17:51Z",
-   "source": "Yahoo Finance",
-   "title": "The S&P 500 Is 43 Points From Ending a 3-Month Losing Streak",
-   "link": "https://247wallst.com/investing/2026/12/19/the-sp-500-is-43-points-from-ending-a-3-month-losing-streak/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-19T12:04:19Z",
-   "source": "Yahoo Finance",
-   "title": "If Micron’s Margin Is “Not Going to Decline Below 70 Percent,” One Analyst’s Target Holds. Can Micron Prove It?",
-   "link": "https://www.tikr.com/blog/if-microns-margin-is-not-going-to-decline-below-70-percent-one-analysts-target-holds-can-micron-prove-it?ref=yahoofinance&tlnk=yf-261219-mfjh652x&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-19T12:01:27Z",
-   "source": "Yahoo Finance",
-   "title": "The Magnificent 7 Are Set to Trail the Other 493 Stocks for the First Time Since 2022",
-   "link": "https://247wallst.com/investing/2026/12/19/the-magnificent-7-are-set-to-trail-the-other-493-stocks-for-the-first-time-since-2022/?.tsrc=rss"
   }
  ]
 }
