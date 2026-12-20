@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-20T05:55:48Z",
+ "generated_at": "2026-12-20T08:00:34Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 95.69,
+  "equity": 95.84,
   "cash": 62.26,
-  "perf_pct": -0.0431,
-  "bench_pct": -0.2359,
-  "drawdown": 0.0454,
+  "perf_pct": -0.0416,
+  "bench_pct": -0.2347,
+  "drawdown": 0.0438,
   "halted": false,
   "trade_count": 16
  },
  "positions": [
   {
    "symbol": "ETH/USDT",
-   "value": 16.71,
-   "pnl_pct": -0.0141,
+   "value": 16.75,
+   "pnl_pct": -0.0116,
    "entry_price": 1562.781,
    "stop": 1457.1621
   },
   {
    "symbol": "SOL/USDT",
-   "value": 16.72,
-   "pnl_pct": -0.021,
+   "value": 16.83,
+   "pnl_pct": -0.0144,
    "entry_price": 60.3201,
    "stop": 56.8333
   }
@@ -31,27 +31,26 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 46445.34,
+   "price": 46544.41,
    "trend": "neutre",
-   "score": 0.114,
-   "news_score": 0.495,
-   "news_conf": 0.267,
-   "tech_score": 0.093,
+   "score": 0.108,
+   "news_score": 0.497,
+   "news_conf": 0.253,
+   "tech_score": 0.086,
    "in_position": false,
    "patterns": [
-    "Doji (indécision) · volume faible",
     "Doji (indécision) · volume faible",
     "Avalement haussier · volume faible"
    ]
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1546.87,
+   "price": 1550.79,
    "trend": "haussière",
-   "score": 0.353,
-   "news_score": 0.248,
-   "news_conf": 0.121,
-   "tech_score": 0.748,
+   "score": 0.331,
+   "news_score": 0.249,
+   "news_conf": 0.12,
+   "tech_score": 0.699,
    "in_position": true,
    "patterns": [
     "Doji (indécision) · volume faible",
@@ -60,10 +59,10 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 59.29,
+   "price": 59.69,
    "trend": "haussière",
-   "score": 0.308,
-   "news_score": 0.245,
+   "score": 0.309,
+   "news_score": 0.247,
    "news_conf": 0.119,
    "tech_score": 0.65,
    "in_position": true,
@@ -73,9 +72,9 @@
    "symbol": "NVDA",
    "price": 141.22999572753906,
    "trend": "neutre",
-   "score": 0.01,
-   "news_score": 0.315,
-   "news_conf": 0.184,
+   "score": 0.002,
+   "news_score": 0.283,
+   "news_conf": 0.152,
    "tech_score": -0.049,
    "in_position": false,
    "patterns": []
@@ -84,8 +83,8 @@
    "symbol": "AAPL",
    "price": 338.0299987792969,
    "trend": "baissière",
-   "score": -0.119,
-   "news_score": 0.497,
+   "score": -0.118,
+   "news_score": 0.498,
    "news_conf": 0.24,
    "tech_score": -0.409,
    "in_position": false,
@@ -99,8 +98,8 @@
    "price": 727.3099975585938,
    "trend": "neutre",
    "score": 0.027,
-   "news_score": 0.245,
-   "news_conf": 0.122,
+   "news_score": 0.247,
+   "news_conf": 0.121,
    "tech_score": 0.024,
    "in_position": false,
    "patterns": [
@@ -239,11 +238,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1796976030,
-   96.85,
-   73.49
-  ],
   [
    1796990430,
    96.85,
@@ -688,6 +682,11 @@
    1797746143,
    95.69,
    76.41
+  ],
+  [
+   1797753630,
+   95.84,
+   76.53
   ]
  ],
  "last_directive": {
@@ -737,7 +736,7 @@
  "costs": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 95.6887587925949,
+  "equity": 95.84390686301923,
   "profiles": {
    "crypto": "Kraken, ordres au marché",
    "stock": "Alpaca, actions et ETF américains"
@@ -745,12 +744,12 @@
   "fees": 0.7081868695913088,
   "slippage": 0.1451038055467824,
   "fees_pct_capital": 0.007081868695913088,
-  "gross_pl": -3.4579505322670125,
-  "before_fees": -3.603054337813795,
-  "net_pl": -4.311241207405104,
+  "gross_pl": -3.302802461842681,
+  "before_fees": -3.447906267389463,
+  "net_pl": -4.156093136980772,
   "tax_rate": 0.314,
   "tax_est": 0.0,
-  "net_after_tax": -4.311241207405104,
+  "net_after_tax": -4.156093136980772,
   "trade_count": 16,
   "platforms": {
    "crypto": [
@@ -759,7 +758,7 @@
      "label": "Kraken, ordres au marché",
      "note": "0,40 % taker sous 50 000 $/mois ; accessible depuis la France (agrément irlandais, passeport UE)",
      "fees": 0.7081868695913088,
-     "net": -4.311241207405104,
+     "net": -4.156093136980772,
      "active": true
     },
     {
@@ -767,7 +766,7 @@
      "label": "Kraken, ordres à cours limité",
      "note": "0,25 % maker, mais un ordre limite peut ne pas être exécuté",
      "fees": 0.442616793494568,
-     "net": -4.045671131308363,
+     "net": -3.890523060884031,
      "active": false
     },
     {
@@ -775,7 +774,7 @@
      "label": "Coinbase Advanced",
      "note": "0,50 % taker au palier de base",
      "fees": 0.885233586989136,
-     "net": -4.488287924802931,
+     "net": -4.333139854378599,
      "active": false
     },
     {
@@ -783,7 +782,7 @@
      "label": "Binance",
      "note": "0,10 % : mais n'accepte plus de nouveaux clients en France d'après plusieurs sources",
      "fees": 0.1770467173978272,
-     "net": -3.780101055211622,
+     "net": -3.6249529847872903,
      "active": false
     },
     {
@@ -791,7 +790,7 @@
      "label": "eToro, crypto réelle",
      "note": "1 % par position, soit 2 % l'aller-retour, spread en plus",
      "fees": 1.770467173978272,
-     "net": -5.373521511792067,
+     "net": -5.218373441367735,
      "active": false
     }
    ],
@@ -801,7 +800,7 @@
      "label": "Alpaca, actions et ETF américains",
      "note": "0 commission ; compte à déclarer (3916-bis), pas de marge",
      "fees": 0.0,
-     "net": -4.311241207405104,
+     "net": -4.156093136980772,
      "active": true
     },
     {
@@ -809,7 +808,7 @@
      "label": "Interactive Brokers, tarif fixe",
      "note": "0,005 $/action, minimum 1 $, plafonné à 1 % du montant",
      "fees": 1.1317933804416298,
-     "net": -5.443034587846734,
+     "net": -5.287886517422402,
      "active": false
     },
     {
@@ -817,7 +816,7 @@
      "label": "eToro, actions réelles",
      "note": "1 $ (parfois 2 $) par ordre, achat et vente",
      "fees": 6.0,
-     "net": -10.311241207405104,
+     "net": -10.156093136980772,
      "active": false
     }
    ]
@@ -828,6 +827,30 @@
   }
  },
  "headlines": [
+  {
+   "published": "2026-12-20T07:43:00Z",
+   "source": "Cointelegraph",
+   "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+   "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-20T07:03:26Z",
+   "source": "Yahoo Finance",
+   "title": "AI Boom Faces New Threats As Apollo’s Torsten Slok Warns Wall Street Is Too Optimistic About 2027",
+   "link": "https://stocktwits.com/news-articles/markets/equity/ai-boom-faces-new-threats-apollo-torsten-slok-wall-street-2027-optimistic/cNdBt7ARadQ?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-20T06:05:48Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia's Jensen Huang Is '90%' Safe As CEO After Congressional Testimony, Says Dan Ives, But Warns 'Knives Will Be Sharper'",
+   "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-jensen-huang-90-safe-ceo-after-testimony-dan-ives/cNdBAYRRada?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-20T05:50:02Z",
+   "source": "Yahoo Finance",
+   "title": "Prediction: Where SpaceX Stock Goes After the Tesla Merger Decision",
+   "link": "https://www.fool.com/investing/2026/12/20/prediction-where-spacex-stock-goes-after-the-tesla-merger-decision/?.tsrc=rss"
+  },
   {
    "published": "2026-12-20T05:20:02Z",
    "source": "Yahoo Finance",
@@ -931,24 +954,6 @@
    "link": "https://www.fool.com/investing/2026/12/19/elon-musk-predicts-spacex-could-have-up-to-usd1-trillion-in-annual-recurring-revenue-in-2027-here-s-what-that-would-mean-for-investors/?.tsrc=rss"
   },
   {
-   "published": "2026-12-19T21:33:21Z",
-   "source": "Yahoo Finance",
-   "title": "“The big drawdown is coming” — Gareth Soloway on what to do now",
-   "link": "https://www.thestreet.com/video/the-big-drawdown-may-be-coming-gareth-soloway-on-what-to-do-now?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-19T21:30:04Z",
-   "source": "Yahoo Finance",
-   "title": "‘We’re Super Bullish’: Elon Musk’s SpaceX Wins Major Vote of Confidence From Apollo as $44 Billion AI Financing Deal Takes Shape",
-   "link": "https://finance.yahoo.com/technology/ai/articles/super-bullish-elon-musk-spacex-213004339.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-19T21:12:01Z",
-   "source": "Yahoo Finance",
-   "title": "Here's What Nvidia's Stock Price Could Be by the End of 2027",
-   "link": "https://www.fool.com/investing/2026/12/19/here-s-what-nvidia-s-stock-price-could-be-by-the-end-of-2027/?.tsrc=rss"
-  },
-  {
    "published": "2026-12-19T20:20:02Z",
    "source": "Yahoo Finance",
    "title": "Apple Is in the Magnificent Seven and Michael Hartnett's \"Cloud 9.\" Which One Is It Really?",
@@ -1001,12 +1006,6 @@
    "source": "CNBC",
    "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
    "link": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html"
-  },
-  {
-   "published": "2026-12-19T13:10:02Z",
-   "source": "CNBC",
-   "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
-   "link": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html"
   }
  ]
 }
