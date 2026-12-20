@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-20T00:00:35Z",
+ "generated_at": "2026-12-20T04:00:35Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 96.16,
+  "equity": 95.74,
   "cash": 62.26,
-  "perf_pct": -0.0384,
-  "bench_pct": -0.2315,
-  "drawdown": 0.0406,
+  "perf_pct": -0.0426,
+  "bench_pct": -0.2355,
+  "drawdown": 0.0448,
   "halted": false,
   "trade_count": 16
  },
  "positions": [
   {
    "symbol": "ETH/USDT",
-   "value": 16.9,
-   "pnl_pct": -0.0029,
+   "value": 16.72,
+   "pnl_pct": -0.0136,
    "entry_price": 1562.781,
    "stop": 1457.1621
   },
   {
    "symbol": "SOL/USDT",
-   "value": 17.0,
-   "pnl_pct": -0.0045,
+   "value": 16.76,
+   "pnl_pct": -0.0184,
    "entry_price": 60.3201,
    "stop": 56.8333
   }
@@ -31,12 +31,12 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 47065.8,
+   "price": 46481.5,
    "trend": "neutre",
-   "score": 0.18,
-   "news_score": 0.48,
-   "news_conf": 0.347,
-   "tech_score": 0.197,
+   "score": 0.121,
+   "news_score": 0.49,
+   "news_conf": 0.294,
+   "tech_score": 0.093,
    "in_position": false,
    "patterns": [
     "Doji (indécision) · volume faible",
@@ -46,12 +46,12 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1564.52,
+   "price": 1547.63,
    "trend": "haussière",
-   "score": 0.383,
-   "news_score": 0.243,
-   "news_conf": 0.123,
-   "tech_score": 0.813,
+   "score": 0.353,
+   "news_score": 0.247,
+   "news_conf": 0.122,
+   "tech_score": 0.748,
    "in_position": true,
    "patterns": [
     "Doji (indécision) · volume faible",
@@ -60,11 +60,11 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 60.29,
+   "price": 59.45,
    "trend": "haussière",
-   "score": 0.307,
-   "news_score": 0.23,
-   "news_conf": 0.115,
+   "score": 0.308,
+   "news_score": 0.24,
+   "news_conf": 0.117,
    "tech_score": 0.65,
    "in_position": true,
    "patterns": []
@@ -73,9 +73,9 @@
    "symbol": "NVDA",
    "price": 141.22999572753906,
    "trend": "neutre",
-   "score": 0.083,
-   "news_score": 0.511,
-   "news_conf": 0.375,
+   "score": 0.03,
+   "news_score": 0.381,
+   "news_conf": 0.247,
    "tech_score": -0.049,
    "in_position": false,
    "patterns": []
@@ -84,8 +84,8 @@
    "symbol": "AAPL",
    "price": 338.0299987792969,
    "trend": "baissière",
-   "score": -0.12,
-   "news_score": 0.487,
+   "score": -0.119,
+   "news_score": 0.493,
    "news_conf": 0.239,
    "tech_score": -0.409,
    "in_position": false,
@@ -99,8 +99,8 @@
    "price": 727.3099975585938,
    "trend": "neutre",
    "score": 0.027,
-   "news_score": 0.23,
-   "news_conf": 0.13,
+   "news_score": 0.24,
+   "news_conf": 0.125,
    "tech_score": 0.024,
    "in_position": false,
    "patterns": [
@@ -239,11 +239,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1796961630,
-   96.85,
-   73.87
-  ],
   [
    1796968543,
    96.85,
@@ -688,6 +683,11 @@
    1797724830,
    96.16,
    76.85
+  ],
+  [
+   1797739230,
+   95.74,
+   76.45
   ]
  ],
  "last_directive": {
@@ -737,7 +737,7 @@
  "costs": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 96.16143319835481,
+  "equity": 95.74208912680325,
   "profiles": {
    "crypto": "Kraken, ordres au marché",
    "stock": "Alpaca, actions et ETF américains"
@@ -745,12 +745,12 @@
   "fees": 0.7081868695913088,
   "slippage": 0.1451038055467824,
   "fees_pct_capital": 0.007081868695913088,
-  "gross_pl": -2.985276126507095,
-  "before_fees": -3.130379932053877,
-  "net_pl": -3.838566801645186,
+  "gross_pl": -3.4046201980586583,
+  "before_fees": -3.5497240036054407,
+  "net_pl": -4.257910873196749,
   "tax_rate": 0.314,
   "tax_est": 0.0,
-  "net_after_tax": -3.838566801645186,
+  "net_after_tax": -4.257910873196749,
   "trade_count": 16,
   "platforms": {
    "crypto": [
@@ -759,7 +759,7 @@
      "label": "Kraken, ordres au marché",
      "note": "0,40 % taker sous 50 000 $/mois ; accessible depuis la France (agrément irlandais, passeport UE)",
      "fees": 0.7081868695913088,
-     "net": -3.838566801645186,
+     "net": -4.257910873196749,
      "active": true
     },
     {
@@ -767,7 +767,7 @@
      "label": "Kraken, ordres à cours limité",
      "note": "0,25 % maker, mais un ordre limite peut ne pas être exécuté",
      "fees": 0.442616793494568,
-     "net": -3.572996725548445,
+     "net": -3.9923407971000087,
      "active": false
     },
     {
@@ -775,7 +775,7 @@
      "label": "Coinbase Advanced",
      "note": "0,50 % taker au palier de base",
      "fees": 0.885233586989136,
-     "net": -4.015613519043013,
+     "net": -4.434957590594577,
      "active": false
     },
     {
@@ -783,7 +783,7 @@
      "label": "Binance",
      "note": "0,10 % : mais n'accepte plus de nouveaux clients en France d'après plusieurs sources",
      "fees": 0.1770467173978272,
-     "net": -3.3074266494517044,
+     "net": -3.726770721003268,
      "active": false
     },
     {
@@ -791,7 +791,7 @@
      "label": "eToro, crypto réelle",
      "note": "1 % par position, soit 2 % l'aller-retour, spread en plus",
      "fees": 1.770467173978272,
-     "net": -4.900847106032149,
+     "net": -5.3201911775837125,
      "active": false
     }
    ],
@@ -801,7 +801,7 @@
      "label": "Alpaca, actions et ETF américains",
      "note": "0 commission ; compte à déclarer (3916-bis), pas de marge",
      "fees": 0.0,
-     "net": -3.838566801645186,
+     "net": -4.257910873196749,
      "active": true
     },
     {
@@ -809,7 +809,7 @@
      "label": "Interactive Brokers, tarif fixe",
      "note": "0,005 $/action, minimum 1 $, plafonné à 1 % du montant",
      "fees": 1.1317933804416298,
-     "net": -4.970360182086816,
+     "net": -5.38970425363838,
      "active": false
     },
     {
@@ -817,7 +817,7 @@
      "label": "eToro, actions réelles",
      "note": "1 $ (parfois 2 $) par ordre, achat et vente",
      "fees": 6.0,
-     "net": -9.838566801645186,
+     "net": -10.25791087319675,
      "active": false
     }
    ]
@@ -828,6 +828,60 @@
   }
  },
  "headlines": [
+  {
+   "published": "2026-12-20T02:50:01Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia Stock Is at $141. Can It Get Back to $240 in 2027?",
+   "link": "https://www.fool.com/investing/2026/12/19/nvidia-stock-is-at-141-can-it-get-back-to-240-in-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-20T02:47:00Z",
+   "source": "Yahoo Finance",
+   "title": "Wells Fargo resets Nvidia stock price target",
+   "link": "https://www.thestreet.com/investing/stocks/wells-fargo-resets-nvidia-stock-price-target?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-20T02:03:02Z",
+   "source": "Yahoo Finance",
+   "title": "My Top 5 ETFs for 2027, Ranked. This Year's Biggest Winner Comes in Last.",
+   "link": "https://www.fool.com/investing/2026/12/19/my-top-5-etfs-for-2027-ranked-this-year-s-biggest-winner-comes-in-last/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-20T02:03:00Z",
+   "source": "Yahoo Finance",
+   "title": "Broadcom CEO sends a strong warning to Nvidia investors",
+   "link": "https://www.thestreet.com/investing/stocks/broadcom-ceo-sends-a-strong-warning-to-nvidia-investors?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-20T01:39:17Z",
+   "source": "Yahoo Finance",
+   "title": "Trump admin’s clumsy Nvidia moves are more crony than capitalism — and have crippled its stock price",
+   "link": "https://nypost.com/2026/12/19/business/trump-admins-clumsy-nvidia-moves-are-more-crony-than-capitalism/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-20T01:30:04Z",
+   "source": "Yahoo Finance",
+   "title": "‘I Was Blind’: Jim Cramer Remembers a Dinner Incident With Nvidia CEO Jensen Huang and Advice to ‘Distance Yourself’",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/blind-jim-cramer-remembers-dinner-013004598.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-20T00:33:49Z",
+   "source": "Yahoo Finance",
+   "title": "QQQ Is the Growth Fund Everyone Knows. Fidelity’s Blue Chip Growth ETF Has Averaged About 17.4% a Year Since 2020",
+   "link": "https://247wallst.com/investing/etf/2026/12/19/qqq-is-the-growth-fund-everyone-knows-fidelitys-blue-chip-growth-etf-has-averaged-about-17-4-a-year-since-2020/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-20T00:25:00Z",
+   "source": "Yahoo Finance",
+   "title": "Tech’s perfect storm isn’t over: Why Yorkville is still betting on AI",
+   "link": "https://finance.yahoo.com/technology/ai/articles/tech-perfect-storm-isn-t-002500736.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-20T00:09:38Z",
+   "source": "Yahoo Finance",
+   "title": "Fluence Energy (FLNC) Rockets 31% Higher In Just 5 Days. Here’s What Happened",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/fluence-energy-flnc-rockets-31-000938190.html?.tsrc=rss"
+  },
   {
    "published": "2026-12-19T23:50:01Z",
    "source": "Yahoo Finance",
@@ -895,70 +949,16 @@
    "link": "https://www.fool.com/investing/2026/12/19/cathie-wood-s-ark-invest-predicts-tesla-stock-will-soar-1-031-by-2031-time-to-buy/?.tsrc=rss"
   },
   {
-   "published": "2026-12-19T20:33:02Z",
-   "source": "Yahoo Finance",
-   "title": "Is Taiwan Semiconductor Stock a Buy After It Picked Texas for a New Chip Plant?",
-   "link": "https://www.fool.com/investing/2026/12/19/is-taiwan-semiconductor-stock-a-buy-after-it-picked-texas-for-a-new-chip-plant/?.tsrc=rss"
-  },
-  {
    "published": "2026-12-19T20:20:02Z",
    "source": "Yahoo Finance",
    "title": "Apple Is in the Magnificent Seven and Michael Hartnett's \"Cloud 9.\" Which One Is It Really?",
    "link": "https://www.fool.com/investing/2026/12/19/apple-is-in-the-magnificent-seven-and-michael-hartnetts-cloud-9-which-one-is-it-really/?.tsrc=rss"
   },
   {
-   "published": "2026-12-19T19:36:44Z",
-   "source": "Yahoo Finance",
-   "title": "CoreWeave Soars 36% in a Week as AI Funding Fears Ease. Take Profits, or Buy More?",
-   "link": "https://www.tikr.com/blog/coreweave-soars-36-in-a-week-as-ai-funding-fears-ease-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261219-c38w67cc&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-19T19:30:05Z",
-   "source": "Yahoo Finance",
-   "title": "‘As Serious as Four Heart Attacks’: John Kennedy Warns US Has Lost Control of Nvidia Chips Reaching China as Crypto Bettors Wager on NVDA’s Next Move",
-   "link": "https://finance.yahoo.com/technology/ai/articles/serious-four-heart-attacks-john-193005310.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-19T19:06:36Z",
-   "source": "Yahoo Finance",
-   "title": "BlackRock (BLK) Has A New AI Lending Risk Investors May Not Ignore",
-   "link": "https://finance.yahoo.com/technology/ai/articles/blackrock-blk-ai-lending-risk-190636445.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-19T19:00:07Z",
-   "source": "Yahoo Finance",
-   "title": "Cathie Wood Keeps Selling Nvidia, Ark Also Cuts Meta, Palantir, Amazon Stakes",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-keeps-selling-nvidia-190007139.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-19T18:40:01Z",
-   "source": "Yahoo Finance",
-   "title": "The S&P 500 and Dow Just Had a Surprise Holiday Correction. Here Are 3 Blue Chip Stocks Built for Times Like These.",
-   "link": "https://www.fool.com/investing/2026/12/19/the-s-and-p-500-and-dow-just-had-a-surprise-holiday-correction-here-are-3-blue-chip-stocks-built-for-times-like-these/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-19T18:25:02Z",
-   "source": "Yahoo Finance",
-   "title": "Prediction: Now Is the Time to Buy Nvidia Stock on the Dip",
-   "link": "https://www.fool.com/investing/2026/12/19/prediction-now-is-the-time-to-buy-nvidia-stock-on-the-dip/?.tsrc=rss"
-  },
-  {
    "published": "2026-12-19T18:19:58Z",
    "source": "CNBC",
    "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
    "link": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html"
-  },
-  {
-   "published": "2026-12-19T18:08:14Z",
-   "source": "Yahoo Finance",
-   "title": "Cerebras Just Gained 51% in a Month. Can It Really “Triple Revenue in 2027”?",
-   "link": "https://www.tikr.com/blog/cerebras-just-gained-51-in-a-month-can-it-really-triple-revenue-in-2027?ref=yahoofinance&tlnk=yf-261219-mppqc779&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-19T17:53:01Z",
-   "source": "Yahoo Finance",
-   "title": "Is Nvidia Stock a Steal at $137 Before 2027? Here's What the Valuation Says.",
-   "link": "https://www.fool.com/investing/2026/12/19/is-nvidia-stock-a-steal-at-usd137-before-2027-here-s-what-the-valuation-says/?.tsrc=rss"
   },
   {
    "published": "2026-12-19T16:57:30Z",
