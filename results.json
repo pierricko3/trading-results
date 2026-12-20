@@ -1,36 +1,36 @@
 {
- "generated_at": "2026-12-20T20:00:35Z",
+ "generated_at": "2026-12-20T21:30:47Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 96.0,
+  "equity": 95.74,
   "cash": 43.96,
-  "perf_pct": -0.04,
-  "bench_pct": -0.2324,
-  "drawdown": 0.0423,
+  "perf_pct": -0.0426,
+  "bench_pct": -0.234,
+  "drawdown": 0.0449,
   "halted": false,
   "trade_count": 17
  },
  "positions": [
   {
    "symbol": "ETH/USDT",
-   "value": 16.81,
-   "pnl_pct": -0.0083,
+   "value": 16.73,
+   "pnl_pct": -0.0133,
    "entry_price": 1562.781,
    "stop": 1457.1621
   },
   {
    "symbol": "SOL/USDT",
-   "value": 17.01,
-   "pnl_pct": -0.004,
+   "value": 16.93,
+   "pnl_pct": -0.0086,
    "entry_price": 60.3201,
    "stop": 56.8333
   },
   {
    "symbol": "BTC/USDT",
-   "value": 18.22,
-   "pnl_pct": -0.0045,
+   "value": 18.12,
+   "pnl_pct": -0.0097,
    "entry_price": 46915.2559,
    "stop": 44814.5308
   }
@@ -38,11 +38,11 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 46891.81,
+   "price": 46648.0,
    "trend": "haussière",
-   "score": 0.359,
-   "news_score": 0.406,
-   "news_conf": 0.197,
+   "score": 0.369,
+   "news_score": 0.453,
+   "news_conf": 0.218,
    "tech_score": 0.7,
    "in_position": true,
    "patterns": [
@@ -52,11 +52,11 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1556.07,
+   "price": 1548.2,
    "trend": "haussière",
-   "score": 0.302,
-   "news_score": 0.187,
-   "news_conf": 0.09,
+   "score": 0.305,
+   "news_score": 0.219,
+   "news_conf": 0.105,
    "tech_score": 0.649,
    "in_position": true,
    "patterns": [
@@ -66,11 +66,11 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 60.32,
+   "price": 60.04,
    "trend": "haussière",
-   "score": 0.295,
-   "news_score": 0.187,
-   "news_conf": 0.09,
+   "score": 0.298,
+   "news_score": 0.219,
+   "news_conf": 0.105,
    "tech_score": 0.634,
    "in_position": true,
    "patterns": [
@@ -82,9 +82,9 @@
    "symbol": "NVDA",
    "price": 141.22999572753906,
    "trend": "neutre",
-   "score": 0.061,
-   "news_score": 0.354,
-   "news_conf": 0.424,
+   "score": 0.01,
+   "news_score": 0.177,
+   "news_conf": 0.332,
    "tech_score": -0.049,
    "in_position": false,
    "patterns": []
@@ -93,9 +93,9 @@
    "symbol": "AAPL",
    "price": 338.0299987792969,
    "trend": "baissière",
-   "score": -0.172,
-   "news_score": 0.219,
-   "news_conf": 0.105,
+   "score": -0.17,
+   "news_score": 0.234,
+   "news_conf": 0.112,
    "tech_score": -0.409,
    "in_position": false,
    "patterns": [
@@ -107,9 +107,9 @@
    "symbol": "SPY",
    "price": 727.3099975585938,
    "trend": "neutre",
-   "score": 0.054,
-   "news_score": 0.406,
-   "news_conf": 0.195,
+   "score": 0.065,
+   "news_score": 0.453,
+   "news_conf": 0.218,
    "tech_score": 0.024,
    "in_position": false,
    "patterns": [
@@ -256,11 +256,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1797019230,
-   96.85,
-   73.76
-  ],
   [
    1797022540,
    96.85,
@@ -705,6 +700,11 @@
    1797796830,
    96.0,
    76.76
+  ],
+  [
+   1797802241,
+   95.74,
+   76.6
   ]
  ],
  "last_directive": {
@@ -754,7 +754,7 @@
  "costs": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 95.99659611818646,
+  "equity": 95.73790033416219,
   "profiles": {
    "crypto": "Kraken, ordres au marché",
    "stock": "Alpaca, actions et ETF américains"
@@ -762,12 +762,12 @@
   "fees": 0.781089581134185,
   "slippage": 0.1542120903472419,
   "fees_pct_capital": 0.0078108958113418505,
-  "gross_pl": -3.068102210332113,
-  "before_fees": -3.222314300679355,
-  "net_pl": -4.00340388181354,
+  "gross_pl": -3.326797994356382,
+  "before_fees": -3.481010084703624,
+  "net_pl": -4.262099665837809,
   "tax_rate": 0.314,
   "tax_est": 0.0,
-  "net_after_tax": -4.00340388181354,
+  "net_after_tax": -4.262099665837809,
   "trade_count": 17,
   "platforms": {
    "crypto": [
@@ -776,7 +776,7 @@
      "label": "Kraken, ordres au marché",
      "note": "0,40 % taker sous 50 000 $/mois ; accessible depuis la France (agrément irlandais, passeport UE)",
      "fees": 0.781089581134185,
-     "net": -4.00340388181354,
+     "net": -4.262099665837809,
      "active": true
     },
     {
@@ -784,7 +784,7 @@
      "label": "Kraken, ordres à cours limité",
      "note": "0,25 % maker, mais un ordre limite peut ne pas être exécuté",
      "fees": 0.48818098820886563,
-     "net": -3.7104952888882208,
+     "net": -3.9691910729124897,
      "active": false
     },
     {
@@ -792,7 +792,7 @@
      "label": "Coinbase Advanced",
      "note": "0,50 % taker au palier de base",
      "fees": 0.9763619764177313,
-     "net": -4.1986762770970865,
+     "net": -4.457372061121355,
      "active": false
     },
     {
@@ -800,7 +800,7 @@
      "label": "Binance",
      "note": "0,10 % : mais n'accepte plus de nouveaux clients en France d'après plusieurs sources",
      "fees": 0.19527239528354626,
-     "net": -3.4175866959629015,
+     "net": -3.6762824799871705,
      "active": false
     },
     {
@@ -808,7 +808,7 @@
      "label": "eToro, crypto réelle",
      "note": "1 % par position, soit 2 % l'aller-retour, spread en plus",
      "fees": 1.9527239528354625,
-     "net": -5.175038253514818,
+     "net": -5.433734037539087,
      "active": false
     }
    ],
@@ -818,7 +818,7 @@
      "label": "Alpaca, actions et ETF américains",
      "note": "0 commission ; compte à déclarer (3916-bis), pas de marge",
      "fees": 0.0,
-     "net": -4.00340388181354,
+     "net": -4.262099665837809,
      "active": true
     },
     {
@@ -826,7 +826,7 @@
      "label": "Interactive Brokers, tarif fixe",
      "note": "0,005 $/action, minimum 1 $, plafonné à 1 % du montant",
      "fees": 1.1317933804416298,
-     "net": -5.13519726225517,
+     "net": -5.393893046279439,
      "active": false
     },
     {
@@ -834,7 +834,7 @@
      "label": "eToro, actions réelles",
      "note": "1 $ (parfois 2 $) par ordre, achat et vente",
      "fees": 6.0,
-     "net": -10.00340388181354,
+     "net": -10.262099665837809,
      "active": false
     }
    ]
@@ -846,6 +846,54 @@
  },
  "headlines": [
   {
+   "published": "2026-12-20T21:30:01Z",
+   "source": "CNBC",
+   "title": "SpaceX aborts test flight of Starship, largest rocket ever flown",
+   "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html"
+  },
+  {
+   "published": "2026-12-20T21:20:02Z",
+   "source": "Yahoo Finance",
+   "title": "SpaceX's 2 Biggest AI Customers Pay It Billions of Dollars a Year. Here's What Happens to the Stock if AI Spending Stalls.",
+   "link": "https://www.fool.com/investing/2026/12/20/spacexs-2-biggest-ai-customers-pay-it-billions-of-dollars-a-year-heres-what-happens-to-the-stock-if-ai-spending-stalls/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-20T21:07:03Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
+   "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-unveils-ai-chip-210703562.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-20T20:50:02Z",
+   "source": "Yahoo Finance",
+   "title": "Warren Buffett Said Pricing Power Is What Matters Most. These 3 Consumer Stocks Have Plenty of It.",
+   "link": "https://www.fool.com/investing/2026/12/20/warren-buffett-said-pricing-power-is-what-matters-most-these-3-consumer-stocks-have-plenty-of-it/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-20T20:47:02Z",
+   "source": "Yahoo Finance",
+   "title": "NuScale Stock Has Lost About 80% in 2026. Here's the Price I Expect at the End of 2027.",
+   "link": "https://www.fool.com/investing/2026/12/20/nuscale-stock-has-lost-about-80-in-2026-here-s-the-price-i-expect-at-the-end-of-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-20T20:21:15Z",
+   "source": "Yahoo Finance",
+   "title": "Unresolved questions orbit Kazakhstan’s Data Center Valley megaproject",
+   "link": "http://www.intellinews.com/unresolved-questions-orbit-kazakhstans-data-center-valley-megaproject/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-20T20:06:14Z",
+   "source": "CNBC",
+   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+   "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+  },
+  {
+   "published": "2026-12-20T20:05:01Z",
+   "source": "Yahoo Finance",
+   "title": "The \"Magnificent Seven\" Ranked: Which Stocks to Buy and Which to Avoid in 2027",
+   "link": "https://www.fool.com/investing/2026/12/20/magnificent-seven-ranked-stocks-buy-and-which-avoid-in-2027/?.tsrc=rss"
+  },
+  {
    "published": "2026-12-20T19:43:01Z",
    "source": "Yahoo Finance",
    "title": "2 Space Stocks That Have Lost More Than Half Their Value Since May. I Think Both Are Worth Owning Through 2030.",
@@ -856,12 +904,6 @@
    "source": "CNBC",
    "title": "Anthropic to block Claude from being used to pretrain new AI models",
    "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
-  },
-  {
-   "published": "2026-12-20T19:06:43Z",
-   "source": "CNBC",
-   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-   "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
   },
   {
    "published": "2026-12-20T19:05:01Z",
@@ -982,48 +1024,6 @@
    "source": "Yahoo Finance",
    "title": "Didn't Get Anthropic Shares at $74? 3 Industrial Stocks That Get Paid Every Time It Spends a Dollar on Data Centers.",
    "link": "https://www.fool.com/investing/2026/12/20/didn-t-get-anthropic-shares-at-usd74-3-industrial-stocks-that-get-paid-every-time-it-spends-a-dollar-on-data-centers/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-20T15:22:07Z",
-   "source": "Yahoo Finance",
-   "title": "Trump-Xi Chip Talk Likely Means “Memory Chips for Washing Machines,” per Nicholas Burns. AI-Grade Memory Still Needs a US License",
-   "link": "https://www.tikr.com/blog/trump-xi-chip-talk-likely-means-memory-chips-for-washing-machines-per-nicholas-burns-ai-grade-memory-still-needs-a-us-license?ref=yahoofinance&tlnk=yf-261220-pg2hpc3q&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-20T15:10:26Z",
-   "source": "Yahoo Finance",
-   "title": "What We Learned About AI in 2026",
-   "link": "https://finance.yahoo.com/video/learned-ai-2026-151026005.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-20T15:08:29Z",
-   "source": "Yahoo Finance",
-   "title": "3 AI Infrastructure Stocks With Data Center Demand in Focus",
-   "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-data-150829418.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-20T15:07:52Z",
-   "source": "Yahoo Finance",
-   "title": "Paychex Pays Retirees a 4.3% Yield and Has Raised Its Dividend 164% in 10 Years. Here’s What $1,000 Became",
-   "link": "https://247wallst.com/investing/2026/12/20/paychex-pays-retirees-a-4-3-yield-and-has-raised-its-dividend-164-in-10-years-heres-what-1000-became/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-20T15:05:02Z",
-   "source": "Yahoo Finance",
-   "title": "Prediction: This 1 Vanguard ETF Will Outperform the S&P 500 for the Next Decade",
-   "link": "https://www.fool.com/investing/2026/12/20/prediction-this-1-vanguard-etf-will-outperform-the-s-and-p-500-for-the-next-decade/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-20T15:01:04Z",
-   "source": "Decrypt",
-   "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
-   "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months"
-  },
-  {
-   "published": "2026-12-20T14:52:39Z",
-   "source": "Yahoo Finance",
-   "title": "Tesla Stock Jumped 13% in a Week. At 432 Times Earnings, Time to Take Profits?",
-   "link": "https://247wallst.com/investing/2026/12/20/tesla-stock-jumped-13-in-a-week-at-432-times-earnings-time-to-take-profits/?.tsrc=rss"
   }
  ]
 }
