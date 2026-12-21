@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T20:55:46Z",
+ "generated_at": "2026-12-21T21:30:54Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 93.74,
   "cash": 93.74,
   "perf_pct": -0.0626,
-  "bench_pct": -0.2467,
+  "bench_pct": -0.2449,
   "drawdown": 0.0648,
   "halted": false,
   "trade_count": 20
@@ -16,11 +16,11 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 44727.54,
+   "price": 44842.99,
    "trend": "neutre",
-   "score": -0.135,
-   "news_score": -0.016,
-   "news_conf": 0.267,
+   "score": -0.168,
+   "news_score": -0.258,
+   "news_conf": 0.254,
    "tech_score": -0.294,
    "in_position": false,
    "patterns": [
@@ -31,11 +31,11 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1469.65,
+   "price": 1474.75,
    "trend": "neutre",
-   "score": -0.007,
-   "news_score": 0.134,
-   "news_conf": 0.094,
+   "score": -0.017,
+   "news_score": -0.058,
+   "news_conf": 0.107,
    "tech_score": -0.03,
    "in_position": false,
    "patterns": [
@@ -44,11 +44,11 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 56.99,
+   "price": 57.4,
    "trend": "neutre",
-   "score": 0.071,
-   "news_score": 0.134,
-   "news_conf": 0.094,
+   "score": 0.06,
+   "news_score": -0.058,
+   "news_conf": 0.107,
    "tech_score": 0.142,
    "in_position": false,
    "patterns": [
@@ -59,10 +59,10 @@
   },
   {
    "symbol": "NVDA",
-   "price": 140.72000122070312,
+   "price": 141.47500610351562,
    "trend": "neutre",
-   "score": -0.016,
-   "news_score": 0.028,
+   "score": -0.018,
+   "news_score": 0.021,
    "news_conf": 0.382,
    "tech_score": -0.049,
    "in_position": false,
@@ -70,11 +70,11 @@
   },
   {
    "symbol": "AAPL",
-   "price": 342.30999755859375,
+   "price": 341.9100036621094,
    "trend": "baissière",
-   "score": -0.191,
-   "news_score": -0.03,
-   "news_conf": 0.442,
+   "score": -0.217,
+   "news_score": -0.115,
+   "news_conf": 0.521,
    "tech_score": -0.409,
    "in_position": false,
    "patterns": [
@@ -84,11 +84,11 @@
   },
   {
    "symbol": "SPY",
-   "price": 731.7150268554688,
+   "price": 731.5700073242188,
    "trend": "neutre",
-   "score": 0.058,
-   "news_score": 0.29,
-   "news_conf": 0.297,
+   "score": 0.032,
+   "news_score": 0.145,
+   "news_conf": 0.268,
    "tech_score": 0.024,
    "in_position": false,
    "patterns": [
@@ -259,11 +259,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1797105630,
-   96.85,
-   74.22
-  ],
   [
    1797108943,
    96.85,
@@ -708,6 +703,11 @@
    1797886540,
    93.74,
    75.33
+  ],
+  [
+   1797888649,
+   93.74,
+   75.51
   ]
  ],
  "last_directive": {
@@ -721,7 +721,7 @@
    "value": 14,
    "label": "Extreme Fear"
   },
-  "vix": 16.98
+  "vix": 17.0
  },
  "indicator_stress": "",
  "directive_track_record": {
@@ -849,10 +849,112 @@
  },
  "headlines": [
   {
+   "published": "2026-12-21T21:13:54Z",
+   "source": "Yahoo Finance",
+   "title": "Stock markets rise on AI bounceback as US mulls export controls",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-21T21:13:10Z",
+   "source": "CNBC",
+   "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+   "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html"
+  },
+  {
+   "published": "2026-12-21T21:09:43Z",
+   "source": "Yahoo Finance",
+   "title": "Stocks close higher to start the holiday week",
+   "link": "https://finance.yahoo.com/video/stocks-close-higher-to-start-the-holiday-week-210943117.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-21T21:07:17Z",
+   "source": "CNBC",
+   "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+   "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+  },
+  {
+   "published": "2026-12-21T21:06:29Z",
+   "source": "Yahoo Finance",
+   "title": "“Not Yet a Leading Model”: Musk Pours Cold Water on Grok 4.8 Before It Even Releases",
+   "link": "https://www.tikr.com/blog/not-yet-a-leading-model-musk-pours-cold-water-on-grok-4-8-before-it-even-releases?ref=yahoofinance&tlnk=yf-261221-qjf42685&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-21T21:05:55Z",
+   "source": "CNBC",
+   "title": "Capital One to buy Cars.com for about $993 million",
+   "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+  },
+  {
+   "published": "2026-12-21T21:05:05Z",
+   "source": "Yahoo Finance",
+   "title": "Jensen Huang Tells Nvidia ‘I Let You Down,’ But is Also “All In”",
+   "link": "https://app.moby.co/home/news/news-jensen-huang-tells-nvidia-i-let-you-down-but-is-also-all-in?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-21T21:05:01Z",
+   "source": "Yahoo Finance",
+   "title": "$500 a Month in Tesla Stock Starting in January: Here's What It Could Grow to in 10 Years",
+   "link": "https://www.fool.com/investing/2026/12/21/500-a-month-in-tesla-stock-starting-in-january-heres-what-it-could-grow-to-in-10-years/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-21T21:04:44Z",
+   "source": "CNBC",
+   "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+   "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html"
+  },
+  {
+   "published": "2026-12-21T21:04:23Z",
+   "source": "Yahoo Finance",
+   "title": "The Santa Claus Rally Arrived Early. What History Says Comes Next.",
+   "link": "https://www.fool.com/investing/2026/12/21/santa-claus-rally-arrived-early-what-history-says-comes-next/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-21T21:02:13Z",
+   "source": "Yahoo Finance",
+   "title": "Why Did Nvidia Bring Back Jensen Huang? Its Board Just Told Congress",
+   "link": "https://247wallst.com/investing/2026/12/21/why-did-nvidia-bring-back-jensen-huang-its-board-just-told-congress/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-21T21:00:29Z",
+   "source": "Cointelegraph",
+   "title": "AI models cast doubt on agentic payments gaining traction in 2027",
+   "link": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-21T20:57:21Z",
+   "source": "CNBC",
+   "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
+   "link": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"
+  },
+  {
+   "published": "2026-12-21T20:50:23Z",
+   "source": "Yahoo Finance",
+   "title": "OpenAI Grew 1% in November, Bloomberg’s Singh Says: “Pressure Even on the Frontier Labs.” Micron and Nvidia Should Worry",
+   "link": "https://www.tikr.com/blog/openai-grew-1-in-november-bloombergs-singh-says-pressure-even-on-the-frontier-labs-micron-and-nvidia-should-worry?ref=yahoofinance&tlnk=yf-261221-2mrp3686&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-21T20:50:04Z",
+   "source": "Yahoo Finance",
+   "title": "The S&P 500 Rose 1% Three Days Straight",
+   "link": "https://www.trefis.com/stock/spy/articles/636963/the-s-p-500-rose-1-three-days-straight-after-39-such-runs-since-1950-it-was-up-a-year-late/2026-12-21?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-21T20:50:02Z",
+   "source": "Yahoo Finance",
+   "title": "Sector Update: Tech Stocks Decline Late Afternoon",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-decline-afternoon-205002280.html?.tsrc=rss"
+  },
+  {
    "published": "2026-12-21T20:50:02Z",
    "source": "Yahoo Finance",
    "title": "Apple CEO John Ternus Just Made an $8.5 Billion Deal With Micron. Is Apple Stock a Buy in December?",
    "link": "https://www.fool.com/investing/2026/12/21/apple-ceo-john-ternus-made-usd8-billion-deal-micron-apple-stock-buy-december/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-21T20:40:16Z",
+   "source": "Yahoo Finance",
+   "title": "Santa Skipped The S&P 500 Three Years Running",
+   "link": "https://www.trefis.com/stock/spy/articles/636957/santa-skipped-the-s-p-500-3-years-running-stocks-rose-the-next-year-after-12-of-17-misses/2026-12-21?.tsrc=rss"
   },
   {
    "published": "2026-12-21T20:38:35Z",
@@ -877,12 +979,6 @@
    "source": "Yahoo Finance",
    "title": "Sundar Pichai's Alphabet Just Got Hit With a $1 Billion FTC Penalty. Should Shareholders Be Worried?",
    "link": "https://www.fool.com/investing/2026/12/21/sundar-pichai-alphabet-hit-with-usd1-billion-ftc-penalty-shareholders-worried/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-21T20:32:30Z",
-   "source": "CNBC",
-   "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
-   "link": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"
   },
   {
    "published": "2026-12-21T20:30:04Z",
@@ -931,102 +1027,6 @@
    "source": "CNBC",
    "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
    "link": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html"
-  },
-  {
-   "published": "2026-12-21T20:06:27Z",
-   "source": "Yahoo Finance",
-   "title": "What Could Apple (AAPL) Opening iPhone Replies to Rival Watches Mean in Japan?",
-   "link": "https://finance.yahoo.com/technology/articles/could-apple-aapl-opening-iphone-200627610.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-21T20:06:21Z",
-   "source": "CNBC",
-   "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
-   "link": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html"
-  },
-  {
-   "published": "2026-12-21T20:06:18Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees",
-   "link": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-apologizes-again-says-hes-all-in-with-year-end-message-to-employees-200618536.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-21T20:03:45Z",
-   "source": "CNBC",
-   "title": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
-   "link": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html"
-  },
-  {
-   "published": "2026-12-21T20:02:21Z",
-   "source": "Yahoo Finance",
-   "title": "IonQ Has Soared 55% in a Month, Yet It’s Still Down 19% This Year. What Will It Take to Get IONQ Stock Back to $45?",
-   "link": "https://247wallst.com/investing/2026/12/21/ionq-has-soared-55-in-a-month-yet-its-still-down-19-this-year-what-will-it-take-to-get-ionq-stock-back-to-45/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-21T20:02:14Z",
-   "source": "Yahoo Finance",
-   "title": "VOO vs. SPY: One Pulled In About $200 Billion in 2026. The Other Got Just $422 Million",
-   "link": "https://247wallst.com/investing/2026/12/21/voo-vs-spy-one-pulled-in-about-200-billion-in-2026-the-other-got-just-422-million/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-21T20:02:08Z",
-   "source": "CNBC",
-   "title": "Christmas tree indicator points to cautious consumer spending",
-   "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html"
-  },
-  {
-   "published": "2026-12-21T20:00:06Z",
-   "source": "Yahoo Finance",
-   "title": "VOO Lost 93% Measured In Nvidia Over Ten Years",
-   "link": "https://www.trefis.com/stock/voo/articles/636988/voo-lost-93-measured-in-nvidia-in-2019-nvidia-was-its-38th-stock/2026-12-21?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-21T19:58:10Z",
-   "source": "Yahoo Finance",
-   "title": "Coherent Is Up 33% Over the Past Month, but the Optics Rally Is Slowing Down. Can COHR Still Hit $350 by 2027?",
-   "link": "https://247wallst.com/investing/2026/12/21/coherent-is-up-33-over-the-past-month-but-the-optics-rally-is-slowing-down-can-cohr-still-hit-350-by-2027/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-21T19:56:26Z",
-   "source": "CNBC",
-   "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
-   "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
-  },
-  {
-   "published": "2026-12-21T19:53:42Z",
-   "source": "CNBC",
-   "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-   "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html"
-  },
-  {
-   "published": "2026-12-21T19:52:19Z",
-   "source": "Yahoo Finance",
-   "title": "Last chance for millions of iPhone buyers to claim cash from Apple’s $250M Siri settlement",
-   "link": "https://nypost.com/2026/12/21/business/last-chance-for-millions-of-iphone-buyers-to-claim-cash-from-apples-250m-siri-settlement/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-21T19:52:12Z",
-   "source": "CNBC",
-   "title": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
-   "link": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html"
-  },
-  {
-   "published": "2026-12-21T19:50:06Z",
-   "source": "Yahoo Finance",
-   "title": "Why Is SpaceX Worth 34 Times Paccar?",
-   "link": "https://www.trefis.com/stock/spcx/articles/636975/why-is-spacex-worth-34-times-paccar/2026-12-21?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-21T19:40:04Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia's $422,000 Tax Bill On A $2.4 Million Sale",
-   "link": "https://www.trefis.com/stock/nvda/articles/637004/selling-2-4-million-of-nvidia-can-you-avoid-a-422-000-tax-bill/2026-12-21?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-21T19:33:02Z",
-   "source": "Yahoo Finance",
-   "title": "Warren Buffett Wrote That Investors Unwilling to Own a Stock for 10 Years Shouldn't Own It for 10 Minutes. The Stock Market's History Says He Was Right.",
-   "link": "https://www.fool.com/investing/2026/12/21/warren-buffett-wrote-that-investors-unwilling-to-own-a-stock-for-10-years-shouldn-t-own-it-for-10-minutes-the-stock-market-s-history-says-he-was-right/?.tsrc=rss"
   }
  ]
 }
