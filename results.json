@@ -1,36 +1,36 @@
 {
- "generated_at": "2026-12-20T21:30:47Z",
+ "generated_at": "2026-12-21T00:00:36Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 95.74,
+  "equity": 95.44,
   "cash": 43.96,
-  "perf_pct": -0.0426,
-  "bench_pct": -0.234,
-  "drawdown": 0.0449,
+  "perf_pct": -0.0456,
+  "bench_pct": -0.2359,
+  "drawdown": 0.0479,
   "halted": false,
   "trade_count": 17
  },
  "positions": [
   {
    "symbol": "ETH/USDT",
-   "value": 16.73,
-   "pnl_pct": -0.0133,
+   "value": 16.66,
+   "pnl_pct": -0.0172,
    "entry_price": 1562.781,
    "stop": 1457.1621
   },
   {
    "symbol": "SOL/USDT",
-   "value": 16.93,
-   "pnl_pct": -0.0086,
+   "value": 16.77,
+   "pnl_pct": -0.0179,
    "entry_price": 60.3201,
    "stop": 56.8333
   },
   {
    "symbol": "BTC/USDT",
-   "value": 18.12,
-   "pnl_pct": -0.0097,
+   "value": 18.04,
+   "pnl_pct": -0.0139,
    "entry_price": 46915.2559,
    "stop": 44814.5308
   }
@@ -38,12 +38,12 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 46648.0,
+   "price": 46448.79,
    "trend": "haussière",
-   "score": 0.369,
-   "news_score": 0.453,
-   "news_conf": 0.218,
-   "tech_score": 0.7,
+   "score": 0.343,
+   "news_score": 0.476,
+   "news_conf": 0.229,
+   "tech_score": 0.628,
    "in_position": true,
    "patterns": [
     "Doji (indécision)",
@@ -52,12 +52,12 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1548.2,
+   "price": 1542.11,
    "trend": "haussière",
-   "score": 0.305,
-   "news_score": 0.219,
-   "news_conf": 0.105,
-   "tech_score": 0.649,
+   "score": 0.286,
+   "news_score": 0.234,
+   "news_conf": 0.113,
+   "tech_score": 0.604,
    "in_position": true,
    "patterns": [
     "Avalement baissier",
@@ -66,25 +66,26 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 60.04,
+   "price": 59.48,
    "trend": "haussière",
-   "score": 0.298,
-   "news_score": 0.219,
-   "news_conf": 0.105,
-   "tech_score": 0.634,
+   "score": 0.162,
+   "news_score": 0.234,
+   "news_conf": 0.112,
+   "tech_score": 0.328,
    "in_position": true,
    "patterns": [
     "Étoile du matin (retournement haussier) · volume faible",
-    "Doji (indécision) · volume fort"
+    "Doji (indécision) · volume fort",
+    "Avalement baissier"
    ]
   },
   {
    "symbol": "NVDA",
    "price": 141.22999572753906,
    "trend": "neutre",
-   "score": 0.01,
-   "news_score": 0.177,
-   "news_conf": 0.332,
+   "score": 0.066,
+   "news_score": 0.464,
+   "news_conf": 0.346,
    "tech_score": -0.049,
    "in_position": false,
    "patterns": []
@@ -93,9 +94,9 @@
    "symbol": "AAPL",
    "price": 338.0299987792969,
    "trend": "baissière",
-   "score": -0.17,
-   "news_score": 0.234,
-   "news_conf": 0.112,
+   "score": -0.169,
+   "news_score": 0.242,
+   "news_conf": 0.116,
    "tech_score": -0.409,
    "in_position": false,
    "patterns": [
@@ -107,9 +108,9 @@
    "symbol": "SPY",
    "price": 727.3099975585938,
    "trend": "neutre",
-   "score": 0.065,
-   "news_score": 0.453,
-   "news_conf": 0.218,
+   "score": 0.071,
+   "news_score": 0.476,
+   "news_conf": 0.229,
    "tech_score": 0.024,
    "in_position": false,
    "patterns": [
@@ -256,11 +257,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1797022540,
-   96.85,
-   73.56
-  ],
   [
    1797024649,
    96.85,
@@ -705,6 +701,11 @@
    1797802241,
    95.74,
    76.6
+  ],
+  [
+   1797811230,
+   95.44,
+   76.41
   ]
  ],
  "last_directive": {
@@ -715,7 +716,7 @@
  },
  "indicators": {
   "fear_greed": {
-   "value": 13,
+   "value": 14,
    "label": "Extreme Fear"
   },
   "vix": 17.39
@@ -754,7 +755,7 @@
  "costs": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 95.73790033416219,
+  "equity": 95.43680030988907,
   "profiles": {
    "crypto": "Kraken, ordres au marché",
    "stock": "Alpaca, actions et ETF américains"
@@ -762,12 +763,12 @@
   "fees": 0.781089581134185,
   "slippage": 0.1542120903472419,
   "fees_pct_capital": 0.0078108958113418505,
-  "gross_pl": -3.326797994356382,
-  "before_fees": -3.481010084703624,
-  "net_pl": -4.262099665837809,
+  "gross_pl": -3.627898018629508,
+  "before_fees": -3.7821101089767497,
+  "net_pl": -4.563199690110935,
   "tax_rate": 0.314,
   "tax_est": 0.0,
-  "net_after_tax": -4.262099665837809,
+  "net_after_tax": -4.563199690110935,
   "trade_count": 17,
   "platforms": {
    "crypto": [
@@ -776,7 +777,7 @@
      "label": "Kraken, ordres au marché",
      "note": "0,40 % taker sous 50 000 $/mois ; accessible depuis la France (agrément irlandais, passeport UE)",
      "fees": 0.781089581134185,
-     "net": -4.262099665837809,
+     "net": -4.563199690110935,
      "active": true
     },
     {
@@ -784,7 +785,7 @@
      "label": "Kraken, ordres à cours limité",
      "note": "0,25 % maker, mais un ordre limite peut ne pas être exécuté",
      "fees": 0.48818098820886563,
-     "net": -3.9691910729124897,
+     "net": -4.270291097185615,
      "active": false
     },
     {
@@ -792,7 +793,7 @@
      "label": "Coinbase Advanced",
      "note": "0,50 % taker au palier de base",
      "fees": 0.9763619764177313,
-     "net": -4.457372061121355,
+     "net": -4.758472085394481,
      "active": false
     },
     {
@@ -800,7 +801,7 @@
      "label": "Binance",
      "note": "0,10 % : mais n'accepte plus de nouveaux clients en France d'après plusieurs sources",
      "fees": 0.19527239528354626,
-     "net": -3.6762824799871705,
+     "net": -3.977382504260296,
      "active": false
     },
     {
@@ -808,7 +809,7 @@
      "label": "eToro, crypto réelle",
      "note": "1 % par position, soit 2 % l'aller-retour, spread en plus",
      "fees": 1.9527239528354625,
-     "net": -5.433734037539087,
+     "net": -5.7348340618122124,
      "active": false
     }
    ],
@@ -818,7 +819,7 @@
      "label": "Alpaca, actions et ETF américains",
      "note": "0 commission ; compte à déclarer (3916-bis), pas de marge",
      "fees": 0.0,
-     "net": -4.262099665837809,
+     "net": -4.563199690110935,
      "active": true
     },
     {
@@ -826,7 +827,7 @@
      "label": "Interactive Brokers, tarif fixe",
      "note": "0,005 $/action, minimum 1 $, plafonné à 1 % du montant",
      "fees": 1.1317933804416298,
-     "net": -5.393893046279439,
+     "net": -5.694993070552565,
      "active": false
     },
     {
@@ -834,7 +835,7 @@
      "label": "eToro, actions réelles",
      "note": "1 $ (parfois 2 $) par ordre, achat et vente",
      "fees": 6.0,
-     "net": -10.262099665837809,
+     "net": -10.563199690110935,
      "active": false
     }
    ]
@@ -846,10 +847,34 @@
  },
  "headlines": [
   {
-   "published": "2026-12-20T21:30:01Z",
+   "published": "2026-12-20T23:45:53Z",
    "source": "CNBC",
-   "title": "SpaceX aborts test flight of Starship, largest rocket ever flown",
+   "title": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
+   "link": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html"
+  },
+  {
+   "published": "2026-12-20T23:07:12Z",
+   "source": "Yahoo Finance",
+   "title": "Dow Jones Futures Rise After Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+   "link": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures-rise-after.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-20T22:39:30Z",
+   "source": "CNBC",
+   "title": "SpaceX aborts Starship test flight due to fuel leak",
    "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html"
+  },
+  {
+   "published": "2026-12-20T22:09:08Z",
+   "source": "Yahoo Finance",
+   "title": "We Decoded Robert Kiyosaki’s Cryptic Post After His Crypto Exit",
+   "link": "https://beincrypto.com/robert-kiyosaki-cryptic-x-post-decoded-crypto-exit/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-20T21:33:46Z",
+   "source": "Yahoo Finance",
+   "title": "SPY Holders Pay About $687.4 Million a Year in Fees. SPYM Tracks the Same S&P 500 for Less Than a Quarter of SPY’s Rate",
+   "link": "https://247wallst.com/investing/etf/2026/12/20/spy-holders-pay-about-687-4-million-a-year-in-fees-spym-tracks-the-same-sp-500-for-less-than-a-quarter-of-spys-rate/?.tsrc=rss"
   },
   {
    "published": "2026-12-20T21:20:02Z",
@@ -1000,30 +1025,6 @@
    "source": "Yahoo Finance",
    "title": "HBM in Data Centers Is “So Constrained” AI Designers Are Working Around It. Micron’s Scarcity Cuts Both Ways",
    "link": "https://www.tikr.com/blog/hbm-in-data-centers-is-so-constrained-ai-designers-are-working-around-it-microns-scarcity-cuts-both-ways?ref=yahoofinance&tlnk=yf-261220-mg56jpjv&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-20T16:30:02Z",
-   "source": "CNBC",
-   "title": "I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16",
-   "link": "https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html"
-  },
-  {
-   "published": "2026-12-20T16:22:20Z",
-   "source": "Yahoo Finance",
-   "title": "Senate passes chip export control legislation, sends package to House",
-   "link": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-20T16:03:01Z",
-   "source": "Yahoo Finance",
-   "title": "Rivian's New Robotaxi Has 2 Advantages Investors Shouldn't Overlook",
-   "link": "https://www.fool.com/investing/2026/12/20/rivian-s-new-robotaxi-has-2-advantages-investors-shouldn-t-overlook/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-20T16:03:01Z",
-   "source": "Yahoo Finance",
-   "title": "Didn't Get Anthropic Shares at $74? 3 Industrial Stocks That Get Paid Every Time It Spends a Dollar on Data Centers.",
-   "link": "https://www.fool.com/investing/2026/12/20/didn-t-get-anthropic-shares-at-usd74-3-industrial-stocks-that-get-paid-every-time-it-spends-a-dollar-on-data-centers/?.tsrc=rss"
   }
  ]
 }
