@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T04:00:34Z",
+ "generated_at": "2026-12-22T05:55:49Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -7,7 +7,7 @@
   "equity": 93.74,
   "cash": 93.74,
   "perf_pct": -0.0626,
-  "bench_pct": -0.2389,
+  "bench_pct": -0.2475,
   "drawdown": 0.0648,
   "halted": false,
   "trade_count": 20
@@ -16,11 +16,11 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 45850.42,
+   "price": 44752.95,
    "trend": "neutre",
-   "score": -0.089,
-   "news_score": -0.439,
-   "news_conf": 0.243,
+   "score": -0.065,
+   "news_score": -0.345,
+   "news_conf": 0.182,
    "tech_score": -0.068,
    "in_position": false,
    "patterns": [
@@ -31,11 +31,11 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1508.19,
+   "price": 1459.33,
    "trend": "neutre",
-   "score": 0.117,
-   "news_score": -0.202,
-   "news_conf": 0.117,
+   "score": 0.127,
+   "news_score": -0.101,
+   "news_conf": 0.058,
    "tech_score": 0.288,
    "in_position": false,
    "patterns": [
@@ -46,11 +46,11 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 58.17,
+   "price": 56.72,
    "trend": "neutre",
-   "score": 0.056,
-   "news_score": -0.202,
-   "news_conf": 0.117,
+   "score": 0.066,
+   "news_score": -0.101,
+   "news_conf": 0.058,
    "tech_score": 0.153,
    "in_position": false,
    "patterns": [
@@ -63,9 +63,9 @@
    "symbol": "NVDA",
    "price": 141.47500610351562,
    "trend": "neutre",
-   "score": 0.037,
-   "news_score": -0.157,
-   "news_conf": 0.358,
+   "score": 0.04,
+   "news_score": -0.124,
+   "news_conf": 0.401,
    "tech_score": 0.15,
    "in_position": false,
    "patterns": []
@@ -74,9 +74,9 @@
    "symbol": "AAPL",
    "price": 341.9100036621094,
    "trend": "baissière",
-   "score": -0.217,
-   "news_score": -0.079,
-   "news_conf": 0.52,
+   "score": -0.174,
+   "news_score": 0.086,
+   "news_conf": 0.44,
    "tech_score": -0.432,
    "in_position": false,
    "patterns": [
@@ -88,9 +88,9 @@
    "symbol": "SPY",
    "price": 731.5700073242188,
    "trend": "neutre",
-   "score": 0.076,
-   "news_score": 0.14,
-   "news_conf": 0.457,
+   "score": 0.117,
+   "news_score": 0.287,
+   "news_conf": 0.482,
    "tech_score": 0.091,
    "in_position": false,
    "patterns": [
@@ -261,11 +261,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1797120030,
-   96.85,
-   74.05
-  ],
   [
    1797134430,
    96.85,
@@ -710,13 +705,18 @@
    1797912030,
    93.74,
    76.11
+  ],
+  [
+   1797918943,
+   93.74,
+   75.25
   ]
  ],
  "last_directive": {
   "regime": "neutral",
-  "assets_annotated": 1,
-  "text": "Pas d'indicateur concret suffisant pour risk_off : VIX ~17, mais rendement 10 ans de retour à 5 % (CNBC) et tech en baisse (Yahoo Finance, 21/12) ; peur extrême crypto. 2 sources : CNBC, Yahoo Finance. — Nvidia : vote de la Chambre sur les restrictions d'export de puces vers la Chine, contexte de sc",
-  "received_at": "2026-12-21T20:55:40Z"
+  "assets_annotated": 2,
+  "text": "Actions américaines en hausse pour la 4e séance (Yahoo Finance) et rebond évoqué par CNBC ; vote sur restrictions puces Chine pèse sur la tech. Pas d'indicateur de risk_off. 2 sources : Yahoo Finance, CNBC. — Nvidia : le Congrès adopte les restrictions d'export de puces IA vers la Chine après le sca",
+  "received_at": "2026-12-22T05:55:43Z"
  },
  "indicators": {
   "fear_greed": {
@@ -727,10 +727,10 @@
  },
  "indicator_stress": "",
  "directive_track_record": {
-  "n": 99,
-  "pending": 3,
-  "hit_rate": 0.5151515151515151,
-  "mean_signed": 0.011841600041097551,
+  "n": 100,
+  "pending": 4,
+  "hit_rate": 0.51,
+  "mean_signed": 0.011705835716436163,
   "enough": true,
   "min_sample": 20,
   "by_symbol": {
@@ -747,8 +747,8 @@
     "hit_rate": 0.7
    },
    "NVDA": {
-    "n": 46,
-    "hit_rate": 0.45652173913043476
+    "n": 47,
+    "hit_rate": 0.44680851063829785
    },
    "ETH/USDT": {
     "n": 2,
@@ -851,6 +851,66 @@
  },
  "headlines": [
   {
+   "published": "2026-12-22T05:53:00Z",
+   "source": "CNBC",
+   "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+   "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html"
+  },
+  {
+   "published": "2026-12-22T05:10:21Z",
+   "source": "Yahoo Finance",
+   "title": "Caught Out By NVIDIA's Fall? Here's What Bears Saw",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/caught-nvidias-fall-heres-bears-051021009.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-22T05:04:03Z",
+   "source": "Yahoo Finance",
+   "title": "China fines fintech firm Tansun over Nvidia chip purchase disclosure",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/china-fines-fintech-firm-tansun-050403584.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-22T04:46:31Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia Reportedly Faces Activist Investors' Heat Over Governance — Crypto Bettors Eye Another Boardroom Shakeup",
+   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64364771/nvidia-reportedly-faces-activist-investors-heat-over-governance-crypto-bettors-eye-another-boardroom-shakeup?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-22T04:44:01Z",
+   "source": "Yahoo Finance",
+   "title": "The Biggest Risks for Nvidia, Anthropic, and SpaceX Heading Into 2027",
+   "link": "https://www.fool.com/investing/2026/12/21/the-biggest-risks-for-nvidia-anthropic-and-spacex-heading-into-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-22T04:34:14Z",
+   "source": "Yahoo Finance",
+   "title": "‘Why Do Democrats Hate Him So Much?’ Tech Analyst Defends Jensen Huang Amid Nvidia-Hugging Face Deal Backlash",
+   "link": "https://finance.yahoo.com/technology/ai/articles/why-democrats-hate-him-much-043414906.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-22T04:33:00Z",
+   "source": "Yahoo Finance",
+   "title": "Howard Lutnick gives Nvidia stock investors a reason to cheer",
+   "link": "https://www.thestreet.com/investing/howard-lutnick-says-huang-not-aware-smuggling-gives-nvidia-stock-investors-reason-to-cheer?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-22T04:18:23Z",
+   "source": "Yahoo Finance",
+   "title": "Asian shares mostly fall after US approves chip exports controls on China",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-mostly-fall-us-041823743.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-22T04:07:20Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia And Palantir Face Selling From ARK – But Cathie Wood Is Doubling Down On This Beaten-Down Air-Taxi Stock",
+   "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-buys-achr-stock-sells-nvda-meta-pltr-amzn/cNdhTuaRaEw?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-22T04:04:18Z",
+   "source": "CNBC",
+   "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+   "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html"
+  },
+  {
    "published": "2026-12-22T03:36:21Z",
    "source": "Cointelegraph",
    "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
@@ -867,12 +927,6 @@
    "source": "CNBC",
    "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
    "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html"
-  },
-  {
-   "published": "2026-12-22T02:52:26Z",
-   "source": "CNBC",
-   "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-   "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html"
   },
   {
    "published": "2026-12-22T02:50:02Z",
@@ -929,40 +983,16 @@
    "link": "https://www.thestreet.com/investing/nvidia-senate-ai-chip-exports?.tsrc=rss"
   },
   {
+   "published": "2026-12-22T01:29:00Z",
+   "source": "Yahoo Finance",
+   "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
+   "link": "https://uk.finance.yahoo.com/news/us-congress-approves-bill-tighten-012900082.html?.tsrc=rss"
+  },
+  {
    "published": "2026-12-22T01:20:02Z",
    "source": "Yahoo Finance",
    "title": "Could Archer Aviation Near $3 Turn $1,000 Into $100,000 by 2036?",
    "link": "https://www.fool.com/investing/2026/12/21/could-archer-aviation-near-usd3-turn-usd1-000-into-usd100-000-by-2036/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-22T01:14:40Z",
-   "source": "Yahoo Finance",
-   "title": "Why Beyond Meat Stock Skyrocketed by Almost 10% Today",
-   "link": "https://www.fool.com/investing/2026/12/21/why-beyond-meat-stock-skyrocketed-by-almost-10-today/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-22T01:14:14Z",
-   "source": "CNBC",
-   "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-   "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html"
-  },
-  {
-   "published": "2026-12-22T00:50:02Z",
-   "source": "Yahoo Finance",
-   "title": "The Biggest Risk to Nvidia Stock in 2027 Isn't AI Demand. It's Jensen Huang.",
-   "link": "https://www.fool.com/investing/2026/12/21/the-biggest-risk-to-nvidia-stock-in-2027-isn-t-ai-demand-it-s-jensen-huang/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-22T00:50:02Z",
-   "source": "Yahoo Finance",
-   "title": "Prediction: A $10,000 Investment in SoFi Stock Will Be Worth This Much in 2031",
-   "link": "https://www.fool.com/investing/2026/12/21/prediction-10000-investment-sofi-stock-will-be-worth-this-much-2031/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-22T00:34:59Z",
-   "source": "Yahoo Finance",
-   "title": "The detail missing from data-center builder's $45B pause",
-   "link": "https://www.thestreet.com/investing/nscale-missing-detail-anthropic-monarch-ai-data-center-pause?.tsrc=rss"
   },
   {
    "published": "2026-12-22T00:32:05Z",
@@ -983,34 +1013,10 @@
    "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-jumps-for-fourth-session-amid-a-resurgence-in-ai-rally-nvda-ant-dkng-amzn-uber-in-focus/cNdWDooRaEV?.tsrc=rss"
   },
   {
-   "published": "2026-12-22T00:05:01Z",
-   "source": "Yahoo Finance",
-   "title": "The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety",
-   "link": "https://www.fool.com/investing/2026/12/21/the-spacex-tesla-merger-is-off-for-now-and-microsoft-wants-more-ai-safety/?.tsrc=rss"
-  },
-  {
    "published": "2026-12-21T23:56:36Z",
    "source": "Cointelegraph",
    "title": "Bangladesh banks begin restoring online services after cyberattack fears",
    "link": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-21T23:52:03Z",
-   "source": "Yahoo Finance",
-   "title": "Why Mineralys Therapeutics Zoomed More Than 8% Higher Today",
-   "link": "https://www.fool.com/investing/2026/12/21/why-mineralys-therapeutics-zoomed-more-than-8-higher-today/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-21T23:40:48Z",
-   "source": "Yahoo Finance",
-   "title": "Congress Clears Sweeping AI Chip Curbs For China After Nvidia Scandal",
-   "link": "https://stocktwits.com/news-articles/markets/equity/congress-clears-sweeping-ai-chip-curbs-for-china-after-nvidia-scandal/cNdQ8C0RaEZ?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-21T23:26:49Z",
-   "source": "Yahoo Finance",
-   "title": "Michael Burry Exits Nvidia Completely In Less Than A Week, Re-Shorts Palantir Over ‘Laughable’ Valuation",
-   "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-exits-nvidia-completely-in-less-than-a-week-re-shorts-palantir-over-laughable-valuation/cNdQ8NDRaEl?.tsrc=rss"
   },
   {
    "published": "2026-12-21T23:25:01Z",
@@ -1023,12 +1029,6 @@
    "source": "Yahoo Finance",
    "title": "With Services Growth Slowing, Apple Is Capping Free Siri AI Usage to Push iCloud+ Upgrades. Will It Pay Off?",
    "link": "https://www.fool.com/investing/2026/12/21/with-services-growth-slowing-apple-is-capping-free-siri-ai-usage-to-push-icloud-upgrades-will-it-pay-off/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-21T23:08:15Z",
-   "source": "Cointelegraph",
-   "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-   "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   }
  ]
 }
