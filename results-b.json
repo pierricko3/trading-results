@@ -1,20 +1,30 @@
 {
  "bot": "B (day trading, simulation)",
- "generated_at": "2026-12-22T18:00:22+00:00",
+ "generated_at": "2026-12-22T18:35:21+00:00",
  "capital_depart": 100.0,
- "equity": 99.334,
- "cash": 99.334,
- "perf_pct": -0.00666,
+ "equity": 99.3725,
+ "cash": 69.5189,
+ "perf_pct": -0.00627,
  "reference_cash_pct": 0.0,
  "trades_clotures": 13,
  "gagnants": 3,
  "taux_reussite": 0.231,
  "pnl_moyen": -0.0512,
  "gain_brut_trades": -0.666,
- "cout_glissement": 0.3883,
+ "cout_glissement": 0.4032,
  "impot_estime": 0.0,
- "net_apres_impot": -0.666,
- "positions": {},
+ "net_apres_impot": -0.6275,
+ "positions": {
+  "TSLA": {
+   "symbol": "TSLA",
+   "units": 0.07621336641216458,
+   "entry": 391.010009765625,
+   "entry_ts": 1797964200,
+   "stop": 390.35443115234375,
+   "target": 391.9933776855469,
+   "reason": "cassure 390.44, VWAP 388.41, volume x1.5, ATR 0.66"
+  }
+ },
  "critere": {
   "jours": 22,
   "jours_requis": 28,
@@ -28,6 +38,19 @@
   "a_comparer_au_bot_A": true
  },
  "derniers_trades": [
+  {
+   "id": 27,
+   "ts": 1797964200,
+   "day": "2026-12-22",
+   "symbol": "TSLA",
+   "side": "BUY",
+   "units": 0.07621336641216458,
+   "price": 391.2055147705078,
+   "slip_cost": 0.014900094572545815,
+   "pnl": 0.0,
+   "pnl_pct": 0.0,
+   "reason": "cassure 390.44, VWAP 388.41, volume x1.5, ATR 0.66"
+  },
   {
    "id": 26,
    "ts": 1797624000,
@@ -368,34 +391,6 @@
   }
  ],
  "capital_serie": [
-  {
-   "ts": 1797002420,
-   "equity": 99.3579
-  },
-  {
-   "ts": 1797002720,
-   "equity": 99.3579
-  },
-  {
-   "ts": 1797003020,
-   "equity": 99.3579
-  },
-  {
-   "ts": 1797003320,
-   "equity": 99.3579
-  },
-  {
-   "ts": 1797003620,
-   "equity": 99.3579
-  },
-  {
-   "ts": 1797003920,
-   "equity": 99.3579
-  },
-  {
-   "ts": 1797004220,
-   "equity": 99.3579
-  },
   {
    "ts": 1797004520,
    "equity": 99.3579
@@ -2767,6 +2762,34 @@
   {
    "ts": 1797962420,
    "equity": 99.334
+  },
+  {
+   "ts": 1797962720,
+   "equity": 99.334
+  },
+  {
+   "ts": 1797963020,
+   "equity": 99.334
+  },
+  {
+   "ts": 1797963320,
+   "equity": 99.334
+  },
+  {
+   "ts": 1797963620,
+   "equity": 99.334
+  },
+  {
+   "ts": 1797963920,
+   "equity": 99.334
+  },
+  {
+   "ts": 1797964220,
+   "equity": 99.3191
+  },
+  {
+   "ts": 1797964520,
+   "equity": 99.3725
   }
  ]
 }
