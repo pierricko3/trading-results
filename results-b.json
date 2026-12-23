@@ -1,34 +1,34 @@
 {
  "bot": "B (day trading, simulation)",
- "generated_at": "2026-12-23T18:00:22+00:00",
+ "generated_at": "2026-12-23T18:35:21+00:00",
  "capital_depart": 100.0,
- "equity": 99.4201,
- "cash": 69.6239,
- "perf_pct": -0.0058,
+ "equity": 99.4032,
+ "cash": 69.5652,
+ "perf_pct": -0.00597,
  "reference_cash_pct": 0.0,
- "trades_clotures": 15,
+ "trades_clotures": 16,
  "gagnants": 5,
- "taux_reussite": 0.333,
- "pnl_moyen": -0.0368,
- "gain_brut_trades": -0.552,
- "cout_glissement": 0.4629,
+ "taux_reussite": 0.312,
+ "pnl_moyen": -0.0375,
+ "gain_brut_trades": -0.5998,
+ "cout_glissement": 0.4927,
  "impot_estime": 0.0,
- "net_apres_impot": -0.5799,
+ "net_apres_impot": -0.5968,
  "positions": {
-  "SPY": {
-   "symbol": "SPY",
-   "units": 0.04074082907899429,
-   "entry": 731.6799926757812,
-   "entry_ts": 1798047900,
-   "stop": 731.236833844866,
-   "target": 732.344730922154,
-   "reason": "cassure 731.57, VWAP 729.69, volume x1.8, ATR 0.44"
+  "QQQ": {
+   "symbol": "QQQ",
+   "units": 0.04422667205835119,
+   "entry": 674.2550048828125,
+   "entry_ts": 1798050300,
+   "stop": 673.6872689383371,
+   "target": 675.1066087995257,
+   "reason": "cassure 673.02, VWAP 671.36, volume x1.9, ATR 0.57"
   }
  },
  "critere": {
   "jours": 23,
   "jours_requis": 28,
-  "trades_clotures": 15,
+  "trades_clotures": 16,
   "trades_requis": 50,
   "net_positif": false,
   "baisse_max": 0.0074,
@@ -38,6 +38,32 @@
   "a_comparer_au_bot_A": true
  },
  "derniers_trades": [
+  {
+   "id": 33,
+   "ts": 1798050300,
+   "day": "2026-12-23",
+   "symbol": "QQQ",
+   "side": "BUY",
+   "units": 0.04422667205835119,
+   "price": 674.5921323852539,
+   "slip_cost": 0.014910027492327064,
+   "pnl": 0.0,
+   "pnl_pct": 0.0,
+   "reason": "cassure 673.02, VWAP 671.36, volume x1.9, ATR 0.57"
+  },
+  {
+   "id": 32,
+   "ts": 1798049100,
+   "day": "2026-12-23",
+   "symbol": "SPY",
+   "side": "SELL",
+   "units": 0.04074082907899429,
+   "price": 730.8712154279436,
+   "slip_cost": 0.01489559743196863,
+   "pnl": -0.04785488037819263,
+   "pnl_pct": -0.0016045678996462365,
+   "reason": "stop touché"
+  },
   {
    "id": 31,
    "ts": 1798047900,
@@ -443,34 +469,6 @@
   }
  ],
  "capital_serie": [
-  {
-   "ts": 1797261620,
-   "equity": 99.2917
-  },
-  {
-   "ts": 1797261920,
-   "equity": 99.2917
-  },
-  {
-   "ts": 1797262220,
-   "equity": 99.2917
-  },
-  {
-   "ts": 1797262520,
-   "equity": 99.2917
-  },
-  {
-   "ts": 1797262820,
-   "equity": 99.2917
-  },
-  {
-   "ts": 1797263120,
-   "equity": 99.2917
-  },
-  {
-   "ts": 1797263420,
-   "equity": 99.2917
-  },
   {
    "ts": 1797263720,
    "equity": 99.2917
@@ -2842,6 +2840,34 @@
   {
    "ts": 1798048820,
    "equity": 99.4201
+  },
+  {
+   "ts": 1798049120,
+   "equity": 99.4002
+  },
+  {
+   "ts": 1798049420,
+   "equity": 99.4002
+  },
+  {
+   "ts": 1798049720,
+   "equity": 99.4002
+  },
+  {
+   "ts": 1798050020,
+   "equity": 99.4002
+  },
+  {
+   "ts": 1798050320,
+   "equity": 99.3853
+  },
+  {
+   "ts": 1798050620,
+   "equity": 99.4034
+  },
+  {
+   "ts": 1798050920,
+   "equity": 99.4032
   }
  ]
 }
