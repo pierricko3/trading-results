@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-24T20:55:47Z",
+ "generated_at": "2026-12-24T21:30:56Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 94.32,
+  "equity": 94.31,
   "cash": 59.77,
-  "perf_pct": -0.0568,
-  "bench_pct": -0.2229,
-  "drawdown": 0.059,
+  "perf_pct": -0.0569,
+  "bench_pct": -0.2228,
+  "drawdown": 0.0591,
   "halted": false,
   "trade_count": 22
  },
  "positions": [
   {
    "symbol": "BTC/USDT",
-   "value": 17.29,
-   "pnl_pct": 0.0317,
+   "value": 17.27,
+   "pnl_pct": 0.0304,
    "entry_price": 46856.5766,
    "stop": 46536.4864
   },
   {
    "symbol": "SOL/USDT",
-   "value": 17.26,
-   "pnl_pct": 0.0032,
+   "value": 17.27,
+   "pnl_pct": 0.0038,
    "entry_price": 59.7999,
    "stop": 57.6868
   }
@@ -31,11 +31,11 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 48534.08,
+   "price": 48473.18,
    "trend": "haussière",
-   "score": 0.335,
-   "news_score": 0.206,
-   "news_conf": 0.548,
+   "score": 0.305,
+   "news_score": 0.103,
+   "news_conf": 0.574,
    "tech_score": 0.606,
    "in_position": true,
    "patterns": [
@@ -44,11 +44,11 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1544.76,
+   "price": 1546.86,
    "trend": "haussière",
-   "score": 0.126,
-   "news_score": -0.043,
-   "news_conf": 0.441,
+   "score": 0.102,
+   "news_score": -0.121,
+   "news_conf": 0.52,
    "tech_score": 0.304,
    "in_position": false,
    "patterns": [
@@ -57,11 +57,11 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 60.23,
+   "price": 60.27,
    "trend": "haussière",
-   "score": 0.151,
-   "news_score": 0.176,
-   "news_conf": 0.096,
+   "score": 0.15,
+   "news_score": 0.088,
+   "news_conf": 0.168,
    "tech_score": 0.316,
    "in_position": true,
    "patterns": [
@@ -73,9 +73,9 @@
    "symbol": "NVDA",
    "price": 141.8300018310547,
    "trend": "neutre",
-   "score": 0.041,
-   "news_score": 0.443,
-   "news_conf": 0.306,
+   "score": 0.068,
+   "news_score": 0.471,
+   "news_conf": 0.393,
    "tech_score": -0.075,
    "in_position": false,
    "patterns": [
@@ -86,9 +86,9 @@
    "symbol": "AAPL",
    "price": 345.739990234375,
    "trend": "neutre",
-   "score": 0.058,
-   "news_score": 0.015,
-   "news_conf": 0.409,
+   "score": 0.057,
+   "news_score": 0.008,
+   "news_conf": 0.504,
    "tech_score": 0.122,
    "in_position": false,
    "patterns": [
@@ -100,9 +100,9 @@
    "symbol": "SPY",
    "price": 739.2990112304688,
    "trend": "neutre",
-   "score": 0.203,
-   "news_score": 0.47,
-   "news_conf": 0.531,
+   "score": 0.191,
+   "news_score": 0.402,
+   "news_conf": 0.565,
    "tech_score": 0.147,
    "in_position": false,
    "patterns": [
@@ -291,11 +291,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1797364830,
-   96.29,
-   71.83
-  ],
   [
    1797368140,
    96.29,
@@ -740,6 +735,11 @@
    1798145742,
    94.32,
    77.71
+  ],
+  [
+   1798147851,
+   94.31,
+   77.72
   ]
  ],
  "last_directive": {
@@ -789,7 +789,7 @@
  "costs": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 94.32153778094607,
+  "equity": 94.31130177765704,
   "profiles": {
    "crypto": "Kraken, ordres au marché",
    "stock": "Alpaca, actions et ETF américains"
@@ -797,12 +797,12 @@
   "fees": 1.1163102087701635,
   "slippage": 0.19611871620154364,
   "fees_pct_capital": 0.011163102087701635,
-  "gross_pl": -4.36603329408222,
-  "before_fees": -4.562152010283763,
-  "net_pl": -5.678462219053927,
+  "gross_pl": -4.376269297371257,
+  "before_fees": -4.572388013572801,
+  "net_pl": -5.688698222342964,
   "tax_rate": 0.314,
   "tax_est": 0.0,
-  "net_after_tax": -5.678462219053927,
+  "net_after_tax": -5.688698222342964,
   "trade_count": 22,
   "platforms": {
    "crypto": [
@@ -811,7 +811,7 @@
      "label": "Kraken, ordres au marché",
      "note": "0,40 % taker sous 50 000 $/mois ; accessible depuis la France (agrément irlandais, passeport UE)",
      "fees": 1.1163102087701635,
-     "net": -5.678462219053927,
+     "net": -5.688698222342964,
      "active": true
     },
     {
@@ -819,7 +819,7 @@
      "label": "Kraken, ordres à cours limité",
      "note": "0,25 % maker, mais un ordre limite peut ne pas être exécuté",
      "fees": 0.6976938804813522,
-     "net": -5.259845890765115,
+     "net": -5.270081894054153,
      "active": false
     },
     {
@@ -827,7 +827,7 @@
      "label": "Coinbase Advanced",
      "note": "0,50 % taker au palier de base",
      "fees": 1.3953877609627043,
-     "net": -5.957539771246468,
+     "net": -5.967775774535506,
      "active": false
     },
     {
@@ -835,7 +835,7 @@
      "label": "Binance",
      "note": "0,10 % : mais n'accepte plus de nouveaux clients en France d'après plusieurs sources",
      "fees": 0.2790775521925409,
-     "net": -4.841229562476304,
+     "net": -4.851465565765341,
      "active": false
     },
     {
@@ -843,7 +843,7 @@
      "label": "eToro, crypto réelle",
      "note": "1 % par position, soit 2 % l'aller-retour, spread en plus",
      "fees": 2.7907755219254087,
-     "net": -7.352927532209172,
+     "net": -7.3631635354982095,
      "active": false
     }
    ],
@@ -853,7 +853,7 @@
      "label": "Alpaca, actions et ETF américains",
      "note": "0 commission ; compte à déclarer (3916-bis), pas de marge",
      "fees": 0.0,
-     "net": -5.678462219053927,
+     "net": -5.688698222342964,
      "active": true
     },
     {
@@ -861,7 +861,7 @@
      "label": "Interactive Brokers, tarif fixe",
      "note": "0,005 $/action, minimum 1 $, plafonné à 1 % du montant",
      "fees": 1.1317933804416298,
-     "net": -6.810255599495557,
+     "net": -6.820491602784594,
      "active": false
     },
     {
@@ -869,7 +869,7 @@
      "label": "eToro, actions réelles",
      "note": "1 $ (parfois 2 $) par ordre, achat et vente",
      "fees": 6.0,
-     "net": -11.678462219053927,
+     "net": -11.688698222342964,
      "active": false
     }
    ]
@@ -880,6 +880,24 @@
   }
  },
  "headlines": [
+  {
+   "published": "2026-12-24T21:23:37Z",
+   "source": "CNBC",
+   "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+   "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
+  },
+  {
+   "published": "2026-12-24T21:10:23Z",
+   "source": "Yahoo Finance",
+   "title": "What Does Apple (AAPL) Regaining The Top Spot Mean For Its $6 Trillion Path?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/does-apple-aapl-regaining-top-211023150.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-24T21:05:02Z",
+   "source": "Yahoo Finance",
+   "title": "Prediction: A $10,000 Investment in SpaceX Made Now Would Be Worth This Much by the End of 2027 if It Adds 20 Gigawatts of Compute Capacity",
+   "link": "https://www.fool.com/investing/2026/12/24/prediction-a-usd10-000-investment-in-spacex-made-now-would-be-worth-this-much-by-year-end-if-it-adds-20-gigawatts-of-compute-capacity/?.tsrc=rss"
+  },
   {
    "published": "2026-12-24T20:36:18Z",
    "source": "Yahoo Finance",
@@ -1007,12 +1025,6 @@
    "link": "https://www.kiplinger.com/investing/stocks/s-and-p-500-takes-off-on-a-christmas-eve-flight-stock-market-today?.tsrc=rss"
   },
   {
-   "published": "2026-12-24T18:10:01Z",
-   "source": "Yahoo Finance",
-   "title": "Better Neocloud Stock for 2027: Nebius vs. CoreWeave",
-   "link": "https://www.fool.com/investing/2026/12/24/better-neocloud-stock-for-2027-nebius-vs-coreweave/?.tsrc=rss"
-  },
-  {
    "published": "2026-12-24T18:01:03Z",
    "source": "Decrypt",
    "title": "The Best AI Large Language Models of 2026",
@@ -1047,18 +1059,6 @@
    "source": "Yahoo Finance",
    "title": "Yorkville Ives Keeps $400 Apple Stock Target, Sees $75 a Share in AI",
    "link": "https://finance.yahoo.com/technology/ai/articles/yorkville-ives-keeps-400-apple-172807310.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-24T17:13:25Z",
-   "source": "Yahoo Finance",
-   "title": "Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip?",
-   "link": "https://247wallst.com/investing/2026/12/24/halliburton-stock-is-up-7-days-in-a-row-and-still-29-off-its-high-buy-the-dip/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-24T17:06:00Z",
-   "source": "Yahoo Finance",
-   "title": "Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App",
-   "link": "https://www.cryptoprowl.com/releases/russias-sberbank-launches-bitcoin-ether-trading-in-banking-app-8536?.tsrc=rss"
   }
  ]
 }
