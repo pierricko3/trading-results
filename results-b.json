@@ -1,34 +1,24 @@
 {
  "bot": "B (day trading, simulation)",
- "generated_at": "2026-12-24T17:25:22+00:00",
+ "generated_at": "2026-12-24T18:00:22+00:00",
  "capital_depart": 100.0,
- "equity": 99.3698,
- "cash": 69.5075,
- "perf_pct": -0.0063,
+ "equity": 99.3889,
+ "cash": 99.3889,
+ "perf_pct": -0.00611,
  "reference_cash_pct": 0.0,
- "trades_clotures": 19,
- "gagnants": 6,
- "taux_reussite": 0.316,
- "pnl_moyen": -0.0345,
- "gain_brut_trades": -0.6551,
- "cout_glissement": 0.5822,
+ "trades_clotures": 20,
+ "gagnants": 7,
+ "taux_reussite": 0.35,
+ "pnl_moyen": -0.0306,
+ "gain_brut_trades": -0.6111,
+ "cout_glissement": 0.5971,
  "impot_estime": 0.0,
- "net_apres_impot": -0.6302,
- "positions": {
-  "AAPL": {
-   "symbol": "AAPL",
-   "units": 0.08658734047916493,
-   "entry": 344.4198913574219,
-   "entry_ts": 1798125900,
-   "stop": 343.8509063720703,
-   "target": 345.2733688354492,
-   "reason": "cassure 343.96, VWAP 344.04, volume x3.1, ATR 0.57"
-  }
- },
+ "net_apres_impot": -0.6111,
+ "positions": {},
  "critere": {
   "jours": 24,
   "jours_requis": 28,
-  "trades_clotures": 19,
+  "trades_clotures": 20,
   "trades_requis": 50,
   "net_positif": false,
   "baisse_max": 0.0074,
@@ -38,6 +28,19 @@
   "a_comparer_au_bot_A": true
  },
  "derniers_trades": [
+  {
+   "id": 40,
+   "ts": 1798134900,
+   "day": "2026-12-24",
+   "symbol": "AAPL",
+   "side": "SELL",
+   "units": 0.08658734047916493,
+   "price": 345.10073215103154,
+   "slip_cost": 0.014948151372868005,
+   "pnl": 0.04404099240800363,
+   "pnl_pct": 0.0014760374541596454,
+   "reason": "objectif atteint"
+  },
   {
    "id": 39,
    "ts": 1798131900,
@@ -547,34 +550,6 @@
   }
  ],
  "capital_serie": [
-  {
-   "ts": 1797345920,
-   "equity": 99.2917
-  },
-  {
-   "ts": 1797346220,
-   "equity": 99.2917
-  },
-  {
-   "ts": 1797346520,
-   "equity": 99.2917
-  },
-  {
-   "ts": 1797346820,
-   "equity": 99.2917
-  },
-  {
-   "ts": 1797347120,
-   "equity": 99.2917
-  },
-  {
-   "ts": 1797347420,
-   "equity": 99.2917
-  },
-  {
-   "ts": 1797347720,
-   "equity": 99.2917
-  },
   {
    "ts": 1797348020,
    "equity": 99.2917
@@ -2946,6 +2921,34 @@
   {
    "ts": 1798133120,
    "equity": 99.3698
+  },
+  {
+   "ts": 1798133420,
+   "equity": 99.3776
+  },
+  {
+   "ts": 1798133720,
+   "equity": 99.3538
+  },
+  {
+   "ts": 1798134020,
+   "equity": 99.3343
+  },
+  {
+   "ts": 1798134320,
+   "equity": 99.3672
+  },
+  {
+   "ts": 1798134620,
+   "equity": 99.3802
+  },
+  {
+   "ts": 1798134920,
+   "equity": 99.3889
+  },
+  {
+   "ts": 1798135220,
+   "equity": 99.3889
   }
  ]
 }
