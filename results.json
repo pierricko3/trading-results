@@ -1,34 +1,34 @@
 {
- "generated_at": "2026-12-24T04:00:35Z",
+ "generated_at": "2026-12-24T05:55:48Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 93.78,
+  "equity": 94.01,
   "cash": 76.98,
-  "perf_pct": -0.0622,
-  "bench_pct": -0.2326,
-  "drawdown": 0.0644,
+  "perf_pct": -0.0599,
+  "bench_pct": -0.2289,
+  "drawdown": 0.0621,
   "halted": false,
   "trade_count": 21
  },
  "positions": [
   {
    "symbol": "BTC/USDT",
-   "value": 16.8,
-   "pnl_pct": 0.0026,
+   "value": 17.03,
+   "pnl_pct": 0.0163,
    "entry_price": 46856.5766,
-   "stop": 44457.3897
+   "stop": 45066.3771
   }
  ],
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 47166.69,
+   "price": 47812.79,
    "trend": "haussière",
-   "score": 0.442,
-   "news_score": 0.51,
-   "news_conf": 0.497,
+   "score": 0.451,
+   "news_score": 0.63,
+   "news_conf": 0.429,
    "tech_score": 0.673,
    "in_position": true,
    "patterns": [
@@ -38,22 +38,22 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1529.93,
+   "price": 1546.48,
    "trend": "haussière",
-   "score": 0.236,
-   "news_score": 0.285,
-   "news_conf": 0.137,
+   "score": 0.233,
+   "news_score": 0.267,
+   "news_conf": 0.129,
    "tech_score": 0.476,
    "in_position": false,
    "patterns": []
   },
   {
    "symbol": "SOL/USDT",
-   "price": 59.11,
+   "price": 59.7,
    "trend": "haussière",
    "score": 0.243,
-   "news_score": 0.037,
-   "news_conf": 0.018,
+   "news_score": 0.018,
+   "news_conf": 0.009,
    "tech_score": 0.54,
    "in_position": false,
    "patterns": [
@@ -65,9 +65,9 @@
    "symbol": "NVDA",
    "price": 140.72000122070312,
    "trend": "neutre",
-   "score": -0.035,
-   "news_score": 0.216,
-   "news_conf": 0.24,
+   "score": -0.028,
+   "news_score": 0.247,
+   "news_conf": 0.257,
    "tech_score": -0.141,
    "in_position": false,
    "patterns": [
@@ -78,9 +78,9 @@
    "symbol": "AAPL",
    "price": 342.3399963378906,
    "trend": "baissière",
-   "score": -0.239,
-   "news_score": 0.064,
-   "news_conf": 0.246,
+   "score": -0.191,
+   "news_score": 0.282,
+   "news_conf": 0.363,
    "tech_score": -0.549,
    "in_position": false,
    "patterns": [
@@ -93,8 +93,8 @@
    "price": 734.4600219726562,
    "trend": "neutre",
    "score": 0.072,
-   "news_score": -0.209,
-   "news_conf": 0.14,
+   "news_score": -0.23,
+   "news_conf": 0.13,
    "tech_score": 0.196,
    "in_position": false,
    "patterns": [
@@ -275,11 +275,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1797292830,
-   96.29,
-   72.09
-  ],
   [
    1797307230,
    96.29,
@@ -724,13 +719,18 @@
    1798084830,
    93.78,
    76.74
+  ],
+  [
+   1798091743,
+   94.01,
+   77.11
   ]
  ],
  "last_directive": {
   "regime": "neutral",
-  "assets_annotated": 0,
-  "text": "1 source datée (CNBC : rendement 10 ans > 5,03 %, inflation élevée) ; pas de confirmation multiple ni d'indicateurs concrets pour risk_off. Neutre par prudence. — Aucun actif annoté : les titres datés du 23/12 (CNBC, Yahoo Finance, Cointelegraph) ne donnent pas deux sources indépendantes sur un même",
-  "received_at": "2026-12-23T20:55:39Z"
+  "assets_annotated": 1,
+  "text": "2 sources : CNBC, Yahoo Finance (23/12) : trêve commerciale US-Chine prolongée, Dow > 50 000. Rien de concret pour risk_off. Neutre par prudence. — Contexte : trêve commerciale US-Chine prolongée de six mois (CNBC, Yahoo Finance) ; Dow clôture au-dessus de 50 000 le 23/12 ; contrats à terme stables ",
+  "received_at": "2026-12-24T05:55:43Z"
  },
  "indicators": {
   "fear_greed": {
@@ -742,7 +742,7 @@
  "indicator_stress": "",
  "directive_track_record": {
   "n": 106,
-  "pending": 0,
+  "pending": 1,
   "hit_rate": 0.5094339622641509,
   "mean_signed": 0.011802343463747068,
   "enough": true,
@@ -773,7 +773,7 @@
  "costs": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 93.77966182358725,
+  "equity": 94.00985357341531,
   "profiles": {
    "crypto": "Kraken, ordres au marché",
    "stock": "Alpaca, actions et ETF américains"
@@ -781,12 +781,12 @@
   "fees": 1.0477713046371258,
   "slippage": 0.18755563472565182,
   "fees_pct_capital": 0.010477713046371257,
-  "gross_pl": -4.985011237049975,
-  "before_fees": -5.1725668717756275,
-  "net_pl": -6.220338176412753,
+  "gross_pl": -4.754819487221909,
+  "before_fees": -4.942375121947562,
+  "net_pl": -5.990146426584687,
   "tax_rate": 0.314,
   "tax_est": 0.0,
-  "net_after_tax": -6.220338176412753,
+  "net_after_tax": -5.990146426584687,
   "trade_count": 21,
   "platforms": {
    "crypto": [
@@ -795,7 +795,7 @@
      "label": "Kraken, ordres au marché",
      "note": "0,40 % taker sous 50 000 $/mois ; accessible depuis la France (agrément irlandais, passeport UE)",
      "fees": 1.0477713046371258,
-     "net": -6.220338176412753,
+     "net": -5.990146426584687,
      "active": true
     },
     {
@@ -803,7 +803,7 @@
      "label": "Kraken, ordres à cours limité",
      "note": "0,25 % maker, mais un ordre limite peut ne pas être exécuté",
      "fees": 0.6548570653982035,
-     "net": -5.8274239371738314,
+     "net": -5.5972321873457656,
      "active": false
     },
     {
@@ -811,7 +811,7 @@
      "label": "Coinbase Advanced",
      "note": "0,50 % taker au palier de base",
      "fees": 1.309714130796407,
-     "net": -6.4822810025720345,
+     "net": -6.252089252743969,
      "active": false
     },
     {
@@ -819,7 +819,7 @@
      "label": "Binance",
      "note": "0,10 % : mais n'accepte plus de nouveaux clients en France d'après plusieurs sources",
      "fees": 0.26194282615928144,
-     "net": -5.434509697934909,
+     "net": -5.204317948106843,
      "active": false
     },
     {
@@ -827,7 +827,7 @@
      "label": "eToro, crypto réelle",
      "note": "1 % par position, soit 2 % l'aller-retour, spread en plus",
      "fees": 2.619428261592814,
-     "net": -7.791995133368442,
+     "net": -7.561803383540376,
      "active": false
     }
    ],
@@ -837,7 +837,7 @@
      "label": "Alpaca, actions et ETF américains",
      "note": "0 commission ; compte à déclarer (3916-bis), pas de marge",
      "fees": 0.0,
-     "net": -6.220338176412753,
+     "net": -5.990146426584687,
      "active": true
     },
     {
@@ -845,7 +845,7 @@
      "label": "Interactive Brokers, tarif fixe",
      "note": "0,005 $/action, minimum 1 $, plafonné à 1 % du montant",
      "fees": 1.1317933804416298,
-     "net": -7.352131556854383,
+     "net": -7.121939807026317,
      "active": false
     },
     {
@@ -853,7 +853,7 @@
      "label": "eToro, actions réelles",
      "note": "1 $ (parfois 2 $) par ordre, achat et vente",
      "fees": 6.0,
-     "net": -12.220338176412753,
+     "net": -11.990146426584687,
      "active": false
     }
    ]
@@ -865,10 +865,58 @@
  },
  "headlines": [
   {
+   "published": "2026-12-24T05:37:48Z",
+   "source": "Yahoo Finance",
+   "title": "The S&P 500 Growth Index Just Changed Its Rules. Here's What That Means for Millions of Investors.",
+   "link": "https://www.fool.com/investing/2026/12/24/sp-500-growth-index-changed-its-rules-heres-what-means-for-millions-of-investors/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-24T05:22:47Z",
+   "source": "Yahoo Finance",
+   "title": "AAPL Stock Heads For 4th Year Of Gains: Yorkville Ives Calls Apple A ‘Toll Collector’ On The ‘AI Highway’, Sees 17% Upside",
+   "link": "https://stocktwits.com/news-articles/markets/equity/aapl-stock-fourth-year--gains-yorkville-ives-bulis-apple-siri-ai-iphone/cNdkS59Ra70?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-24T05:17:54Z",
+   "source": "CNBC",
+   "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+   "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html"
+  },
+  {
+   "published": "2026-12-24T05:03:47Z",
+   "source": "Yahoo Finance",
+   "title": "Asian shares advance on US-China trade truce extension and a rally by US stocks",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-us-china-050347111.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-24T04:27:05Z",
+   "source": "Cointelegraph",
+   "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+   "link": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-24T04:20:58Z",
+   "source": "Yahoo Finance",
+   "title": "Can GPGI (GPGI) Still Be Undervalued On Book Value?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/gpgi-gpgi-still-undervalued-book-042058556.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-24T04:14:33Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027 — Gene Munster Sees Revenue Growth Beating 75%",
+   "link": "https://stocktwits.com/news-articles/markets/equity/2027-predictions-gene-munster-mag9-nvda-spacex-tesla-apple-openai/cNdk0avRa7g?.tsrc=rss"
+  },
+  {
    "published": "2026-12-24T03:50:03Z",
    "source": "Yahoo Finance",
    "title": "Is Sandisk Stock a Buy at About 70% Below Its June Peak?",
    "link": "https://www.fool.com/investing/2026/12/23/is-sandisk-stock-a-buy-at-about-70-below-its-june-peak/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-24T03:15:10Z",
+   "source": "Yahoo Finance",
+   "title": "'Xi Holds All the Cards': Steve Hanke Says Trump Knows US 'Would Lose a Trade War With China' Over Chip Export Bill",
+   "link": "https://finance.yahoo.com/economy/policy/articles/xi-holds-cards-steve-hanke-031510953.html?.tsrc=rss"
   },
   {
    "published": "2026-12-24T02:53:07Z",
@@ -979,42 +1027,6 @@
    "link": "https://stocktwits.com/news-articles/markets/equity/space-x-shorts-lose-700-m-after-dual-starship-catch-and-report-of-250-b-nvidia-chip-buy-says-s3-partners-longs-gain-1-9-b/cNd1cFlRa75?.tsrc=rss"
   },
   {
-   "published": "2026-12-23T23:35:01Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
-   "link": "https://www.ibtimes.com/nvidia-ai-investments-chip-demand-2027-3811256?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-23T23:15:36Z",
-   "source": "Yahoo Finance",
-   "title": "Is First AI Cloud Launch Altering The Investment Case For IREN (IREN)?",
-   "link": "https://finance.yahoo.com/technology/ai/articles/first-ai-cloud-launch-altering-231536254.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-23T23:10:32Z",
-   "source": "Yahoo Finance",
-   "title": "Dow Closes Above 50,000 as Nvidia Rebounds and U.S.-China Truce Is Extended",
-   "link": "https://investorshub.advfn.com/market-news/article/42315/dow-closes-above-50000-nvidia-rebound-us-china-truce?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-23T23:10:25Z",
-   "source": "Yahoo Finance",
-   "title": "Coherent (COHR) Could Be a Major AI Winner in 2027 as Wall Street Bets on Optical Networking",
-   "link": "https://finance.yahoo.com/technology/ai/articles/coherent-cohr-could-major-ai-231025452.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-23T23:10:10Z",
-   "source": "Yahoo Finance",
-   "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-23T22:50:03Z",
-   "source": "Yahoo Finance",
-   "title": "Is AbbVie the Next Big Weight Loss Stock?",
-   "link": "https://www.fool.com/investing/2026/12/23/is-abbvie-the-next-big-weight-loss-stock/?.tsrc=rss"
-  },
-  {
    "published": "2026-12-23T22:19:53Z",
    "source": "CNBC",
    "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
@@ -1031,18 +1043,6 @@
    "source": "CNBC",
    "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
    "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html"
-  },
-  {
-   "published": "2026-12-23T21:37:12Z",
-   "source": "CNBC",
-   "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-   "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html"
-  },
-  {
-   "published": "2026-12-23T21:32:56Z",
-   "source": "Yahoo Finance",
-   "title": "Jim Cramer’s 5 Stocks to Gift a Child for the Next 10 to 20 Years",
-   "link": "https://247wallst.com/investing/2026/12/23/jim-cramers-5-stocks-to-gift-a-child-for-the-next-10-to-20-years/?.tsrc=rss"
   }
  ]
 }
