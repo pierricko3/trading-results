@@ -1,52 +1,52 @@
 {
- "generated_at": "2026-12-25T04:00:35Z",
+ "generated_at": "2026-12-25T05:55:48Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 94.98,
+  "equity": 95.14,
   "cash": 59.77,
-  "perf_pct": -0.0502,
-  "bench_pct": -0.2171,
-  "drawdown": 0.0524,
+  "perf_pct": -0.0486,
+  "bench_pct": -0.2155,
+  "drawdown": 0.0509,
   "halted": false,
   "trade_count": 22
  },
  "positions": [
   {
    "symbol": "BTC/USDT",
-   "value": 17.59,
-   "pnl_pct": 0.0495,
+   "value": 17.7,
+   "pnl_pct": 0.0558,
    "entry_price": 46856.5766,
-   "stop": 46536.5524
+   "stop": 46815.7855
   },
   {
    "symbol": "SOL/USDT",
-   "value": 17.62,
-   "pnl_pct": 0.0242,
+   "value": 17.67,
+   "pnl_pct": 0.027,
    "entry_price": 59.7999,
-   "stop": 57.8091
+   "stop": 57.9689
   }
  ],
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 49372.56,
+   "price": 49668.81,
    "trend": "haussière",
-   "score": 0.187,
-   "news_score": -0.324,
-   "news_conf": 0.593,
+   "score": 0.141,
+   "news_score": -0.462,
+   "news_conf": 0.597,
    "tech_score": 0.65,
    "in_position": true,
    "patterns": []
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1565.18,
+   "price": 1573.28,
    "trend": "haussière",
-   "score": 0.067,
-   "news_score": -0.58,
-   "news_conf": 0.52,
+   "score": 0.016,
+   "news_score": -0.79,
+   "news_conf": 0.5,
    "tech_score": 0.518,
    "in_position": false,
    "patterns": [
@@ -55,11 +55,11 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 61.49,
+   "price": 61.66,
    "trend": "haussière",
-   "score": 0.216,
-   "news_score": -0.228,
-   "news_conf": 0.222,
+   "score": 0.198,
+   "news_score": -0.364,
+   "news_conf": 0.231,
    "tech_score": 0.542,
    "in_position": true,
    "patterns": [
@@ -70,9 +70,9 @@
    "symbol": "NVDA",
    "price": 142.3697967529297,
    "trend": "neutre",
-   "score": -0.029,
-   "news_score": 0.018,
-   "news_conf": 0.518,
+   "score": -0.1,
+   "news_score": -0.241,
+   "news_conf": 0.499,
    "tech_score": -0.075,
    "in_position": false,
    "patterns": [
@@ -83,9 +83,9 @@
    "symbol": "AAPL",
    "price": 344.9696960449219,
    "trend": "neutre",
-   "score": 0.135,
-   "news_score": 0.252,
-   "news_conf": 0.576,
+   "score": 0.128,
+   "news_score": 0.226,
+   "news_conf": 0.588,
    "tech_score": 0.122,
    "in_position": false,
    "patterns": [
@@ -97,9 +97,9 @@
    "symbol": "SPY",
    "price": 740.22998046875,
    "trend": "neutre",
-   "score": 0.18,
-   "news_score": 0.35,
-   "news_conf": 0.591,
+   "score": 0.165,
+   "news_score": 0.3,
+   "news_conf": 0.596,
    "tech_score": 0.147,
    "in_position": false,
    "patterns": [
@@ -288,11 +288,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1797379230,
-   96.29,
-   70.77
-  ],
   [
    1797393630,
    96.29,
@@ -737,13 +732,18 @@
    1798171230,
    94.98,
    78.29
+  ],
+  [
+   1798178143,
+   95.14,
+   78.45
   ]
  ],
  "last_directive": {
   "regime": "neutral",
   "assets_annotated": 0,
-  "text": "1 source : Yahoo Finance (titres datés du 24/12). Veille de Noël, marchés US en séance écourtée ; aucun indicateur concret de risk_off. Neutre par prudence. — Contexte : veille de Noël, titres Yahoo Finance du 24/12 mêlant optimisme de fin d'année (« Santa rally ») et prudence sur l'IA ; rien de con",
-  "received_at": "2026-12-24T20:55:42Z"
+  "text": "1 source : Yahoo Finance (titres datés du 24-25/12, S&P 500 en hausse deux semaines de suite). Jour de Noël, marchés US fermés ; aucun indicateur concret de risk_off. Neutre par prudence. — Contexte : jour de Noël, Wall Street fermée. Titres Yahoo Finance du 24-25/12 : trêve commerciale US-Chine, te",
+  "received_at": "2026-12-25T05:55:43Z"
  },
  "indicators": {
   "fear_greed": {
@@ -754,10 +754,10 @@
  },
  "indicator_stress": "",
  "directive_track_record": {
-  "n": 106,
-  "pending": 2,
-  "hit_rate": 0.5094339622641509,
-  "mean_signed": 0.011802343463747068,
+  "n": 107,
+  "pending": 1,
+  "hit_rate": 0.514018691588785,
+  "mean_signed": 0.011801610899159112,
   "enough": true,
   "min_sample": 20,
   "by_symbol": {
@@ -774,8 +774,8 @@
     "hit_rate": 0.6774193548387096
    },
    "NVDA": {
-    "n": 51,
-    "hit_rate": 0.47058823529411764
+    "n": 52,
+    "hit_rate": 0.4807692307692308
    },
    "ETH/USDT": {
     "n": 2,
@@ -786,7 +786,7 @@
  "costs": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 94.98130383471414,
+  "equity": 95.13556229037792,
   "profiles": {
    "crypto": "Kraken, ordres au marché",
    "stock": "Alpaca, actions et ETF américains"
@@ -794,12 +794,12 @@
   "fees": 1.1163102087701635,
   "slippage": 0.19611871620154364,
   "fees_pct_capital": 0.011163102087701635,
-  "gross_pl": -3.706267240314153,
-  "before_fees": -3.9023859565156966,
-  "net_pl": -5.01869616528586,
+  "gross_pl": -3.552008784650374,
+  "before_fees": -3.7481275008519175,
+  "net_pl": -4.864437709622081,
   "tax_rate": 0.314,
   "tax_est": 0.0,
-  "net_after_tax": -5.01869616528586,
+  "net_after_tax": -4.864437709622081,
   "trade_count": 22,
   "platforms": {
    "crypto": [
@@ -808,7 +808,7 @@
      "label": "Kraken, ordres au marché",
      "note": "0,40 % taker sous 50 000 $/mois ; accessible depuis la France (agrément irlandais, passeport UE)",
      "fees": 1.1163102087701635,
-     "net": -5.01869616528586,
+     "net": -4.864437709622081,
      "active": true
     },
     {
@@ -816,7 +816,7 @@
      "label": "Kraken, ordres à cours limité",
      "note": "0,25 % maker, mais un ordre limite peut ne pas être exécuté",
      "fees": 0.6976938804813522,
-     "net": -4.600079836997049,
+     "net": -4.445821381333269,
      "active": false
     },
     {
@@ -824,7 +824,7 @@
      "label": "Coinbase Advanced",
      "note": "0,50 % taker au palier de base",
      "fees": 1.3953877609627043,
-     "net": -5.297773717478401,
+     "net": -5.143515261814622,
      "active": false
     },
     {
@@ -832,7 +832,7 @@
      "label": "Binance",
      "note": "0,10 % : mais n'accepte plus de nouveaux clients en France d'après plusieurs sources",
      "fees": 0.2790775521925409,
-     "net": -4.181463508708237,
+     "net": -4.027205053044458,
      "active": false
     },
     {
@@ -840,7 +840,7 @@
      "label": "eToro, crypto réelle",
      "note": "1 % par position, soit 2 % l'aller-retour, spread en plus",
      "fees": 2.7907755219254087,
-     "net": -6.693161478441105,
+     "net": -6.538903022777326,
      "active": false
     }
    ],
@@ -850,7 +850,7 @@
      "label": "Alpaca, actions et ETF américains",
      "note": "0 commission ; compte à déclarer (3916-bis), pas de marge",
      "fees": 0.0,
-     "net": -5.01869616528586,
+     "net": -4.864437709622081,
      "active": true
     },
     {
@@ -858,7 +858,7 @@
      "label": "Interactive Brokers, tarif fixe",
      "note": "0,005 $/action, minimum 1 $, plafonné à 1 % du montant",
      "fees": 1.1317933804416298,
-     "net": -6.15048954572749,
+     "net": -5.996231090063711,
      "active": false
     },
     {
@@ -866,7 +866,7 @@
      "label": "eToro, actions réelles",
      "note": "1 $ (parfois 2 $) par ordre, achat et vente",
      "fees": 6.0,
-     "net": -11.01869616528586,
+     "net": -10.86443770962208,
      "active": false
     }
    ]
@@ -877,6 +877,30 @@
   }
  },
  "headlines": [
+  {
+   "published": "2026-12-25T04:50:01Z",
+   "source": "Yahoo Finance",
+   "title": "1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen",
+   "link": "https://www.fool.com/investing/2026/12/24/1-top-cryptocurrency-to-buy-with-roughly-130-upside-over-the-next-year-according-to-td-cowen/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T04:22:05Z",
+   "source": "Yahoo Finance",
+   "title": "Softbank puts AI data center IPO plans on hold amid funding questions- Bloomberg",
+   "link": "https://finance.yahoo.com/technology/ai/articles/softbank-puts-ai-data-center-042205341.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T04:20:02Z",
+   "source": "Yahoo Finance",
+   "title": "Treasuries Pay 5% and SCHD Yields 2.98%. Why Own the Dividend ETF?",
+   "link": "https://www.fool.com/investing/2026/12/24/treasuries-pay-5-and-schd-yields-2-98-why-own-the-dividend-etf/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T03:50:02Z",
+   "source": "Yahoo Finance",
+   "title": "Warren Buffett Compared Interest Rates to Gravity. Berkshire Hathaway Stock Still Rose in 2022 as the Fed Hiked 7 Times.",
+   "link": "https://www.fool.com/investing/2026/12/24/warren-buffett-compared-interest-rates-to-gravity-berkshire-hathaway-stock-still-rose-in-2022-as-the-fed-hiked-7-times/?.tsrc=rss"
+  },
   {
    "published": "2026-12-25T03:02:33Z",
    "source": "Yahoo Finance",
@@ -1018,12 +1042,6 @@
   {
    "published": "2026-12-24T21:20:02Z",
    "source": "Yahoo Finance",
-   "title": "Micron Just Revealed Why the AI Memory Shortage Could Last Longer Than Expected",
-   "link": "https://www.fool.com/investing/2026/12/24/micron-just-revealed-why-the-ai-memory-shortage-could-last-longer-than-expected/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-24T21:20:02Z",
-   "source": "Yahoo Finance",
    "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
    "link": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-this-stock-gets-paid-either-way-in-the-ai-chip-war/?.tsrc=rss"
   },
@@ -1038,24 +1056,6 @@
    "source": "Yahoo Finance",
    "title": "Apple Stock Forecast: Top Analyst Calls AAPL the ‘Toll Collector on the AI Highway,’ Sees 17% Upside Ahead",
    "link": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-forecast-top-analyst-200446047.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-24T18:35:40Z",
-   "source": "Yahoo Finance",
-   "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
-   "link": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-24T18:32:00Z",
-   "source": "Yahoo Finance",
-   "title": "MP Materials (MP): Buy, Hold, or Sell After the Recent Rally in Rare Earth Stocks?",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-mp-buy-hold-183200461.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-24T18:24:43Z",
-   "source": "Yahoo Finance",
-   "title": "Apple reclaims title as most valuable company, re-approaches $5T",
-   "link": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html?.tsrc=rss"
   }
  ]
 }
