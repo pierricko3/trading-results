@@ -1,53 +1,53 @@
 {
- "generated_at": "2026-12-25T00:00:35Z",
+ "generated_at": "2026-12-25T04:00:35Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 94.84,
+  "equity": 94.98,
   "cash": 59.77,
-  "perf_pct": -0.0516,
-  "bench_pct": -0.2186,
-  "drawdown": 0.0538,
+  "perf_pct": -0.0502,
+  "bench_pct": -0.2171,
+  "drawdown": 0.0524,
   "halted": false,
   "trade_count": 22
  },
  "positions": [
   {
    "symbol": "BTC/USDT",
-   "value": 17.53,
-   "pnl_pct": 0.0457,
+   "value": 17.59,
+   "pnl_pct": 0.0495,
    "entry_price": 46856.5766,
-   "stop": 46536.4864
+   "stop": 46536.5524
   },
   {
    "symbol": "SOL/USDT",
-   "value": 17.54,
-   "pnl_pct": 0.0195,
+   "value": 17.62,
+   "pnl_pct": 0.0242,
    "entry_price": 59.7999,
-   "stop": 57.6868
+   "stop": 57.8091
   }
  ],
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 49192.86,
+   "price": 49372.56,
    "trend": "haussière",
-   "score": 0.27,
-   "news_score": -0.048,
-   "news_conf": 0.587,
-   "tech_score": 0.634,
+   "score": 0.187,
+   "news_score": -0.324,
+   "news_conf": 0.593,
+   "tech_score": 0.65,
    "in_position": true,
    "patterns": []
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1560.07,
+   "price": 1565.18,
    "trend": "haussière",
-   "score": 0.149,
-   "news_score": -0.161,
-   "news_conf": 0.56,
-   "tech_score": 0.44,
+   "score": 0.067,
+   "news_score": -0.58,
+   "news_conf": 0.52,
+   "tech_score": 0.518,
    "in_position": false,
    "patterns": [
     "Avalement baissier"
@@ -55,25 +55,24 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 61.21,
+   "price": 61.49,
    "trend": "haussière",
-   "score": 0.207,
-   "news_score": 0.044,
-   "news_conf": 0.204,
-   "tech_score": 0.449,
+   "score": 0.216,
+   "news_score": -0.228,
+   "news_conf": 0.222,
+   "tech_score": 0.542,
    "in_position": true,
    "patterns": [
-    "Avalement haussier",
     "Avalement baissier"
    ]
   },
   {
    "symbol": "NVDA",
-   "price": 141.8300018310547,
+   "price": 142.3697967529297,
    "trend": "neutre",
-   "score": 0.023,
-   "news_score": 0.236,
-   "news_conf": 0.436,
+   "score": -0.029,
+   "news_score": 0.018,
+   "news_conf": 0.518,
    "tech_score": -0.075,
    "in_position": false,
    "patterns": [
@@ -82,11 +81,11 @@
   },
   {
    "symbol": "AAPL",
-   "price": 345.739990234375,
+   "price": 344.9696960449219,
    "trend": "neutre",
-   "score": 0.147,
-   "news_score": 0.304,
-   "news_conf": 0.552,
+   "score": 0.135,
+   "news_score": 0.252,
+   "news_conf": 0.576,
    "tech_score": 0.122,
    "in_position": false,
    "patterns": [
@@ -96,11 +95,11 @@
   },
   {
    "symbol": "SPY",
-   "price": 739.2990112304688,
+   "price": 740.22998046875,
    "trend": "neutre",
-   "score": 0.211,
-   "news_score": 0.451,
-   "news_conf": 0.583,
+   "score": 0.18,
+   "news_score": 0.35,
+   "news_conf": 0.591,
    "tech_score": 0.147,
    "in_position": false,
    "patterns": [
@@ -289,11 +288,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1797370248,
-   96.29,
-   71.33
-  ],
   [
    1797379230,
    96.29,
@@ -738,6 +732,11 @@
    1798156830,
    94.84,
    78.14
+  ],
+  [
+   1798171230,
+   94.98,
+   78.29
   ]
  ],
  "last_directive": {
@@ -787,7 +786,7 @@
  "costs": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 94.83705088885362,
+  "equity": 94.98130383471414,
   "profiles": {
    "crypto": "Kraken, ordres au marché",
    "stock": "Alpaca, actions et ETF américains"
@@ -795,12 +794,12 @@
   "fees": 1.1163102087701635,
   "slippage": 0.19611871620154364,
   "fees_pct_capital": 0.011163102087701635,
-  "gross_pl": -3.850520186174668,
-  "before_fees": -4.046638902376212,
-  "net_pl": -5.162949111146375,
+  "gross_pl": -3.706267240314153,
+  "before_fees": -3.9023859565156966,
+  "net_pl": -5.01869616528586,
   "tax_rate": 0.314,
   "tax_est": 0.0,
-  "net_after_tax": -5.162949111146375,
+  "net_after_tax": -5.01869616528586,
   "trade_count": 22,
   "platforms": {
    "crypto": [
@@ -809,7 +808,7 @@
      "label": "Kraken, ordres au marché",
      "note": "0,40 % taker sous 50 000 $/mois ; accessible depuis la France (agrément irlandais, passeport UE)",
      "fees": 1.1163102087701635,
-     "net": -5.162949111146375,
+     "net": -5.01869616528586,
      "active": true
     },
     {
@@ -817,7 +816,7 @@
      "label": "Kraken, ordres à cours limité",
      "note": "0,25 % maker, mais un ordre limite peut ne pas être exécuté",
      "fees": 0.6976938804813522,
-     "net": -4.744332782857564,
+     "net": -4.600079836997049,
      "active": false
     },
     {
@@ -825,7 +824,7 @@
      "label": "Coinbase Advanced",
      "note": "0,50 % taker au palier de base",
      "fees": 1.3953877609627043,
-     "net": -5.4420266633389165,
+     "net": -5.297773717478401,
      "active": false
     },
     {
@@ -833,7 +832,7 @@
      "label": "Binance",
      "note": "0,10 % : mais n'accepte plus de nouveaux clients en France d'après plusieurs sources",
      "fees": 0.2790775521925409,
-     "net": -4.325716454568752,
+     "net": -4.181463508708237,
      "active": false
     },
     {
@@ -841,7 +840,7 @@
      "label": "eToro, crypto réelle",
      "note": "1 % par position, soit 2 % l'aller-retour, spread en plus",
      "fees": 2.7907755219254087,
-     "net": -6.83741442430162,
+     "net": -6.693161478441105,
      "active": false
     }
    ],
@@ -851,7 +850,7 @@
      "label": "Alpaca, actions et ETF américains",
      "note": "0 commission ; compte à déclarer (3916-bis), pas de marge",
      "fees": 0.0,
-     "net": -5.162949111146375,
+     "net": -5.01869616528586,
      "active": true
     },
     {
@@ -859,7 +858,7 @@
      "label": "Interactive Brokers, tarif fixe",
      "note": "0,005 $/action, minimum 1 $, plafonné à 1 % du montant",
      "fees": 1.1317933804416298,
-     "net": -6.294742491588005,
+     "net": -6.15048954572749,
      "active": false
     },
     {
@@ -867,7 +866,7 @@
      "label": "eToro, actions réelles",
      "note": "1 $ (parfois 2 $) par ordre, achat et vente",
      "fees": 6.0,
-     "net": -11.162949111146375,
+     "net": -11.01869616528586,
      "active": false
     }
    ]
@@ -878,6 +877,60 @@
   }
  },
  "headlines": [
+  {
+   "published": "2026-12-25T03:02:33Z",
+   "source": "Yahoo Finance",
+   "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-mixed-us-china-030233380.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T02:37:01Z",
+   "source": "Yahoo Finance",
+   "title": "Jensen Huang Just Said Nvidia's Chip Rental Plan Will \"Turn Out Fantastic\" for Shareholders. Here's Where I Stand on the Stock.",
+   "link": "https://www.fool.com/investing/2026/12/24/jensen-huang-just-said-nvidia-s-chip-rental-plan-will-turn-out-fantastic-for-shareholders-here-s-where-i-stand-on-the-stock/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T02:26:05Z",
+   "source": "CNBC",
+   "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+   "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html"
+  },
+  {
+   "published": "2026-12-25T02:19:22Z",
+   "source": "Yahoo Finance",
+   "title": "‘Not Doing Much Damage’: Trump Downplays Reports of Nvidia Chips Powering Iranian Drones Used Against US Troops",
+   "link": "https://finance.yahoo.com/technology/ai/articles/not-doing-much-damage-trump-021922448.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T02:11:02Z",
+   "source": "Yahoo Finance",
+   "title": "Netflix Stock Fell 33% in 2026. Is It Finally a Buy?",
+   "link": "https://www.fool.com/investing/2026/12/24/netflix-stock-fell-33-in-2026-is-it-finally-a-buy/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T02:10:21Z",
+   "source": "Yahoo Finance",
+   "title": "5 Stocks That Will Make You Rich Over the Next 5 Years",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-over-next-021021479.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T01:49:03Z",
+   "source": "Yahoo Finance",
+   "title": "‘I’ll Sign It’: Trump Says US Will ‘Guard’ Elite Chips, as China Vows ‘Resolute Countermeasures’ Against Export Control Bill",
+   "link": "https://finance.yahoo.com/technology/articles/ll-sign-trump-says-us-014903080.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T01:49:00Z",
+   "source": "Cointelegraph",
+   "title": "6 of the biggest crypto security questions this year",
+   "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-25T00:22:25Z",
+   "source": "CNBC",
+   "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+   "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
+  },
   {
    "published": "2026-12-24T23:48:01Z",
    "source": "Yahoo Finance",
@@ -895,12 +948,6 @@
    "source": "Yahoo Finance",
    "title": "Here's How Many Shares of Coca-Cola You'd Need for $10,000 in Yearly Dividends",
    "link": "https://www.fool.com/investing/2026/12/24/here-s-how-many-shares-of-coca-cola-you-d-need-for-usd10-000-in-yearly-dividends/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-24T23:09:22Z",
-   "source": "CNBC",
-   "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-   "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
   },
   {
    "published": "2026-12-24T22:36:22Z",
@@ -971,14 +1018,14 @@
   {
    "published": "2026-12-24T21:20:02Z",
    "source": "Yahoo Finance",
-   "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
-   "link": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-this-stock-gets-paid-either-way-in-the-ai-chip-war/?.tsrc=rss"
+   "title": "Micron Just Revealed Why the AI Memory Shortage Could Last Longer Than Expected",
+   "link": "https://www.fool.com/investing/2026/12/24/micron-just-revealed-why-the-ai-memory-shortage-could-last-longer-than-expected/?.tsrc=rss"
   },
   {
    "published": "2026-12-24T21:20:02Z",
    "source": "Yahoo Finance",
-   "title": "Micron Just Revealed Why the AI Memory Shortage Could Last Longer Than Expected",
-   "link": "https://www.fool.com/investing/2026/12/24/micron-just-revealed-why-the-ai-memory-shortage-could-last-longer-than-expected/?.tsrc=rss"
+   "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
+   "link": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-this-stock-gets-paid-either-way-in-the-ai-chip-war/?.tsrc=rss"
   },
   {
    "published": "2026-12-24T21:10:23Z",
@@ -987,40 +1034,10 @@
    "link": "https://finance.yahoo.com/markets/stocks/articles/does-apple-aapl-regaining-top-211023150.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-24T21:05:02Z",
-   "source": "Yahoo Finance",
-   "title": "Prediction: A $10,000 Investment in SpaceX Made Now Would Be Worth This Much by the End of 2027 if It Adds 20 Gigawatts of Compute Capacity",
-   "link": "https://www.fool.com/investing/2026/12/24/prediction-a-usd10-000-investment-in-spacex-made-now-would-be-worth-this-much-by-year-end-if-it-adds-20-gigawatts-of-compute-capacity/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-24T20:36:18Z",
-   "source": "Yahoo Finance",
-   "title": "Trump Reportedly Backs Down From Veto Threat On Sweeping Chip Export Bill: Rare-Earth Stocks Rebound",
-   "link": "https://stocktwits.com/news-articles/markets/equity/trump-reportedly-backs-down-from-veto-threat-on-sweeping-chip-export-bill-rare-earth-stocks-rebound/cNdld1ARaJA?.tsrc=rss"
-  },
-  {
    "published": "2026-12-24T20:04:46Z",
    "source": "Yahoo Finance",
    "title": "Apple Stock Forecast: Top Analyst Calls AAPL the ‘Toll Collector on the AI Highway,’ Sees 17% Upside Ahead",
    "link": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-forecast-top-analyst-200446047.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-24T20:02:34Z",
-   "source": "Yahoo Finance",
-   "title": "This Gas-Station Pizza Chain Priced Richer Than Nvidia: Casey’s Stock Is Up 43%",
-   "link": "https://247wallst.com/investing/2026/12/24/this-gas-station-pizza-chain-priced-richer-than-nvidia-caseys-stock-is-up-43/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-24T19:35:01Z",
-   "source": "Yahoo Finance",
-   "title": "Warren Buffett Wanted 90% of His Wife's Inheritance in an S&P 500 Index Fund. Here's Why.",
-   "link": "https://www.fool.com/investing/2026/12/24/warren-buffett-wanted-90-of-his-wifes-inheritance-in-an-s-and-p-500-index-fund-heres-why/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-24T19:20:03Z",
-   "source": "Yahoo Finance",
-   "title": "Should You Buy Main Street Capital Stock Nearly 14% Below Its Record High After Its Latest Dividend Raise?",
-   "link": "https://www.fool.com/investing/2026/12/24/should-you-buy-main-street-capital-stock-nearly-14-below-its-record-high-after-its-latest-dividend-raise/?.tsrc=rss"
   },
   {
    "published": "2026-12-24T18:35:40Z",
@@ -1039,24 +1056,6 @@
    "source": "Yahoo Finance",
    "title": "Apple reclaims title as most valuable company, re-approaches $5T",
    "link": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-24T18:01:03Z",
-   "source": "Decrypt",
-   "title": "The Best AI Large Language Models of 2026",
-   "link": "https://decrypt.co/385403/best-ai-large-language-models-2026"
-  },
-  {
-   "published": "2026-12-24T18:00:00Z",
-   "source": "Cointelegraph",
-   "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
-   "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-24T17:38:44Z",
-   "source": "Yahoo Finance",
-   "title": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
-   "link": "https://finance.yahoo.com/technology/ai/articles/dan-ives-sees-38-upside-173844265.html?.tsrc=rss"
   }
  ]
 }
