@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-25T13:55:49Z",
+ "generated_at": "2026-12-25T16:00:35Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 95.18,
+  "equity": 94.84,
   "cash": 59.77,
-  "perf_pct": -0.0482,
-  "bench_pct": -0.2139,
-  "drawdown": 0.0504,
+  "perf_pct": -0.0516,
+  "bench_pct": -0.2174,
+  "drawdown": 0.0538,
   "halted": false,
   "trade_count": 22
  },
  "positions": [
   {
    "symbol": "BTC/USDT",
-   "value": 17.74,
-   "pnl_pct": 0.0585,
+   "value": 17.61,
+   "pnl_pct": 0.0504,
    "entry_price": 46856.5766,
    "stop": 47459.6004
   },
   {
    "symbol": "SOL/USDT",
-   "value": 17.67,
-   "pnl_pct": 0.0272,
+   "value": 17.47,
+   "pnl_pct": 0.0153,
    "entry_price": 59.7999,
    "stop": 58.6458
   }
@@ -31,23 +31,25 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 49794.73,
+   "price": 49414.73,
    "trend": "haussière",
-   "score": 0.165,
-   "news_score": -0.383,
+   "score": 0.069,
+   "news_score": -0.358,
    "news_conf": 0.6,
-   "tech_score": 0.647,
+   "tech_score": 0.417,
    "in_position": true,
-   "patterns": []
+   "patterns": [
+    "Avalement baissier"
+   ]
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1590.76,
+   "price": 1572.77,
    "trend": "haussière",
-   "score": 0.012,
-   "news_score": -0.974,
-   "news_conf": 0.483,
-   "tech_score": 0.602,
+   "score": -0.085,
+   "news_score": -0.987,
+   "news_conf": 0.481,
+   "tech_score": 0.392,
    "in_position": false,
    "patterns": [
     "Avalement baissier"
@@ -55,12 +57,12 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 61.67,
+   "price": 60.96,
    "trend": "haussière",
-   "score": 0.211,
-   "news_score": -0.483,
+   "score": 0.102,
+   "news_score": -0.491,
    "news_conf": 0.239,
-   "tech_score": 0.609,
+   "tech_score": 0.371,
    "in_position": true,
    "patterns": [
     "Avalement baissier"
@@ -70,9 +72,9 @@
    "symbol": "NVDA",
    "price": 142.3697967529297,
    "trend": "neutre",
-   "score": -0.091,
-   "news_score": -0.193,
-   "news_conf": 0.542,
+   "score": -0.108,
+   "news_score": -0.346,
+   "news_conf": 0.391,
    "tech_score": -0.075,
    "in_position": false,
    "patterns": [
@@ -83,9 +85,9 @@
    "symbol": "AAPL",
    "price": 344.9696960449219,
    "trend": "neutre",
-   "score": 0.085,
-   "news_score": 0.103,
-   "news_conf": 0.539,
+   "score": 0.069,
+   "news_score": 0.052,
+   "news_conf": 0.509,
    "tech_score": 0.122,
    "in_position": false,
    "patterns": [
@@ -97,9 +99,9 @@
    "symbol": "SPY",
    "price": 740.22998046875,
    "trend": "neutre",
-   "score": 0.151,
-   "news_score": 0.256,
-   "news_conf": 0.599,
+   "score": 0.15,
+   "news_score": 0.253,
+   "news_conf": 0.6,
    "tech_score": 0.147,
    "in_position": false,
    "patterns": [
@@ -288,11 +290,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1797422430,
-   96.29,
-   70.73
-  ],
   [
    1797429341,
    96.29,
@@ -737,6 +734,11 @@
    1798206943,
    95.18,
    78.61
+  ],
+  [
+   1798214430,
+   94.84,
+   78.26
   ]
  ],
  "last_directive": {
@@ -754,10 +756,10 @@
  },
  "indicator_stress": "",
  "directive_track_record": {
-  "n": 107,
-  "pending": 1,
-  "hit_rate": 0.514018691588785,
-  "mean_signed": 0.011801610899159112,
+  "n": 108,
+  "pending": 0,
+  "hit_rate": 0.5185185185185185,
+  "mean_signed": 0.011842441802291577,
   "enough": true,
   "min_sample": 20,
   "by_symbol": {
@@ -770,8 +772,8 @@
     "hit_rate": 0.25
    },
    "BTC/USDT": {
-    "n": 31,
-    "hit_rate": 0.6774193548387096
+    "n": 32,
+    "hit_rate": 0.6875
    },
    "NVDA": {
     "n": 52,
@@ -786,7 +788,7 @@
  "costs": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 95.18329026452778,
+  "equity": 94.84446486430261,
   "profiles": {
    "crypto": "Kraken, ordres au marché",
    "stock": "Alpaca, actions et ETF américains"
@@ -794,12 +796,12 @@
   "fees": 1.1163102087701635,
   "slippage": 0.19611871620154364,
   "fees_pct_capital": 0.011163102087701635,
-  "gross_pl": -3.504280810500509,
-  "before_fees": -3.7003995267020526,
-  "net_pl": -4.816709735472216,
+  "gross_pl": -3.8431062107256846,
+  "before_fees": -4.039224926927228,
+  "net_pl": -5.1555351356973915,
   "tax_rate": 0.314,
   "tax_est": 0.0,
-  "net_after_tax": -4.816709735472216,
+  "net_after_tax": -5.1555351356973915,
   "trade_count": 22,
   "platforms": {
    "crypto": [
@@ -808,7 +810,7 @@
      "label": "Kraken, ordres au marché",
      "note": "0,40 % taker sous 50 000 $/mois ; accessible depuis la France (agrément irlandais, passeport UE)",
      "fees": 1.1163102087701635,
-     "net": -4.816709735472216,
+     "net": -5.1555351356973915,
      "active": true
     },
     {
@@ -816,7 +818,7 @@
      "label": "Kraken, ordres à cours limité",
      "note": "0,25 % maker, mais un ordre limite peut ne pas être exécuté",
      "fees": 0.6976938804813522,
-     "net": -4.398093407183405,
+     "net": -4.73691880740858,
      "active": false
     },
     {
@@ -824,7 +826,7 @@
      "label": "Coinbase Advanced",
      "note": "0,50 % taker au palier de base",
      "fees": 1.3953877609627043,
-     "net": -5.095787287664757,
+     "net": -5.434612687889933,
      "active": false
     },
     {
@@ -832,7 +834,7 @@
      "label": "Binance",
      "note": "0,10 % : mais n'accepte plus de nouveaux clients en France d'après plusieurs sources",
      "fees": 0.2790775521925409,
-     "net": -3.9794770788945937,
+     "net": -4.318302479119769,
      "active": false
     },
     {
@@ -840,7 +842,7 @@
      "label": "eToro, crypto réelle",
      "note": "1 % par position, soit 2 % l'aller-retour, spread en plus",
      "fees": 2.7907755219254087,
-     "net": -6.491175048627461,
+     "net": -6.830000448852637,
      "active": false
     }
    ],
@@ -850,7 +852,7 @@
      "label": "Alpaca, actions et ETF américains",
      "note": "0 commission ; compte à déclarer (3916-bis), pas de marge",
      "fees": 0.0,
-     "net": -4.816709735472216,
+     "net": -5.1555351356973915,
      "active": true
     },
     {
@@ -858,7 +860,7 @@
      "label": "Interactive Brokers, tarif fixe",
      "note": "0,005 $/action, minimum 1 $, plafonné à 1 % du montant",
      "fees": 1.1317933804416298,
-     "net": -5.948503115913846,
+     "net": -6.287328516139022,
      "active": false
     },
     {
@@ -866,7 +868,7 @@
      "label": "eToro, actions réelles",
      "note": "1 $ (parfois 2 $) par ordre, achat et vente",
      "fees": 6.0,
-     "net": -10.816709735472216,
+     "net": -11.155535135697392,
      "active": false
     }
    ]
@@ -877,6 +879,72 @@
   }
  },
  "headlines": [
+  {
+   "published": "2026-12-25T15:38:42Z",
+   "source": "Yahoo Finance",
+   "title": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once",
+   "link": "https://247wallst.com/investing/2026/12/25/new-nancy-pelosi-a-congresswoman-just-disclosed-3013-stock-trades-at-once/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T15:20:02Z",
+   "source": "Yahoo Finance",
+   "title": "2 Dividend Stocks to Buy Now and Never Sell",
+   "link": "https://www.fool.com/investing/2026/12/25/2-dividend-stocks-to-buy-now-and-never-sell/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T15:03:19Z",
+   "source": "Yahoo Finance",
+   "title": "Supermicro Is Shipping More AI Systems Than Ever. Could Its Stock Follow?",
+   "link": "https://247wallst.com/investing/2026/12/25/supermicro-is-shipping-more-ai-systems-than-ever-could-its-stock-follow/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T14:46:01Z",
+   "source": "Yahoo Finance",
+   "title": "Is Berkshire Hathaway Stock a Buy Heading Into 2027?",
+   "link": "https://www.fool.com/investing/2026/12/25/is-berkshire-hathaway-stock-a-buy-heading-into-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T14:37:09Z",
+   "source": "Yahoo Finance",
+   "title": "Cathie Wood: AI Faces “Chip Shortages That Could Persist,” Not the Telecom Bubble’s Glut. Micron’s Bears Should Listen",
+   "link": "https://www.tikr.com/blog/cathie-wood-ai-faces-chip-shortages-that-could-persist-not-the-telecom-bubbles-glut-microns-bears-should-listen?ref=yahoofinance&tlnk=yf-261225-wj528wf5&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T14:36:02Z",
+   "source": "Yahoo Finance",
+   "title": "Invesco QQQ in 5 Years: What a $10,000 Stake Could Grow Into",
+   "link": "https://www.fool.com/investing/2026/12/25/invesco-qqq-in-5-years-what-a-usd10-000-stake-could-grow-into/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T14:34:01Z",
+   "source": "Yahoo Finance",
+   "title": "Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others.",
+   "link": "https://www.ibtimes.com/ceo-departure-market-value-risk-study-3811076?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T14:20:02Z",
+   "source": "Yahoo Finance",
+   "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.",
+   "link": "https://www.fool.com/investing/2026/12/25/spacex-s-reported-usd250-billion-nvidia-chip-deal-has-a-hidden-risk-investors-shouldn-t-ignore/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T14:01:03Z",
+   "source": "Decrypt",
+   "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
+   "link": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp"
+  },
+  {
+   "published": "2026-12-25T14:00:00Z",
+   "source": "Yahoo Finance",
+   "title": "My Christmas message to investors: Jensen Huang isn't your investment strategy",
+   "link": "https://finance.yahoo.com/markets/stocks/article/my-christmas-message-to-investors-jensen-huang-isnt-your-investment-strategy-140000647.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T13:52:18Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia’s Worst Quarter Since 2022 Could End in a Bull Market",
+   "link": "https://247wallst.com/investing/2026/12/25/nvidias-worst-quarter-since-2022-could-end-in-a-bull-market/?.tsrc=rss"
+  },
   {
    "published": "2026-12-25T13:41:01Z",
    "source": "Yahoo Finance",
@@ -962,46 +1030,10 @@
    "link": "https://www.fool.com/investing/2026/12/25/amd-vs-nvidia-1-metric-shows-the-better-buy-for-2027/?.tsrc=rss"
   },
   {
-   "published": "2026-12-25T12:20:02Z",
-   "source": "Yahoo Finance",
-   "title": "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher",
-   "link": "https://www.fool.com/investing/2026/12/25/1-unstoppable-cryptocurrency-to-buy-before-it-soars-even-higher/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-25T12:20:02Z",
-   "source": "Yahoo Finance",
-   "title": "If You'd Invested $1,000 in Carnival Stock at Its 2020 Low, Here's What You'd Have Today",
-   "link": "https://www.fool.com/investing/2026/12/25/if-you-d-invested-usd1-000-in-carnival-stock-at-its-2020-low-here-s-what-you-d-have-today/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-25T12:18:28Z",
-   "source": "Yahoo Finance",
-   "title": "Opinion: OpenAI May “Have to Accept the Valuation of $700 Billion” Instead of $1.25 Trillion. Microsoft’s Stake Shrinks With It",
-   "link": "https://www.tikr.com/blog/opinion-openai-may-have-to-accept-the-valuation-of-700-billion-instead-of-1-25-trillion-microsofts-stake-shrinks-with-it?ref=yahoofinance&tlnk=yf-261225-2p3q2vrc&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-25T12:17:15Z",
-   "source": "Yahoo Finance",
-   "title": "“I’m Going to Sign It”: Trump Folds on the China Chip Bill He Said Was Crashing Chip Stocks",
-   "link": "https://247wallst.com/investing/2026/12/25/im-going-to-sign-it-trump-folds-on-the-china-chip-bill-he-said-was-crashing-chip-stocks/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-25T12:13:01Z",
-   "source": "Yahoo Finance",
-   "title": "Elon Musk And Jeff Bezos Got $372 Billion Richer In 2026. That's About $727,000 Every Minute.",
-   "link": "https://www.ibtimes.com/musk-bezos-billionaire-wealth-gains-2026-3811222?.tsrc=rss"
-  },
-  {
    "published": "2026-12-25T12:07:05Z",
    "source": "Yahoo Finance",
    "title": "Tech Tops 40% of the Market, Craig Johnson Says. That’s “Only Happened One Other Time.” Nvidia and Apple Should Worry",
    "link": "https://www.tikr.com/blog/tech-tops-40-of-the-market-craig-johnson-says-thats-only-happened-one-other-time-nvidia-and-apple-should-worry?ref=yahoofinance&tlnk=yf-261225-4g248pfc&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-25T12:06:23Z",
-   "source": "Yahoo Finance",
-   "title": "AI’s Build-Out Reaches “at Least 60% of the S&P 500,” per Steve Eisman. Index Holders Own the AI Trade Regardless",
-   "link": "https://www.tikr.com/blog/ais-build-out-reaches-at-least-60-of-the-sp-500-per-steve-eisman-index-holders-own-the-ai-trade-regardless?ref=yahoofinance&tlnk=yf-261225-wj398vc8&.tsrc=rss"
   },
   {
    "published": "2026-12-25T12:06:18Z",
@@ -1016,24 +1048,6 @@
    "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
   },
   {
-   "published": "2026-12-25T11:42:01Z",
-   "source": "Yahoo Finance",
-   "title": "Does 'The Big Short's' Michael Burry Know Something Wall Street Doesn't? The Esteemed Investor Sees Only 'a Fairly Small Place' for Frontier Artificial Intelligence (AI) Models in 5 Years",
-   "link": "https://www.fool.com/investing/2026/12/25/does-the-big-short-s-michael-burry-know-something-wall-street-doesn-t-the-esteemed-investor-sees-only-a-fairly-small-place-for-frontier-artificial-intelligence-ai-models-in-5-years/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-25T11:37:15Z",
-   "source": "Yahoo Finance",
-   "title": "AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny",
-   "link": "https://finance.yahoo.com/technology/ai/articles/ai-chips-today-nvidia-shifts-113715784.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-25T11:20:03Z",
-   "source": "Yahoo Finance",
-   "title": "Is Nvidia Stock a Buy Right Now?",
-   "link": "https://www.fool.com/investing/2026/12/25/is-nvidia-stock-a-buy-right-now/?.tsrc=rss"
-  },
-  {
    "published": "2026-12-25T11:11:01Z",
    "source": "Yahoo Finance",
    "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
@@ -1044,18 +1058,6 @@
    "source": "Yahoo Finance",
    "title": "Michael Burry Is Now Short Costco and Apple. Wall Street’s Safest Stocks Have a Valuation Problem",
    "link": "https://www.tikr.com/blog/michael-burry-is-now-short-costco-and-apple-wall-streets-safest-stocks-have-a-valuation-problem?ref=yahoofinance&tlnk=yf-261225-gr9m6j97&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-25T09:42:25Z",
-   "source": "Cointelegraph",
-   "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-   "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-25T09:30:02Z",
-   "source": "Yahoo Finance",
-   "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
-   "link": "https://www.fool.com/investing/2026/12/25/1-magnificent-seven-stock-buy-ahead-of-2027-1-to-sell/?.tsrc=rss"
   }
  ]
 }
