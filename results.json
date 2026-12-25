@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-25T20:00:35Z",
+ "generated_at": "2026-12-25T20:55:45Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 94.87,
+  "equity": 94.79,
   "cash": 59.77,
-  "perf_pct": -0.0513,
-  "bench_pct": -0.2169,
-  "drawdown": 0.0535,
+  "perf_pct": -0.0521,
+  "bench_pct": -0.2176,
+  "drawdown": 0.0543,
   "halted": false,
   "trade_count": 22
  },
  "positions": [
   {
    "symbol": "BTC/USDT",
-   "value": 17.62,
-   "pnl_pct": 0.0513,
+   "value": 17.59,
+   "pnl_pct": 0.0494,
    "entry_price": 46856.5766,
    "stop": 47459.6004
   },
   {
    "symbol": "SOL/USDT",
-   "value": 17.48,
-   "pnl_pct": 0.0158,
+   "value": 17.43,
+   "pnl_pct": 0.0132,
    "entry_price": 59.7999,
    "stop": 58.6458
   }
@@ -31,10 +31,10 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 49459.58,
+   "price": 49368.36,
    "trend": "haussière",
-   "score": 0.11,
-   "news_score": -0.346,
+   "score": 0.112,
+   "news_score": -0.34,
    "news_conf": 0.6,
    "tech_score": 0.499,
    "in_position": true,
@@ -45,11 +45,11 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1576.66,
+   "price": 1573.34,
    "trend": "haussière",
-   "score": -0.05,
-   "news_score": -0.993,
-   "news_conf": 0.481,
+   "score": -0.051,
+   "news_score": -0.997,
+   "news_conf": 0.48,
    "tech_score": 0.472,
    "in_position": false,
    "patterns": [
@@ -58,10 +58,10 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 60.99,
+   "price": 60.83,
    "trend": "haussière",
-   "score": 0.14,
-   "news_score": -0.496,
+   "score": 0.139,
+   "news_score": -0.498,
    "news_conf": 0.24,
    "tech_score": 0.455,
    "in_position": true,
@@ -74,9 +74,9 @@
    "symbol": "NVDA",
    "price": 142.3697967529297,
    "trend": "neutre",
-   "score": -0.107,
-   "news_score": -0.423,
-   "news_conf": 0.316,
+   "score": -0.143,
+   "news_score": -0.587,
+   "news_conf": 0.338,
    "tech_score": -0.075,
    "in_position": false,
    "patterns": [
@@ -87,9 +87,9 @@
    "symbol": "AAPL",
    "price": 344.9696960449219,
    "trend": "neutre",
-   "score": 0.008,
-   "news_score": -0.224,
-   "news_conf": 0.375,
+   "score": 0.007,
+   "news_score": -0.237,
+   "news_conf": 0.367,
    "tech_score": 0.122,
    "in_position": false,
    "patterns": [
@@ -101,8 +101,8 @@
    "symbol": "SPY",
    "price": 740.22998046875,
    "trend": "neutre",
-   "score": 0.132,
-   "news_score": 0.198,
+   "score": 0.075,
+   "news_score": 0.028,
    "news_conf": 0.6,
    "tech_score": 0.147,
    "in_position": false,
@@ -292,11 +292,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1797436830,
-   96.29,
-   69.66
-  ],
   [
    1797451230,
    96.29,
@@ -741,13 +736,18 @@
    1798228830,
    94.87,
    78.31
+  ],
+  [
+   1798232139,
+   94.79,
+   78.24
   ]
  ],
  "last_directive": {
   "regime": "neutral",
   "assets_annotated": 0,
-  "text": "Sources : Yahoo Finance, CNBC, Cointelegraph (titres datés du 24-25/12). Jour de Noël, marchés US fermés ; trêve US-Chine et S&P 500 en hausse, mais aucun indicateur concret de risk_off. Neutre par prudence. — Contexte : jour de Noël, Wall Street fermée. Titres datés du 24-25/12 (Yahoo Finance, CNBC",
-  "received_at": "2026-12-25T13:55:43Z"
+  "text": "Sources : Yahoo Finance, CNBC, Cointelegraph (titres datés du 24-25/12). Noël, marchés US fermés, week-end à venir ; aucun indicateur concret de risk_off. Neutre par prudence. — Contexte : jour de Noël, Wall Street fermée, week-end à venir. Titres datés du 24-25/12 (Yahoo Finance, CNBC) : S&P 500 en",
+  "received_at": "2026-12-25T20:55:39Z"
  },
  "indicators": {
   "fear_greed": {
@@ -790,7 +790,7 @@
  "costs": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 94.86904000260844,
+  "equity": 94.79069473906216,
   "profiles": {
    "crypto": "Kraken, ordres au marché",
    "stock": "Alpaca, actions et ETF américains"
@@ -798,12 +798,12 @@
   "fees": 1.1163102087701635,
   "slippage": 0.19611871620154364,
   "fees_pct_capital": 0.011163102087701635,
-  "gross_pl": -3.81853107241985,
-  "before_fees": -4.014649788621393,
-  "net_pl": -5.130959997391557,
+  "gross_pl": -3.896876335966132,
+  "before_fees": -4.092995052167676,
+  "net_pl": -5.209305260937839,
   "tax_rate": 0.314,
   "tax_est": 0.0,
-  "net_after_tax": -5.130959997391557,
+  "net_after_tax": -5.209305260937839,
   "trade_count": 22,
   "platforms": {
    "crypto": [
@@ -812,7 +812,7 @@
      "label": "Kraken, ordres au marché",
      "note": "0,40 % taker sous 50 000 $/mois ; accessible depuis la France (agrément irlandais, passeport UE)",
      "fees": 1.1163102087701635,
-     "net": -5.130959997391557,
+     "net": -5.209305260937839,
      "active": true
     },
     {
@@ -820,7 +820,7 @@
      "label": "Kraken, ordres à cours limité",
      "note": "0,25 % maker, mais un ordre limite peut ne pas être exécuté",
      "fees": 0.6976938804813522,
-     "net": -4.712343669102745,
+     "net": -4.790688932649028,
      "active": false
     },
     {
@@ -828,7 +828,7 @@
      "label": "Coinbase Advanced",
      "note": "0,50 % taker au palier de base",
      "fees": 1.3953877609627043,
-     "net": -5.410037549584098,
+     "net": -5.4883828131303805,
      "active": false
     },
     {
@@ -836,7 +836,7 @@
      "label": "Binance",
      "note": "0,10 % : mais n'accepte plus de nouveaux clients en France d'après plusieurs sources",
      "fees": 0.2790775521925409,
-     "net": -4.293727340813934,
+     "net": -4.372072604360216,
      "active": false
     },
     {
@@ -844,7 +844,7 @@
      "label": "eToro, crypto réelle",
      "note": "1 % par position, soit 2 % l'aller-retour, spread en plus",
      "fees": 2.7907755219254087,
-     "net": -6.805425310546802,
+     "net": -6.883770574093084,
      "active": false
     }
    ],
@@ -854,7 +854,7 @@
      "label": "Alpaca, actions et ETF américains",
      "note": "0 commission ; compte à déclarer (3916-bis), pas de marge",
      "fees": 0.0,
-     "net": -5.130959997391557,
+     "net": -5.209305260937839,
      "active": true
     },
     {
@@ -862,7 +862,7 @@
      "label": "Interactive Brokers, tarif fixe",
      "note": "0,005 $/action, minimum 1 $, plafonné à 1 % du montant",
      "fees": 1.1317933804416298,
-     "net": -6.262753377833187,
+     "net": -6.341098641379469,
      "active": false
     },
     {
@@ -870,7 +870,7 @@
      "label": "eToro, actions réelles",
      "note": "1 $ (parfois 2 $) par ordre, achat et vente",
      "fees": 6.0,
-     "net": -11.130959997391557,
+     "net": -11.209305260937839,
      "active": false
     }
    ]
@@ -882,10 +882,118 @@
  },
  "headlines": [
   {
+   "published": "2026-12-25T20:32:44Z",
+   "source": "Yahoo Finance",
+   "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
+   "link": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T20:28:02Z",
+   "source": "Yahoo Finance",
+   "title": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History",
+   "link": "https://www.fool.com/investing/2026/12/25/prediction-nvidia-stock-will-make-this-move-after-its-next-earnings-report-according-to-history/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T20:11:01Z",
+   "source": "Yahoo Finance",
+   "title": "Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022?",
+   "link": "https://www.fool.com/investing/2026/12/25/should-you-buy-amazon-stock-after-u-s-retailers-fastest-holiday-sales-growth-since-2022/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T20:09:45Z",
+   "source": "Yahoo Finance",
+   "title": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
+   "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-watch-200945838.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T20:05:38Z",
+   "source": "Yahoo Finance",
+   "title": "Protecting Yourself From Financial Scams This Holiday Season",
+   "link": "https://www.fool.com/retirement/2026/12/25/protecting-yourself-from-financial-scams-this-holiday-season/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T20:05:02Z",
+   "source": "Yahoo Finance",
+   "title": "3 Reasons to Buy Coca-Cola Stock Before 2027",
+   "link": "https://www.fool.com/investing/2026/12/25/3-reasons-to-buy-coca-cola-stock-before-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T19:50:02Z",
+   "source": "Yahoo Finance",
+   "title": "Warren Buffett Said This Is the Best Investment for Most People, and It Could Turn $500 per Month Into $1.7 Million",
+   "link": "https://www.fool.com/investing/2026/12/25/warren-buffett-said-this-is-the-best-investment-for-most-people-and-it-could-turn-usd500-per-month-into-usd1-7-million/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T19:26:02Z",
+   "source": "Yahoo Finance",
+   "title": "Micron Is Up 225% in the Past Year. Has the Window to Buy the Stock Closed?",
+   "link": "https://www.fool.com/investing/2026/12/25/micron-is-up-225-in-the-past-year-has-the-window-to-buy-the-stock-closed/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T19:20:02Z",
+   "source": "Yahoo Finance",
+   "title": "1 Bold Prediction for GE Vernova in 2027",
+   "link": "https://www.fool.com/investing/2026/12/25/1-bold-prediction-for-ge-vernova-in-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T18:49:01Z",
+   "source": "Yahoo Finance",
+   "title": "The 3 Best Stocks to Buy Before the New Year",
+   "link": "https://www.fool.com/investing/2026/12/25/the-3-best-stocks-to-buy-before-the-new-year/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T18:47:00Z",
+   "source": "Yahoo Finance",
+   "title": "Michael Burry is buying a chip supplier to Google",
+   "link": "https://www.thestreet.com/investing/michael-burry-buying-broadcom-google-chip-supplier?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T18:36:31Z",
+   "source": "Yahoo Finance",
+   "title": "Singapore Will Charge Megaspeed, Which Bought $4.8 Billion of Nvidia Chips. A Senator Wants Nvidia’s Tax Answers by Jan",
+   "link": "https://www.tikr.com/blog/singapore-will-charge-megaspeed-which-bought-4-8-billion-of-nvidia-chips-a-senator-wants-nvidias-tax-answers-by-jan?ref=yahoofinance&tlnk=yf-261225-hjmxx3vh&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T18:35:02Z",
+   "source": "Yahoo Finance",
+   "title": "Forget Alphabet: Berkshire Hathaway's Biggest AI Opportunity Might Be Hiding in Plain Sight",
+   "link": "https://www.fool.com/investing/2026/12/25/forget-alphabet-berkshire-hathaway-s-biggest-ai-opportunity-might-be-hiding-in-plain-sight/?.tsrc=rss"
+  },
+  {
    "published": "2026-12-25T18:32:33Z",
    "source": "Yahoo Finance",
    "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
    "link": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T18:20:32Z",
+   "source": "Yahoo Finance",
+   "title": "Dell Is the Real Winner in SpaceX’s Reported $250 Billion Nvidia Order",
+   "link": "https://www.tikr.com/blog/dell-is-the-real-winner-in-spacexs-reported-250-billion-nvidia-order?ref=yahoofinance&tlnk=yf-261225-wh23xgr5&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T18:17:22Z",
+   "source": "Yahoo Finance",
+   "title": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia",
+   "link": "https://247wallst.com/investing/2026/12/25/selling-ai-servers-beat-owning-nvidia-in-2026-hpe-dell-and-cisco-crushed-nvidia/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T18:17:00Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia’s biggest bull resets his stock price target for 2027",
+   "link": "https://www.thestreet.com/investing/stocks/nvidias-biggest-bull-resets-his-stock-price-target-for-2027?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T18:03:01Z",
+   "source": "Yahoo Finance",
+   "title": "The Best 4 Stocks to Own for 2027 That Aren't Nvidia",
+   "link": "https://www.fool.com/investing/2026/12/25/the-best-4-stocks-to-own-for-2027-that-aren-t-nvidia/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T18:03:01Z",
+   "source": "Yahoo Finance",
+   "title": "'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls",
+   "link": "https://www.fool.com/investing/2026/12/25/shark-tank-star-kevin-o-leary-just-issued-a-blunt-warning-to-the-bitcoin-bulls/?.tsrc=rss"
   },
   {
    "published": "2026-12-25T18:01:02Z",
@@ -898,6 +1006,12 @@
    "source": "Cointelegraph",
    "title": "Bitcoin went mainstream, but can it stay revolutionary?",
    "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-25T17:55:56Z",
+   "source": "Yahoo Finance",
+   "title": "Opinion: AI’s Capex Boom Will Probably “Crest” by End of 2027, per Gary Gensler. That’s a Warning for Nvidia Holders",
+   "link": "https://www.tikr.com/blog/opinion-ais-capex-boom-will-probably-crest-by-end-of-2027-per-gary-gensler-thats-a-warning-for-nvidia-holders?ref=yahoofinance&tlnk=yf-261225-m3rw5mf8&.tsrc=rss"
   },
   {
    "published": "2026-12-25T16:48:04Z",
@@ -924,6 +1038,12 @@
    "link": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking"
   },
   {
+   "published": "2026-12-25T14:34:01Z",
+   "source": "Yahoo Finance",
+   "title": "Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others.",
+   "link": "https://www.ibtimes.com/ceo-departure-market-value-risk-study-3811076?.tsrc=rss"
+  },
+  {
    "published": "2026-12-25T14:01:03Z",
    "source": "Decrypt",
    "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
@@ -940,126 +1060,6 @@
    "source": "Cointelegraph",
    "title": "Here’s what happened in crypto today",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-25T13:31:41Z",
-   "source": "Cointelegraph",
-   "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-   "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-25T12:00:01Z",
-   "source": "CNBC",
-   "title": "AI is accelerating cyberattacks. The playbook looks familiar",
-   "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
-  },
-  {
-   "published": "2026-12-25T09:42:25Z",
-   "source": "Cointelegraph",
-   "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-   "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-25T08:44:07Z",
-   "source": "Cointelegraph",
-   "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-   "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-25T02:26:05Z",
-   "source": "CNBC",
-   "title": "Copper faces a $332 billion mining investment gap even as prices slide",
-   "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html"
-  },
-  {
-   "published": "2026-12-25T01:49:00Z",
-   "source": "Cointelegraph",
-   "title": "6 of the biggest crypto security questions this year",
-   "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-25T00:22:25Z",
-   "source": "CNBC",
-   "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-   "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
-  },
-  {
-   "published": "2026-12-24T23:48:01Z",
-   "source": "Yahoo Finance",
-   "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus",
-   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-24T22:35:24Z",
-   "source": "CNBC",
-   "title": "Business is booming in the year-round Christmas town",
-   "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html"
-  },
-  {
-   "published": "2026-12-24T18:01:03Z",
-   "source": "Decrypt",
-   "title": "The Best AI Large Language Models of 2026",
-   "link": "https://decrypt.co/385403/best-ai-large-language-models-2026"
-  },
-  {
-   "published": "2026-12-24T18:00:00Z",
-   "source": "Cointelegraph",
-   "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
-   "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-24T17:31:54Z",
-   "source": "Cointelegraph",
-   "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-   "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-24T17:13:25Z",
-   "source": "Yahoo Finance",
-   "title": "Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip?",
-   "link": "https://247wallst.com/investing/2026/12/24/halliburton-stock-is-up-7-days-in-a-row-and-still-29-off-its-high-buy-the-dip/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-24T16:55:24Z",
-   "source": "Yahoo Finance",
-   "title": "When Do I Have to Start Taking IRA Withdrawals?",
-   "link": "https://www.trefis.com/stock/spy/articles/638383/when-do-i-have-to-start-taking-ira-withdrawals/2026-12-24?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-24T16:44:04Z",
-   "source": "CNBC",
-   "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
-   "link": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html"
-  },
-  {
-   "published": "2026-12-24T16:34:28Z",
-   "source": "CNBC",
-   "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-   "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
-  },
-  {
-   "published": "2026-12-24T16:26:00Z",
-   "source": "Cointelegraph",
-   "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-   "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "published": "2026-12-24T16:11:59Z",
-   "source": "CNBC",
-   "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-   "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html"
-  },
-  {
-   "published": "2026-12-24T16:01:02Z",
-   "source": "Decrypt",
-   "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
-   "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026"
-  },
-  {
-   "published": "2026-12-24T15:45:17Z",
-   "source": "Yahoo Finance",
-   "title": "Cliff Cornell and the Truth About Zoomer Wealth",
-   "link": "https://www.etf.com/sections/advisor-center/cliff-cornell-and-truth-about-zoomer-wealth?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss&.tsrc=rss"
   }
  ]
 }
