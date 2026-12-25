@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-25T20:55:45Z",
+ "generated_at": "2026-12-25T21:30:55Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 94.79,
+  "equity": 94.99,
   "cash": 59.77,
-  "perf_pct": -0.0521,
-  "bench_pct": -0.2176,
-  "drawdown": 0.0543,
+  "perf_pct": -0.0501,
+  "bench_pct": -0.2157,
+  "drawdown": 0.0523,
   "halted": false,
   "trade_count": 22
  },
  "positions": [
   {
    "symbol": "BTC/USDT",
-   "value": 17.59,
-   "pnl_pct": 0.0494,
+   "value": 17.7,
+   "pnl_pct": 0.0562,
    "entry_price": 46856.5766,
    "stop": 47459.6004
   },
   {
    "symbol": "SOL/USDT",
-   "value": 17.43,
-   "pnl_pct": 0.0132,
+   "value": 17.52,
+   "pnl_pct": 0.0183,
    "entry_price": 59.7999,
    "stop": 58.6458
   }
@@ -31,10 +31,10 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 49368.36,
+   "price": 49688.15,
    "trend": "haussière",
-   "score": 0.112,
-   "news_score": -0.34,
+   "score": 0.113,
+   "news_score": -0.336,
    "news_conf": 0.6,
    "tech_score": 0.499,
    "in_position": true,
@@ -45,10 +45,10 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1573.34,
+   "price": 1583.23,
    "trend": "haussière",
    "score": -0.051,
-   "news_score": -0.997,
+   "news_score": -0.998,
    "news_conf": 0.48,
    "tech_score": 0.472,
    "in_position": false,
@@ -58,10 +58,10 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 60.83,
+   "price": 61.14,
    "trend": "haussière",
    "score": 0.139,
-   "news_score": -0.498,
+   "news_score": -0.499,
    "news_conf": 0.24,
    "tech_score": 0.455,
    "in_position": true,
@@ -74,9 +74,9 @@
    "symbol": "NVDA",
    "price": 142.3697967529297,
    "trend": "neutre",
-   "score": -0.143,
-   "news_score": -0.587,
-   "news_conf": 0.338,
+   "score": -0.162,
+   "news_score": -0.668,
+   "news_conf": 0.349,
    "tech_score": -0.075,
    "in_position": false,
    "patterns": [
@@ -87,9 +87,9 @@
    "symbol": "AAPL",
    "price": 344.9696960449219,
    "trend": "neutre",
-   "score": 0.007,
-   "news_score": -0.237,
-   "news_conf": 0.367,
+   "score": 0.006,
+   "news_score": -0.244,
+   "news_conf": 0.364,
    "tech_score": 0.122,
    "in_position": false,
    "patterns": [
@@ -101,8 +101,8 @@
    "symbol": "SPY",
    "price": 740.22998046875,
    "trend": "neutre",
-   "score": 0.075,
-   "news_score": 0.028,
+   "score": 0.047,
+   "news_score": -0.058,
    "news_conf": 0.6,
    "tech_score": 0.147,
    "in_position": false,
@@ -292,11 +292,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1797451230,
-   96.29,
-   70.78
-  ],
   [
    1797454540,
    96.29,
@@ -741,6 +736,11 @@
    1798232139,
    94.79,
    78.24
+  ],
+  [
+   1798234249,
+   94.99,
+   78.43
   ]
  ],
  "last_directive": {
@@ -790,7 +790,7 @@
  "costs": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 94.79069473906216,
+  "equity": 94.99345481866828,
   "profiles": {
    "crypto": "Kraken, ordres au marché",
    "stock": "Alpaca, actions et ETF américains"
@@ -798,12 +798,12 @@
   "fees": 1.1163102087701635,
   "slippage": 0.19611871620154364,
   "fees_pct_capital": 0.011163102087701635,
-  "gross_pl": -3.896876335966132,
-  "before_fees": -4.092995052167676,
-  "net_pl": -5.209305260937839,
+  "gross_pl": -3.69411625636001,
+  "before_fees": -3.8902349725615535,
+  "net_pl": -5.006545181331717,
   "tax_rate": 0.314,
   "tax_est": 0.0,
-  "net_after_tax": -5.209305260937839,
+  "net_after_tax": -5.006545181331717,
   "trade_count": 22,
   "platforms": {
    "crypto": [
@@ -812,7 +812,7 @@
      "label": "Kraken, ordres au marché",
      "note": "0,40 % taker sous 50 000 $/mois ; accessible depuis la France (agrément irlandais, passeport UE)",
      "fees": 1.1163102087701635,
-     "net": -5.209305260937839,
+     "net": -5.006545181331717,
      "active": true
     },
     {
@@ -820,7 +820,7 @@
      "label": "Kraken, ordres à cours limité",
      "note": "0,25 % maker, mais un ordre limite peut ne pas être exécuté",
      "fees": 0.6976938804813522,
-     "net": -4.790688932649028,
+     "net": -4.587928853042905,
      "active": false
     },
     {
@@ -828,7 +828,7 @@
      "label": "Coinbase Advanced",
      "note": "0,50 % taker au palier de base",
      "fees": 1.3953877609627043,
-     "net": -5.4883828131303805,
+     "net": -5.285622733524258,
      "active": false
     },
     {
@@ -836,7 +836,7 @@
      "label": "Binance",
      "note": "0,10 % : mais n'accepte plus de nouveaux clients en France d'après plusieurs sources",
      "fees": 0.2790775521925409,
-     "net": -4.372072604360216,
+     "net": -4.169312524754094,
      "active": false
     },
     {
@@ -844,7 +844,7 @@
      "label": "eToro, crypto réelle",
      "note": "1 % par position, soit 2 % l'aller-retour, spread en plus",
      "fees": 2.7907755219254087,
-     "net": -6.883770574093084,
+     "net": -6.681010494486962,
      "active": false
     }
    ],
@@ -854,7 +854,7 @@
      "label": "Alpaca, actions et ETF américains",
      "note": "0 commission ; compte à déclarer (3916-bis), pas de marge",
      "fees": 0.0,
-     "net": -5.209305260937839,
+     "net": -5.006545181331717,
      "active": true
     },
     {
@@ -862,7 +862,7 @@
      "label": "Interactive Brokers, tarif fixe",
      "note": "0,005 $/action, minimum 1 $, plafonné à 1 % du montant",
      "fees": 1.1317933804416298,
-     "net": -6.341098641379469,
+     "net": -6.138338561773347,
      "active": false
     },
     {
@@ -870,7 +870,7 @@
      "label": "eToro, actions réelles",
      "note": "1 $ (parfois 2 $) par ordre, achat et vente",
      "fees": 6.0,
-     "net": -11.209305260937839,
+     "net": -11.006545181331717,
      "active": false
     }
    ]
@@ -881,6 +881,18 @@
   }
  },
  "headlines": [
+  {
+   "published": "2026-12-25T21:02:45Z",
+   "source": "Yahoo Finance",
+   "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It’s Dragging the Whole Market Down",
+   "link": "https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T20:59:03Z",
+   "source": "Yahoo Finance",
+   "title": "Harry Markowitz Would Win a Nobel Prize for the Math of Investing. For His Own Retirement Account, He Skipped the Math and Split It 50/50",
+   "link": "https://247wallst.com/personal-finance/2026/12/25/harry-markowitz-would-win-a-nobel-prize-for-the-math-of-investing-for-his-own-retirement-account-he-skipped-the-math-and-split-it-50-50/?.tsrc=rss"
+  },
   {
    "published": "2026-12-25T20:32:44Z",
    "source": "Yahoo Finance",
@@ -1008,12 +1020,6 @@
    "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "published": "2026-12-25T17:55:56Z",
-   "source": "Yahoo Finance",
-   "title": "Opinion: AI’s Capex Boom Will Probably “Crest” by End of 2027, per Gary Gensler. That’s a Warning for Nvidia Holders",
-   "link": "https://www.tikr.com/blog/opinion-ais-capex-boom-will-probably-crest-by-end-of-2027-per-gary-gensler-thats-a-warning-for-nvidia-holders?ref=yahoofinance&tlnk=yf-261225-m3rw5mf8&.tsrc=rss"
-  },
-  {
    "published": "2026-12-25T16:48:04Z",
    "source": "Yahoo Finance",
    "title": "They Quit Work at 38 in 1991 With $500,000. Thirty Years of Retirement Later, They Still Had About $1 Million",
@@ -1054,12 +1060,6 @@
    "source": "Yahoo Finance",
    "title": "Buy the Dip? Lam Research Is 59% Off Its High at 15 Times Forward Earnings",
    "link": "https://247wallst.com/investing/2026/12/25/buy-the-dip-lam-research-is-59-off-its-high-at-15-times-forward-earnings/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-25T13:33:38Z",
-   "source": "Cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   }
  ]
 }
