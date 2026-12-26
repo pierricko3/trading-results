@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T20:00:36Z",
+ "generated_at": "2026-12-26T20:55:47Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
@@ -16,7 +16,7 @@
   {
    "symbol": "BTC/USDT",
    "value": 17.62,
-   "pnl_pct": 0.0514,
+   "pnl_pct": 0.0512,
    "entry_price": 46856.5766,
    "stop": 47459.6004
   }
@@ -24,11 +24,11 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 49464.38,
+   "price": 49454.95,
    "trend": "haussière",
-   "score": 0.226,
-   "news_score": -0.174,
-   "news_conf": 0.327,
+   "score": 0.244,
+   "news_score": -0.087,
+   "news_conf": 0.284,
    "tech_score": 0.572,
    "in_position": true,
    "patterns": [
@@ -37,11 +37,11 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1580.49,
+   "price": 1580.04,
    "trend": "haussière",
-   "score": 0.203,
-   "news_score": -0.43,
-   "news_conf": 0.206,
+   "score": 0.222,
+   "news_score": -0.34,
+   "news_conf": 0.163,
    "tech_score": 0.561,
    "in_position": false,
    "patterns": [
@@ -50,11 +50,11 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 60.3,
+   "price": 60.31,
    "trend": "neutre",
-   "score": -0.012,
-   "news_score": -0.426,
-   "news_conf": 0.204,
+   "score": 0.006,
+   "news_score": -0.338,
+   "news_conf": 0.162,
    "tech_score": 0.081,
    "in_position": false,
    "patterns": [
@@ -67,9 +67,9 @@
    "symbol": "NVDA",
    "price": 142.3697967529297,
    "trend": "neutre",
-   "score": -0.094,
-   "news_score": -0.313,
-   "news_conf": 0.352,
+   "score": -0.059,
+   "news_score": -0.156,
+   "news_conf": 0.296,
    "tech_score": -0.075,
    "in_position": false,
    "patterns": [
@@ -80,9 +80,9 @@
    "symbol": "AAPL",
    "price": 344.9696960449219,
    "trend": "neutre",
-   "score": 0.012,
-   "news_score": -0.285,
-   "news_conf": 0.272,
+   "score": 0.035,
+   "news_score": -0.143,
+   "news_conf": 0.256,
    "tech_score": 0.122,
    "in_position": false,
    "patterns": [
@@ -94,8 +94,8 @@
    "symbol": "SPY",
    "price": 740.22998046875,
    "trend": "neutre",
-   "score": -0.014,
-   "news_score": -0.242,
+   "score": -0.029,
+   "news_score": -0.288,
    "news_conf": 0.6,
    "tech_score": 0.147,
    "in_position": false,
@@ -293,11 +293,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1797523230,
-   96.29,
-   73.77
-  ],
   [
    1797537630,
    96.29,
@@ -742,13 +737,18 @@
    1798315230,
    94.46,
    78.21
+  ],
+  [
+   1798318541,
+   94.46,
+   78.21
   ]
  ],
  "last_directive": {
   "regime": "neutral",
   "assets_annotated": 0,
-  "text": "Sources : Yahoo Finance, CNBC (titres datés du 25-26/12). Week-end post-Noël, marchés US fermés ; aucun indicateur concret et récent de risk_off. Neutre par prudence. — Contexte : lendemain de Noël, Wall Street fermée, week-end. Titres datés Yahoo Finance du 25/12 : VIX en chute de 59 % en 5 semaine",
-  "received_at": "2026-12-26T13:55:43Z"
+  "text": "Sources : Yahoo Finance, CNBC, Cointelegraph (titres datés du 26/12). Week-end post-Noël, marchés US fermés ; aucun indicateur concret de risk_off. Neutre par prudence. — Contexte : samedi soir après Noël, Wall Street fermée jusqu'à lundi. Titres datés du 26/12 surtout d'opinion (Yahoo Finance : pré",
+  "received_at": "2026-12-26T20:55:41Z"
  },
  "indicators": {
   "fear_greed": {
@@ -791,7 +791,7 @@
  "costs": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 94.46125938993461,
+  "equity": 94.45789968060033,
   "profiles": {
    "crypto": "Kraken, ordres au marché",
    "stock": "Alpaca, actions et ETF américains"
@@ -799,12 +799,12 @@
   "fees": 1.1848493421307462,
   "slippage": 0.2046903937103696,
   "fees_pct_capital": 0.011848493421307463,
-  "gross_pl": -4.149200874224273,
-  "before_fees": -4.353891267934642,
-  "net_pl": -5.538740610065389,
+  "gross_pl": -4.152560583558549,
+  "before_fees": -4.357250977268919,
+  "net_pl": -5.542100319399665,
   "tax_rate": 0.314,
   "tax_est": 0.0,
-  "net_after_tax": -5.538740610065389,
+  "net_after_tax": -5.542100319399665,
   "trade_count": 23,
   "platforms": {
    "crypto": [
@@ -813,7 +813,7 @@
      "label": "Kraken, ordres au marché",
      "note": "0,40 % taker sous 50 000 $/mois ; accessible depuis la France (agrément irlandais, passeport UE)",
      "fees": 1.1848493421307462,
-     "net": -5.538740610065389,
+     "net": -5.542100319399665,
      "active": true
     },
     {
@@ -821,7 +821,7 @@
      "label": "Kraken, ordres à cours limité",
      "note": "0,25 % maker, mais un ordre limite peut ne pas être exécuté",
      "fees": 0.7405308388317164,
-     "net": -5.094422106766359,
+     "net": -5.097781816100635,
      "active": false
     },
     {
@@ -829,7 +829,7 @@
      "label": "Coinbase Advanced",
      "note": "0,50 % taker au palier de base",
      "fees": 1.4810616776634329,
-     "net": -5.834952945598076,
+     "net": -5.838312654932352,
      "active": false
     },
     {
@@ -837,7 +837,7 @@
      "label": "Binance",
      "note": "0,10 % : mais n'accepte plus de nouveaux clients en France d'après plusieurs sources",
      "fees": 0.29621233553268655,
-     "net": -4.650103603467329,
+     "net": -4.653463312801605,
      "active": false
     },
     {
@@ -845,7 +845,7 @@
      "label": "eToro, crypto réelle",
      "note": "1 % par position, soit 2 % l'aller-retour, spread en plus",
      "fees": 2.9621233553268658,
-     "net": -7.316014623261508,
+     "net": -7.3193743325957845,
      "active": false
     }
    ],
@@ -855,7 +855,7 @@
      "label": "Alpaca, actions et ETF américains",
      "note": "0 commission ; compte à déclarer (3916-bis), pas de marge",
      "fees": 0.0,
-     "net": -5.538740610065389,
+     "net": -5.542100319399665,
      "active": true
     },
     {
@@ -863,7 +863,7 @@
      "label": "Interactive Brokers, tarif fixe",
      "note": "0,005 $/action, minimum 1 $, plafonné à 1 % du montant",
      "fees": 1.1317933804416298,
-     "net": -6.670533990507019,
+     "net": -6.673893699841296,
      "active": false
     },
     {
@@ -871,7 +871,7 @@
      "label": "eToro, actions réelles",
      "note": "1 $ (parfois 2 $) par ordre, achat et vente",
      "fees": 6.0,
-     "net": -11.538740610065389,
+     "net": -11.542100319399665,
      "active": false
     }
    ]
@@ -882,6 +882,30 @@
   }
  },
  "headlines": [
+  {
+   "published": "2026-12-26T20:50:02Z",
+   "source": "Yahoo Finance",
+   "title": "Michael Burry Sold His Nvidia Stake Within a Week, and He’s Building a New Position in This AI Chip Stock Instead",
+   "link": "https://www.fool.com/investing/2026/12/26/michael-burry-sold-his-nvidia-stake-within-a-week-and-hes-building-a-new-in-this-ai-chip-stock-instead/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-26T20:50:02Z",
+   "source": "Yahoo Finance",
+   "title": "If a Recession Is Coming, History Says This Is the Single Best Investing Move to Make Right Now",
+   "link": "https://www.fool.com/investing/2026/12/26/if-a-recession-is-coming-history-says-this-is-the-single-best-investing-move-to-make-right-now/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-26T20:35:02Z",
+   "source": "Yahoo Finance",
+   "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
+   "link": "https://www.fool.com/investing/2026/12/26/taiwan-semiconductor-tsmc-makes-chips-for-nvidia-amd-apple-and-broadcom-here-s-why-that-s-a-superpower/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-26T20:05:02Z",
+   "source": "Yahoo Finance",
+   "title": "SpaceX Is Worth $2 Trillion but Isn't in the S&P 500. Here's What It Needs to Get In.",
+   "link": "https://www.fool.com/investing/2026/12/26/spacex-worth-usd2-trillion-isn-t-in-sp-500-what-it-needs-to-get-in/?.tsrc=rss"
+  },
   {
    "published": "2026-12-26T19:38:02Z",
    "source": "Yahoo Finance",
@@ -899,6 +923,12 @@
    "source": "Yahoo Finance",
    "title": "5 Bullish Developments for Hyperliquid Heading Into 2027",
    "link": "https://beincrypto.com/hyperliquid-hype-5-bullish-developments-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-26T19:00:05Z",
+   "source": "Yahoo Finance",
+   "title": "'Pushing for This Is a Mistake': Hugging Face CEO Clément Delangue Counters Elizabeth Warren's Call for DOJ Scrutiny of Nvidia Deal",
+   "link": "https://finance.yahoo.com/technology/ai/articles/pushing-mistake-hugging-face-ceo-190005863.html?.tsrc=rss"
   },
   {
    "published": "2026-12-26T18:20:03Z",
@@ -1003,30 +1033,6 @@
    "link": "https://247wallst.com/investing/2026/12/26/apple-made-twice-as-much-free-cash-flow-as-microsoft-meta-alphabet-and-amazon-combined/?.tsrc=rss"
   },
   {
-   "published": "2026-12-26T15:37:06Z",
-   "source": "Yahoo Finance",
-   "title": "SpaceX Will Be “Building More Than Amazon” in 2027, per SemiAnalysis. Can Amazon’s Capex Keep Up?",
-   "link": "https://www.tikr.com/blog/spacex-will-be-building-more-than-amazon-in-2027-per-semianalysis-can-amazons-capex-keep-up?ref=yahoofinance&tlnk=yf-261226-w5p8fxfg&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-26T15:35:02Z",
-   "source": "Yahoo Finance",
-   "title": "Berkshire Hathaway Owns 35 Stocks. Only 1 Is a Big Bet on Artificial Intelligence (AI)",
-   "link": "https://www.fool.com/investing/2026/12/26/berkshire-hathaway-owns-35-stocks-only-1-is-a-big-bet-on-artificial-intelligence-ai/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-26T15:35:02Z",
-   "source": "Yahoo Finance",
-   "title": "Billionaire Stanley Druckenmiller Says He’s Just Trying “to Not Lose Money.” Yet 29% of His Portfolio Sits in 1 Growth Stock.",
-   "link": "https://www.fool.com/investing/2026/12/26/billionaire-stanley-druckenmiller-trying-not-lose-money-portfolio-growth-stock-natera/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-26T15:23:31Z",
-   "source": "Yahoo Finance",
-   "title": "19% of Anthropic’s Float Is Sold Short, Six Times SpaceX’s",
-   "link": "https://247wallst.com/investing/2026/12/26/19-of-anthropics-float-is-sold-short-six-times-spacexs/?.tsrc=rss"
-  },
-  {
    "published": "2026-12-26T15:20:22Z",
    "source": "Yahoo Finance",
    "title": "Apple “Will Get Consumer AI Right,” per Josh Brown. Mark Gurman Says It Can’t Catch Up. Who’s Right?",
@@ -1055,12 +1061,6 @@
    "source": "CNBC",
    "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
    "link": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html"
-  },
-  {
-   "published": "2026-12-26T14:03:02Z",
-   "source": "Yahoo Finance",
-   "title": "Wall Street Loves Disney Again. History Shows What Happens After Blockbuster Rallies.",
-   "link": "https://247wallst.com/investing/2026/12/26/wall-street-loves-disney-again-history-shows-what-happens-after-blockbuster-rallies/?.tsrc=rss"
   }
  ]
 }
