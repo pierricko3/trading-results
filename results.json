@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T04:00:36Z",
+ "generated_at": "2026-12-26T05:55:50Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 94.28,
+  "equity": 94.29,
   "cash": 76.84,
-  "perf_pct": -0.0572,
-  "bench_pct": -0.2213,
-  "drawdown": 0.0594,
+  "perf_pct": -0.0571,
+  "bench_pct": -0.2212,
+  "drawdown": 0.0593,
   "halted": false,
   "trade_count": 23
  },
@@ -16,7 +16,7 @@
   {
    "symbol": "BTC/USDT",
    "value": 17.45,
-   "pnl_pct": 0.0409,
+   "pnl_pct": 0.0413,
    "entry_price": 46856.5766,
    "stop": 47459.6004
   }
@@ -24,11 +24,11 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 48967.63,
+   "price": 48984.62,
    "trend": "haussière",
-   "score": 0.317,
-   "news_score": -0.167,
-   "news_conf": 0.54,
+   "score": 0.348,
+   "news_score": -0.084,
+   "news_conf": 0.39,
    "tech_score": 0.814,
    "in_position": true,
    "patterns": [
@@ -39,11 +39,11 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1560.01,
+   "price": 1560.4,
    "trend": "haussière",
-   "score": 0.113,
-   "news_score": -0.75,
-   "news_conf": 0.36,
+   "score": 0.196,
+   "news_score": -0.5,
+   "news_conf": 0.24,
    "tech_score": 0.581,
    "in_position": false,
    "patterns": [
@@ -52,11 +52,11 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 59.83,
+   "price": 59.86,
    "trend": "neutre",
-   "score": -0.043,
-   "news_score": -0.5,
-   "news_conf": 0.24,
+   "score": -0.014,
+   "news_score": -0.375,
+   "news_conf": 0.18,
    "tech_score": 0.052,
    "in_position": false,
    "patterns": [
@@ -68,9 +68,9 @@
    "symbol": "NVDA",
    "price": 142.3697967529297,
    "trend": "neutre",
-   "score": -0.173,
-   "news_score": -0.605,
-   "news_conf": 0.417,
+   "score": -0.088,
+   "news_score": -0.302,
+   "news_conf": 0.329,
    "tech_score": -0.075,
    "in_position": false,
    "patterns": [
@@ -81,9 +81,9 @@
    "symbol": "AAPL",
    "price": 344.9696960449219,
    "trend": "neutre",
-   "score": 0.005,
-   "news_score": -0.248,
-   "news_conf": 0.361,
+   "score": 0.034,
+   "news_score": -0.124,
+   "news_conf": 0.3,
    "tech_score": 0.122,
    "in_position": false,
    "patterns": [
@@ -95,8 +95,8 @@
    "symbol": "SPY",
    "price": 740.22998046875,
    "trend": "neutre",
-   "score": 0.026,
-   "news_score": -0.122,
+   "score": 0.046,
+   "news_score": -0.061,
    "news_conf": 0.6,
    "tech_score": 0.147,
    "in_position": false,
@@ -294,11 +294,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1797465630,
-   96.29,
-   70.91
-  ],
   [
    1797480030,
    96.29,
@@ -743,13 +738,18 @@
    1798257630,
    94.28,
    77.87
+  ],
+  [
+   1798264544,
+   94.29,
+   77.88
   ]
  ],
  "last_directive": {
   "regime": "neutral",
   "assets_annotated": 0,
-  "text": "Sources : Yahoo Finance, CNBC, Cointelegraph (titres datés du 24-25/12). Noël, marchés US fermés, week-end à venir ; aucun indicateur concret de risk_off. Neutre par prudence. — Contexte : jour de Noël, Wall Street fermée, week-end à venir. Titres datés du 24-25/12 (Yahoo Finance, CNBC) : S&P 500 en",
-  "received_at": "2026-12-25T20:55:39Z"
+  "text": "Sources : Yahoo Finance, Cointelegraph (titres datés du 25-26/12). Noël, marchés US fermés, week-end ; aucun indicateur concret de risk_off. Neutre par prudence. — Contexte : lendemain de Noël, Wall Street fermée, week-end. Titres datés du 25/12 (Yahoo Finance) : VIX en chute de 59 % en cinq semaine",
+  "received_at": "2026-12-26T05:55:44Z"
  },
  "indicators": {
   "fear_greed": {
@@ -792,7 +792,7 @@
  "costs": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 94.28427788285043,
+  "equity": 94.29033106011336,
   "profiles": {
    "crypto": "Kraken, ordres au marché",
    "stock": "Alpaca, actions et ETF américains"
@@ -800,12 +800,12 @@
   "fees": 1.1848493421307462,
   "slippage": 0.2046903937103696,
   "fees_pct_capital": 0.011848493421307463,
-  "gross_pl": -4.326182381308452,
-  "before_fees": -4.530872775018821,
-  "net_pl": -5.715722117149568,
+  "gross_pl": -4.320129204045524,
+  "before_fees": -4.524819597755894,
+  "net_pl": -5.70966893988664,
   "tax_rate": 0.314,
   "tax_est": 0.0,
-  "net_after_tax": -5.715722117149568,
+  "net_after_tax": -5.70966893988664,
   "trade_count": 23,
   "platforms": {
    "crypto": [
@@ -814,7 +814,7 @@
      "label": "Kraken, ordres au marché",
      "note": "0,40 % taker sous 50 000 $/mois ; accessible depuis la France (agrément irlandais, passeport UE)",
      "fees": 1.1848493421307462,
-     "net": -5.715722117149568,
+     "net": -5.70966893988664,
      "active": true
     },
     {
@@ -822,7 +822,7 @@
      "label": "Kraken, ordres à cours limité",
      "note": "0,25 % maker, mais un ordre limite peut ne pas être exécuté",
      "fees": 0.7405308388317164,
-     "net": -5.271403613850538,
+     "net": -5.26535043658761,
      "active": false
     },
     {
@@ -830,7 +830,7 @@
      "label": "Coinbase Advanced",
      "note": "0,50 % taker au palier de base",
      "fees": 1.4810616776634329,
-     "net": -6.0119344526822545,
+     "net": -6.005881275419327,
      "active": false
     },
     {
@@ -838,7 +838,7 @@
      "label": "Binance",
      "note": "0,10 % : mais n'accepte plus de nouveaux clients en France d'après plusieurs sources",
      "fees": 0.29621233553268655,
-     "net": -4.827085110551508,
+     "net": -4.82103193328858,
      "active": false
     },
     {
@@ -846,7 +846,7 @@
      "label": "eToro, crypto réelle",
      "note": "1 % par position, soit 2 % l'aller-retour, spread en plus",
      "fees": 2.9621233553268658,
-     "net": -7.492996130345687,
+     "net": -7.486942953082759,
      "active": false
     }
    ],
@@ -856,7 +856,7 @@
      "label": "Alpaca, actions et ETF américains",
      "note": "0 commission ; compte à déclarer (3916-bis), pas de marge",
      "fees": 0.0,
-     "net": -5.715722117149568,
+     "net": -5.70966893988664,
      "active": true
     },
     {
@@ -864,7 +864,7 @@
      "label": "Interactive Brokers, tarif fixe",
      "note": "0,005 $/action, minimum 1 $, plafonné à 1 % du montant",
      "fees": 1.1317933804416298,
-     "net": -6.847515497591198,
+     "net": -6.8414623203282705,
      "active": false
     },
     {
@@ -872,7 +872,7 @@
      "label": "eToro, actions réelles",
      "note": "1 $ (parfois 2 $) par ordre, achat et vente",
      "fees": 6.0,
-     "net": -11.715722117149568,
+     "net": -11.70966893988664,
      "active": false
     }
    ]
@@ -883,6 +883,18 @@
   }
  },
  "headlines": [
+  {
+   "published": "2026-12-26T05:24:02Z",
+   "source": "Yahoo Finance",
+   "title": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth.",
+   "link": "https://www.fool.com/investing/2026/12/26/walmart-stock-costs-about-3-times-as-much-as-nvidia-s-for-every-dollar-of-profit-here-s-what-i-think-it-s-worth/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-26T04:12:02Z",
+   "source": "Yahoo Finance",
+   "title": "Corning Hasn't Raised Its Dividend Since 2023. Here's What I Expect in 2027.",
+   "link": "https://www.fool.com/investing/2026/12/25/corning-hasn-t-raised-its-dividend-since-2023-here-s-what-i-expect-in-2027/?.tsrc=rss"
+  },
   {
    "published": "2026-12-26T02:37:00Z",
    "source": "Yahoo Finance",
@@ -984,18 +996,6 @@
    "source": "Yahoo Finance",
    "title": "Michael Burry is buying a chip supplier to Google",
    "link": "https://www.thestreet.com/investing/michael-burry-buying-broadcom-google-chip-supplier?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-25T18:36:31Z",
-   "source": "Yahoo Finance",
-   "title": "Singapore Will Charge Megaspeed, Which Bought $4.8 Billion of Nvidia Chips. A Senator Wants Nvidia’s Tax Answers by Jan",
-   "link": "https://www.tikr.com/blog/singapore-will-charge-megaspeed-which-bought-4-8-billion-of-nvidia-chips-a-senator-wants-nvidias-tax-answers-by-jan?ref=yahoofinance&tlnk=yf-261225-hjmxx3vh&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-25T18:35:02Z",
-   "source": "Yahoo Finance",
-   "title": "Forget Alphabet: Berkshire Hathaway's Biggest AI Opportunity Might Be Hiding in Plain Sight",
-   "link": "https://www.fool.com/investing/2026/12/25/forget-alphabet-berkshire-hathaway-s-biggest-ai-opportunity-might-be-hiding-in-plain-sight/?.tsrc=rss"
   },
   {
    "published": "2026-12-25T18:32:33Z",
