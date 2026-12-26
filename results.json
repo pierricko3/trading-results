@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-25T21:30:55Z",
+ "generated_at": "2026-12-26T00:00:35Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 94.99,
+  "equity": 95.12,
   "cash": 59.77,
-  "perf_pct": -0.0501,
-  "bench_pct": -0.2157,
-  "drawdown": 0.0523,
+  "perf_pct": -0.0488,
+  "bench_pct": -0.2145,
+  "drawdown": 0.051,
   "halted": false,
   "trade_count": 22
  },
  "positions": [
   {
    "symbol": "BTC/USDT",
-   "value": 17.7,
-   "pnl_pct": 0.0562,
+   "value": 17.78,
+   "pnl_pct": 0.0608,
    "entry_price": 46856.5766,
    "stop": 47459.6004
   },
   {
    "symbol": "SOL/USDT",
-   "value": 17.52,
-   "pnl_pct": 0.0183,
+   "value": 17.57,
+   "pnl_pct": 0.0212,
    "entry_price": 59.7999,
    "stop": 58.6458
   }
@@ -31,26 +31,27 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 49688.15,
+   "price": 49902.5,
    "trend": "haussière",
-   "score": 0.113,
-   "news_score": -0.336,
+   "score": 0.294,
+   "news_score": -0.335,
    "news_conf": 0.6,
-   "tech_score": 0.499,
+   "tech_score": 0.9,
    "in_position": true,
    "patterns": [
     "Avalement baissier",
-    "Doji (indécision) · volume faible"
+    "Doji (indécision) · volume faible",
+    "Avalement haussier · volume faible"
    ]
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1583.23,
+   "price": 1588.83,
    "trend": "haussière",
-   "score": -0.051,
-   "news_score": -0.998,
+   "score": -0.019,
+   "news_score": -0.999,
    "news_conf": 0.48,
-   "tech_score": 0.472,
+   "tech_score": 0.545,
    "in_position": false,
    "patterns": [
     "Avalement baissier"
@@ -58,12 +59,12 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 61.14,
+   "price": 61.31,
    "trend": "haussière",
-   "score": 0.139,
+   "score": 0.171,
    "news_score": -0.499,
    "news_conf": 0.24,
-   "tech_score": 0.455,
+   "tech_score": 0.527,
    "in_position": true,
    "patterns": [
     "Avalement baissier",
@@ -74,9 +75,9 @@
    "symbol": "NVDA",
    "price": 142.3697967529297,
    "trend": "neutre",
-   "score": -0.162,
-   "news_score": -0.668,
-   "news_conf": 0.349,
+   "score": -0.172,
+   "news_score": -0.709,
+   "news_conf": 0.354,
    "tech_score": -0.075,
    "in_position": false,
    "patterns": [
@@ -88,8 +89,8 @@
    "price": 344.9696960449219,
    "trend": "neutre",
    "score": 0.006,
-   "news_score": -0.244,
-   "news_conf": 0.364,
+   "news_score": -0.247,
+   "news_conf": 0.362,
    "tech_score": 0.122,
    "in_position": false,
    "patterns": [
@@ -101,8 +102,8 @@
    "symbol": "SPY",
    "price": 740.22998046875,
    "trend": "neutre",
-   "score": 0.047,
-   "news_score": -0.058,
+   "score": 0.033,
+   "news_score": -0.1,
    "news_conf": 0.6,
    "tech_score": 0.147,
    "in_position": false,
@@ -292,11 +293,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1797454540,
-   96.29,
-   70.91
-  ],
   [
    1797456648,
    96.29,
@@ -741,6 +737,11 @@
    1798234249,
    94.99,
    78.43
+  ],
+  [
+   1798243230,
+   95.12,
+   78.55
   ]
  ],
  "last_directive": {
@@ -790,7 +791,7 @@
  "costs": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 94.99345481866828,
+  "equity": 95.11853403843836,
   "profiles": {
    "crypto": "Kraken, ordres au marché",
    "stock": "Alpaca, actions et ETF américains"
@@ -798,12 +799,12 @@
   "fees": 1.1163102087701635,
   "slippage": 0.19611871620154364,
   "fees_pct_capital": 0.011163102087701635,
-  "gross_pl": -3.69411625636001,
-  "before_fees": -3.8902349725615535,
-  "net_pl": -5.006545181331717,
+  "gross_pl": -3.569037036589938,
+  "before_fees": -3.7651557527914816,
+  "net_pl": -4.881465961561645,
   "tax_rate": 0.314,
   "tax_est": 0.0,
-  "net_after_tax": -5.006545181331717,
+  "net_after_tax": -4.881465961561645,
   "trade_count": 22,
   "platforms": {
    "crypto": [
@@ -812,7 +813,7 @@
      "label": "Kraken, ordres au marché",
      "note": "0,40 % taker sous 50 000 $/mois ; accessible depuis la France (agrément irlandais, passeport UE)",
      "fees": 1.1163102087701635,
-     "net": -5.006545181331717,
+     "net": -4.881465961561645,
      "active": true
     },
     {
@@ -820,7 +821,7 @@
      "label": "Kraken, ordres à cours limité",
      "note": "0,25 % maker, mais un ordre limite peut ne pas être exécuté",
      "fees": 0.6976938804813522,
-     "net": -4.587928853042905,
+     "net": -4.462849633272834,
      "active": false
     },
     {
@@ -828,7 +829,7 @@
      "label": "Coinbase Advanced",
      "note": "0,50 % taker au palier de base",
      "fees": 1.3953877609627043,
-     "net": -5.285622733524258,
+     "net": -5.160543513754186,
      "active": false
     },
     {
@@ -836,7 +837,7 @@
      "label": "Binance",
      "note": "0,10 % : mais n'accepte plus de nouveaux clients en France d'après plusieurs sources",
      "fees": 0.2790775521925409,
-     "net": -4.169312524754094,
+     "net": -4.044233304984022,
      "active": false
     },
     {
@@ -844,7 +845,7 @@
      "label": "eToro, crypto réelle",
      "note": "1 % par position, soit 2 % l'aller-retour, spread en plus",
      "fees": 2.7907755219254087,
-     "net": -6.681010494486962,
+     "net": -6.55593127471689,
      "active": false
     }
    ],
@@ -854,7 +855,7 @@
      "label": "Alpaca, actions et ETF américains",
      "note": "0 commission ; compte à déclarer (3916-bis), pas de marge",
      "fees": 0.0,
-     "net": -5.006545181331717,
+     "net": -4.881465961561645,
      "active": true
     },
     {
@@ -862,7 +863,7 @@
      "label": "Interactive Brokers, tarif fixe",
      "note": "0,005 $/action, minimum 1 $, plafonné à 1 % du montant",
      "fees": 1.1317933804416298,
-     "net": -6.138338561773347,
+     "net": -6.013259342003275,
      "active": false
     },
     {
@@ -870,7 +871,7 @@
      "label": "eToro, actions réelles",
      "note": "1 $ (parfois 2 $) par ordre, achat et vente",
      "fees": 6.0,
-     "net": -11.006545181331717,
+     "net": -10.881465961561645,
      "active": false
     }
    ]
@@ -881,6 +882,36 @@
   }
  },
  "headlines": [
+  {
+   "published": "2026-12-25T22:50:01Z",
+   "source": "Yahoo Finance",
+   "title": "Here's What $10,000 in NextEra Energy Would Pay You in Dividends in 2027",
+   "link": "https://www.fool.com/investing/2026/12/25/heres-what-10000-in-nextera-energy-would-pay-you-in-dividends-in-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T22:25:01Z",
+   "source": "Yahoo Finance",
+   "title": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
+   "link": "https://www.fool.com/investing/2026/12/25/prediction-this-will-be-the-top-performing-magnificent-seven-stock-in-2027-hint-its-not-nvidia/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T22:25:01Z",
+   "source": "Yahoo Finance",
+   "title": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
+   "link": "https://www.fool.com/investing/2026/12/25/if-invest-usd300-month-in-vanguard-morningstar-growth-etf-in-january-2027-what-history-says-have-25-years/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T21:50:46Z",
+   "source": "Cointelegraph",
+   "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+   "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-25T21:48:35Z",
+   "source": "Yahoo Finance",
+   "title": "Billionaire George Soros’ Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
+   "link": "https://247wallst.com/investing/2026/12/25/billionaire-george-soros-fund-increased-its-stake-in-one-magnificent-seven-stock-by-596-while-cutting-another-by-26/?.tsrc=rss"
+  },
   {
    "published": "2026-12-25T21:02:45Z",
    "source": "Yahoo Finance",
@@ -898,36 +929,6 @@
    "source": "Yahoo Finance",
    "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
    "link": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-25T20:28:02Z",
-   "source": "Yahoo Finance",
-   "title": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History",
-   "link": "https://www.fool.com/investing/2026/12/25/prediction-nvidia-stock-will-make-this-move-after-its-next-earnings-report-according-to-history/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-25T20:11:01Z",
-   "source": "Yahoo Finance",
-   "title": "Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022?",
-   "link": "https://www.fool.com/investing/2026/12/25/should-you-buy-amazon-stock-after-u-s-retailers-fastest-holiday-sales-growth-since-2022/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-25T20:09:45Z",
-   "source": "Yahoo Finance",
-   "title": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
-   "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-watch-200945838.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-25T20:05:38Z",
-   "source": "Yahoo Finance",
-   "title": "Protecting Yourself From Financial Scams This Holiday Season",
-   "link": "https://www.fool.com/retirement/2026/12/25/protecting-yourself-from-financial-scams-this-holiday-season/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-25T20:05:02Z",
-   "source": "Yahoo Finance",
-   "title": "3 Reasons to Buy Coca-Cola Stock Before 2027",
-   "link": "https://www.fool.com/investing/2026/12/25/3-reasons-to-buy-coca-cola-stock-before-2027/?.tsrc=rss"
   },
   {
    "published": "2026-12-25T19:50:02Z",
@@ -990,24 +991,6 @@
    "link": "https://247wallst.com/investing/2026/12/25/selling-ai-servers-beat-owning-nvidia-in-2026-hpe-dell-and-cisco-crushed-nvidia/?.tsrc=rss"
   },
   {
-   "published": "2026-12-25T18:17:00Z",
-   "source": "Yahoo Finance",
-   "title": "Nvidia’s biggest bull resets his stock price target for 2027",
-   "link": "https://www.thestreet.com/investing/stocks/nvidias-biggest-bull-resets-his-stock-price-target-for-2027?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-25T18:03:01Z",
-   "source": "Yahoo Finance",
-   "title": "The Best 4 Stocks to Own for 2027 That Aren't Nvidia",
-   "link": "https://www.fool.com/investing/2026/12/25/the-best-4-stocks-to-own-for-2027-that-aren-t-nvidia/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-25T18:03:01Z",
-   "source": "Yahoo Finance",
-   "title": "'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls",
-   "link": "https://www.fool.com/investing/2026/12/25/shark-tank-star-kevin-o-leary-just-issued-a-blunt-warning-to-the-bitcoin-bulls/?.tsrc=rss"
-  },
-  {
    "published": "2026-12-25T18:01:02Z",
    "source": "Decrypt",
    "title": "The 10 Most-Hyped Crypto Projects of 2026",
@@ -1060,6 +1043,24 @@
    "source": "Yahoo Finance",
    "title": "Buy the Dip? Lam Research Is 59% Off Its High at 15 Times Forward Earnings",
    "link": "https://247wallst.com/investing/2026/12/25/buy-the-dip-lam-research-is-59-off-its-high-at-15-times-forward-earnings/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-25T13:33:38Z",
+   "source": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-25T13:31:41Z",
+   "source": "Cointelegraph",
+   "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+   "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-25T12:37:48Z",
+   "source": "Yahoo Finance",
+   "title": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection",
+   "link": "https://finance.yahoo.com/technology/ai/articles/week-cloud-ai-securing-ai-123748440.html?.tsrc=rss"
   }
  ]
 }
