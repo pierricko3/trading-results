@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-27T20:55:46Z",
+ "generated_at": "2026-12-27T21:30:55Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 94.59,
+  "equity": 94.54,
   "cash": 76.84,
-  "perf_pct": -0.0541,
-  "bench_pct": -0.2156,
-  "drawdown": 0.0563,
+  "perf_pct": -0.0546,
+  "bench_pct": -0.2164,
+  "drawdown": 0.0568,
   "halted": false,
   "trade_count": 23
  },
  "positions": [
   {
    "symbol": "BTC/USDT",
-   "value": 17.76,
-   "pnl_pct": 0.0594,
+   "value": 17.71,
+   "pnl_pct": 0.0564,
    "entry_price": 46856.5766,
    "stop": 47459.6004
   }
@@ -24,11 +24,11 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 49837.24,
+   "price": 49699.14,
    "trend": "haussière",
-   "score": 0.379,
-   "news_score": 0.422,
-   "news_conf": 0.233,
+   "score": 0.385,
+   "news_score": 0.461,
+   "news_conf": 0.236,
    "tech_score": 0.722,
    "in_position": true,
    "patterns": [
@@ -39,10 +39,10 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1594.62,
+   "price": 1589.06,
    "trend": "haussière",
-   "score": 0.256,
-   "news_score": 0.187,
+   "score": 0.258,
+   "news_score": 0.219,
    "news_conf": 0.12,
    "tech_score": 0.542,
    "in_position": false,
@@ -53,10 +53,10 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 60.55,
+   "price": 60.5,
    "trend": "haussière",
-   "score": 0.2,
-   "news_score": 0.187,
+   "score": 0.202,
+   "news_score": 0.219,
    "news_conf": 0.12,
    "tech_score": 0.417,
    "in_position": false,
@@ -69,9 +69,9 @@
    "symbol": "NVDA",
    "price": 142.3697967529297,
    "trend": "neutre",
-   "score": -0.003,
-   "news_score": 0.299,
-   "news_conf": 0.187,
+   "score": 0.013,
+   "news_score": 0.4,
+   "news_conf": 0.213,
    "tech_score": -0.075,
    "in_position": false,
    "patterns": [
@@ -82,9 +82,9 @@
    "symbol": "AAPL",
    "price": 344.9696960449219,
    "trend": "neutre",
-   "score": 0.075,
+   "score": 0.073,
    "news_score": 0.25,
-   "news_conf": 0.15,
+   "news_conf": 0.135,
    "tech_score": 0.122,
    "in_position": false,
    "patterns": [
@@ -96,9 +96,9 @@
    "symbol": "SPY",
    "price": 740.22998046875,
    "trend": "neutre",
-   "score": 0.117,
-   "news_score": 0.154,
-   "news_conf": 0.596,
+   "score": 0.125,
+   "news_score": 0.177,
+   "news_conf": 0.598,
    "tech_score": 0.147,
    "in_position": false,
    "patterns": [
@@ -295,11 +295,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1797624030,
-   96.29,
-   75.52
-  ],
   [
    1797627339,
    96.29,
@@ -744,6 +739,11 @@
    1798404940,
    94.59,
    78.44
+  ],
+  [
+   1798407049,
+   94.54,
+   78.36
   ]
  ],
  "last_directive": {
@@ -793,7 +793,7 @@
  "costs": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 94.59410151319865,
+  "equity": 94.54489940725335,
   "profiles": {
    "crypto": "Kraken, ordres au marché",
    "stock": "Alpaca, actions et ETF américains"
@@ -801,12 +801,12 @@
   "fees": 1.1848493421307462,
   "slippage": 0.2046903937103696,
   "fees_pct_capital": 0.011848493421307463,
-  "gross_pl": -4.016358750960232,
-  "before_fees": -4.2210491446706015,
-  "net_pl": -5.405898486801348,
+  "gross_pl": -4.06556085690553,
+  "before_fees": -4.2702512506159,
+  "net_pl": -5.455100592746646,
   "tax_rate": 0.314,
   "tax_est": 0.0,
-  "net_after_tax": -5.405898486801348,
+  "net_after_tax": -5.455100592746646,
   "trade_count": 23,
   "platforms": {
    "crypto": [
@@ -815,7 +815,7 @@
      "label": "Kraken, ordres au marché",
      "note": "0,40 % taker sous 50 000 $/mois ; accessible depuis la France (agrément irlandais, passeport UE)",
      "fees": 1.1848493421307462,
-     "net": -5.405898486801348,
+     "net": -5.455100592746646,
      "active": true
     },
     {
@@ -823,7 +823,7 @@
      "label": "Kraken, ordres à cours limité",
      "note": "0,25 % maker, mais un ordre limite peut ne pas être exécuté",
      "fees": 0.7405308388317164,
-     "net": -4.961579983502318,
+     "net": -5.010782089447616,
      "active": false
     },
     {
@@ -831,7 +831,7 @@
      "label": "Coinbase Advanced",
      "note": "0,50 % taker au palier de base",
      "fees": 1.4810616776634329,
-     "net": -5.702110822334035,
+     "net": -5.751312928279333,
      "active": false
     },
     {
@@ -839,7 +839,7 @@
      "label": "Binance",
      "note": "0,10 % : mais n'accepte plus de nouveaux clients en France d'après plusieurs sources",
      "fees": 0.29621233553268655,
-     "net": -4.517261480203288,
+     "net": -4.566463586148586,
      "active": false
     },
     {
@@ -847,7 +847,7 @@
      "label": "eToro, crypto réelle",
      "note": "1 % par position, soit 2 % l'aller-retour, spread en plus",
      "fees": 2.9621233553268658,
-     "net": -7.183172499997467,
+     "net": -7.232374605942765,
      "active": false
     }
    ],
@@ -857,7 +857,7 @@
      "label": "Alpaca, actions et ETF américains",
      "note": "0 commission ; compte à déclarer (3916-bis), pas de marge",
      "fees": 0.0,
-     "net": -5.405898486801348,
+     "net": -5.455100592746646,
      "active": true
     },
     {
@@ -865,7 +865,7 @@
      "label": "Interactive Brokers, tarif fixe",
      "note": "0,005 $/action, minimum 1 $, plafonné à 1 % du montant",
      "fees": 1.1317933804416298,
-     "net": -6.5376918672429785,
+     "net": -6.5868939731882765,
      "active": false
     },
     {
@@ -873,7 +873,7 @@
      "label": "eToro, actions réelles",
      "note": "1 $ (parfois 2 $) par ordre, achat et vente",
      "fees": 6.0,
-     "net": -11.405898486801348,
+     "net": -11.455100592746646,
      "active": false
     }
    ]
@@ -884,6 +884,18 @@
   }
  },
  "headlines": [
+  {
+   "published": "2026-12-27T21:05:01Z",
+   "source": "Yahoo Finance",
+   "title": "If You'd Invested $10,000 in Each of These 5 Space Stocks at the Start of 2026, Here's How Much You'd Have Today",
+   "link": "https://www.fool.com/investing/2026/12/27/if-youd-invested-10000-in-each-of-these-5-space-stocks-at-the-start-of-2026-heres-how-much-youd-have-today/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-27T20:50:02Z",
+   "source": "Yahoo Finance",
+   "title": "Is Procter & Gamble Stock a Buy Before 2027?",
+   "link": "https://www.fool.com/investing/2026/12/27/is-procter-gamble-stock-a-buy-before-2027/?.tsrc=rss"
+  },
   {
    "published": "2026-12-27T20:43:02Z",
    "source": "Yahoo Finance",
@@ -1027,18 +1039,6 @@
    "source": "Yahoo Finance",
    "title": "Cisco’s Next Big Move Could Catch Wall Street Off Guard",
    "link": "https://247wallst.com/investing/2026/12/27/ciscos-next-big-move-could-catch-wall-street-off-guard/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-27T17:03:00Z",
-   "source": "Yahoo Finance",
-   "title": "Walmart has a price problem, and it's not in the aisles",
-   "link": "https://www.thestreet.com/investing/stocks/walmart-has-a-price-problem-and-its-not-in-the-aisles?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-27T17:00:00Z",
-   "source": "Yahoo Finance",
-   "title": "AI debt insurance surges to record level",
-   "link": "https://finance.yahoo.com/markets/options/articles/ai-debt-insurance-surges-record-170000759.html?.tsrc=rss"
   },
   {
    "published": "2026-12-27T16:51:08Z",
