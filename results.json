@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-27T20:00:35Z",
+ "generated_at": "2026-12-27T20:55:46Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 94.68,
+  "equity": 94.59,
   "cash": 76.84,
-  "perf_pct": -0.0532,
-  "bench_pct": -0.2136,
-  "drawdown": 0.0554,
+  "perf_pct": -0.0541,
+  "bench_pct": -0.2156,
+  "drawdown": 0.0563,
   "halted": false,
   "trade_count": 23
  },
  "positions": [
   {
    "symbol": "BTC/USDT",
-   "value": 17.85,
-   "pnl_pct": 0.0647,
+   "value": 17.76,
+   "pnl_pct": 0.0594,
    "entry_price": 46856.5766,
    "stop": 47459.6004
   }
@@ -24,11 +24,11 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 50087.29,
+   "price": 49837.24,
    "trend": "haussière",
-   "score": 0.368,
-   "news_score": 0.345,
-   "news_conf": 0.226,
+   "score": 0.379,
+   "news_score": 0.422,
+   "news_conf": 0.233,
    "tech_score": 0.722,
    "in_position": true,
    "patterns": [
@@ -39,10 +39,10 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1604.52,
+   "price": 1594.62,
    "trend": "haussière",
-   "score": 0.252,
-   "news_score": 0.125,
+   "score": 0.256,
+   "news_score": 0.187,
    "news_conf": 0.12,
    "tech_score": 0.542,
    "in_position": false,
@@ -53,10 +53,10 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 60.95,
+   "price": 60.55,
    "trend": "haussière",
-   "score": 0.196,
-   "news_score": 0.125,
+   "score": 0.2,
+   "news_score": 0.187,
    "news_conf": 0.12,
    "tech_score": 0.417,
    "in_position": false,
@@ -69,9 +69,9 @@
    "symbol": "NVDA",
    "price": 142.3697967529297,
    "trend": "neutre",
-   "score": -0.027,
-   "news_score": 0.098,
-   "news_conf": 0.134,
+   "score": -0.003,
+   "news_score": 0.299,
+   "news_conf": 0.187,
    "tech_score": -0.075,
    "in_position": false,
    "patterns": [
@@ -82,9 +82,9 @@
    "symbol": "AAPL",
    "price": 344.9696960449219,
    "trend": "neutre",
-   "score": 0.079,
+   "score": 0.075,
    "news_score": 0.25,
-   "news_conf": 0.18,
+   "news_conf": 0.15,
    "tech_score": 0.122,
    "in_position": false,
    "patterns": [
@@ -96,9 +96,9 @@
    "symbol": "SPY",
    "price": 740.22998046875,
    "trend": "neutre",
-   "score": 0.102,
-   "news_score": 0.108,
-   "news_conf": 0.593,
+   "score": 0.117,
+   "news_score": 0.154,
+   "news_conf": 0.596,
    "tech_score": 0.147,
    "in_position": false,
    "patterns": [
@@ -295,11 +295,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1797609630,
-   96.29,
-   74.76
-  ],
   [
    1797624030,
    96.29,
@@ -744,13 +739,18 @@
    1798401630,
    94.68,
    78.64
+  ],
+  [
+   1798404940,
+   94.59,
+   78.44
   ]
  ],
  "last_directive": {
   "regime": "neutral",
   "assets_annotated": 0,
-  "text": "Dimanche, marchés US fermés jusqu'à lundi ; titres datés du 26-27/12 surtout éditoriaux (Yahoo Finance, CNBC, Cointelegraph, Decrypt). Aucun indicateur concret et récent de risk_off. — Contexte : week-end de fin d'année, Wall Street fermée. Titres récents surtout d'opinion (Yahoo Finance sur Nvidia,",
-  "received_at": "2026-12-27T13:55:44Z"
+  "text": "Dimanche soir, marchés US fermés ; titres datés du 27/12 surtout éditoriaux (Yahoo Finance, CNBC, Cointelegraph, Decrypt). Aucun indicateur concret et récent de risk_off. — Contexte : week-end de fin d'année, Wall Street fermée. Titres des dernières heures surtout d'opinion (Yahoo Finance sur Nvidia",
+  "received_at": "2026-12-27T20:55:40Z"
  },
  "indicators": {
   "fear_greed": {
@@ -793,7 +793,7 @@
  "costs": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 94.68318903377521,
+  "equity": 94.59410151319865,
   "profiles": {
    "crypto": "Kraken, ordres au marché",
    "stock": "Alpaca, actions et ETF américains"
@@ -801,12 +801,12 @@
   "fees": 1.1848493421307462,
   "slippage": 0.2046903937103696,
   "fees_pct_capital": 0.011848493421307463,
-  "gross_pl": -3.9272712303836768,
-  "before_fees": -4.131961624094046,
-  "net_pl": -5.316810966224793,
+  "gross_pl": -4.016358750960232,
+  "before_fees": -4.2210491446706015,
+  "net_pl": -5.405898486801348,
   "tax_rate": 0.314,
   "tax_est": 0.0,
-  "net_after_tax": -5.316810966224793,
+  "net_after_tax": -5.405898486801348,
   "trade_count": 23,
   "platforms": {
    "crypto": [
@@ -815,7 +815,7 @@
      "label": "Kraken, ordres au marché",
      "note": "0,40 % taker sous 50 000 $/mois ; accessible depuis la France (agrément irlandais, passeport UE)",
      "fees": 1.1848493421307462,
-     "net": -5.316810966224793,
+     "net": -5.405898486801348,
      "active": true
     },
     {
@@ -823,7 +823,7 @@
      "label": "Kraken, ordres à cours limité",
      "note": "0,25 % maker, mais un ordre limite peut ne pas être exécuté",
      "fees": 0.7405308388317164,
-     "net": -4.872492462925763,
+     "net": -4.961579983502318,
      "active": false
     },
     {
@@ -831,7 +831,7 @@
      "label": "Coinbase Advanced",
      "note": "0,50 % taker au palier de base",
      "fees": 1.4810616776634329,
-     "net": -5.6130233017574795,
+     "net": -5.702110822334035,
      "active": false
     },
     {
@@ -839,7 +839,7 @@
      "label": "Binance",
      "note": "0,10 % : mais n'accepte plus de nouveaux clients en France d'après plusieurs sources",
      "fees": 0.29621233553268655,
-     "net": -4.428173959626733,
+     "net": -4.517261480203288,
      "active": false
     },
     {
@@ -847,7 +847,7 @@
      "label": "eToro, crypto réelle",
      "note": "1 % par position, soit 2 % l'aller-retour, spread en plus",
      "fees": 2.9621233553268658,
-     "net": -7.094084979420912,
+     "net": -7.183172499997467,
      "active": false
     }
    ],
@@ -857,7 +857,7 @@
      "label": "Alpaca, actions et ETF américains",
      "note": "0 commission ; compte à déclarer (3916-bis), pas de marge",
      "fees": 0.0,
-     "net": -5.316810966224793,
+     "net": -5.405898486801348,
      "active": true
     },
     {
@@ -865,7 +865,7 @@
      "label": "Interactive Brokers, tarif fixe",
      "note": "0,005 $/action, minimum 1 $, plafonné à 1 % du montant",
      "fees": 1.1317933804416298,
-     "net": -6.448604346666423,
+     "net": -6.5376918672429785,
      "active": false
     },
     {
@@ -873,7 +873,7 @@
      "label": "eToro, actions réelles",
      "note": "1 $ (parfois 2 $) par ordre, achat et vente",
      "fees": 6.0,
-     "net": -11.316810966224793,
+     "net": -11.405898486801348,
      "active": false
     }
    ]
@@ -884,6 +884,42 @@
   }
  },
  "headlines": [
+  {
+   "published": "2026-12-27T20:43:02Z",
+   "source": "Yahoo Finance",
+   "title": "3 Stocks I'd Be Comfortable Holding Forever, Starting With Berkshire Hathaway",
+   "link": "https://www.fool.com/investing/2026/12/27/3-stocks-i-d-be-comfortable-holding-forever-starting-with-berkshire-hathaway/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-27T20:35:01Z",
+   "source": "Yahoo Finance",
+   "title": "Prediction: $5,000 Invested in Nvidia Will Be Worth This Much by 2030",
+   "link": "https://www.fool.com/investing/2026/12/27/prediction-usd5-000-invested-in-nvidia-will-be-worth-this-much-by-2030/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-27T20:05:02Z",
+   "source": "Yahoo Finance",
+   "title": "Prediction: These 2 Biotech Stocks Will Deliver Market-Beating Returns Over the Next 5 Years",
+   "link": "https://www.fool.com/investing/2026/12/27/prediction-these-2-biotech-stocks-will-deliver-market-beating-returns-over-the-next-5-years/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-27T19:53:01Z",
+   "source": "Yahoo Finance",
+   "title": "I Own Alphabet Stock. Do I Really Need to Buy SpaceX and Anthropic in 2027?",
+   "link": "https://www.fool.com/investing/2026/12/27/i-own-alphabet-stock-do-i-really-need-to-buy-spacex-and-anthropic-in-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-27T19:37:02Z",
+   "source": "Yahoo Finance",
+   "title": "SK Hynix Has Begun Mass Production of HBM4E, Before Samsung’s Reported March Start. So Where Does That Leave Micron?",
+   "link": "https://www.tikr.com/blog/sk-hynix-has-begun-mass-production-of-hbm4e-before-samsungs-reported-march-start-so-where-does-that-leave-micron?ref=yahoofinance&tlnk=yf-261227-746q6px5&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-27T19:30:05Z",
+   "source": "Yahoo Finance",
+   "title": "Jensen Huang Maps Nvidia's 2027 Vision With Space Computing Amid 'Personal Failings' in Holiday Memo, Backs 'Open' and Safe AI",
+   "link": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-maps-nvidias-2027-193005271.html?.tsrc=rss"
+  },
   {
    "published": "2026-12-27T19:27:02Z",
    "source": "Yahoo Finance",
@@ -901,6 +937,18 @@
    "source": "Yahoo Finance",
    "title": "Shopify Stock Has Nearly Doubled From Its May Low. Here's My Price Estimate for the End of 2027.",
    "link": "https://www.fool.com/investing/2026/12/27/shopify-stock-has-nearly-doubled-from-its-may-low-here-s-my-price-estimate-for-the-end-of-2027/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-27T19:01:49Z",
+   "source": "Yahoo Finance",
+   "title": "Bernstein Sees Server CPUs Hitting $223 Billion by 2030, 3.5x 2026. That’s Great News for AMD and Arm",
+   "link": "https://www.tikr.com/blog/bernstein-sees-server-cpus-hitting-223-billion-by-2030-3-5x-2026-thats-great-news-for-amd-and-arm?ref=yahoofinance&tlnk=yf-261227-hf54cv4x&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-27T19:00:04Z",
+   "source": "Yahoo Finance",
+   "title": "Congress Unanimously Passes Sweeping China Chip Crackdown, Drawing Europe’s Ire: ‘Unnecessary And Ill-Advised’",
+   "link": "https://finance.yahoo.com/economy/policy/articles/congress-unanimously-passes-sweeping-china-190004193.html?.tsrc=rss"
   },
   {
    "published": "2026-12-27T19:00:00Z",
@@ -999,24 +1047,6 @@
    "link": "https://www.tikr.com/blog/apple-is-up-27-5-in-2026-its-january-report-must-show-the-memory-squeeze-is-peaking?ref=yahoofinance&tlnk=yf-261227-2f3gfjrr&.tsrc=rss"
   },
   {
-   "published": "2026-12-27T16:50:03Z",
-   "source": "Yahoo Finance",
-   "title": "Will Anthropic Stock Be Worth More Than Amazon?",
-   "link": "https://www.trefis.com/stock/amzn/articles/638681/will-anthropic-stock-be-worth-more-than-amazon/2026-12-27?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-27T16:48:01Z",
-   "source": "Yahoo Finance",
-   "title": "Here's How Much Nvidia Stock You Need Today to Have $100,000 by Year-End 2027, According to Wall Street",
-   "link": "https://www.fool.com/investing/2026/12/27/here-s-how-much-nvidia-stock-you-need-today-to-have-usd100-000-by-year-end-2027-according-to-wall-street/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-27T16:38:01Z",
-   "source": "Yahoo Finance",
-   "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027.",
-   "link": "https://www.fool.com/investing/2026/12/27/beyond-nvidia-and-amazon-3-ai-stocks-i-d-love-to-buy-in-2027/?.tsrc=rss"
-  },
-  {
    "published": "2026-12-27T16:36:44Z",
    "source": "Yahoo Finance",
    "title": "“It’s Time to Move On” From the Magnificent 7, per Steve Sosnick. So Where Does That Leave Nvidia?",
@@ -1033,36 +1063,6 @@
    "source": "Yahoo Finance",
    "title": "Google Owns $279 Billion Of Anthropic. Buy Google Instead?",
    "link": "https://www.trefis.com/stock/googl/articles/638677/google-owns-279-billion-of-anthropic-buy-google-instead/2026-12-27?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-27T16:07:23Z",
-   "source": "Yahoo Finance",
-   "title": "Jim Cramer: “The Domestic Users of Semiconductors Are the Winners.” That’s Good News for Meta and Microsoft",
-   "link": "https://www.tikr.com/blog/jim-cramer-the-domestic-users-of-semiconductors-are-the-winners-thats-good-news-for-meta-and-microsoft?ref=yahoofinance&tlnk=yf-261227-v5x2xhcg&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-27T16:04:57Z",
-   "source": "Yahoo Finance",
-   "title": "Prediction: Nvidia’s Next Growth Chapter Could Be Bigger Than Its First AI Boom",
-   "link": "https://247wallst.com/investing/2026/12/27/prediction-nvidias-next-growth-chapter-could-be-bigger-than-its-first-ai-boom/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-27T15:01:03Z",
-   "source": "Decrypt",
-   "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
-   "link": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers"
-  },
-  {
-   "published": "2026-12-27T14:17:41Z",
-   "source": "CNBC",
-   "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
-   "link": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html"
-  },
-  {
-   "published": "2026-12-27T14:15:01Z",
-   "source": "CNBC",
-   "title": "I’ve worked with over 1,000 kids. The best way to help when your child is nervous—at every age",
-   "link": "https://www.cnbc.com/make-it/2026/12/27/how-to-help-a-nervous-child-by-age.html"
   }
  ]
 }
