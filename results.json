@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-27T04:00:36Z",
+ "generated_at": "2026-12-27T05:55:50Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 94.41,
+  "equity": 94.39,
   "cash": 76.84,
-  "perf_pct": -0.0559,
+  "perf_pct": -0.0561,
   "bench_pct": -0.219,
-  "drawdown": 0.0581,
+  "drawdown": 0.0583,
   "halted": false,
   "trade_count": 23
  },
  "positions": [
   {
    "symbol": "BTC/USDT",
-   "value": 17.57,
-   "pnl_pct": 0.0485,
+   "value": 17.55,
+   "pnl_pct": 0.0473,
    "entry_price": 46856.5766,
    "stop": 47459.6004
   }
@@ -24,11 +24,11 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 49324.21,
+   "price": 49270.16,
    "trend": "haussière",
    "score": 0.196,
-   "news_score": -0.198,
-   "news_conf": 0.155,
+   "news_score": -0.224,
+   "news_conf": 0.138,
    "tech_score": 0.472,
    "in_position": true,
    "patterns": [
@@ -38,11 +38,11 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1580.05,
+   "price": 1578.91,
    "trend": "haussière",
    "score": 0.192,
-   "news_score": -0.261,
-   "news_conf": 0.125,
+   "news_score": -0.256,
+   "news_conf": 0.123,
    "tech_score": 0.466,
    "in_position": false,
    "patterns": [
@@ -52,11 +52,11 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 59.88,
+   "price": 59.95,
    "trend": "neutre",
-   "score": -0.057,
-   "news_score": -0.261,
-   "news_conf": 0.125,
+   "score": -0.056,
+   "news_score": -0.255,
+   "news_conf": 0.123,
    "tech_score": -0.087,
    "in_position": false,
    "patterns": [
@@ -69,9 +69,9 @@
    "symbol": "NVDA",
    "price": 142.3697967529297,
    "trend": "neutre",
-   "score": -0.103,
-   "news_score": -0.457,
-   "news_conf": 0.277,
+   "score": -0.139,
+   "news_score": -0.604,
+   "news_conf": 0.318,
    "tech_score": -0.075,
    "in_position": false,
    "patterns": [
@@ -82,9 +82,9 @@
    "symbol": "AAPL",
    "price": 344.9696960449219,
    "trend": "neutre",
-   "score": 0.052,
-   "news_score": -0.018,
-   "news_conf": 0.242,
+   "score": 0.054,
+   "news_score": -0.009,
+   "news_conf": 0.241,
    "tech_score": 0.122,
    "in_position": false,
    "patterns": [
@@ -96,8 +96,8 @@
    "symbol": "SPY",
    "price": 740.22998046875,
    "trend": "neutre",
-   "score": -0.042,
-   "news_score": -0.328,
+   "score": -0.043,
+   "news_score": -0.33,
    "news_conf": 0.6,
    "tech_score": 0.147,
    "in_position": false,
@@ -295,11 +295,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1797552030,
-   96.29,
-   73.79
-  ],
   [
    1797566430,
    96.29,
@@ -744,13 +739,18 @@
    1798344030,
    94.41,
    78.1
+  ],
+  [
+   1798350944,
+   94.39,
+   78.1
   ]
  ],
  "last_directive": {
   "regime": "neutral",
   "assets_annotated": 0,
-  "text": "Sources : Yahoo Finance, CNBC, Cointelegraph (titres datés du 26/12). Week-end post-Noël, marchés US fermés ; aucun indicateur concret de risk_off. Neutre par prudence. — Contexte : samedi soir après Noël, Wall Street fermée jusqu'à lundi. Titres datés du 26/12 surtout d'opinion (Yahoo Finance : pré",
-  "received_at": "2026-12-26T20:55:41Z"
+  "text": "Dimanche matin post-Noël, marchés US fermés jusqu'à lundi ; titres datés du 26-27/12 surtout d'opinion (Yahoo Finance, CNBC, Cointelegraph, Decrypt). Aucun indicateur concret de risk_off. — Contexte : week-end, Wall Street fermée. Titres récents surtout éditoriaux (Yahoo Finance) ; seul fait notable",
+  "received_at": "2026-12-27T05:55:44Z"
  },
  "indicators": {
   "fear_greed": {
@@ -793,7 +793,7 @@
  "costs": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 94.41131978681838,
+  "equity": 94.39206291624384,
   "profiles": {
    "crypto": "Kraken, ordres au marché",
    "stock": "Alpaca, actions et ETF américains"
@@ -801,12 +801,12 @@
   "fees": 1.1848493421307462,
   "slippage": 0.2046903937103696,
   "fees_pct_capital": 0.011848493421307463,
-  "gross_pl": -4.199140477340502,
-  "before_fees": -4.403830871050872,
-  "net_pl": -5.588680213181618,
+  "gross_pl": -4.218397347915039,
+  "before_fees": -4.423087741625409,
+  "net_pl": -5.6079370837561555,
   "tax_rate": 0.314,
   "tax_est": 0.0,
-  "net_after_tax": -5.588680213181618,
+  "net_after_tax": -5.6079370837561555,
   "trade_count": 23,
   "platforms": {
    "crypto": [
@@ -815,7 +815,7 @@
      "label": "Kraken, ordres au marché",
      "note": "0,40 % taker sous 50 000 $/mois ; accessible depuis la France (agrément irlandais, passeport UE)",
      "fees": 1.1848493421307462,
-     "net": -5.588680213181618,
+     "net": -5.6079370837561555,
      "active": true
     },
     {
@@ -823,7 +823,7 @@
      "label": "Kraken, ordres à cours limité",
      "note": "0,25 % maker, mais un ordre limite peut ne pas être exécuté",
      "fees": 0.7405308388317164,
-     "net": -5.144361709882588,
+     "net": -5.1636185804571255,
      "active": false
     },
     {
@@ -831,7 +831,7 @@
      "label": "Coinbase Advanced",
      "note": "0,50 % taker au palier de base",
      "fees": 1.4810616776634329,
-     "net": -5.884892548714305,
+     "net": -5.904149419288842,
      "active": false
     },
     {
@@ -839,7 +839,7 @@
      "label": "Binance",
      "note": "0,10 % : mais n'accepte plus de nouveaux clients en France d'après plusieurs sources",
      "fees": 0.29621233553268655,
-     "net": -4.700043206583558,
+     "net": -4.7193000771580955,
      "active": false
     },
     {
@@ -847,7 +847,7 @@
      "label": "eToro, crypto réelle",
      "note": "1 % par position, soit 2 % l'aller-retour, spread en plus",
      "fees": 2.9621233553268658,
-     "net": -7.365954226377737,
+     "net": -7.385211096952275,
      "active": false
     }
    ],
@@ -857,7 +857,7 @@
      "label": "Alpaca, actions et ETF américains",
      "note": "0 commission ; compte à déclarer (3916-bis), pas de marge",
      "fees": 0.0,
-     "net": -5.588680213181618,
+     "net": -5.6079370837561555,
      "active": true
     },
     {
@@ -865,7 +865,7 @@
      "label": "Interactive Brokers, tarif fixe",
      "note": "0,005 $/action, minimum 1 $, plafonné à 1 % du montant",
      "fees": 1.1317933804416298,
-     "net": -6.7204735936232485,
+     "net": -6.739730464197786,
      "active": false
     },
     {
@@ -873,7 +873,7 @@
      "label": "eToro, actions réelles",
      "note": "1 $ (parfois 2 $) par ordre, achat et vente",
      "fees": 6.0,
-     "net": -11.588680213181618,
+     "net": -11.607937083756156,
      "active": false
     }
    ]
@@ -884,6 +884,24 @@
   }
  },
  "headlines": [
+  {
+   "published": "2026-12-27T05:20:02Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia's Highest and Lowest 2027 Price Targets Are $220 Apart. Here's Where I Land.",
+   "link": "https://www.fool.com/investing/2026/12/27/nvidia-s-highest-and-lowest-2027-price-targets-are-usd220-apart-here-s-where-i-land/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-27T04:53:40Z",
+   "source": "Yahoo Finance",
+   "title": "Trump Defends Backing Jensen Huang: “I Don’t Want to Preside Over a Depression.” Is Nvidia Too Big to Fail?",
+   "link": "https://www.tikr.com/blog/trump-defends-backing-jensen-huang-i-dont-want-to-preside-over-a-depression-is-nvidia-too-big-to-fail?ref=yahoofinance&tlnk=yf-261227-ff7c95pj&.tsrc=rss"
+  },
+  {
+   "published": "2026-12-27T04:36:20Z",
+   "source": "Yahoo Finance",
+   "title": "Taiwan's Taiex forecast to reach 50,000 points in 2027",
+   "link": "http://www.intellinews.com/taiwans-taiex-forecast-to-reach-50000-points-in-2027/?.tsrc=rss"
+  },
   {
    "published": "2026-12-27T03:20:02Z",
    "source": "Yahoo Finance",
@@ -919,6 +937,12 @@
    "source": "Yahoo Finance",
    "title": "A 3% Position in Palantir Stock 4 Years Ago Could Be a Third of a Portfolio Today. Here's How Much I'd Keep.",
    "link": "https://www.fool.com/investing/2026/12/26/a-3-position-in-palantir-stock-4-years-ago-could-be-a-third-of-a-portfolio-today-here-s-how-much-i-d-keep/?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-26T22:40:35Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia Lost a Notch on Its Credit Rating and Faces New China Limits. Why NVDA Stock Investors Shouldn’t Ignore Either",
+   "link": "https://www.barchart.com/story/news/9444372/nvidia-lost-a-notch-on-its-credit-rating-and-faces-new-china-limits-why-nvda-stock-investors-shouldnt-ignore-either?.tsrc=rss"
   },
   {
    "published": "2026-12-26T22:35:02Z",
@@ -985,30 +1009,6 @@
    "source": "Yahoo Finance",
    "title": "Nvidia Stock Could Be Worth $151 or $350 by the End of 2027, According to 2 Wall Street Analysts. Here’s Who I Think Is Right.",
    "link": "https://www.fool.com/investing/2026/12/26/nvidia-stock-could-be-worth-151-or-350-by-the-end-of-2027-according-to-2-wall-street-analysts-heres-who-i-think-is-right/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-26T19:20:02Z",
-   "source": "Yahoo Finance",
-   "title": "Growth Stocks vs. Value Stocks: Which Should You Buy in 2027?",
-   "link": "https://www.fool.com/investing/2026/12/26/growth-stocks-vs-value-stocks-which-should-you-buy-in-2027/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-26T19:02:09Z",
-   "source": "Yahoo Finance",
-   "title": "5 Bullish Developments for Hyperliquid Heading Into 2027",
-   "link": "https://beincrypto.com/hyperliquid-hype-5-bullish-developments-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
-  },
-  {
-   "published": "2026-12-26T19:00:05Z",
-   "source": "Yahoo Finance",
-   "title": "'Pushing for This Is a Mistake': Hugging Face CEO Clément Delangue Counters Elizabeth Warren's Call for DOJ Scrutiny of Nvidia Deal",
-   "link": "https://finance.yahoo.com/technology/ai/articles/pushing-mistake-hugging-face-ceo-190005863.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-26T18:20:03Z",
-   "source": "Yahoo Finance",
-   "title": "The Stock Market Just Flashed a Signal Seen Only 4 Times Since 1929. Here's What Investors Should Know.",
-   "link": "https://www.fool.com/investing/2026/12/26/the-stock-market-just-flashed-a-signal-seen-only-4-times-since-1929-here-s-what-investors-should-know/?.tsrc=rss"
   },
   {
    "published": "2026-12-26T18:00:00Z",
