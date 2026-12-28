@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-28T04:00:35Z",
+ "generated_at": "2026-12-28T05:55:50Z",
  "mode": "simulation",
  "capital": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 94.15,
+  "equity": 94.07,
   "cash": 76.84,
-  "perf_pct": -0.0585,
-  "bench_pct": -0.2226,
-  "drawdown": 0.0607,
+  "perf_pct": -0.0593,
+  "bench_pct": -0.2241,
+  "drawdown": 0.0615,
   "halted": false,
   "trade_count": 23
  },
  "positions": [
   {
    "symbol": "BTC/USDT",
-   "value": 17.31,
-   "pnl_pct": 0.0328,
+   "value": 17.23,
+   "pnl_pct": 0.0283,
    "entry_price": 46856.5766,
    "stop": 47459.6004
   }
@@ -24,11 +24,11 @@
  "assets": [
   {
    "symbol": "BTC/USDT",
-   "price": 48587.21,
+   "price": 48375.02,
    "trend": "neutre",
-   "score": 0.128,
-   "news_score": 0.478,
-   "news_conf": 0.389,
+   "score": 0.141,
+   "news_score": 0.527,
+   "news_conf": 0.4,
    "tech_score": 0.056,
    "in_position": true,
    "patterns": [
@@ -38,11 +38,11 @@
   },
   {
    "symbol": "ETH/USDT",
-   "price": 1564.14,
+   "price": 1555.92,
    "trend": "neutre",
-   "score": 0.018,
-   "news_score": 0.055,
-   "news_conf": 0.15,
+   "score": 0.025,
+   "news_score": 0.152,
+   "news_conf": 0.135,
    "tech_score": 0.03,
    "in_position": false,
    "patterns": [
@@ -51,11 +51,11 @@
   },
   {
    "symbol": "SOL/USDT",
-   "price": 59.37,
+   "price": 59.11,
    "trend": "neutre",
-   "score": -0.071,
-   "news_score": -0.07,
-   "news_conf": 0.09,
+   "score": -0.069,
+   "news_score": -0.035,
+   "news_conf": 0.045,
    "tech_score": -0.151,
    "in_position": false,
    "patterns": [
@@ -67,9 +67,9 @@
    "symbol": "NVDA",
    "price": 142.3697967529297,
    "trend": "neutre",
-   "score": -0.03,
-   "news_score": 0.037,
-   "news_conf": 0.203,
+   "score": -0.023,
+   "news_score": 0.076,
+   "news_conf": 0.254,
    "tech_score": -0.075,
    "in_position": false,
    "patterns": [
@@ -80,9 +80,9 @@
    "symbol": "AAPL",
    "price": 344.9696960449219,
    "trend": "neutre",
-   "score": 0.06,
-   "news_score": 0.062,
-   "news_conf": 0.154,
+   "score": 0.066,
+   "news_score": 0.156,
+   "news_conf": 0.137,
    "tech_score": 0.122,
    "in_position": false,
    "patterns": [
@@ -94,9 +94,9 @@
    "symbol": "SPY",
    "price": 740.22998046875,
    "trend": "neutre",
-   "score": -0.016,
-   "news_score": -0.331,
-   "news_conf": 0.45,
+   "score": 0.021,
+   "news_score": -0.29,
+   "news_conf": 0.285,
    "tech_score": 0.147,
    "in_position": false,
    "patterns": [
@@ -293,11 +293,6 @@
   }
  ],
  "equity_curve": [
-  [
-   1797638430,
-   96.29,
-   75.74
-  ],
   [
    1797652830,
    96.29,
@@ -742,13 +737,18 @@
    1798430430,
    94.15,
    77.74
+  ],
+  [
+   1798437343,
+   94.07,
+   77.59
   ]
  ],
  "last_directive": {
   "regime": "neutral",
-  "assets_annotated": 0,
-  "text": "Dimanche soir, marchés US fermés ; titres datés du 27/12 surtout éditoriaux (Yahoo Finance, CNBC, Cointelegraph, Decrypt). Aucun indicateur concret et récent de risk_off. — Contexte : week-end de fin d'année, Wall Street fermée. Titres des dernières heures surtout d'opinion (Yahoo Finance sur Nvidia",
-  "received_at": "2026-12-27T20:55:40Z"
+  "assets_annotated": 2,
+  "text": "Semaine de fin d'année calme ; tensions sur la loi d'export de puces et propos de Trump contre la Fed (CNBC, Yahoo Finance), mais pas d'indicateur concret de risk_off. — Contexte : Wall Street rouvre après le week-end ; Trump laisse la loi sur les exportations de puces devenir loi sans signature (CN",
+  "received_at": "2026-12-28T05:55:43Z"
  },
  "indicators": {
   "fear_greed": {
@@ -760,7 +760,7 @@
  "indicator_stress": "",
  "directive_track_record": {
   "n": 108,
-  "pending": 0,
+  "pending": 2,
   "hit_rate": 0.5185185185185185,
   "mean_signed": 0.011842441802291577,
   "enough": true,
@@ -791,7 +791,7 @@
  "costs": {
   "currency": "$",
   "initial": 100.0,
-  "equity": 94.14874229165774,
+  "equity": 94.07314348745403,
   "profiles": {
    "crypto": "Kraken, ordres au marché",
    "stock": "Alpaca, actions et ETF américains"
@@ -799,12 +799,12 @@
   "fees": 1.1848493421307462,
   "slippage": 0.2046903937103696,
   "fees_pct_capital": 0.011848493421307463,
-  "gross_pl": -4.461717972501144,
-  "before_fees": -4.666408366211513,
-  "net_pl": -5.85125770834226,
+  "gross_pl": -4.537316776704851,
+  "before_fees": -4.742007170415221,
+  "net_pl": -5.926856512545967,
   "tax_rate": 0.314,
   "tax_est": 0.0,
-  "net_after_tax": -5.85125770834226,
+  "net_after_tax": -5.926856512545967,
   "trade_count": 23,
   "platforms": {
    "crypto": [
@@ -813,7 +813,7 @@
      "label": "Kraken, ordres au marché",
      "note": "0,40 % taker sous 50 000 $/mois ; accessible depuis la France (agrément irlandais, passeport UE)",
      "fees": 1.1848493421307462,
-     "net": -5.85125770834226,
+     "net": -5.926856512545967,
      "active": true
     },
     {
@@ -821,7 +821,7 @@
      "label": "Kraken, ordres à cours limité",
      "note": "0,25 % maker, mais un ordre limite peut ne pas être exécuté",
      "fees": 0.7405308388317164,
-     "net": -5.40693920504323,
+     "net": -5.482538009246937,
      "active": false
     },
     {
@@ -829,7 +829,7 @@
      "label": "Coinbase Advanced",
      "note": "0,50 % taker au palier de base",
      "fees": 1.4810616776634329,
-     "net": -6.1474700438749466,
+     "net": -6.223068848078654,
      "active": false
     },
     {
@@ -837,7 +837,7 @@
      "label": "Binance",
      "note": "0,10 % : mais n'accepte plus de nouveaux clients en France d'après plusieurs sources",
      "fees": 0.29621233553268655,
-     "net": -4.9626207017442,
+     "net": -5.038219505947907,
      "active": false
     },
     {
@@ -845,7 +845,7 @@
      "label": "eToro, crypto réelle",
      "note": "1 % par position, soit 2 % l'aller-retour, spread en plus",
      "fees": 2.9621233553268658,
-     "net": -7.628531721538379,
+     "net": -7.7041305257420865,
      "active": false
     }
    ],
@@ -855,7 +855,7 @@
      "label": "Alpaca, actions et ETF américains",
      "note": "0 commission ; compte à déclarer (3916-bis), pas de marge",
      "fees": 0.0,
-     "net": -5.85125770834226,
+     "net": -5.926856512545967,
      "active": true
     },
     {
@@ -863,7 +863,7 @@
      "label": "Interactive Brokers, tarif fixe",
      "note": "0,005 $/action, minimum 1 $, plafonné à 1 % du montant",
      "fees": 1.1317933804416298,
-     "net": -6.98305108878389,
+     "net": -7.058649892987598,
      "active": false
     },
     {
@@ -871,7 +871,7 @@
      "label": "eToro, actions réelles",
      "note": "1 $ (parfois 2 $) par ordre, achat et vente",
      "fees": 6.0,
-     "net": -11.85125770834226,
+     "net": -11.926856512545967,
      "active": false
     }
    ]
@@ -882,6 +882,42 @@
   }
  },
  "headlines": [
+  {
+   "published": "2026-12-28T05:10:36Z",
+   "source": "Yahoo Finance",
+   "title": "NVDA, INTC, MU Re-rating Coming? World Trade Securities Sees Chip Recovery In 2027 As Earnings, Backlog Signal Expansion Despite Stock Correction",
+   "link": "https://stocktwits.com/news-articles/markets/equity/nvda-intc-mu-re-rating-coming-world-trade-securities-sees-chip-recovery-in-2027-as-earnings-backlog-signal-expansion-despite-stock-correction/cNdM9gwRa9G?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-28T05:02:27Z",
+   "source": "Yahoo Finance",
+   "title": "USAR, MP, UUUU Stocks Jump Overnight After Trump’s China Chip Move: Retail Traders Speculate Nvidia, Micron, Sandisk, Broadcom Could Back US Suppliers",
+   "link": "https://stocktwits.com/news-articles/markets/equity/usar-mp-uuuu-stocks-nvidia-micron-sandisk-broadcom-retail-trump-china-export-bill/cNdM9EuRaB6?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-28T04:50:19Z",
+   "source": "Cointelegraph",
+   "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+   "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "published": "2026-12-28T04:28:01Z",
+   "source": "Yahoo Finance",
+   "title": "Singapore charges Megaspeed with financial crimes",
+   "link": "https://finance.yahoo.com/technology/ai/articles/singapore-charges-megaspeed-financial-crimes-042801553.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-28T04:18:46Z",
+   "source": "Yahoo Finance",
+   "title": "Megaspeed Has Until February on Criminal Charges",
+   "link": "https://finance.yahoo.com/video/megaspeed-until-february-criminal-charges-041846150.html?.tsrc=rss"
+  },
+  {
+   "published": "2026-12-28T04:04:59Z",
+   "source": "CNBC",
+   "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+   "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+  },
   {
    "published": "2026-12-28T03:51:54Z",
    "source": "CNBC",
@@ -1015,52 +1051,16 @@
    "link": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html?.tsrc=rss"
   },
   {
-   "published": "2026-12-27T22:13:01Z",
-   "source": "Yahoo Finance",
-   "title": "Tesla Stock Has Started 3 Years in a Row With a Double-Digit Drop. History Says How the Year Usually Ends.",
-   "link": "https://www.fool.com/investing/2026/12/27/tesla-stock-has-started-3-years-in-a-row-with-a-double-digit-drop-history-says-how-the-year-usually-ends/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-27T22:05:01Z",
-   "source": "Yahoo Finance",
-   "title": "Johnson & Johnson Has Raised Its Dividend 64 Years in a Row. History Says Year 65 Arrives in 2027.",
-   "link": "https://www.fool.com/investing/2026/12/27/johnson-johnson-has-raised-its-dividend-64-years-in-a-row-history-says-year-65-arrives-in-2027/?.tsrc=rss"
-  },
-  {
    "published": "2026-12-27T21:45:00Z",
    "source": "Yahoo Finance",
    "title": "How a Chinese Attack on Taiwan Could Hit US Stocks as White House Sounds Alarm",
    "link": "https://beincrypto.com/chinese-attack-taiwan-us-stocks/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
   },
   {
-   "published": "2026-12-27T21:35:02Z",
-   "source": "Yahoo Finance",
-   "title": "Prediction: When SpaceX Retires the Falcon 9, It Will Create a Bonanza for Boeing",
-   "link": "https://www.fool.com/investing/2026/12/27/prediction-when-spacex-retires-the-falcon-9-it-will-create-a-bonanza-for-boeing/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-27T21:30:04Z",
-   "source": "Yahoo Finance",
-   "title": "Anthony Scaramucci Says US Government Could ‘Keep Pounding’ Nvidia’s Jensen Huang Until He Quits If China Chip Allegations Prove True",
-   "link": "https://finance.yahoo.com/technology/articles/anthony-scaramucci-says-us-government-213004653.html?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-27T21:21:03Z",
-   "source": "Yahoo Finance",
-   "title": "3 ETFs to Buy and Hold for the Next Decade, According to Vanguard Analysts",
-   "link": "https://www.fool.com/investing/2026/12/27/3-etfs-to-buy-and-hold-for-the-next-decade-according-to-vanguard-analysts/?.tsrc=rss"
-  },
-  {
    "published": "2026-12-27T20:43:02Z",
    "source": "Yahoo Finance",
    "title": "3 Stocks I'd Be Comfortable Holding Forever, Starting With Berkshire Hathaway",
    "link": "https://www.fool.com/investing/2026/12/27/3-stocks-i-d-be-comfortable-holding-forever-starting-with-berkshire-hathaway/?.tsrc=rss"
-  },
-  {
-   "published": "2026-12-27T19:21:00Z",
-   "source": "Yahoo Finance",
-   "title": "Nike Doesn’t Expect Sales to Grow Again Until 2029. What It Means If You’re Holding NKE Stock for a Comeback.",
-   "link": "https://www.barchart.com/story/news/9447727/nike-doesnt-expect-sales-to-grow-again-until-2029-what-it-means-if-youre-holding-nke-stock-for-a-comeback?.tsrc=rss"
   }
  ]
 }
